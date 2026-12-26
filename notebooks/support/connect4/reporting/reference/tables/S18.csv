@@ -1,0 +1,3 @@
+configuration,blocks,eligible,alarms,retained,generator,selection
+SDF_0.95,5,1,0,False,not_measured,likely_equivalent
+NEI_half,5,5,0,False,not_measured,likely_equivalent

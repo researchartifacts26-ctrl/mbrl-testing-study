@@ -1,0 +1,11 @@
+{
+  "configuration": "DreamerV3–Crafter",
+  "status": "recorded_input_id_overlap_reproduced",
+  "data_dir": "results/Crafter/input_selection",
+  "support_dir": "notebooks/support/crafter/input_selection",
+  "command": ["python", "notebooks/support/crafter/input_selection/reproduce.py", "--data-dir", "results/Crafter/input_selection", "--output-dir", "OUTPUT/Crafter/input_selection"],
+  "output_files": ["per_run.csv", "comparisons.csv", "summary.csv", "excluded_comparisons.csv", "selection_crafter.csv", "shared_world_seed_records.csv", "validation.json"],
+  "world_seed_records_available": true,
+  "full_action_prefix_payloads_available": false,
+  "reference_scope": "Working Supplementary Material 2, tab:selection_crafter; final supplement pending."
+}

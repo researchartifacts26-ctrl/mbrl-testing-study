@@ -1,0 +1,219 @@
+{
+  "input_scope": "Saved CSV tables; this module does not audit raw chronology or import campaign code",
+  "input_source": "/workspace/scratch/0fb784e53d3d/source_extract/taxi_main/Taxi/MBRL_Taxi_Package/mbrl_replication/configurations/dynaq_taxi/inputs/revised",
+  "receipt_check": {
+    "status": "all_receipt_hashes_match",
+    "verified_files": 47
+  },
+  "input_table_sha256": {
+    "run_metrics.csv": "f8ea6a78329f3fe6b7a752dfa719fe142effcdd00c5c8995a0306daf578b894f",
+    "run_aggregates.csv": "50bd7b87bbf050bcee43691191f2b2e8f41d6f094dcd80492de0ff7c197ad8a8",
+    "mbrl_detection_by_run.csv": "0bef654752287974511a6abe0b597926a4ad0e64f652208f618a301a6e66bed0",
+    "native_endpoint_by_run.csv": "f9e7a224cee69af630d7262970c1688a3942546c4d53b0768d58f7a95b500c06",
+    "fault_catalogue.csv": "fb35f533b390553e9b396db38ad721d01435cfcdcfe412e90de01431da1436f1",
+    "pairwise_statistics.csv": "3f4a2aa25c0387157d6225e2d47bda4b28e86e00718007d96860dab06c3d41d3",
+    "mbrl_detection_statistics.csv": "86b73cdef4e9f316a0dfb593088bbd7d57dcf158d9aa15e8d6def117dc484574",
+    "native_clean_fault_statistics.csv": "083df0e4b8669271bb12267b0b3c08dbdb6fac4d7d4b99352d412d2aed8cb1fe"
+  },
+  "complete_runs": 1440,
+  "run_rows": 1440,
+  "frameworks": 18,
+  "duplicate_run_keys": 0,
+  "groups_without_exactly_ten_runs": 0,
+  "failure_rate_arithmetic_mismatches": 0,
+  "undefined_common_failure_rates": 480,
+  "not_applicable_common_endpoint_runs_with_true_censor_flag": 480,
+  "relevant_ttf_runs": 960,
+  "relevant_ttf_observed": 185,
+  "relevant_ttf_right_censored": 775,
+  "within_block_policy_hash_mismatches": 0,
+  "published_policy_hashes": 1,
+  "apfd_present": false,
+  "native_run_inference_frameworks": [
+    "AdaStop",
+    "AlphaTest",
+    "CUSUM-RL",
+    "DLBT",
+    "F-Oracle",
+    "FS",
+    "MDPMorph",
+    "NR-RL",
+    "SBF",
+    "STARLA",
+    "pi-Fuzz"
+  ],
+  "native_population_algorithms_reexecuted": false,
+  "analysis_checks": {
+    "pairwise_statistics": {
+      "rows": 400,
+      "p_values_available": 384,
+      "nondegenerate_tested": 188,
+      "holm_rejections": 146,
+      "test_status_counts": {
+        "tested": 188,
+        "uninformative_all_zero_endpoint": 180,
+        "uninformative_zero_paired_differences": 16,
+        "unavailable_incomplete_or_interrupted_timing": 8,
+        "unavailable_missing_metric": 8
+      },
+      "checks": {
+        "p_matches": {
+          "checked": 400,
+          "mismatches": 0
+        },
+        "vectors_match_run_table": {
+          "checked": 400,
+          "mismatches": 0
+        },
+        "difference_matches": {
+          "checked": 400,
+          "mismatches": 0
+        },
+        "effect_matches": {
+          "checked": 384,
+          "mismatches": 0
+        },
+        "ci_matches": {
+          "checked": 384,
+          "mismatches": 0
+        },
+        "holm_matches": {
+          "checked": 400,
+          "mismatches": 0
+        },
+        "holm_family_size_matches": {
+          "checked": 400,
+          "mismatches": 0
+        }
+      }
+    },
+    "mbrl_detection_statistics": {
+      "rows": 40,
+      "p_values_available": 40,
+      "nondegenerate_tested": 7,
+      "holm_rejections": 0,
+      "test_status_counts": {
+        "uninformative_all_zero_endpoint": 20,
+        "uninformative_zero_paired_differences": 13,
+        "tested": 7
+      },
+      "checks": {
+        "p_matches": {
+          "checked": 40,
+          "mismatches": 0
+        },
+        "vectors_match_run_table": {
+          "checked": 40,
+          "mismatches": 0
+        },
+        "difference_matches": {
+          "checked": 40,
+          "mismatches": 0
+        },
+        "effect_matches": {
+          "checked": 40,
+          "mismatches": 0
+        },
+        "ci_matches": {
+          "checked": 40,
+          "mismatches": 0
+        },
+        "holm_matches": {
+          "checked": 40,
+          "mismatches": 0
+        },
+        "holm_family_size_matches": {
+          "checked": 40,
+          "mismatches": 0
+        }
+      }
+    },
+    "native_clean_fault_statistics": {
+      "rows": 1605,
+      "p_values_available": 1580,
+      "nondegenerate_tested": 250,
+      "holm_rejections": 11,
+      "test_status_counts": {
+        "uninformative_zero_paired_differences": 1330,
+        "tested": 250,
+        "unavailable_inconclusive_or_inapplicable_native_endpoint": 16,
+        "unavailable_missing_or_unplanned_blocks": 9
+      },
+      "checks": {
+        "p_matches": {
+          "checked": 1605,
+          "mismatches": 0
+        },
+        "vectors_match_run_table": {
+          "checked": 1605,
+          "mismatches": 0
+        },
+        "difference_matches": {
+          "checked": 1605,
+          "mismatches": 0
+        },
+        "effect_matches": {
+          "checked": 1580,
+          "mismatches": 0
+        },
+        "ci_matches": {
+          "checked": 1580,
+          "mismatches": 0
+        },
+        "holm_matches": {
+          "checked": 1605,
+          "mismatches": 0
+        },
+        "holm_family_size_matches": {
+          "checked": 1605,
+          "mismatches": 0
+        }
+      }
+    },
+    "run_aggregates": {
+      "rows": 6480,
+      "checks": {
+        "vectors_match": {
+          "checked": 6480,
+          "mismatches": 0
+        },
+        "mean_matches": {
+          "checked": 6480,
+          "mismatches": 0
+        },
+        "valid_count_matches": {
+          "checked": 6480,
+          "mismatches": 0
+        },
+        "ci_matches": {
+          "checked": 5474,
+          "mismatches": 0
+        }
+      }
+    }
+  },
+  "raw_files_available": {
+    "episode_index.csv.gz": false,
+    "matched_counterfactuals.csv.gz": false,
+    "native_decisions.csv.gz": false,
+    "coverage_progress.csv.gz": false,
+    "cost_components.csv": false
+  },
+  "raw_files_missing": [
+    "episode_index.csv.gz",
+    "matched_counterfactuals.csv.gz",
+    "native_decisions.csv.gz",
+    "coverage_progress.csv.gz",
+    "cost_components.csv"
+  ],
+  "raw_chronology_audited_by_this_module": false,
+  "interpretation": [
+    "All complete refers to execution records, not universally applicable or conclusive native decisions.",
+    "This module does not reconstruct APFD/APFD-time or episode chronology, even when raw files are available.",
+    "480 runs have no common-subject endpoint. Their source censor flag must not be used as an ordinary no-failure observation.",
+    "Common comparisons retain the saved prespecified budget-compatible search group; no additional comparisons or redesigned tests are introduced.",
+    "Native run-level contrasts are audited only where present in native_clean_fault_statistics. Population-level mutation algorithms and the native framework decision procedures are not reexecuted by this module.",
+    "Exact probabilities require exchangeability/sign invariance; 10 blocks limit precision and generalization.",
+    "Audit validates arithmetic and exported vector alignment, not raw journals, random seed independence, native procedure fidelity, or revised framework results."
+  ]
+}

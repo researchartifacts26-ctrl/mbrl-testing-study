@@ -1,0 +1,8 @@
+condition,blocks_expected,blocks_with_verified_saved_identity,blocks_unresolved,activated_blocks_among_verified,local_target_effect_blocks_among_verified,greedy_policy_change_blocks_among_verified,new_reset_failure_blocks_among_verified,classification_counts,denominator_note
+clean,10,10,0,0,0,0,0,"{""control"": 10}",Observable counts use verified blocks only; unresolved blocks are not zeros.
+sham,10,10,0,0,0,0,0,"{""control"": 10}",Observable counts use verified blocks only; unresolved blocks are not zeros.
+model_transition_repeat,10,10,0,10,10,2,0,"{""local_effect_without_greedy_policy_change"": 8, ""changed_policy_without_new_reset_failure"": 2}",Observable counts use verified blocks only; unresolved blocks are not zeros.
+model_reward_sign,10,10,0,10,10,7,7,"{""local_effect_without_greedy_policy_change"": 3, ""verified_new_task_failure_on_reset_census"": 7}",Observable counts use verified blocks only; unresolved blocks are not zeros.
+model_premature_terminal,10,10,0,10,10,1,0,"{""local_effect_without_greedy_policy_change"": 9, ""changed_policy_without_new_reset_failure"": 1}",Observable counts use verified blocks only; unresolved blocks are not zeros.
+model_missed_terminal,10,10,0,10,0,0,0,"{""activated_without_local_target_effect"": 10}",Observable counts use verified blocks only; unresolved blocks are not zeros.
+planner_successor_min,10,10,0,10,10,10,10,"{""verified_new_task_failure_on_reset_census"": 10}",Observable counts use verified blocks only; unresolved blocks are not zeros.

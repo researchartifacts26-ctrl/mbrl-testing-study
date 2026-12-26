@@ -1,0 +1,34 @@
+{
+  "original_receipt_sha256": "e53527a6baaaab39bd93ddc3c3e1edb3f06b7b9923af50bae3b674bbcfe5dca8",
+  "path_normalization": "Absolute review paths use {repo}, {analysis_output} and {review_workspace}; numerical values and original input/output identities are unchanged.",
+  "receipt": {
+    "calculation_source_sha256": "ca0e2225b6bab302117c8401fa761cfc93004d5ff29a54707500d351a6bb17f3",
+    "comparison_count": 40,
+    "full_reference_journal_chains_revalidated": false,
+    "input_files_sha256": {
+      "comparisons.csv": "790449346b162c8d5741865a8b930f39420ab9f05f4869310d079a0ae028d79f",
+      "decision_records.csv": "1f98f3bb7b01112c50725b6aeb22f0e905a202a61a913ea116cf4eece44fd773",
+      "domain.csv": "1bbb15d795f09c9d29eea2957abecae6b8ae49e06513216ddf6ae31e705d5df7",
+      "reference_returns.csv": "8ef59caf314f403c0c33d036329bda70344c0b75171e1418ce3a97344cf897ca",
+      "state_bindings.csv": "c70852f792c075f38876f7b5497958f5181ffe74ec0d0bb17997fe290e7212a6"
+    },
+    "input_provenance_sha256": "91ef23fb22c97f9b24b717e32f75db6d9ca012493917739a1165074db1d124a9",
+    "limitations": [
+      "This is a fixed-policy return-distribution claim, not a general task-failure claim.",
+      "Non-rejection does not establish equivalence.",
+      "The saved exhaustive census returns are compared again; policies and reference trajectories are not rerun.",
+      "Saved census receipt verification is retained from the provided provenance audit; full journal chains are not revalidated here."
+    ],
+    "native_truth_recalculated_from_saved_exhaustive_censuses": true,
+    "new_policy_or_environment_executions": 0,
+    "output_files_sha256": {
+      "adastop_reference_by_run.csv": "8aeccf8236856eb3c3e613b6b4d8738a327a5572921c586b019bfd71c3a5c3d9",
+      "adastop_reference_summary.csv": "2799f58cdbfbc722046d584188f8ec0838316572b6797ec3f2ea5e2287ad95d9"
+    },
+    "raw_reference_trajectories_revalidated": false,
+    "reset_states_per_arm": 300,
+    "return_comparison_rule": "truth = sorted(subject_census[str(s)]['return'] for s in RESET_STATES) != sorted(reference_census[str(s)]['return'] for s in RESET_STATES)",
+    "status": "passed",
+    "truth_bits_matching_saved_records": 40
+  }
+}

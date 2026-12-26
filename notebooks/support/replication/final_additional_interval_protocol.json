@@ -1,0 +1,30 @@
+{
+  "source": "supplementary/Online_Resource_1_Experimental_Settings.pdf",
+  "source_sha256": "7fb607c60bc8988c315ff87dce921d9729a0185142138c561996c27785d171cc",
+  "setting": "Final protocol p.21: additional type/matched intervals use 10000 resamples, seed 20261222; five added Connect4 matched-framework intervals use seed 20261221.",
+  "historical_final_caller_retrieved": false,
+  "previous_verification": "validation/additional_interval_adapters_20261225.json",
+  "R82": {
+    "seed": 20261222,
+    "draws": 10000,
+    "source_sha256": "ef62ed260c7ce03d25dffca93eb4e1fa7113e39997d61e26ab9071716eeab495"
+  },
+  "R107_five_frameworks": {
+    "seed": 20261221,
+    "draws": 10000,
+    "source_sha256": "750a4f079cdb0a2606b5265e5279f1ac1343c0fc38fb25ada0902ff3d78cd9bc",
+    "input_sha256": "b31cc05c923288e604f6c0bfab0471c37dc2a8bbb6b99e82068808a97b0539bc",
+    "frameworks": [
+      "QD-Testing",
+      "Indago",
+      "MDPFuzz",
+      "GMBT",
+      "CureFuzz"
+    ],
+    "conditions": [
+      "dynamics_action_shift",
+      "reward_sign",
+      "backup_player_sign"
+    ]
+  }
+}

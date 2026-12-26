@@ -1,0 +1,51 @@
+{
+  "Pendulum": {
+    "manifest_paths": 791,
+    "unique_payloads": 791,
+    "payload_bytes": 182654872,
+    "groups": {
+      "protected_existing_input": 4,
+      "checkpoint": 84,
+      "evidence_commit": 1,
+      "training_evidence_record": 25,
+      "training_trace": 25,
+      "inference_weights": 84,
+      "manifest": 1,
+      "recovered_native_training_index": 1,
+      "OLD_C_original_manifest": 83,
+      "original_native_index": 2,
+      "asset_reference": 99,
+      "asset_reference_seal": 99,
+      "guarded_execution_manifest": 1,
+      "guarded_progress": 1,
+      "protected_failure_metadata": 4,
+      "creation_invocation": 83,
+      "creation_invocation_seal": 83,
+      "older_unit_commit_manifest": 9,
+      "older_unit_record_sample": 27,
+      "older_final_session": 9,
+      "original_foreign_block_receipt": 9,
+      "original_foreign_block_seal": 9,
+      "A_native_binary": 31,
+      "A_original_manifest": 16,
+      "existing_selected_inference": 1
+    }
+  },
+  "LunarLander": {
+    "manifest_paths": 16,
+    "unique_payloads": 16,
+    "payload_bytes": 936607,
+    "groups": {
+      "original_amendment_metadata": 10,
+      "pinned_native_binary": 5,
+      "pinned_baseline_state": 1
+    }
+  },
+  "review_date": "2026-12-26",
+  "previously_missing_pendulum_binaries_verified": 199,
+  "protected_pendulum_inputs_mapped": 11,
+  "scientific_source_modified": false,
+  "models_deserialized": false,
+  "experiments_executed": false,
+  "full_external_journals_byte_verified": false
+}

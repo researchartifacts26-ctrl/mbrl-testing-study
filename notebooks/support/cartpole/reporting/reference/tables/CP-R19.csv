@@ -1,0 +1,5 @@
+Framework,Clean,Sham,Dynamics,Reward,Value*,Zero discount
+QD-Testing,96.04,93.14,84.50,88.92,100.00,79.06
+MDPFuzz,79.64,87.24,85.82,83.68,99.96,78.84
+GMBT,91.70,91.20,81.80,79.88,99.94,78.42
+CureFuzz,56.28,58.94,37.94,39.28,100.00,37.86

@@ -1,0 +1,12 @@
+item,value,status
+Reporting configuration,muzero_connect_four,verified_in_supplied_export
+Study,muzero_connect4_recovered64_20250723_182826_v1,recorded_notebook_and_indexes
+Campaign identity,db8951fd1544bc0d090e16bbb4ba715590c34d896fa42d7f3bc6ad4326468b79,manifest_and_run_ledger_agree
+Original snapshot: selected jobs,664,indexed
+Original snapshot: complete / inconclusive jobs,660 / 4,separate_terminal_outcomes
+Original snapshot: indexed physical executions,333648,index_reconstructed
+Original snapshot: selected saved traces replayed,1355,passed
+Executed source release,3.0.4,verified_within_declared_scope
+Raw commit / checkpoint bytes,Selected raw prefixes and original checkpoint: saved 00 byte checks passed,saved_receipts_verified_here; raw_checks_not_repeated
+Current STARLA descriptive cohort,"50 complete selector-v2 jobs; 25,000 primary games",separate_release_replaces_original_STARLA_views
+Returned full archive,"Incomplete: 20,808 reusable-asset metadata files not recovered",not_a_dependency_of_this_saved-report_revision; provenance_limit_remains

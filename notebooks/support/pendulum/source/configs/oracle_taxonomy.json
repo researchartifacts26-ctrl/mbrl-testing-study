@@ -1,0 +1,47 @@
+{
+  "primary_oracle": {
+    "id": "pendulum_return_le_-300_h200_v1",
+    "operator": "<=",
+    "threshold": -300.0,
+    "horizon": 200,
+    "normal_truncation_is_failure": false,
+    "negative_reward_is_failure": false
+  },
+  "sensitivity_thresholds": [
+    -400.0,
+    -350.0,
+    -300.0,
+    -250.0
+  ],
+  "sensitivity_rule": "Apply the same <= operator to the same eligible saved full-horizon primary-actor traces",
+  "taxonomy": {
+    "id": "pendulum_multilabel_v1",
+    "labels": [
+      "low_return",
+      "normal_horizon_truncation",
+      "environment_termination",
+      "invalid_action",
+      "nonfinite_model",
+      "process_error",
+      "sensor_intervention",
+      "action_intervention",
+      "native_alarm",
+      "induced_failure",
+      "inherited_failure"
+    ]
+  },
+  "semantic_grouping": {
+    "id": "angle8_velocity4_v1",
+    "meaning": "input-region diversity, not causal root faults",
+    "angle_bins": 8,
+    "omega_edges": [
+      -8.0,
+      -0.5,
+      0.0,
+      0.5,
+      8.0
+    ]
+  },
+  "exact_identity": "IEEE float hex theta/omega, elapsed_steps, domain and history; stochastic replay identity saved separately",
+  "task_failure_native_alarm_property_population_decision_are_separate": true
+}

@@ -1,0 +1,20 @@
+{
+  "python": "3.13.x",
+  "recorded_python_patch": "3.13.16",
+  "versions": {
+    "numpy": "2.4.6",
+    "scipy": "1.16.3",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.0",
+    "scikit-learn": "1.6.1",
+    "aalpy": "2.0.0",
+    "gym": "0.23.1",
+    "Box2D": "2.3.10",
+    "torch": "2.14.1+cu130"
+  },
+  "main_execution": "six CPU workers plus one native GPU owner, subject to original resource guards",
+  "initial_execution": "four CPU workers plus one native GPU owner",
+  "amendment_execution": "one CPU worker, SciPy 1.17.0, otherwise pinned \u03bcPRL helper requirements",
+  "cross_device_numerical_equivalence_claimed": false,
+  "historical_timing_replayed_by_new_execution": false
+}

@@ -1,0 +1,15 @@
+{
+  "scope": "Separate saved final stage only; whole FrozenLake campaign and publication results pending.",
+  "encoding": "All cells in blocks, decisions, costs, population_outcomes and selections are JSON-encoded values; absent columns are empty. paired_suite_counts and verified_source_files use ordinary CSV.",
+  "source_archive": "FrozenLake_MuPRL_Final_Stage_20261213T213710Z_57e031dd.zip",
+  "source_archive_sha256": "0d616cf36123dca0ff97e07aa4fdd0c2076b1bb12270d26fc30e3d85050062af",
+  "scientific_source_sha256": "32dbecff0f9a05e1b706d260636f3df6a3b58879821fc81cd965618d849f5a79",
+  "verified_latest_closure_files": 907,
+  "final_blocks": 20,
+  "native_decisions": 20,
+  "population_outcomes": 2,
+  "aggregation_equality": true,
+  "retained_records_roundtrip_equality": true,
+  "training_or_episode_execution": false,
+  "missing_denominators": "Remain null; reward mutation score and sensitivity are inconclusive."
+}

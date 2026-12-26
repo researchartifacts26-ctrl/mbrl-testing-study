@@ -1,0 +1,7 @@
+condition,records,binary,true
+clean,5000,5000,0
+sham,5000,5000,0
+model_successor_01,5000,5000,0
+model_reward_01,5000,5000,0
+model_termination_01,5000,5000,0
+planner_backup_01,5000,5000,0

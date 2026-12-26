@@ -1,0 +1,5 @@
+condition,runs,repeatability_pairs,alarms,negative,unavailable,distance_values_available,max_recorded_distance,threshold,scope
+clean,10,2500,0,2500,0,2500,0.0,0.0,Native repeatability pairs; failures may be equally repeated
+sham,10,2500,0,2500,0,2500,0.0,0.0,Native repeatability pairs; failures may be equally repeated
+rssm_memory_scale,10,2500,0,2500,0,2500,0.0,0.0,Native repeatability pairs; failures may be equally repeated
+rssm_posterior_permute,10,2500,0,2500,0,2500,0.0,0.0,Native repeatability pairs; failures may be equally repeated

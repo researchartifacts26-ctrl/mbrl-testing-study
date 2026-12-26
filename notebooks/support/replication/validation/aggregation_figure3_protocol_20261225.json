@@ -1,0 +1,899 @@
+{
+  "review_date": "2026-12-25",
+  "review_timezone": "Asia/Riyadh",
+  "status": "figure3_protocol_recalculation_verified_other_final_tables_incomplete",
+  "scope": "One changed manuscript-figure route execution using retained real saved CSVs. No configuration reporter, full 21-route aggregation or RL experiment was rerun.",
+  "command": [
+    "python",
+    "{repo}/notebooks/support/aggregation/manuscript_figures.py",
+    "--repo",
+    "{repo}",
+    "--output-dir",
+    "{validation_output}/figure_route"
+  ],
+  "python_executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+  "pinned_analysis_environment_matches": true,
+  "actual_environment": {
+    "python": "3.12.16",
+    "packages": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scipy": "1.17.0",
+      "matplotlib": "3.10.8",
+      "reportlab": "4.4.10",
+      "Pillow": "13.0.0",
+      "pyparsing": "3.3.2",
+      "fonttools": "4.61.1",
+      "contourpy": "1.3.3",
+      "kiwisolver": "1.4.9",
+      "pypdf": "6.21.4"
+    }
+  },
+  "environment_variables": {
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONHASHSEED": "0",
+    "MPLBACKEND": "Agg",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  },
+  "protocol_provenance": "notebooks/support/replication/final_rq1_interval_protocol.json",
+  "interval_procedure": "Unchanged original bootstrap_mean definitions, extracted without executing whole RL modules; seed and draw count explicitly documented in final Online Resource 1 p.19; retained repetition order 1-10.",
+  "historical_final_interval_caller_retrieved": false,
+  "prespecified_bounded_check": {
+    "plan_sha256": "14ca3858c95a048dd812c0c1d2dfc73fddfc44fe4b30bf3769ab19ac1dc85d81",
+    "settings_order_and_rng_alternatives_attempted": 0,
+    "purpose": "One source-grounded check, fixed before reading final targets; separate from the one integrated route execution.",
+    "result": {
+      "status": "checked_original_helpers_with_documented_arguments",
+      "scope": "A single protocol-directed reuse of original configuration-specific helpers; this does not recover the missing historical final caller.",
+      "call_plan_sha256": "14ca3858c95a048dd812c0c1d2dfc73fddfc44fe4b30bf3769ab19ac1dc85d81",
+      "groups_calculated": 11,
+      "comparison_fields": 33,
+      "matching_display_fields": 33,
+      "mean_fields_match": true,
+      "interval_pairs_matching_display": 11,
+      "source_bytes_unchanged": true,
+      "package_written": false,
+      "experiments_executed": false,
+      "full_original_modules_imported": false,
+      "only_original_pure_functions_executed": true,
+      "new_rng_or_statistical_function_written": false,
+      "alternative_settings_tried": false
+    }
+  },
+  "figure_route_receipt": {
+    "status": "manuscript_figures_recomputed_with_final_table_limits",
+    "process_status": "complete",
+    "scientific_reproduction_status": "incomplete_final_interval_procedures",
+    "figures": [
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "withheld_figures": [],
+    "clean_group_means_recomputed": 42,
+    "original_confidence_intervals_recomputed": 37,
+    "interval_pairs_from_documented_final_protocol": 11,
+    "unavailable_interval_pairs": 0,
+    "unavailable_interval_configurations": [],
+    "historical_final_interval_caller_retrieved": false,
+    "recorded_interval_pairs_used_as_calculated_outputs": 0,
+    "budget_groups_recomputed": 83,
+    "positions_recomputed": 42,
+    "timing_runs_recomputed": 140,
+    "matched_rate_groups_recomputed": 118,
+    "recomputed_publication_values_match_within_display_precision": true,
+    "full_final_publication_reproduction": false,
+    "experiments_executed": false,
+    "interpretation": "Figures 3\u20137 are calculated from saved observations using the original plotting layouts. The eleven LunarLander/Crafter intervals use unchanged original mean-bootstrap functions with the seed and resample counts in final Online Resource 1 p.19. Their exact historical final caller was not retrieved. Remaining supplementary interval verification and R102 differences are separate; no fresh trace replay is performed."
+  },
+  "figure03_status": {
+    "status": "recomputed_with_original_functions_and_documented_settings",
+    "mean_groups_recomputed": 42,
+    "original_interval_pairs_recomputed": 37,
+    "interval_pairs_from_documented_final_protocol": 11,
+    "interval_pairs_unavailable": 0,
+    "constant_sample_groups_without_interval": 5,
+    "unavailable_groups": [],
+    "publication_interval_values_used_as_calculated_outputs": false,
+    "historical_final_interval_caller_retrieved": false,
+    "final_figure_generated": true
+  },
+  "post_checks": {
+    "source_count": 32,
+    "source_counts_by_kind": {
+      "saved_csv": 24,
+      "unchanged_original_reporting_function": 4,
+      "published_interval_settings": 1,
+      "final_protocol_document": 1,
+      "unchanged_original_statistical_function": 2
+    },
+    "source_bytes_unchanged": true,
+    "unchanged_other_figure_data_csvs": [
+      "figure04_plot_data.csv",
+      "figure04_run_inputs.csv",
+      "figure05_plot_data.csv",
+      "figure06_cartpole_run_inputs.csv",
+      "figure06_cartpole_summary.csv",
+      "figure06_crafter_run_inputs.csv",
+      "figure06_crafter_summary.csv",
+      "figure07_plot_data.csv",
+      "figure07_run_inputs.csv",
+      "table06_cartpole_failures_per_minute.csv"
+    ],
+    "unchanged_original_plot_function_definitions": [
+      "plot_budgets",
+      "plot_costs",
+      "plot_failure_rates",
+      "plot_faults",
+      "plot_positions"
+    ],
+    "changed_top_level_adapter_definitions": [
+      "Sources",
+      "failure_rates",
+      "reproduce"
+    ],
+    "n08_code_cells_unchanged": true,
+    "all_21_pipeline_commands_order_and_receipt_paths_unchanged": true,
+    "runtime_pins_unchanged": true,
+    "pipeline_receipt_checks": {
+      "status": "manuscript_figures_recomputed_with_final_table_limits",
+      "recorded_interval_pairs_used_as_calculated_outputs": 0,
+      "unavailable_interval_pairs": 0
+    },
+    "indexed_figure_artifacts_present": [
+      "Manuscript/figures/Figure03_Failure_Rates.pdf",
+      "Manuscript/figures/Figure04_Discovery_Budgets.pdf",
+      "Manuscript/figures/Figure05_Framework_Positions.pdf",
+      "Manuscript/figures/Figure06_Computational_Cost.pdf",
+      "Manuscript/figures/Figure07_Fault_Exposure.pdf",
+      "Manuscript/figures/figure03_plot_data.csv",
+      "Manuscript/figures/figure03_run_inputs.csv",
+      "Manuscript/figures/figure03_status.json",
+      "Manuscript/figures/table06_cartpole_failures_per_minute.csv",
+      "Manuscript/figures/validation.json"
+    ],
+    "final_or2_R8_R11_checks": 46,
+    "final_or2_R8_R11_matches": 46,
+    "historical_final_or2_checks_unchanged": true,
+    "other_final_table_source_rows_unchanged": true,
+    "render_comparison_scope": "Figures 4-7 data CSVs are identical to the preceding route. Original plotting functions are unchanged. Restoring Figure 3 restores its shared Matplotlib style settings, so byte identity with plots from the preceding Figure-3-withheld route is not claimed."
+  },
+  "source_files": [
+    {
+      "source": "results/Taxi/run_metrics.csv",
+      "source_kind": "saved_csv",
+      "sha256": "f8ea6a78329f3fe6b7a752dfa719fe142effcdd00c5c8995a0306daf578b894f"
+    },
+    {
+      "source": "results/FrozenLake/analysis/run_metrics.csv",
+      "source_kind": "saved_csv",
+      "sha256": "6e199b57839ebab9ef68968bf758012666a55dc0605597427653513cd94418a2"
+    },
+    {
+      "source": "notebooks/support/connect4/reporting/reference/tables/current_common_runs.csv",
+      "source_kind": "saved_csv",
+      "sha256": "e1b6cce1f8568e238a251b327990665510f012b01bf5c2d7cd9fd22477f5a59d"
+    },
+    {
+      "source": "notebooks/support/cartpole/reporting/reference/machine_readable/common/job_metrics.csv",
+      "source_kind": "saved_csv",
+      "sha256": "7ccd781601e8710c214642f2318c313fa4058f6c46d7faf71da875ded32b4fa2"
+    },
+    {
+      "source": "results/LunarLander/run_metrics.csv",
+      "source_kind": "saved_csv",
+      "sha256": "6c7f06293cee9e904eb1d01a78fd56d61b09f6e0150c9cd9cdddbb58096c3494"
+    },
+    {
+      "source": "notebooks/support/crafter/reporting/reference/tables/tables/common_by_run.csv",
+      "source_kind": "saved_csv",
+      "sha256": "1b6e1b26ce5292813b065a2bbb0775614c3218b8036a541a2330f1fb508447dc"
+    },
+    {
+      "source": "notebooks/support/pendulum/reporting/reference/full_precision/run_metrics.csv",
+      "source_kind": "saved_csv",
+      "sha256": "fcbd10b4fdb39f08cf186aaa36c6ad2ab29ca4fbe151bd43e66d027cfc0ededa"
+    },
+    {
+      "source": "results/Combined/manuscript_sources/figure03_reference.csv",
+      "source_kind": "saved_csv",
+      "sha256": "c6838998945c5a2095b66ae259bbdc9c1f5f043bdc0bdf7fe23a6eadd5efbbba"
+    },
+    {
+      "source": "notebooks/support/frozenlake/reporting/original_analysis.py",
+      "source_kind": "unchanged_original_reporting_function",
+      "sha256": "ef62ed260c7ce03d25dffca93eb4e1fa7113e39997d61e26ab9071716eeab495"
+    },
+    {
+      "source": "notebooks/support/connect4/reporting/source/saved_statistics.py",
+      "source_kind": "unchanged_original_reporting_function",
+      "sha256": "750a4f079cdb0a2606b5265e5279f1ac1343c0fc38fb25ada0902ff3d78cd9bc"
+    },
+    {
+      "source": "notebooks/support/cartpole/reporting/source/cartpole_adapter.py",
+      "source_kind": "unchanged_original_reporting_function",
+      "sha256": "bdb3f749d3cb0839b4431b9714bda84c6aaa0a98806911e7a7e928dc58b895ed"
+    },
+    {
+      "source": "notebooks/support/pendulum/reporting/source/code/close_statistics.py",
+      "source_kind": "unchanged_original_reporting_function",
+      "sha256": "866c795ca7d8506f95aebc34b46ff91030f9ca343b706833e055462e55c545b3"
+    },
+    {
+      "source": "notebooks/support/replication/final_rq1_interval_protocol.json",
+      "source_kind": "published_interval_settings",
+      "sha256": "d5dcac8e45fca7ea30b35942cd868cbc1c96a990a6c38c594cefe3afcb1d4686"
+    },
+    {
+      "source": "supplementary/Online_Resource_1_Experimental_Settings.pdf",
+      "source_kind": "final_protocol_document",
+      "sha256": "7fb607c60bc8988c315ff87dce921d9729a0185142138c561996c27785d171cc"
+    },
+    {
+      "source": "notebooks/support/lunarlander/source/src/lunar_revision/analysis.py",
+      "source_kind": "unchanged_original_statistical_function",
+      "sha256": "b976e2507cbad26abc984f4ea20e1e990183b1990758ede34ae2500cbec59013"
+    },
+    {
+      "source": "notebooks/support/crafter/source/crafter_revision/analysis.py",
+      "source_kind": "unchanged_original_statistical_function",
+      "sha256": "c10bdf81695ea32428bc126a2c6f6ab69dffbe5586fee8190e7f6ce85174337d"
+    },
+    {
+      "source": "results/Combined/manuscript_sources/budget_per_run.csv",
+      "source_kind": "saved_csv",
+      "sha256": "d53b9c3eeaaddf35e1402fd434a24925b02bc9752e985830e07131bef7557385"
+    },
+    {
+      "source": "results/Taxi/budget_prefixes.csv",
+      "source_kind": "saved_csv",
+      "sha256": "dbaf610db64d13b09579572d7a4266eed3dc1607af631f0396b9e64bee115b2b"
+    },
+    {
+      "source": "results/Combined/manuscript_sources/figure04_reference.csv",
+      "source_kind": "saved_csv",
+      "sha256": "181136816f8066996998933ecbe4795b128014e9497b37702a627a783f111abb"
+    },
+    {
+      "source": "results/Combined/manuscript_sources/figure05_reference.csv",
+      "source_kind": "saved_csv",
+      "sha256": "0b3c9fd9348828268c9ec03c5dcb5e2b08f1caee43fbc65cb26d557866d8a1ad"
+    },
+    {
+      "source": "results/Combined/manuscript_sources/figure06_cartpole_per_run_reference.csv",
+      "source_kind": "saved_csv",
+      "sha256": "5b47b4ecf7f5d3bb2631127db2151e2bcd469e6dda0080a3bb4d6ba60cd28e9a"
+    },
+    {
+      "source": "notebooks/support/crafter/reporting/reference/tables/tables/S14_cost_by_run.csv",
+      "source_kind": "saved_csv",
+      "sha256": "eea79209472fc929ce616fb7a09722834e2d48dceeea0cd76d5fd3d311b150c8"
+    },
+    {
+      "source": "results/Combined/manuscript_sources/figure06_crafter_per_run_reference.csv",
+      "source_kind": "saved_csv",
+      "sha256": "77f5e84c28830084ba6f832eb39d247ec94176bd00cb462f583832d706d739cb"
+    },
+    {
+      "source": "results/Taxi/drive_matched_run_summary.csv",
+      "source_kind": "saved_csv",
+      "sha256": "72d3067162d4482a860b8be7d94ff103ec05657c55004d55347e4de5fa97318d"
+    },
+    {
+      "source": "results/FrozenLake/analysis/matched_validation_summary.csv",
+      "source_kind": "saved_csv",
+      "sha256": "17a14f473003c5c0600765c334598d642b603487a80827ae0e597c045d1644a8"
+    },
+    {
+      "source": "results/Connect4/reporting/audit/matched_run_audit.csv",
+      "source_kind": "saved_csv",
+      "sha256": "b31cc05c923288e604f6c0bfab0471c37dc2a8bbb6b99e82068808a97b0539bc"
+    },
+    {
+      "source": "notebooks/support/connect4/reporting/reference/tables/STARLA_v2_matched_repetitions.csv",
+      "source_kind": "saved_csv",
+      "sha256": "312574e1a9251b25d6fbc37e812e1c92384ce0730c02f72d68defaecac376bd3"
+    },
+    {
+      "source": "results/LunarLander/matched_run_effects.csv",
+      "source_kind": "saved_csv",
+      "sha256": "a99ae1fe567cba9be08dcc39d2f15a97f755e67a0fb36897b8890477cd85a3cc"
+    },
+    {
+      "source": "results/Combined/manuscript_sources/figure07_cartpole_per_run.csv",
+      "source_kind": "saved_csv",
+      "sha256": "88dc1d63a8a3fb0b2aa72564e33ce4cc5fc7a61419fbd787093ad3a1046dd185"
+    },
+    {
+      "source": "notebooks/support/crafter/reporting/reference/tables/tables/S4_discovery_selected_pairs.csv",
+      "source_kind": "saved_csv",
+      "sha256": "91811d2db849448333fab8663176df9b8e0df76b06581f5a3cdb2d9a92adbfc7"
+    },
+    {
+      "source": "notebooks/support/pendulum/reporting/reference/full_precision/counterfactual_cases.csv",
+      "source_kind": "saved_csv",
+      "sha256": "754ef554fdc866fee640f66ec126773a4761956fe94c69661c26a12d6d7346d9"
+    },
+    {
+      "source": "results/Combined/manuscript_sources/figure07_reference.csv",
+      "source_kind": "saved_csv",
+      "sha256": "ba901deb575dffaf9f8ded2ba754f62cc394769ef934a529d9b635b7989a30be"
+    }
+  ],
+  "direct_final_or2_comparison_target": {
+    "path": "notebooks/support/replication/validation/final_or2/cell_checks.csv",
+    "sha256": "4ec18ada38d39aeb86832119141679a160dff52ee5531fbf812faffcd7d12441",
+    "role": "Read-only final PDF targets; no endpoint supplied as calculated output."
+  },
+  "direct_final_or2_checks": [
+    {
+      "table_id": "R8",
+      "row_key": "CureFuzz",
+      "field": "lower",
+      "calculated": 5.7065330661322635,
+      "expected_pdf_value": 5.71,
+      "absolute_tolerance": 0.0050000001,
+      "status": "match"
+    },
+    {
+      "table_id": "R8",
+      "row_key": "CureFuzz",
+      "field": "mean_FR_percent",
+      "calculated": 10.602725450901804,
+      "expected_pdf_value": 10.6,
+      "absolute_tolerance": 0.0050000001,
+      "status": "match"
+    },
+    {
+      "table_id": "R8",
+      "row_key": "CureFuzz",
+      "field": "runs",
+      "calculated": 10.0,
+      "expected_pdf_value": 10.0,
+      "absolute_tolerance": 1e-09,
+      "status": "match"
+    },
+    {
+      "table_id": "R8",
+      "row_key": "CureFuzz",
+      "field": "upper",
+      "calculated": 17.101622244488976,
+      "expected_pdf_value": 17.1,
+      "absolute_tolerance": 0.0050000001,
+      "status": "match"
+    },
+    {
+      "table_id": "R8",
+      "row_key": "GMBT",
+      "field": "lower",
+      "calculated": 15.503006012024045,
+      "expected_pdf_value": 15.5,
+      "absolute_tolerance": 0.0050000001,
+      "status": "match"
+    },
+    {
+      "table_id": "R8",
+      "row_key": "GMBT",
+      "field": "mean_FR_percent",
+      "calculated": 16.223006012024047,
+      "expected_pdf_value": 16.22,
+      "absolute_tolerance": 0.0050000001,
+      "status": "match"
+    },
+    {
+      "table_id": "R8",
+      "row_key": "GMBT",
+      "field": "runs",
+      "calculated": 10.0,
+      "expected_pdf_value": 10.0,
+      "absolute_tolerance": 1e-09,
+      "status": "match"
+    },
+    {
+      "table_id": "R8",
+      "row_key": "GMBT",
+      "field": "upper",
+      "calculated": 17.019999999999996,
+      "expected_pdf_value": 17.02,
+      "absolute_tolerance": 0.0050000001,
+      "status": "match"
+    },
+    {
+      "table_id": "R8",
+      "row_key": "MDPFuzz",
+      "field": "lower",
+      "calculated": 13.091689378757515,
+      "expected_pdf_value": 13.09,
+      "absolute_tolerance": 0.0050000001,
+      "status": "match"
+    },
+    {
+      "table_id": "R8",
+      "row_key": "MDPFuzz",
+      "field": "mean_FR_percent",
+      "calculated": 17.194188376753505,
+      "expected_pdf_value": 17.19,
+      "absolute_tolerance": 0.0050000001,
+      "status": "match"
+    },
+    {
+      "table_id": "R8",
+      "row_key": "MDPFuzz",
+      "field": "runs",
+      "calculated": 10.0,
+      "expected_pdf_value": 10.0,
+      "absolute_tolerance": 1e-09,
+      "status": "match"
+    },
+    {
+      "table_id": "R8",
+      "row_key": "MDPFuzz",
+      "field": "upper",
+      "calculated": 22.37502104208417,
+      "expected_pdf_value": 22.38,
+      "absolute_tolerance": 0.0050000001,
+      "status": "match"
+    },
+    {
+      "table_id": "R8",
+      "row_key": "MDPMorph",
+      "field": "lower",
+      "calculated": 12.010602409638556,
+      "expected_pdf_value": 12.01,
+      "absolute_tolerance": 0.0050000001,
+      "status": "match"
+    },
+    {
+      "table_id": "R8",
+      "row_key": "MDPMorph",
+      "field": "mean_FR_percent",
+      "calculated": 13.165301204819274,
+      "expected_pdf_value": 13.17,
+      "absolute_tolerance": 0.0050000001,
+      "status": "match"
+    },
+    {
+      "table_id": "R8",
+      "row_key": "MDPMorph",
+      "field": "runs",
+      "calculated": 10.0,
+      "expected_pdf_value": 10.0,
+      "absolute_tolerance": 1e-09,
+      "status": "match"
+    },
+    {
+      "table_id": "R8",
+      "row_key": "MDPMorph",
+      "field": "upper",
+      "calculated": 14.405301204819276,
+      "expected_pdf_value": 14.41,
+      "absolute_tolerance": 0.0050000001,
+      "status": "match"
+    },
+    {
+      "table_id": "R8",
+      "row_key": "QD-Testing",
+      "field": "lower",
+      "calculated": 44.359673346693384,
+      "expected_pdf_value": 44.36,
+      "absolute_tolerance": 0.0050000001,
+      "status": "match"
+    },
+    {
+      "table_id": "R8",
+      "row_key": "QD-Testing",
+      "field": "mean_FR_percent",
+      "calculated": 47.06897795591182,
+      "expected_pdf_value": 47.07,
+      "absolute_tolerance": 0.0050000001,
+      "status": "match"
+    },
+    {
+      "table_id": "R8",
+      "row_key": "QD-Testing",
+      "field": "runs",
+      "calculated": 10.0,
+      "expected_pdf_value": 10.0,
+      "absolute_tolerance": 1e-09,
+      "status": "match"
+    },
+    {
+      "table_id": "R8",
+      "row_key": "QD-Testing",
+      "field": "upper",
+      "calculated": 50.228977955911816,
+      "expected_pdf_value": 50.23,
+      "absolute_tolerance": 0.0050000001,
+      "status": "match"
+    },
+    {
+      "table_id": "R8",
+      "row_key": "row coverage",
+      "field": "distinct_named_rows",
+      "calculated": 5,
+      "expected_pdf_value": 5.0,
+      "absolute_tolerance": 1e-09,
+      "status": "match"
+    },
+    {
+      "table_id": "R11",
+      "row_key": "CureFuzz",
+      "field": "lower",
+      "calculated": 70.46,
+      "expected_pdf_value": 70.46,
+      "absolute_tolerance": 0.0050000001,
+      "status": "match"
+    },
+    {
+      "table_id": "R11",
+      "row_key": "CureFuzz",
+      "field": "mean_FR_percent",
+      "calculated": 73.42,
+      "expected_pdf_value": 73.42,
+      "absolute_tolerance": 0.0050000001,
+      "status": "match"
+    },
+    {
+      "table_id": "R11",
+      "row_key": "CureFuzz",
+      "field": "runs",
+      "calculated": 10.0,
+      "expected_pdf_value": 10.0,
+      "absolute_tolerance": 1e-09,
+      "status": "match"
+    },
+    {
+      "table_id": "R11",
+      "row_key": "CureFuzz",
+      "field": "upper",
+      "calculated": 76.58,
+      "expected_pdf_value": 76.58,
+      "absolute_tolerance": 0.0050000001,
+      "status": "match"
+    },
+    {
+      "table_id": "R11",
+      "row_key": "GMBT",
+      "field": "lower",
+      "calculated": 70.13999999999999,
+      "expected_pdf_value": 70.14,
+      "absolute_tolerance": 0.0050000001,
+      "status": "match"
+    },
+    {
+      "table_id": "R11",
+      "row_key": "GMBT",
+      "field": "mean_FR_percent",
+      "calculated": 70.78,
+      "expected_pdf_value": 70.78,
+      "absolute_tolerance": 0.0050000001,
+      "status": "match"
+    },
+    {
+      "table_id": "R11",
+      "row_key": "GMBT",
+      "field": "runs",
+      "calculated": 10.0,
+      "expected_pdf_value": 10.0,
+      "absolute_tolerance": 1e-09,
+      "status": "match"
+    },
+    {
+      "table_id": "R11",
+      "row_key": "GMBT",
+      "field": "upper",
+      "calculated": 71.44,
+      "expected_pdf_value": 71.44,
+      "absolute_tolerance": 0.0050000001,
+      "status": "match"
+    },
+    {
+      "table_id": "R11",
+      "row_key": "MDPFuzz",
+      "field": "lower",
+      "calculated": 71.41999999999999,
+      "expected_pdf_value": 71.42,
+      "absolute_tolerance": 0.0050000001,
+      "status": "match"
+    },
+    {
+      "table_id": "R11",
+      "row_key": "MDPFuzz",
+      "field": "mean_FR_percent",
+      "calculated": 74.42,
+      "expected_pdf_value": 74.42,
+      "absolute_tolerance": 0.0050000001,
+      "status": "match"
+    },
+    {
+      "table_id": "R11",
+      "row_key": "MDPFuzz",
+      "field": "runs",
+      "calculated": 10.0,
+      "expected_pdf_value": 10.0,
+      "absolute_tolerance": 1e-09,
+      "status": "match"
+    },
+    {
+      "table_id": "R11",
+      "row_key": "MDPFuzz",
+      "field": "upper",
+      "calculated": 77.4,
+      "expected_pdf_value": 77.4,
+      "absolute_tolerance": 0.0050000001,
+      "status": "match"
+    },
+    {
+      "table_id": "R11",
+      "row_key": "MDPMorph",
+      "field": "lower",
+      "calculated": 74.72000000000001,
+      "expected_pdf_value": 74.72,
+      "absolute_tolerance": 0.0050000001,
+      "status": "match"
+    },
+    {
+      "table_id": "R11",
+      "row_key": "MDPMorph",
+      "field": "mean_FR_percent",
+      "calculated": 75.84,
+      "expected_pdf_value": 75.84,
+      "absolute_tolerance": 0.0050000001,
+      "status": "match"
+    },
+    {
+      "table_id": "R11",
+      "row_key": "MDPMorph",
+      "field": "runs",
+      "calculated": 10.0,
+      "expected_pdf_value": 10.0,
+      "absolute_tolerance": 1e-09,
+      "status": "match"
+    },
+    {
+      "table_id": "R11",
+      "row_key": "MDPMorph",
+      "field": "upper",
+      "calculated": 76.96000000000001,
+      "expected_pdf_value": 76.96,
+      "absolute_tolerance": 0.0050000001,
+      "status": "match"
+    },
+    {
+      "table_id": "R11",
+      "row_key": "NR-RL",
+      "field": "lower",
+      "calculated": 69.9,
+      "expected_pdf_value": 69.9,
+      "absolute_tolerance": 0.0050000001,
+      "status": "match"
+    },
+    {
+      "table_id": "R11",
+      "row_key": "NR-RL",
+      "field": "mean_FR_percent",
+      "calculated": 70.96,
+      "expected_pdf_value": 70.96,
+      "absolute_tolerance": 0.0050000001,
+      "status": "match"
+    },
+    {
+      "table_id": "R11",
+      "row_key": "NR-RL",
+      "field": "runs",
+      "calculated": 10.0,
+      "expected_pdf_value": 10.0,
+      "absolute_tolerance": 1e-09,
+      "status": "match"
+    },
+    {
+      "table_id": "R11",
+      "row_key": "NR-RL",
+      "field": "upper",
+      "calculated": 72.08,
+      "expected_pdf_value": 72.08,
+      "absolute_tolerance": 0.0050000001,
+      "status": "match"
+    },
+    {
+      "table_id": "R11",
+      "row_key": "QD-Testing",
+      "field": "lower",
+      "calculated": 63.92,
+      "expected_pdf_value": 63.92,
+      "absolute_tolerance": 0.0050000001,
+      "status": "match"
+    },
+    {
+      "table_id": "R11",
+      "row_key": "QD-Testing",
+      "field": "mean_FR_percent",
+      "calculated": 68.72,
+      "expected_pdf_value": 68.72,
+      "absolute_tolerance": 0.0050000001,
+      "status": "match"
+    },
+    {
+      "table_id": "R11",
+      "row_key": "QD-Testing",
+      "field": "runs",
+      "calculated": 10.0,
+      "expected_pdf_value": 10.0,
+      "absolute_tolerance": 1e-09,
+      "status": "match"
+    },
+    {
+      "table_id": "R11",
+      "row_key": "QD-Testing",
+      "field": "upper",
+      "calculated": 73.18,
+      "expected_pdf_value": 73.18,
+      "absolute_tolerance": 0.0050000001,
+      "status": "match"
+    },
+    {
+      "table_id": "R11",
+      "row_key": "row coverage",
+      "field": "distinct_named_rows",
+      "calculated": 6,
+      "expected_pdf_value": 6.0,
+      "absolute_tolerance": 1e-09,
+      "status": "match"
+    }
+  ],
+  "generated_outputs": [
+    {
+      "filename": "Figure03_Failure_Rates.pdf",
+      "bytes": 36418,
+      "sha256": "4dd16f50f98ab933d829d2364dde11c132feddf577c90eb606082014ea6b0678"
+    },
+    {
+      "filename": "Figure03_Failure_Rates.png",
+      "bytes": 816572,
+      "sha256": "9370f9ab3c2cd396c3581bd349fdd130b690d61acfab2290d63d2c898e846b9c"
+    },
+    {
+      "filename": "Figure03_Failure_Rates.svg",
+      "bytes": 81514,
+      "sha256": "0d5ff83bd73a2143b74ecb947d25f01246656153442c68e431ac2785d5eb7448"
+    },
+    {
+      "filename": "Figure04_Discovery_Budgets.pdf",
+      "bytes": 36886,
+      "sha256": "be9677b288b94ffbeeba8ce31d81befc2c442bad2cd2e024cae12d0256bf2f0c"
+    },
+    {
+      "filename": "Figure04_Discovery_Budgets.png",
+      "bytes": 1297433,
+      "sha256": "97717b00bd587e283295b69048b3fd29fc9d8147e4a797e84a0248efcf2d879a"
+    },
+    {
+      "filename": "Figure04_Discovery_Budgets.svg",
+      "bytes": 88081,
+      "sha256": "8f5036f04a32a5222314389eec301c79d4c89b2a221d50c46a0742f2ddca4f78"
+    },
+    {
+      "filename": "Figure05_Framework_Positions.pdf",
+      "bytes": 30683,
+      "sha256": "268b58b3b10e39965614e0b14dad20c5548b46ede6ba6ac89a135dfccca33372"
+    },
+    {
+      "filename": "Figure05_Framework_Positions.png",
+      "bytes": 818370,
+      "sha256": "e00b1740f22f86377df69a0f576f6039024407f2f66fb62d8b12274f9581cf05"
+    },
+    {
+      "filename": "Figure06_Computational_Cost.pdf",
+      "bytes": 26098,
+      "sha256": "07b9d4c03f6aca42f61fb37d043e84a7a9fddd61db59f63d0fdf29561bd61a37"
+    },
+    {
+      "filename": "Figure06_Computational_Cost.png",
+      "bytes": 466148,
+      "sha256": "0004c8def356190283b9d9249847b01695d821b45465b79857de67db98bd3a3f"
+    },
+    {
+      "filename": "Figure07_Fault_Exposure.pdf",
+      "bytes": 24936,
+      "sha256": "7dfa697004224fb0636b6d7ff4ec7e47e605322bc7fafd382a07536ac5474fe4"
+    },
+    {
+      "filename": "Figure07_Fault_Exposure.png",
+      "bytes": 1158311,
+      "sha256": "7977f678117afc339c315909dec169e7a5111617d3215032eae974292e587dae"
+    },
+    {
+      "filename": "LIMITATIONS.md",
+      "bytes": 1338,
+      "sha256": "dcb8726c5205c2e4738cb85e11413b7f795870d42c2879c521ac27e35fae63f9"
+    },
+    {
+      "filename": "figure03_plot_data.csv",
+      "bytes": 10028,
+      "sha256": "b92f6696c6f357a24699751d2082e8f0d8fb22e9f3310013ff309afe4367165b"
+    },
+    {
+      "filename": "figure03_run_inputs.csv",
+      "bytes": 15414,
+      "sha256": "5fd975b0f0a065665f79c30bdc9d5690008dca51b69e5b0d3b9023e9a4c83cbf"
+    },
+    {
+      "filename": "figure03_status.json",
+      "bytes": 475,
+      "sha256": "57655b70335a36d21bcdc4e11e086cb88e29b8081f1821b67b3a9c0c7e6509bb"
+    },
+    {
+      "filename": "figure04_plot_data.csv",
+      "bytes": 4915,
+      "sha256": "4a73629248f1c0ab084dc5a53665349ce7f50ba9483a97cb933a06bba1fb282a"
+    },
+    {
+      "filename": "figure04_run_inputs.csv",
+      "bytes": 64826,
+      "sha256": "11db66ad24f600dbcae623dbb10da58f96029d6fccb491a965a6d591b17fd652"
+    },
+    {
+      "filename": "figure05_plot_data.csv",
+      "bytes": 2198,
+      "sha256": "c977a6066faf10e89f893553a321eeec079fa8b31ff23a27a5f7bbc7c348867e"
+    },
+    {
+      "filename": "figure06_cartpole_run_inputs.csv",
+      "bytes": 5807,
+      "sha256": "5b47b4ecf7f5d3bb2631127db2151e2bcd469e6dda0080a3bb4d6ba60cd28e9a"
+    },
+    {
+      "filename": "figure06_cartpole_summary.csv",
+      "bytes": 803,
+      "sha256": "a27be6d35c9d072e392794cb1cceb33e62149dede126fc4de51d4a9f4f4a5de1"
+    },
+    {
+      "filename": "figure06_crafter_run_inputs.csv",
+      "bytes": 3982,
+      "sha256": "6ab14dd757c7e77d618f97fb4f406580ce1d09c563ae8403985ee224f0fc8dbf"
+    },
+    {
+      "filename": "figure06_crafter_summary.csv",
+      "bytes": 656,
+      "sha256": "e91cb038aa566b84c21572a7de9da1219a111614599dcd080a60d993b60f8561"
+    },
+    {
+      "filename": "figure07_plot_data.csv",
+      "bytes": 26790,
+      "sha256": "bc295f4d881e039748f067505972a3c0990e81fc7f0f8bab2a2317c88545ab84"
+    },
+    {
+      "filename": "figure07_run_inputs.csv",
+      "bytes": 112337,
+      "sha256": "55b1e11b75212a352270e6339f6a8f37aaea4ca191a8956c7c17031b0575ffe8"
+    },
+    {
+      "filename": "sources.csv",
+      "bytes": 4657,
+      "sha256": "4b9c0a7fc8f1a581c7a4acd19937569f5de061f55c983a9669cb8cf5dcaaec2f"
+    },
+    {
+      "filename": "table06_cartpole_failures_per_minute.csv",
+      "bytes": 633,
+      "sha256": "09b1517a374d7ba4f47009d39e754db9d505ddc6d95184bac4becfb363c53312"
+    },
+    {
+      "filename": "validation.json",
+      "bytes": 1332,
+      "sha256": "f99d190d750eacb8aa3f145242d98df9d9b4769abde25725774dfa2fef7f5110"
+    }
+  ],
+  "historical_receipts_preserved": [
+    "notebooks/support/replication/validation/aggregation.json",
+    "notebooks/support/replication/validation/aggregation_available_outputs_20261225.json",
+    "notebooks/support/replication/validation/final_or2/cell_checks.csv"
+  ],
+  "full_final_publication_reproduction": false,
+  "fresh_experiments_executed": false,
+  "limitation": "This receipt closes the R8/R11 and Figure 3 interval recalculation scope. It does not establish all other final supplementary interval applications, settle R102 differences, recover the historical final caller, or verify a new full 21-route execution."
+}

@@ -1,0 +1,2 @@
+all_case_episode_scalar_crosslinks_passed,matching_reason_counts,original_draw_trace_arrays_replayed_here,saved_matching_verdict_recovered,scope,selected_cases,status_counts
+true,{},false,true,"""Saved full matching verdicts, field-hash commitments, and selected episode scalar links. Original generation checked physical-state, RNG and draw-layout equality; those full arrays were not replayed in this audit.""",4228,"{""matched"":4228}"

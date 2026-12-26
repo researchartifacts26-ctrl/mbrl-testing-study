@@ -1,0 +1,21 @@
+﻿eligibility_statement,framework,operator
+"supported_operator_adaptation: MSE to L1 at learned dynamics, not a nonexistent policy network",RLMutation,ILF
+supported: replay next-observation and reward association; reward field has no dynamics-loss consumer,RLMutation,M
+supported: stale state input in actual collected model-learning transitions,RLMutation,MSU
+operator_ineligible: Pendulum has no task-terminal transition and dynamics loss has no Bellman terminal mask,RLMutation,MTS
+operator_ineligible: identified CEM objective has no discount-factor parameter,RLMutation,NDF
+operator_ineligible: no reversed return/advantage accumulation exists in supervised delta training,RLMutation,NR
+"supported_operator_adaptation: ReLU to Tanh at learned dynamics, not a nonexistent policy network",RLMutation,PAC
+"supported_operator_adaptation: Adam to SGD at learned dynamics, preserving learning rate",RLMutation,POC
+supported: repeat previous observed outcome in model-learning transitions,RLMutation,R
+operator_ineligible: saved transition reward is unused by the supervised dynamics loss; injecting planner objective noise is a different operator,RLMutation,RN
+supported: paired replay next-observation/reward replacement; active next-observation target,RLMutation,Ra
+supported: reduce genuine online dynamics-learning iterations using a matched prefix,μPRL,NEI
+operator_ineligible: no discount factor in the identified learner or CEM objective,μPRL,SDF
+operator_ineligible: no entropy-regularized policy objective,μPRL,SEC
+supported_operator_adaptation: change real initial random-data/learning-start boundary at fixed total environment episodes,μPRL,SLS
+operator_ineligible: no epsilon-greedy minimum exploration schedule in the source program,μPRL,SMR
+operator_ineligible: no on-policy advantage rollout-length target,μPRL,SNR
+operator_ineligible: no target network update frequency,μPRL,SNU
+proposed_only_in_source: outside its implemented-eight native replication profile,μPRL,"SPR,SRS,NRS,MNA,MNO,SBS,SER"
+operator_ineligible: no Polyak target averaging,μPRL,SPV

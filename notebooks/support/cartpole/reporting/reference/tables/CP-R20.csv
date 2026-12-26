@@ -1,0 +1,21 @@
+Framework,Compared condition,Prefix per arm,Jaccard mean (%),Identical sets / runs,Mean inputs only in clean,Mean inputs only in compared
+CureFuzz,Dynamics swap,500,0.00,0 / 10,500.0,500.0
+CureFuzz,Zero discount,500,0.00,0 / 10,500.0,500.0
+CureFuzz,Reward sign,500,0.00,0 / 10,500.0,500.0
+CureFuzz,Sham,500,0.00,0 / 10,500.0,500.0
+CureFuzz,Value sign*,80,0.00,0 / 10,80.0,80.0
+GMBT,Dynamics swap,500,0.00,0 / 10,500.0,500.0
+GMBT,Zero discount,500,0.00,0 / 10,500.0,500.0
+GMBT,Reward sign,500,0.00,0 / 10,500.0,500.0
+GMBT,Sham,500,0.00,0 / 10,500.0,500.0
+GMBT,Value sign*,500,0.00,0 / 10,500.0,500.0
+MDPFuzz,Dynamics swap,500,0.00,0 / 10,500.0,500.0
+MDPFuzz,Zero discount,500,0.00,0 / 10,500.0,500.0
+MDPFuzz,Reward sign,500,0.00,0 / 10,500.0,500.0
+MDPFuzz,Sham,500,0.00,0 / 10,500.0,500.0
+MDPFuzz,Value sign*,500,0.00,0 / 10,500.0,500.0
+QD-Testing,Dynamics swap,500,0.00,0 / 10,500.0,500.0
+QD-Testing,Zero discount,500,0.00,0 / 10,500.0,500.0
+QD-Testing,Reward sign,500,0.00,0 / 10,500.0,500.0
+QD-Testing,Sham,500,0.00,0 / 10,500.0,500.0
+QD-Testing,Value sign*,500,0.00,0 / 10,500.0,500.0

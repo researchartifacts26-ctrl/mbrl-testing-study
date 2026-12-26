@@ -1,0 +1,56 @@
+{
+  "review_date": "2026-12-25",
+  "scope": "Single prespecified, source-grounded reuse of unchanged original bootstrap functions with final Online Resource1 arguments. Diagnostic checks of additional final-table interval scopes; not a recovered historical caller.",
+  "tables_checked": [
+    "R82",
+    "R83",
+    "R84",
+    "R87",
+    "R88",
+    "R105",
+    "R107",
+    "R108",
+    "R111"
+  ],
+  "interval_pairs_checked": 159,
+  "whole_pairs_matching": 74,
+  "whole_pairs_differing": 85,
+  "bounds_checked": 318,
+  "bounds_matching": 184,
+  "bounds_differing": 134,
+  "fixed_plan_sha256": {
+    "additional_intervals_taxi_pendulum/taxi_r105_call_plan.json": "122b587a49bb14b59d3d7a68791ec0415619832b05683a5337430baa6573f9fc",
+    "additional_intervals_lunar_crafter/call_plan.json": "af4b6ab83f14a6aa966424e71381721891e612c74e6d1af182f2d7eefedf42ba",
+    "additional_intervals_connect4_frozenlake/fixed_call_plan.json": "811c43ac7afc5ee30c28d2f595cd28989ab1ac96c580d46e742506fc2e95567a"
+  },
+  "all_checked_point_values_and_denominators_match": true,
+  "scope_resolved": [
+    "R82"
+  ],
+  "subscope_resolved": {
+    "R107": "15 non-STARLA interval pairs under the explicitly documented five-framework seed20261221 clause."
+  },
+  "unresolved_scopes": [
+    "R83",
+    "R84",
+    "R87",
+    "R88",
+    "R105",
+    "R107 STARLA",
+    "R108",
+    "R111"
+  ],
+  "r112": "No substitute calculation attempted; original final source-stratified matched-rate caller/label binding remains unavailable.",
+  "r102": "Separate retained original-procedure check:17 differing non-clean interval cells, matching means and denominators. Not included in the318 bound checks.",
+  "published_seed_settings_available": true,
+  "target_bounds_used_as_calculated_outputs": false,
+  "alternative_seeds_rng_orders_or_keys_tried": false,
+  "original_function_bodies_changed": false,
+  "saved_observations_changed": false,
+  "rl_experiments_run": false,
+  "whole_unresolved_scopes_retained": true,
+  "files": {
+    "bounds.csv": "1871b3fd5e84b8b49adcc718a2e32cfa85a77dadb98d50d102965e6877cb4970",
+    "summary.csv": "20b023418eac25f30990ee7a176e6788e83e61cdb6b3fe726ac298ab84b2f5a1"
+  }
+}

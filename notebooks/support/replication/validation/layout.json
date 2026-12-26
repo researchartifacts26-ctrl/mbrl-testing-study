@@ -1,0 +1,79 @@
+{
+  "review_date": "2026-12-24",
+  "status": "notebooks_and_saved_result_layout_verified",
+  "notebooks": [
+    {
+      "file": "notebooks/N01_DynaQ_Taxi.ipynb",
+      "cells": 16,
+      "code_cells": 8,
+      "sha256": "5ad7515f506af67d559ae33b4c9cf1b77a3c064c325899caf68e5188192df2b3",
+      "syntax_valid": true,
+      "saved_outputs_absent": true,
+      "attachments_absent": true
+    },
+    {
+      "file": "notebooks/N02_DynaQ_FrozenLake.ipynb",
+      "cells": 16,
+      "code_cells": 8,
+      "sha256": "a16bebef0e3d91e38c50b149e5ae3f03d63c86c71bf8a1efe3e4fe29b75fcdfe",
+      "syntax_valid": true,
+      "saved_outputs_absent": true,
+      "attachments_absent": true
+    },
+    {
+      "file": "notebooks/N03_MuZero_Connect4.ipynb",
+      "cells": 16,
+      "code_cells": 8,
+      "sha256": "d4352c02c66c3c18501845c39ccf29eb2a7bd42e014af952adf37f094c570a75",
+      "syntax_valid": true,
+      "saved_outputs_absent": true,
+      "attachments_absent": true
+    },
+    {
+      "file": "notebooks/N04_MuZero_Cartpole.ipynb",
+      "cells": 16,
+      "code_cells": 7,
+      "sha256": "50e0a098a57b8ae43ee509b99383041ce82e7fcc154fbda2184033782254fdfe",
+      "syntax_valid": true,
+      "saved_outputs_absent": true,
+      "attachments_absent": true
+    },
+    {
+      "file": "notebooks/N05_MuZero_LunarLander.ipynb",
+      "cells": 16,
+      "code_cells": 7,
+      "sha256": "4f136b1f1312bc3999c95e69836e36a134b9428b6c82d31e914332320c30cb89",
+      "syntax_valid": true,
+      "saved_outputs_absent": true,
+      "attachments_absent": true
+    },
+    {
+      "file": "notebooks/N06_DreamerV3_Crafter.ipynb",
+      "cells": 15,
+      "code_cells": 6,
+      "sha256": "999ad42de939efd1e1196f3362ee71e616c1e84ce0e61f33255380c0c0b48ba5",
+      "syntax_valid": true,
+      "saved_outputs_absent": true,
+      "attachments_absent": true
+    },
+    {
+      "file": "notebooks/N07_PETS_Pendulum.ipynb",
+      "cells": 16,
+      "code_cells": 7,
+      "sha256": "dd7bf3a9e5ae93b9cceea945d30d943cd7994cb87186a74259aff34f12b980ca",
+      "syntax_valid": true,
+      "saved_outputs_absent": true,
+      "attachments_absent": true
+    },
+    {
+      "file": "notebooks/N08_Aggregation.ipynb",
+      "cells": 9,
+      "code_cells": 4,
+      "sha256": "bea59a54c42fc19b8d94747e879aa124de4c881f84a012473e5c5012ac0c3d87",
+      "syntax_valid": true,
+      "saved_outputs_absent": true,
+      "attachments_absent": true
+    }
+  ],
+  "full_experiments_rerun": false
+}

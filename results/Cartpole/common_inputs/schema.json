@@ -1,0 +1,32 @@
+{
+  "format": "typed_csv_grouped_records_v1",
+  "rows": 135800,
+  "groups": 280,
+  "source_name": "common_inputs.jsonl.gz",
+  "source_sha256": "d267df7d943fe2ac31cdf44532fb8ee41e74ac2febc36772d4b02d1133f547a8",
+  "canonical_records_sha256": "47be08626d827a9d3c9f426b0510b0c8975f761541b7bb3cb40468d895f93f88",
+  "shards": [
+    "records_001.csv",
+    "records_002.csv",
+    "records_003.csv",
+    "records_004.csv",
+    "records_005.csv",
+    "records_006.csv",
+    "records_007.csv",
+    "records_008.csv",
+    "records_009.csv"
+  ],
+  "encoding": "CSV column labels are JSON key paths. Nonempty data cells contain JSON values. Empty cells mean absent or stored in group constants.",
+  "sha256": {
+    "groups.csv": "b85fa4f973829cd45abecf6cc118fca68315042226c8d1d85bd69eb661b02383",
+    "records_007.csv": "93043710b9b8c968753228278b1cc36867124a65b4da7a4c4abf5fca97ed4c66",
+    "records_008.csv": "8dae00b013a1891e6e337646fc472fd7158f8090b6ff38aae813e9b94ae4e6b9",
+    "records_009.csv": "a8dd2037255ad47256f00c2ad820307a16ef35fe78767c22e22934f809e7d32f",
+    "records_004.csv": "7b5e992545784e99e5d3e93c47c1c8af1d08c32615be6c2d920b23f0fdaccbea",
+    "records_005.csv": "52ae58d3a18202c54f3ea9ced4370aa7205941cb3471fb8f6ae7a90d16d74d0b",
+    "records_003.csv": "e544a6877955875e82b03039a1ad0e7b468952358a2eebeb98ce491ebc04b090",
+    "records_006.csv": "3059dfdbf852b61ea176e6aaac67755886aa2ad933df54754dea6943a04e56f6",
+    "records_002.csv": "4639dfc6ae0bd0aeccdfdc7b914bcf91ce1da159f9d7c6efc36920931a876745",
+    "records_001.csv": "d5f58a029e31f0aecc4bc381b40c5b3167645eda9d93634f350bdeb15c8c7e11"
+  }
+}

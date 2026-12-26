@@ -1,0 +1,16 @@
+condition,endpoint,family,planned,calculated,unavailable,holm_reject,arithmetic_matches,omnibus_saved_p,omnibus_audit_reportable_p,omnibus_status,omnibus_reason
+"""backup_player_sign""","""distinct_failing_cases""","""backup_player_sign/distinct_failing_cases/all_planned_pairs""",15,15,0,11,true,4.17021096649903e-09,4.17021096649903e-09,"""conditional_inference""",null
+"""backup_player_sign""","""failure_rate""","""backup_player_sign/failure_rate/all_planned_pairs""",15,15,0,5,true,3.01760237440456e-05,3.0176023744045596e-05,"""conditional_inference""",null
+"""backup_player_sign""","""wall_seconds""","""backup_player_sign/wall_seconds/all_planned_pairs""",15,0,15,0,true,2.0035630221068528e-08,null,"""invalid""","""hardware_gate_missing_from_saved_omnibus"""
+"""clean""","""distinct_failing_cases""","""clean/distinct_failing_cases/all_planned_pairs""",15,10,5,8,true,null,null,"""unavailable""","""complete_prespecified_compatible_framework_panel_not_available"""
+"""clean""","""failure_rate""","""clean/failure_rate/all_planned_pairs""",15,10,5,5,true,null,null,"""unavailable""","""complete_prespecified_compatible_framework_panel_not_available"""
+"""clean""","""wall_seconds""","""clean/wall_seconds/all_planned_pairs""",15,0,15,0,true,null,null,"""unavailable""","""complete_prespecified_compatible_framework_panel_not_available"""
+"""dynamics_action_shift""","""distinct_failing_cases""","""dynamics_action_shift/distinct_failing_cases/all_planned_pairs""",15,15,0,13,true,4.5275109635050277e-10,4.5275109635050277e-10,"""conditional_inference""",null
+"""dynamics_action_shift""","""failure_rate""","""dynamics_action_shift/failure_rate/all_planned_pairs""",15,15,0,9,true,3.532633082210361e-06,3.532633082210361e-06,"""conditional_inference""",null
+"""dynamics_action_shift""","""wall_seconds""","""dynamics_action_shift/wall_seconds/all_planned_pairs""",15,0,15,0,true,null,null,"""unavailable""","""complete_prespecified_compatible_framework_panel_not_available"""
+"""reward_sign""","""distinct_failing_cases""","""reward_sign/distinct_failing_cases/all_planned_pairs""",15,10,5,9,true,null,null,"""unavailable""","""complete_prespecified_compatible_framework_panel_not_available"""
+"""reward_sign""","""failure_rate""","""reward_sign/failure_rate/all_planned_pairs""",15,10,5,2,true,null,null,"""unavailable""","""complete_prespecified_compatible_framework_panel_not_available"""
+"""reward_sign""","""wall_seconds""","""reward_sign/wall_seconds/all_planned_pairs""",15,0,15,0,true,null,null,"""unavailable""","""complete_prespecified_compatible_framework_panel_not_available"""
+"""sham""","""distinct_failing_cases""","""sham/distinct_failing_cases/all_planned_pairs""",15,15,0,13,true,1.6206237371628547e-09,1.6206237371628547e-09,"""conditional_inference""",null
+"""sham""","""failure_rate""","""sham/failure_rate/all_planned_pairs""",15,15,0,10,true,6.906093690418642e-08,6.906093690418642e-08,"""conditional_inference""",null
+"""sham""","""wall_seconds""","""sham/wall_seconds/all_planned_pairs""",15,0,15,0,true,null,null,"""unavailable""","""complete_prespecified_compatible_framework_panel_not_available"""

@@ -1,0 +1,36 @@
+Profile,Framework,Recorded role,Failures / known outcomes,Fraction (%)
+MCTS,AdaStop,native score,"4,591 / 5,000",91.82
+Head,AdaStop,native score,"3,983 / 5,000",79.66
+MCTS,DLBT,automata learning,361 / 400,90.25
+MCTS,DLBT,conditional safety,"1,664 / 4,600",36.17
+Head,DLBT,automata learning,334 / 400,83.50
+Head,DLBT,conditional safety,"2,562 / 4,600",55.70
+MCTS,FS,formal problem property case,"4,575 / 5,000",91.50
+Head,FS,formal problem property case,"3,948 / 5,000",78.96
+MCTS,MDPMorph,followup,"2,281 / 2,500",91.24
+MCTS,MDPMorph,source,"2,281 / 2,500",91.24
+Head,MDPMorph,followup,"1,988 / 2,500",79.52
+Head,MDPMorph,source,"1,988 / 2,500",79.52
+MCTS,NR-RL,robustness attack,"4,073 / 4,320",94.28
+MCTS,NR-RL,robustness control,54 / 60,90.00
+Head,NR-RL,robustness attack,"3,841 / 4,320",88.91
+Head,NR-RL,robustness control,46 / 60,76.67
+MCTS,SBF,dfs reference search,0 / 10,0.00
+MCTS,SBF,fuzz reference,"1,408 / 2,000",70.40
+MCTS,SBF,performance policy,370 / 602,61.46
+MCTS,SBF,performance reference,476 / 602,79.07
+Head,SBF,dfs reference search,0 / 10,0.00
+Head,SBF,fuzz reference,"1,481 / 2,000",74.05
+Head,SBF,performance policy,403 / 607,66.39
+Head,SBF,performance reference,512 / 607,84.35
+MCTS,STARLA,starla archive validation,"943 / 3,355",28.11
+MCTS,STARLA,starla initialization,366 / 400,91.50
+MCTS,STARLA,starla mutation,"677 / 1,245",54.38
+MCTS,π-Fuzz,constructive solvability validation,0 / 38,0.00
+MCTS,π-Fuzz,pool walk,"382 / 1,000",38.20
+MCTS,π-Fuzz,relaxation followup,454 / 492,92.28
+MCTS,π-Fuzz,relaxation source,492 / 536,91.79
+Head,π-Fuzz,constructive solvability validation,0 / 65,0.00
+Head,π-Fuzz,pool walk,"351 / 1,000",35.10
+Head,π-Fuzz,relaxation followup,437 / 502,87.05
+Head,π-Fuzz,relaxation source,502 / 549,91.44

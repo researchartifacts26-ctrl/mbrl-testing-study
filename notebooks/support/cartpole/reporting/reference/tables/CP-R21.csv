@@ -1,0 +1,5 @@
+Framework,Conditions compared,Direct exact matches,Matched new-failure FR,Reason
+QD-Testing,Sham and four perturbations,0 in each comparison,Unavailable,Different selected inputs/seeds; saved counterfactual labels lack the separately referenced clean-control artifacts in this ZIP.
+MDPFuzz,Sham and four perturbations,0 in each comparison,Unavailable,Different selected inputs/seeds; saved counterfactual labels lack the separately referenced clean-control artifacts in this ZIP.
+GMBT,Sham and four perturbations,0 in each comparison,Unavailable,Different selected inputs/seeds; saved counterfactual labels lack the separately referenced clean-control artifacts in this ZIP.
+CureFuzz,Sham and four perturbations,0 in each comparison,Unavailable,Different selected inputs/seeds; saved counterfactual labels lack the separately referenced clean-control artifacts in this ZIP.

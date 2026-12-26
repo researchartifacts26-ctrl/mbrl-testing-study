@@ -1,0 +1,109 @@
+framework,row,column,value,numerator,denominator,status,reason,source,aggregation,missing_code,n_runs,display_transformation
+QD-Testing,QD-Testing,clean,47.31111111111111,,,computed,Mean of available comparable primary-endpoint runs; inference additionally requires ten,numerical/run_metrics.csv,unweighted mean of run failure fractions,,9,100 × source fraction
+QD-Testing,QD-Testing,sham,40.025,,,computed,Mean of available comparable primary-endpoint runs; inference additionally requires ten,numerical/run_metrics.csv,unweighted mean of run failure fractions,,8,100 × source fraction
+QD-Testing,QD-Testing,dynamics_latent_scale,46.54,,,computed,Mean of available comparable primary-endpoint runs; inference additionally requires ten,numerical/run_metrics.csv,unweighted mean of run failure fractions,,10,100 × source fraction
+QD-Testing,QD-Testing,reward_sign,54.285714285714285,,,computed,Mean of available comparable primary-endpoint runs; inference additionally requires ten,numerical/run_metrics.csv,unweighted mean of run failure fractions,,7,100 × source fraction
+QD-Testing,QD-Testing,value_sign,99.66,,,computed,Mean of available comparable primary-endpoint runs; inference additionally requires ten,numerical/run_metrics.csv,unweighted mean of run failure fractions,,10,100 × source fraction
+QD-Testing,QD-Testing,planner_discount_zero,100.0,,,computed,Mean of available comparable primary-endpoint runs; inference additionally requires ten,numerical/run_metrics.csv,unweighted mean of run failure fractions,,10,100 × source fraction
+MDPFuzz,MDPFuzz,clean,16.833333333333332,,,computed,Mean of available comparable primary-endpoint runs; inference additionally requires ten,numerical/run_metrics.csv,unweighted mean of run failure fractions,,6,100 × source fraction
+MDPFuzz,MDPFuzz,sham,20.24,,,computed,Mean of available comparable primary-endpoint runs; inference additionally requires ten,numerical/run_metrics.csv,unweighted mean of run failure fractions,,10,100 × source fraction
+MDPFuzz,MDPFuzz,dynamics_latent_scale,24.114285714285714,,,computed,Mean of available comparable primary-endpoint runs; inference additionally requires ten,numerical/run_metrics.csv,unweighted mean of run failure fractions,,7,100 × source fraction
+MDPFuzz,MDPFuzz,reward_sign,39.96666666666667,,,computed,Mean of available comparable primary-endpoint runs; inference additionally requires ten,numerical/run_metrics.csv,unweighted mean of run failure fractions,,6,100 × source fraction
+MDPFuzz,MDPFuzz,value_sign,,,,unavailable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,UD,0,
+MDPFuzz,MDPFuzz,planner_discount_zero,,,,unavailable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,UD,0,
+CureFuzz,CureFuzz,clean,11.549999999999999,,,computed,Mean of available comparable primary-endpoint runs; inference additionally requires ten,numerical/run_metrics.csv,unweighted mean of run failure fractions,,8,100 × source fraction
+CureFuzz,CureFuzz,sham,9.049999999999999,,,computed,Mean of available comparable primary-endpoint runs; inference additionally requires ten,numerical/run_metrics.csv,unweighted mean of run failure fractions,,8,100 × source fraction
+CureFuzz,CureFuzz,dynamics_latent_scale,14.52,,,computed,Mean of available comparable primary-endpoint runs; inference additionally requires ten,numerical/run_metrics.csv,unweighted mean of run failure fractions,,5,100 × source fraction
+CureFuzz,CureFuzz,reward_sign,27.84444444444445,,,computed,Mean of available comparable primary-endpoint runs; inference additionally requires ten,numerical/run_metrics.csv,unweighted mean of run failure fractions,,9,100 × source fraction
+CureFuzz,CureFuzz,value_sign,,,,unavailable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,UD,0,
+CureFuzz,CureFuzz,planner_discount_zero,,,,unavailable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,UD,0,
+Indago,Indago,clean,,,,unavailable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,UD,0,
+Indago,Indago,sham,,,,unavailable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,UD,0,
+Indago,Indago,dynamics_latent_scale,,,,unavailable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,UD,0,
+Indago,Indago,reward_sign,,,,unavailable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,UD,0,
+Indago,Indago,value_sign,,,,unavailable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,UD,0,
+Indago,Indago,planner_discount_zero,,,,unavailable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,UD,0,
+GMBT,GMBT,clean,16.355555555555558,,,computed,Mean of available comparable primary-endpoint runs; inference additionally requires ten,numerical/run_metrics.csv,unweighted mean of run failure fractions,,9,100 × source fraction
+GMBT,GMBT,sham,15.52,,,computed,Mean of available comparable primary-endpoint runs; inference additionally requires ten,numerical/run_metrics.csv,unweighted mean of run failure fractions,,10,100 × source fraction
+GMBT,GMBT,dynamics_latent_scale,21.000000000000004,,,computed,Mean of available comparable primary-endpoint runs; inference additionally requires ten,numerical/run_metrics.csv,unweighted mean of run failure fractions,,10,100 × source fraction
+GMBT,GMBT,reward_sign,34.975,,,computed,Mean of available comparable primary-endpoint runs; inference additionally requires ten,numerical/run_metrics.csv,unweighted mean of run failure fractions,,8,100 × source fraction
+GMBT,GMBT,value_sign,99.94,,,computed,Mean of available comparable primary-endpoint runs; inference additionally requires ten,numerical/run_metrics.csv,unweighted mean of run failure fractions,,10,100 × source fraction
+GMBT,GMBT,planner_discount_zero,100.0,,,computed,Mean of available comparable primary-endpoint runs; inference additionally requires ten,numerical/run_metrics.csv,unweighted mean of run failure fractions,,10,100 × source fraction
+STARLA,STARLA,clean,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+STARLA,STARLA,sham,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+STARLA,STARLA,dynamics_latent_scale,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+STARLA,STARLA,reward_sign,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+STARLA,STARLA,value_sign,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+STARLA,STARLA,planner_discount_zero,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+NR-RL,NR-RL,clean,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+NR-RL,NR-RL,sham,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+NR-RL,NR-RL,dynamics_latent_scale,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+NR-RL,NR-RL,reward_sign,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+NR-RL,NR-RL,value_sign,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+NR-RL,NR-RL,planner_discount_zero,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+pi-Fuzz,pi-Fuzz,clean,,,,unavailable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,UD,0,
+pi-Fuzz,pi-Fuzz,sham,,,,unavailable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,UD,0,
+pi-Fuzz,pi-Fuzz,dynamics_latent_scale,,,,unavailable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,UD,0,
+pi-Fuzz,pi-Fuzz,reward_sign,,,,unavailable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,UD,0,
+pi-Fuzz,pi-Fuzz,value_sign,,,,unavailable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,UD,0,
+pi-Fuzz,pi-Fuzz,planner_discount_zero,,,,unavailable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,UD,0,
+SBF,SBF,clean,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+SBF,SBF,sham,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+SBF,SBF,dynamics_latent_scale,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+SBF,SBF,reward_sign,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+SBF,SBF,value_sign,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+SBF,SBF,planner_discount_zero,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+MDPMorph,MDPMorph,clean,13.155555555555553,,,computed,Mean of available comparable primary-endpoint runs; inference additionally requires ten,numerical/run_metrics.csv,unweighted mean of run failure fractions,,9,100 × source fraction
+MDPMorph,MDPMorph,sham,15.0,,,computed,Mean of available comparable primary-endpoint runs; inference additionally requires ten,numerical/run_metrics.csv,unweighted mean of run failure fractions,,10,100 × source fraction
+MDPMorph,MDPMorph,dynamics_latent_scale,23.02857142857143,,,computed,Mean of available comparable primary-endpoint runs; inference additionally requires ten,numerical/run_metrics.csv,unweighted mean of run failure fractions,,7,100 × source fraction
+MDPMorph,MDPMorph,reward_sign,33.028571428571425,,,computed,Mean of available comparable primary-endpoint runs; inference additionally requires ten,numerical/run_metrics.csv,unweighted mean of run failure fractions,,7,100 × source fraction
+MDPMorph,MDPMorph,value_sign,99.73333333333332,,,computed,Mean of available comparable primary-endpoint runs; inference additionally requires ten,numerical/run_metrics.csv,unweighted mean of run failure fractions,,9,100 × source fraction
+MDPMorph,MDPMorph,planner_discount_zero,100.0,,,computed,Mean of available comparable primary-endpoint runs; inference additionally requires ten,numerical/run_metrics.csv,unweighted mean of run failure fractions,,10,100 × source fraction
+DLBT,DLBT,clean,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+DLBT,DLBT,sham,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+DLBT,DLBT,dynamics_latent_scale,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+DLBT,DLBT,reward_sign,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+DLBT,DLBT,value_sign,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+DLBT,DLBT,planner_discount_zero,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+AdaStop,AdaStop,clean,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+AdaStop,AdaStop,sham,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+AdaStop,AdaStop,dynamics_latent_scale,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+AdaStop,AdaStop,reward_sign,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+AdaStop,AdaStop,value_sign,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+AdaStop,AdaStop,planner_discount_zero,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+CUSUM-RL,CUSUM-RL,clean,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+CUSUM-RL,CUSUM-RL,sham,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+CUSUM-RL,CUSUM-RL,dynamics_latent_scale,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+CUSUM-RL,CUSUM-RL,reward_sign,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+CUSUM-RL,CUSUM-RL,value_sign,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+CUSUM-RL,CUSUM-RL,planner_discount_zero,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+F-Oracle,F-Oracle,clean,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+F-Oracle,F-Oracle,sham,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+F-Oracle,F-Oracle,dynamics_latent_scale,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+F-Oracle,F-Oracle,reward_sign,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+F-Oracle,F-Oracle,value_sign,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+F-Oracle,F-Oracle,planner_discount_zero,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+AlphaTest,AlphaTest,clean,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+AlphaTest,AlphaTest,sham,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+AlphaTest,AlphaTest,dynamics_latent_scale,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+AlphaTest,AlphaTest,reward_sign,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+AlphaTest,AlphaTest,value_sign,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+AlphaTest,AlphaTest,planner_discount_zero,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+RLMutation,RLMutation,clean,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+RLMutation,RLMutation,sham,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+RLMutation,RLMutation,dynamics_latent_scale,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+RLMutation,RLMutation,reward_sign,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+RLMutation,RLMutation,value_sign,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+RLMutation,RLMutation,planner_discount_zero,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+μPRL,μPRL,clean,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+μPRL,μPRL,sham,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+μPRL,μPRL,dynamics_latent_scale,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+μPRL,μPRL,reward_sign,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+μPRL,μPRL,value_sign,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+μPRL,μPRL,planner_discount_zero,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+FS,FS,clean,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+FS,FS,sham,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+FS,FS,dynamics_latent_scale,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+FS,FS,reward_sign,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+FS,FS,value_sign,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,
+FS,FS,planner_discount_zero,,,,inapplicable,No eligible complete common-endpoint runs,numerical/run_metrics.csv,unweighted mean of run failure fractions,NA,0,

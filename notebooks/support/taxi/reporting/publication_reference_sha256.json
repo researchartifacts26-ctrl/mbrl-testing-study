@@ -1,0 +1,305 @@
+{
+  "schema": "taxi_publication_reference_sha256_v1",
+  "target": "Saved Taxi publication_v1 outputs; final supplement and manuscript selection pending",
+  "recorded_reporting_code_sha256": {
+    "build_tables.py": "6e02ef28247831dcd18d61e209c6ef7325f45a4645df9c719e18a95e047afa70",
+    "generate_figures.py": "438a6845434f551122f083fcf78ca295bdba7741d40ab9fedb6da1e67eeee4ea",
+    "evidence.py": "4bc152ccb76cb2cd4abe083b9b961c29905344b10b14b17e81ad00d02111ab9e"
+  },
+  "files": [
+    {
+      "path": "tables/S1.csv",
+      "sha256": "33ba3b0e36011acb14184f11c943de8ede3e2280ae56dc03b5c9080fbc281d38",
+      "bytes": 6547,
+      "kind": "table_csv"
+    },
+    {
+      "path": "tables/S10.csv",
+      "sha256": "dc74916dac6813df92216c4510de0f8207b0708d669e923bc6388d3e1dfffb7b",
+      "bytes": 403,
+      "kind": "table_csv"
+    },
+    {
+      "path": "tables/S11.csv",
+      "sha256": "3700dbfc5688804d71fa8c82243506a158857a2db453b29fe3b5f12bd5510d9c",
+      "bytes": 242,
+      "kind": "table_csv"
+    },
+    {
+      "path": "tables/S12.csv",
+      "sha256": "fd1bbccf05b5287f26dae6d97a9a146e57dcf5cccb27fd15fbcac91ac4008c6f",
+      "bytes": 300,
+      "kind": "table_csv"
+    },
+    {
+      "path": "tables/S13.csv",
+      "sha256": "224be61e8d4dcb8478d6afe06143b5d36af2140c8523ce70070a2688c6f1933d",
+      "bytes": 5859,
+      "kind": "table_csv"
+    },
+    {
+      "path": "tables/S14.csv",
+      "sha256": "828f7957f37b485680f022c86fa03744bf840068b219ce0fe9f55748657aff96",
+      "bytes": 501,
+      "kind": "table_csv"
+    },
+    {
+      "path": "tables/S15.csv",
+      "sha256": "7fa9d4807cb1384b595c162ec293a9a9e28a82658328edc7140ea6be57e73ba3",
+      "bytes": 471,
+      "kind": "table_csv"
+    },
+    {
+      "path": "tables/S16.csv",
+      "sha256": "038cb26d042722ddd15b4a73ce846891c1a482987da86265d3f022360ee0ab5c",
+      "bytes": 13158,
+      "kind": "table_csv"
+    },
+    {
+      "path": "tables/S17.csv",
+      "sha256": "ff4605d74a40bebc3c5aed0b4f6e5bc723fb0fd5ebee9fbf198188649e6e2052",
+      "bytes": 5562,
+      "kind": "table_csv"
+    },
+    {
+      "path": "tables/S18.csv",
+      "sha256": "c7adc94afc041673886910adf7eea173eacbd1fc2b6006fdea26f5957b0f4847",
+      "bytes": 578,
+      "kind": "table_csv"
+    },
+    {
+      "path": "tables/S19.csv",
+      "sha256": "9de8681d07063f34eaa2037ec263bf88a41ae958800e23a2d25d9d43e8cdca1d",
+      "bytes": 975,
+      "kind": "table_csv"
+    },
+    {
+      "path": "tables/S2.csv",
+      "sha256": "4c809e1b28db23767da6d5eb652e2c5c8878f2d5fc30289515ca18c4c84b84ca",
+      "bytes": 7851,
+      "kind": "table_csv"
+    },
+    {
+      "path": "tables/S20.csv",
+      "sha256": "aad65e53eaf96fb90e2a9545551add06a3b8531b3c3fb6420549737bc56aeaf1",
+      "bytes": 144,
+      "kind": "table_csv"
+    },
+    {
+      "path": "tables/S21.csv",
+      "sha256": "2329ff9063d1b09f0936a396e97049370ff8c3a9142d54da2e2f80620eaee314",
+      "bytes": 319,
+      "kind": "table_csv"
+    },
+    {
+      "path": "tables/S22.csv",
+      "sha256": "eac4db6568284a45e8389e1524fb3cd5e1d21499c72f67a4f7c10d9a970c0880",
+      "bytes": 1484,
+      "kind": "table_csv"
+    },
+    {
+      "path": "tables/S23.csv",
+      "sha256": "f2f23bf5988194ccda7e43b2c0e73a45f0f016b9896b4e8f73d985c8655b39a3",
+      "bytes": 771,
+      "kind": "table_csv"
+    },
+    {
+      "path": "tables/S3.csv",
+      "sha256": "019c672ce37dd0208dec42d0ae367a1ca3b905feee5edf7e989544010fa2d033",
+      "bytes": 7337,
+      "kind": "table_csv"
+    },
+    {
+      "path": "tables/S4.csv",
+      "sha256": "7fd3fbc50842a1b99f305402f9c431e45d2867f80ac0fa0cfe16562ff9971dc2",
+      "bytes": 3127,
+      "kind": "table_csv"
+    },
+    {
+      "path": "tables/S5.csv",
+      "sha256": "ec8e468ba1bb16f9af42e9ee8e6df2e3b14eec6a20ca426e0848b174932f2c56",
+      "bytes": 2313,
+      "kind": "table_csv"
+    },
+    {
+      "path": "tables/S6.csv",
+      "sha256": "5d66f2f37ca3f1a69fd02bf453816efe69cd7c4c251ac3875c46c150ce89c5a5",
+      "bytes": 1950,
+      "kind": "table_csv"
+    },
+    {
+      "path": "tables/S7.csv",
+      "sha256": "39a63fc3ed89d652241532483a87ba1e1b1c2d0472926b18e24abfd19930bc68",
+      "bytes": 348,
+      "kind": "table_csv"
+    },
+    {
+      "path": "tables/S8.csv",
+      "sha256": "9705f30a112c70b42e870a4b928d4dca74511875b1190371042c33c1207b3359",
+      "bytes": 2178,
+      "kind": "table_csv"
+    },
+    {
+      "path": "tables/S9.csv",
+      "sha256": "20a6f1a21dabb2799da20ee772871da55639dd7d2c4101f8f2f24ad186a7d6ea",
+      "bytes": 102,
+      "kind": "table_csv"
+    },
+    {
+      "path": "tables/T1.csv",
+      "sha256": "366468774c798d4d99f1669ea78cf457c2287b0a71774a2552d109f909b0308a",
+      "bytes": 456,
+      "kind": "table_csv"
+    },
+    {
+      "path": "tables/T2.csv",
+      "sha256": "5200045c0b571ab6ebd9f6b8df0862b3b095e9cc63696575c42dba3a2409f56a",
+      "bytes": 959,
+      "kind": "table_csv"
+    },
+    {
+      "path": "tables/T3.csv",
+      "sha256": "042fbb2323589e96dff5256c956d27f5565001c8d2599bda7a78b19b242c9eff",
+      "bytes": 3113,
+      "kind": "table_csv"
+    },
+    {
+      "path": "tables/T4.csv",
+      "sha256": "b30e4c06c138d84163ebea9cc97f2cace52d63b7314816e998c4b10e80d76166",
+      "bytes": 229,
+      "kind": "table_csv"
+    },
+    {
+      "path": "tables/T5.csv",
+      "sha256": "98c4cb4d69fd75388c9e3c606e41f5394075532bde1f4a95fdb1ae975ac834f7",
+      "bytes": 811,
+      "kind": "table_csv"
+    },
+    {
+      "path": "figures/F1_taxi_common_task_outcomes.csv",
+      "sha256": "a8f3ea01c10748d700c4145a91336b253f57752154bd74ff14db230ae9d77e92",
+      "bytes": 6233,
+      "kind": "figure_data_csv"
+    },
+    {
+      "path": "figures/F1_taxi_common_task_outcomes_run_values.csv",
+      "sha256": "e0bdc8df7c78cf4cd1a7a54e1b73ac9768f5085331ca9a67a9af7884dbf4663d",
+      "bytes": 46014,
+      "kind": "figure_data_csv"
+    },
+    {
+      "path": "figures/F2_taxi_fault_observability.csv",
+      "sha256": "a4567eb8d199f4df878f733db393401132599e8bcd7d41a7a0ed623d2f3ab439",
+      "bytes": 1750,
+      "kind": "figure_data_csv"
+    },
+    {
+      "path": "figures/F3_taxi_matched_behavioral_exposure.csv",
+      "sha256": "f65a16d46681ff19432c8f6d4edf648e17049eb263f895f3945ad0f91d25b5d8",
+      "bytes": 6200,
+      "kind": "figure_data_csv"
+    },
+    {
+      "path": "figures/SF1_taxi_all_condition_symptom_rates.csv",
+      "sha256": "585e7b0489fb0fdc45cd20802f4b08b8af40e8040341b847a1c3b285622cf69f",
+      "bytes": 82103,
+      "kind": "figure_data_csv"
+    },
+    {
+      "path": "figures/SF1_taxi_reward_sign_symptoms.csv",
+      "sha256": "67107596bd2f56db331349432e9b64af5f383cd4fb39b009e2bb04065b6b9619",
+      "bytes": 5429,
+      "kind": "figure_data_csv"
+    },
+    {
+      "path": "figures/SF2_taxi_first_event_observation_status.csv",
+      "sha256": "78f1ea31f4298c31bee35267dada3d8433725010bfdc3bc93f71a5f860585474",
+      "bytes": 1537,
+      "kind": "figure_data_csv"
+    },
+    {
+      "path": "figures/SF3_taxi_cost_measurement_coverage.csv",
+      "sha256": "344553223407847d5083d373ef75f730ddfc6ec6a0572819cf6834f515c79ceb",
+      "bytes": 321,
+      "kind": "figure_data_csv"
+    },
+    {
+      "path": "figures/F1_taxi_common_task_outcomes.pdf",
+      "sha256": "209b586f2412afed85e145ec6201eafe56a10cfe4e89dc884bb8b3a2c52321ac",
+      "bytes": 18141,
+      "kind": "rendered_figure"
+    },
+    {
+      "path": "figures/F2_taxi_fault_observability.pdf",
+      "sha256": "4a81478b49206c2fedb0b52316a0042b93deb55bd2b09581216656a74b8eef66",
+      "bytes": 16452,
+      "kind": "rendered_figure"
+    },
+    {
+      "path": "figures/F3_taxi_matched_behavioral_exposure.pdf",
+      "sha256": "697bfe703e3762859f5ed229acb47cc84209b2dcffcb8a258f0264bef918ed19",
+      "bytes": 20338,
+      "kind": "rendered_figure"
+    },
+    {
+      "path": "figures/SF1_taxi_reward_sign_symptoms.pdf",
+      "sha256": "7a788ca7cb177157d0ce9df27449452caab11adeb012bc82700753ba75d9a025",
+      "bytes": 20466,
+      "kind": "rendered_figure"
+    },
+    {
+      "path": "figures/SF2_taxi_first_event_observation_status.pdf",
+      "sha256": "24b033402137c912a4937239ad569639653f6dda2d8612546d365b1508ea0c5b",
+      "bytes": 17709,
+      "kind": "rendered_figure"
+    },
+    {
+      "path": "figures/SF3_taxi_cost_measurement_coverage.pdf",
+      "sha256": "421e502d2036ee40077c234105ada250063b24bdfcc8db470b78282250eab128",
+      "bytes": 14101,
+      "kind": "rendered_figure"
+    },
+    {
+      "path": "figures/F1_taxi_common_task_outcomes.png",
+      "sha256": "03ceae386a56651d8ca36b88bc66645672e0da896040cfd2e353d70bd23c5a51",
+      "bytes": 143474,
+      "kind": "rendered_figure"
+    },
+    {
+      "path": "figures/F2_taxi_fault_observability.png",
+      "sha256": "7b0331ce97ac0c5f498ee63ef551e4530a12d86b6ce78aee7f2aed4b1cc7a7bf",
+      "bytes": 148742,
+      "kind": "rendered_figure"
+    },
+    {
+      "path": "figures/F3_taxi_matched_behavioral_exposure.png",
+      "sha256": "a8798fd8614c60db684c072a619ad82d0d435b98f736d88c081c1fda6124c607",
+      "bytes": 296290,
+      "kind": "rendered_figure"
+    },
+    {
+      "path": "figures/SF1_taxi_reward_sign_symptoms.png",
+      "sha256": "708e2a0cb485ab44f644b926d5d777939e81900b37a5f78ef4f78bd7c6f50524",
+      "bytes": 228819,
+      "kind": "rendered_figure"
+    },
+    {
+      "path": "figures/SF2_taxi_first_event_observation_status.png",
+      "sha256": "99420feee7f5348d950f7ce17e3db393600d77a473339d3ce13a4a41a41158e9",
+      "bytes": 225800,
+      "kind": "rendered_figure"
+    },
+    {
+      "path": "figures/SF3_taxi_cost_measurement_coverage.png",
+      "sha256": "3f58f0099f4ca8a4544942d4400b9e376bde812e3d4cb70c338732c4402f9a63",
+      "bytes": 132798,
+      "kind": "rendered_figure"
+    }
+  ],
+  "figure_definitions": {
+    "path": "figure_definitions.json",
+    "comparison": "canonical JSON SHA-256; sorted keys, compact separators, ensure_ascii=False, allow_nan=False",
+    "sha256": "9237cdc055149cdf1168f569d471a0201eccb11e9b156895b79d77ed5476f470"
+  },
+  "scope": "Reference hashes only; no copied target tables or figures. SVG byte identity is not asserted."
+}

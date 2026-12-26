@@ -1,0 +1,12 @@
+framework,planned_contrasts,p_values_available,nondegenerate_tests,holm_rejections,resolution_limited_rows
+AdaStop,5,5,2,1,0
+AlphaTest,10,6,4,0,0
+CUSUM-RL,10,0,0,0,0
+DLBT,40,40,0,0,0
+F-Oracle,10,10,4,3,0
+FS,55,55,5,5,0
+MDPMorph,10,10,0,0,0
+NR-RL,1440,1440,227,0,1440
+SBF,15,5,3,1,0
+STARLA,5,5,4,1,0
+pi-Fuzz,5,4,1,0,0

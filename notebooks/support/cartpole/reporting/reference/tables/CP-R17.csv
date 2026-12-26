@@ -1,0 +1,6 @@
+Condition,Target used,Local change,Action change,New failure,Both fail,Clean fail → pass
+Sham,—,0,0,0,17,0
+Dynamics swap,20,20,20,0,16,1
+Reward sign,20,20,20,0,16,1
+Value sign*,20,20,20,3,17,0
+Zero discount,20,20,20,0,16,1

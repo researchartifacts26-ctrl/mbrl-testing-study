@@ -1,0 +1,13 @@
+controller,condition,component,mbrl_specific,pairs,matched_pairs_retained_fields,component_use_resolved,component_used,planner_used,internal_changed,action_changed_recorded,root_search_changed_recorded,initial_policy_changed_recorded,clean_failure,fault_failure,new_failure,existing_failure,resolved_failure,both_pass,activation_status_counts,is_framework_detection
+declared_mcts25,clean,none,False,20,20,0,,20,0,0,0,0,17,17,0,17,0,3,"{""control"": 20}",False
+declared_mcts25,dynamics_action_swap,dynamics,True,20,20,20,20,20,20,20,20,0,17,16,0,16,1,3,"{""behavioural"": 20}",False
+declared_mcts25,planner_discount_zero,planner,True,20,20,20,20,20,20,20,20,0,17,16,0,16,1,3,"{""behavioural"": 20}",False
+declared_mcts25,reward_sign,reward,True,20,20,20,20,20,20,20,20,0,17,16,0,16,1,3,"{""behavioural"": 20}",False
+declared_mcts25,sham,instrumentation,False,20,20,0,,20,0,0,0,0,17,17,0,17,0,3,"{""control"": 20}",False
+declared_mcts25,value_sign,value,False,20,20,20,20,20,20,20,20,0,17,20,3,17,0,0,"{""behavioural"": 20}",False
+historical_head,clean,none,False,20,20,0,,0,0,0,0,0,16,16,0,16,0,4,"{""control"": 20}",False
+historical_head,dynamics_action_swap,dynamics,True,20,20,20,0,0,0,0,0,0,16,16,0,16,0,4,"{""inactive"": 20}",False
+historical_head,planner_discount_zero,planner,True,20,20,20,0,0,0,0,0,0,16,16,0,16,0,4,"{""inactive"": 20}",False
+historical_head,reward_sign,reward,True,20,20,20,0,0,0,0,0,0,16,16,0,16,0,4,"{""inactive"": 20}",False
+historical_head,sham,instrumentation,False,20,20,0,,0,0,0,0,0,16,16,0,16,0,4,"{""control"": 20}",False
+historical_head,value_sign,value,False,20,20,20,20,0,20,0,0,0,16,16,0,16,0,4,"{""masked"": 20}",False

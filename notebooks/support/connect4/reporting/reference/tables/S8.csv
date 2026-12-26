@@ -1,0 +1,10 @@
+relation,audit_classification,interpretation
+MR1.1,not_evaluated_for_declared_reachable_board_interface,No distinct legal reachable categorical-board transformation established. Discrete actions alone are not the exclusion reason.
+MR1.2,not_evaluated_for_declared_reachable_board_interface,No distinct legal reachable categorical-board transformation established. Discrete actions alone are not the exclusion reason.
+MR1.3,not_evaluated_for_declared_reachable_board_interface,No distinct legal reachable categorical-board transformation established. Discrete actions alone are not the exclusion reason.
+MR2,not_evaluated_reward_growth_premise_unestablished,"Physical-move rewards are sparse 0/1 for either mover, not signed episode scores. No meaningful horizon-growth mapping established."
+MR3.1,not_evaluated_for_declared_reachable_board_interface,No distinct legal reachable categorical-board transformation established. Discrete actions alone are not the exclusion reason.
+MR3.2,not_evaluated_for_declared_reachable_board_interface,No distinct legal reachable categorical-board transformation established. Discrete actions alone are not the exclusion reason.
+MR3.3,not_evaluated_for_declared_reachable_board_interface,No distinct legal reachable categorical-board transformation established. Discrete actions alone are not the exclusion reason.
+MR4,retained_coupled_repeatability_subset,Same state and complete keyed random tape are repeated; systematic repeatable defects can pass.
+MR5,retained_coupled_repeatability_subset,Same state and complete keyed random tape are repeated; systematic repeatable defects can pass.

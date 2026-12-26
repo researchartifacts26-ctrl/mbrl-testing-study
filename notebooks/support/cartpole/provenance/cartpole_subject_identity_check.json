@@ -1,0 +1,76 @@
+{
+  "architecture": {
+    "network": "fullyconnected",
+    "observation_shape": [
+      4,
+      1,
+      1
+    ],
+    "stacked_observations": 0,
+    "action_space": [
+      0,
+      1
+    ],
+    "encoding_size": 32,
+    "support_size": 10,
+    "fc_representation_layers": [
+      64,
+      64
+    ],
+    "fc_dynamics_layers": [
+      64,
+      64
+    ],
+    "fc_reward_layers": [
+      64
+    ],
+    "fc_policy_layers": [
+      64
+    ],
+    "fc_value_layers": [
+      64
+    ]
+  },
+  "subject_id": "88173a02e59c035c0889bb44460ec77a9f30d35528ff21aa8534070364fd5528",
+  "subject_identity_match": true,
+  "scientific_definition": {
+    "protocol": "neural_reuse_v3",
+    "implementation": "cartpole_revision_1.0.0",
+    "study_id": "muzero_cartpole_neural_reuse_v3",
+    "expected_checkpoint_sha256": "809d2ecc76e1227c3047343105e642c7d4babf9d058e561cffcd9b7b701560cd",
+    "planning_profile": {
+      "discount": 0.99,
+      "evaluation_noise": false,
+      "num_simulations": 25,
+      "pb_c_base": 19652,
+      "pb_c_init": 1.25,
+      "root_dirichlet_alpha": 0.3,
+      "root_exploration_fraction": 0.25,
+      "temperature": 0.0
+    },
+    "budget": 500,
+    "prefix": 300,
+    "horizon": 500,
+    "bounds": [
+      [
+        -0.05,
+        -0.05,
+        -0.05,
+        -0.05
+      ],
+      [
+        0.05,
+        0.05,
+        0.05,
+        0.05
+      ]
+    ],
+    "base_seed": 20261110,
+    "validation_episodes": 20,
+    "native_settings": {},
+    "framework_settings": {},
+    "external_history_artifacts": {}
+  },
+  "scientific_id": "ce84dfcad3e86674b5bb1b0d0781c24778fb3743852d6b78ee4df7f58e2a6be3",
+  "scientific_identity_match": true
+}

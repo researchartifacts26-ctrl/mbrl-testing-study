@@ -1,0 +1,45 @@
+{
+  "source_refs": [
+    "muzero_study/search_methods.py:1219-1255 (FSTester)"
+  ],
+  "evidence": {
+    "suites": 25000,
+    "status_counts": {
+      "pass": 25000
+    },
+    "property_true": {
+      "FS_Eq17_observation_totality": 25000,
+      "FS_Eq18_initial_observable": 25000,
+      "FS_Eq19_initial_nonterminal": 25000,
+      "FS_Eq20_transition_observation_closure": 25000,
+      "FS_Eq29_action_domain": 25000,
+      "FS_episodic_termination": 25000
+    },
+    "property_false": {}
+  },
+  "interpretation": {
+    "entry": [
+      "search_methods.py",
+      "FSTester"
+    ],
+    "family": "formal_problem_property_testing",
+    "native_target": "Generic RL-problem requirements and tabular TD-program conformance (distinct scopes)",
+    "access_required": "Environment observations/transitions/actions; BDL/TD scope additionally requires matching update semantics",
+    "implemented_procedure": "Six problem/property checks on executed games: finite observations, initial observability, nonterminal starts, transition-observation closure, finite natural termination and legal action domain.",
+    "adaptations": "Generic problem/property subset only. Tests replay discrete board mechanics. The package explicitly rejects application of the tabular BDL/TD update interpreter to the neural recurrent MuZero loss/optimizer.",
+    "fidelity_class": "native_generic_property_subset_not_neural_learning_verification",
+    "limitations": [
+      "Passing these checks does not certify MuZero representation, dynamics, reward, value, search backup or gradient learning.",
+      "No evaluated runtime-consistency extension for the learned MBRL model is present in this class.",
+      "A stationary policy can lose while all generic environment/action properties pass."
+    ],
+    "omissions": [
+      "BDL temporal-difference algorithm verification is unsupported for this learner without a newly specified neural extension, which was not tested."
+    ],
+    "native_unit": "six-property suite on one execution",
+    "primary_FR_comparable": false,
+    "extra_refs": [
+      "search_methods.py:1219-1255"
+    ]
+  }
+}

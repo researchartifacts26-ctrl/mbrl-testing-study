@@ -1,0 +1,651 @@
+{
+  "contract_version": "mbrl_unified_reporting_spec_v2_native_scope",
+  "artifact_kind": "design_specification_not_executed_analysis",
+  "timing": "Post-Taxi-review reporting design; not a claim of original preregistration.",
+  "governing_decision": "gmbt_native_artifact_retention_v2",
+  "extraction_policy": {
+    "source": "Explicitly selected revised native-first Drive campaign evidence; no legacy-result substitution or manual numerical edits.",
+    "allow_campaign_execution": false,
+    "allow_agent_or_generator_training": false,
+    "allow_reference_policy_execution": false,
+    "allow_silent_statistical_recalculation": false,
+    "allow_input_overwrite": false,
+    "other_six_configurations_processed": false,
+    "adapter_requirement": "Read-only configuration-specific importers map evidence into common meanings without inventing missing fields.",
+    "output_requirement": "New versioned directories with input, code, configuration, output hashes, and a claim-eligibility report.",
+    "status_requirement": "Data extraction completion, evidence verification, and scientific claim eligibility must be separate.",
+    "lineage_requirement": "Bind every result to campaign ID, framework-source fingerprint, policy artifact, conditions and analysis manifest. Do not infer legacy/revised lineage from condition names such as 'published'.",
+    "allow_legacy_revised_primary_result_pooling": false
+  },
+  "configurations": [
+    {
+      "reporting_id": "dynaq_taxi",
+      "agent_label": "Dyna-Q",
+      "task_label": "Taxi",
+      "verified_drive_study_id": "taxi_complete_v1",
+      "review_status": "prior_reporting_package_reviewed_with_explicit_scope_limits",
+      "note": "Reporting identifiers are not replacements for campaign study IDs. Exact environments, versions, checkpoints, conditions, units, budgets, and paths must be imported from that configuration's evidence.",
+      "input_evidence_location": null,
+      "configuration_fingerprint": null,
+      "primary_endpoint_definition_id": null,
+      "execution_status": "not_assessed_in_this_specification",
+      "gmbt_guidance_finding": "inactive_guidance_in_inspected_variant",
+      "mdpmorph_variant": "MR4_MR5_deterministic_Taxi"
+    },
+    {
+      "reporting_id": "dynaq_frozenlake",
+      "agent_label": "Dyna-Q",
+      "task_label": "FrozenLake",
+      "verified_drive_study_id": null,
+      "review_status": "not_reviewed_by_this_reporting_specification",
+      "note": "Reporting identifiers are not replacements for campaign study IDs. Exact environments, versions, checkpoints, conditions, units, budgets, and paths must be imported from that configuration's evidence.",
+      "input_evidence_location": null,
+      "configuration_fingerprint": null,
+      "primary_endpoint_definition_id": null,
+      "execution_status": "not_assessed_in_this_specification",
+      "gmbt_guidance_finding": "not_assessed_here",
+      "mdpmorph_variant": "not_assessed_here"
+    },
+    {
+      "reporting_id": "muzero_connect_four",
+      "agent_label": "MuZero",
+      "task_label": "Connect Four",
+      "verified_drive_study_id": null,
+      "review_status": "not_reviewed_by_this_reporting_specification",
+      "note": "Reporting identifiers are not replacements for campaign study IDs. Exact environments, versions, checkpoints, conditions, units, budgets, and paths must be imported from that configuration's evidence.",
+      "input_evidence_location": null,
+      "configuration_fingerprint": null,
+      "primary_endpoint_definition_id": null,
+      "execution_status": "not_assessed_in_this_specification",
+      "gmbt_guidance_finding": "not_assessed_here",
+      "mdpmorph_variant": "not_assessed_here"
+    },
+    {
+      "reporting_id": "muzero_cartpole",
+      "agent_label": "MuZero",
+      "task_label": "CartPole",
+      "verified_drive_study_id": null,
+      "review_status": "not_reviewed_by_this_reporting_specification",
+      "note": "Reporting identifiers are not replacements for campaign study IDs. Exact environments, versions, checkpoints, conditions, units, budgets, and paths must be imported from that configuration's evidence.",
+      "input_evidence_location": null,
+      "configuration_fingerprint": null,
+      "primary_endpoint_definition_id": null,
+      "execution_status": "not_assessed_in_this_specification",
+      "gmbt_guidance_finding": "not_assessed_here",
+      "mdpmorph_variant": "not_assessed_here"
+    },
+    {
+      "reporting_id": "pets_pendulum",
+      "agent_label": "PETS-style",
+      "task_label": "Pendulum",
+      "verified_drive_study_id": null,
+      "review_status": "not_reviewed_by_this_reporting_specification",
+      "note": "Reporting identifiers are not replacements for campaign study IDs. Exact environments, versions, checkpoints, conditions, units, budgets, and paths must be imported from that configuration's evidence.",
+      "input_evidence_location": null,
+      "configuration_fingerprint": null,
+      "primary_endpoint_definition_id": null,
+      "execution_status": "not_assessed_in_this_specification",
+      "gmbt_guidance_finding": "not_assessed_here",
+      "mdpmorph_variant": "not_assessed_here"
+    },
+    {
+      "reporting_id": "dreamerv3_crafter",
+      "agent_label": "DreamerV3",
+      "task_label": "Crafter",
+      "verified_drive_study_id": null,
+      "review_status": "not_reviewed_by_this_reporting_specification",
+      "note": "Reporting identifiers are not replacements for campaign study IDs. Exact environments, versions, checkpoints, conditions, units, budgets, and paths must be imported from that configuration's evidence.",
+      "input_evidence_location": null,
+      "configuration_fingerprint": null,
+      "primary_endpoint_definition_id": null,
+      "execution_status": "not_assessed_in_this_specification",
+      "gmbt_guidance_finding": "not_assessed_here",
+      "mdpmorph_variant": "not_assessed_here"
+    },
+    {
+      "reporting_id": "muzero_lunarlander",
+      "agent_label": "MuZero",
+      "task_label": "LunarLander",
+      "verified_drive_study_id": null,
+      "review_status": "not_reviewed_by_this_reporting_specification",
+      "note": "Reporting identifiers are not replacements for campaign study IDs. Exact environments, versions, checkpoints, conditions, units, budgets, and paths must be imported from that configuration's evidence.",
+      "input_evidence_location": null,
+      "configuration_fingerprint": null,
+      "primary_endpoint_definition_id": null,
+      "execution_status": "not_assessed_in_this_specification",
+      "gmbt_guidance_finding": "not_assessed_here",
+      "mdpmorph_variant": "not_assessed_here"
+    }
+  ],
+  "coverage_policy": {
+    "intended_framework_count": 18,
+    "framework_ids": "Import the exact study framework registry and record its hash.",
+    "require_all_framework_slots_in_applicability_matrix": true,
+    "require_all_frameworks_to_have_numeric_metrics": false,
+    "forbid_post_outcome_top_five_selection": true,
+    "unknown_configuration_results": "Explicit gaps, not fabricated zero rows.",
+    "exact_condition_sets": "Configuration-specific; do not copy Taxi fault names, clean/sham arms, horizons, thresholds, or expected repetition counts."
+  },
+  "status_dimensions": {
+    "applicability": [
+      "applicable",
+      "restricted",
+      "not_applicable",
+      "not_assessed"
+    ],
+    "implementation_scope": [
+      "paper_mechanism_evidence_available",
+      "artifact_derived_restricted",
+      "partial_adaptation",
+      "not_assessed"
+    ],
+    "execution": [
+      "complete",
+      "partial",
+      "interrupted",
+      "failed",
+      "not_planned",
+      "unknown"
+    ],
+    "verification": [
+      "verified_within_declared_scope",
+      "inconsistent",
+      "unverified",
+      "not_applicable"
+    ],
+    "metric": [
+      "available",
+      "unknown",
+      "unavailable",
+      "not_applicable",
+      "inconclusive",
+      "invalid"
+    ],
+    "note": "An observed numerical zero is a value with available status, not another missingness code. No single overall 'validated' flag.",
+    "native_procedure_coverage": [
+      "complete_within_verified_native_scope",
+      "restricted_native_component_subset",
+      "not_instantiated",
+      "not_assessed"
+    ],
+    "implementation_change_class": [
+      "verified_semantics_preserving_interface",
+      "documented_substantive_deviation",
+      "none_verified",
+      "not_assessed"
+    ]
+  },
+  "record_collections": {
+    "configuration_definitions": [
+      "evidence_generation_id",
+      "configuration_id",
+      "campaign_study_id",
+      "agent_identity",
+      "environment_identity",
+      "environment_version",
+      "configuration_hash",
+      "policy_cohort_definitions",
+      "condition_definitions",
+      "oracle_definitions",
+      "expected_execution_units",
+      "budget_definitions",
+      "revised_campaign_source_fingerprint",
+      "revised_analysis_manifest_identity"
+    ],
+    "framework_variants": [
+      "evidence_generation_id",
+      "configuration_id",
+      "framework_id",
+      "variant_id",
+      "source_hash",
+      "settings_hash",
+      "native_target_definitions",
+      "applicability_status",
+      "implementation_scope",
+      "omitted_or_changed_components",
+      "rationale",
+      "evidence_refs",
+      "native_procedure_coverage",
+      "implementation_changes",
+      "interface_semantics_verification"
+    ],
+    "evidence_sources": [
+      "evidence_generation_id",
+      "source_id",
+      "original_location",
+      "declared_hash",
+      "verified_hash",
+      "hash_verification_status",
+      "extraction_code_version",
+      "record_locator_scheme"
+    ],
+    "run_units": [
+      "evidence_generation_id",
+      "run_id",
+      "configuration_id",
+      "framework_id",
+      "variant_id",
+      "condition_id",
+      "trained_subject_id",
+      "training_seed",
+      "tester_seed",
+      "native_training_unit_id",
+      "independent_analysis_unit_id",
+      "shared_subject_structure",
+      "pair_block_id",
+      "completion_status",
+      "evidence_refs"
+    ],
+    "common_outcomes": [
+      "evidence_generation_id",
+      "outcome_id",
+      "run_id",
+      "policy_cohort_id",
+      "endpoint_definition_id",
+      "eligibility_status",
+      "comparison_group_id",
+      "valid_denominator",
+      "failure_numerator",
+      "metric_value",
+      "metric_status",
+      "unavailable_reason",
+      "evidence_refs"
+    ],
+    "fault_observations": [
+      "evidence_generation_id",
+      "observation_id",
+      "configuration_id",
+      "condition_id",
+      "subject_or_run_id",
+      "stage",
+      "finding",
+      "probe_definition_id",
+      "comparison_id",
+      "scope_id",
+      "examined_count",
+      "eligible_count",
+      "unit",
+      "magnitude",
+      "magnitude_unit",
+      "reason",
+      "evidence_refs"
+    ],
+    "matched_outcomes": [
+      "evidence_generation_id",
+      "pair_id",
+      "comparison_id",
+      "configuration_id",
+      "framework_id",
+      "variant_id",
+      "clean_subject_id",
+      "fault_subject_id",
+      "input_identity",
+      "matching_key",
+      "clean_outcome",
+      "fault_outcome",
+      "pair_validity",
+      "effect_classification",
+      "evidence_refs"
+    ],
+    "native_assessments": [
+      "evidence_generation_id",
+      "assessment_id",
+      "run_id",
+      "native_unit_id",
+      "native_unit_type",
+      "alarm_target_id",
+      "alarm",
+      "alarm_status",
+      "reference_id",
+      "target_truth",
+      "reference_validity",
+      "reference_independence",
+      "calibration_definition_id",
+      "calibration_test_overlap_status",
+      "evidence_refs"
+    ],
+    "time_to_event": [
+      "evidence_generation_id",
+      "event_record_id",
+      "run_id",
+      "event_definition_id",
+      "clock_definition_id",
+      "state",
+      "value",
+      "observation_end",
+      "termination_reason",
+      "completion_status",
+      "censoring_assumption_status",
+      "evidence_refs"
+    ],
+    "costs": [
+      "evidence_generation_id",
+      "cost_id",
+      "run_id",
+      "invocation_id",
+      "category",
+      "amount",
+      "unit",
+      "measurement_status",
+      "measured_scope",
+      "coverage_definition",
+      "measured_intervals",
+      "eligible_intervals",
+      "hardware_record_id",
+      "session_id",
+      "parallelism_context",
+      "parent_measurement_id",
+      "additivity_status",
+      "evidence_refs"
+    ],
+    "statistical_declarations": [
+      "evidence_generation_id",
+      "analysis_id",
+      "estimand",
+      "endpoint_definition_id",
+      "comparison_group_id",
+      "independent_unit_definition",
+      "pairing_key",
+      "inclusion_rules",
+      "missingness_rules",
+      "effect_measure",
+      "interval_method",
+      "hypothesis_family_id",
+      "family_members",
+      "correction_method",
+      "definition_timing",
+      "native_procedure_verification_status",
+      "source_analysis_hash",
+      "imported_or_recomputed_status"
+    ]
+  },
+  "observation_rules": {
+    "stages": [
+      "injection_verified",
+      "fault_exercised",
+      "component_effect",
+      "policy_effect",
+      "task_effect_in_tested_units"
+    ],
+    "findings": [
+      "yes",
+      "no",
+      "unknown",
+      "not_applicable"
+    ],
+    "no_universal_nested_boolean_chain": true,
+    "no_effect_requires": "A valid probe, stated units and coverage; otherwise classify unknown.",
+    "causal_chain_requires": "Compatible linked subjects, inputs, controls, scopes, and comparisons.",
+    "task_effect_requires": "Distinguish inherited failure, matched outcome change, and established fault-related exposure.",
+    "native_alarms_stored_separately": true,
+    "false_negative_rule": "Neither injection alone, activation alone, policy change alone, nor no native alarm establishes a native-target false negative."
+  },
+  "native_accuracy_rules": {
+    "confusion_eligibility": [
+      "defined_native_target",
+      "aligned_native_unit",
+      "available_boolean_alarm",
+      "established_reference_validity",
+      "adequate_independent_reference_evidence",
+      "resolved_target_truth"
+    ],
+    "reference_agreement_separate_from_accuracy": true,
+    "clean_policy_is_automatic_negative": false,
+    "injected_fault_is_automatic_positive": false,
+    "cross_target_confusion_pooling": false,
+    "undefined_rates": "Null plus denominator-based reason, never zero or 100 percent by default.",
+    "required_coverage": "Report eligible, excluded, unresolved, invalid, and inconclusive assessment units and reasons.",
+    "calibration_leakage": "Report calibration/test overlap separately; no retrospective threshold tuning to improve reported performance."
+  },
+  "time_rules": {
+    "events_are_distinct": [
+      "first_common_task_failure",
+      "first_native_alarm",
+      "first_independently_confirmed_native_target_detection"
+    ],
+    "allowed_states": [
+      "observed",
+      "right_censored",
+      "unavailable",
+      "not_applicable",
+      "invalid"
+    ],
+    "censored_requires": "An applicable event with an observed follow-up endpoint and justified analysis treatment.",
+    "no_event_with_completed_window": "Right-censored at the observed endpoint, not an event at the budget limit.",
+    "incomplete_runs": "Keep actual observation endpoint and interruption reason; never fabricate completed-budget follow-up.",
+    "unsupported_endpoint": "Not applicable, not censored.",
+    "missing_timer": "Unavailable for the time clock; count-based evidence may remain usable.",
+    "survival_analysis": "Only if event/clock/cohort alignment and censoring assumptions are justified."
+  },
+  "cost_rules": {
+    "candidate_categories": [
+      "subject_training",
+      "framework_preparation_or_calibration",
+      "test_generation",
+      "primary_execution",
+      "reference_validation",
+      "analysis_and_reporting"
+    ],
+    "scope_instantiation": "Only categories actually evidenced by each configuration.",
+    "distinct_work_units": [
+      "logical_cases",
+      "physical_executions",
+      "environment_steps",
+      "optimizer_updates",
+      "trained_models"
+    ],
+    "missing_time_is_zero": false,
+    "add_parent_and_component_times": false,
+    "sum_parallel_component_times_as_elapsed_wall_time": false,
+    "hardware_ids_prove_comparability": false,
+    "record_timing_coverage": true,
+    "cross_hardware_speed_ranking_without_support": false,
+    "count_reference_replays_as_primary_budget": false
+  },
+  "statistical_rules": {
+    "individual_episodes_are_default_independent_replicates": false,
+    "tester_repetitions_equal_independent_trained_agents": false,
+    "share_oracle_definition_across_different_tasks": false,
+    "change_existing_holm_families_after_fidelity_relabeling": false,
+    "automatic_cross_configuration_meta_analysis": false,
+    "automatic_friedman_nemenyi_across_incomparable_subjects": false,
+    "paired_requires": "Same declared pairing/cohort structure; equal seed labels alone are insufficient.",
+    "report": "Effect estimates, uncertainty, actual independent-unit support, exclusions, degenerate outcomes, and procedure-verification scope.",
+    "nonsignificance": "Does not establish equivalence or absence of meaningful effects.",
+    "new_derived_tests": "Require a separately documented analysis decision; no silent recomputation by a presentation importer.",
+    "infer_agent_paradigm_effect_from_confounded_subjects": false,
+    "cross_subject_interpretation": "Discuss recurring observations across the specified agent-task subjects; do not attribute differences causally to agent paradigm or to RL versus MBRL.",
+    "existing_families_to_preserve": "Families already specified and analyzed for the selected revised campaign; not automatically the legacy manuscript's families.",
+    "reuse_legacy_estimates_or_tests_as_revised_results": false,
+    "analysis_change_rule": "When revised implementations, data, outcomes or units differ, use a justified revised analysis. Never preserve old manuscript p-values solely for continuity."
+  },
+  "optional_metric_gates": {
+    "APFD": [
+      "explicit_fixed_fault_universe",
+      "validated_test_fault_coverage",
+      "valid_test_order",
+      "declared_undetected_fault_handling",
+      "declared_partial_suite_handling"
+    ],
+    "APFD_time": [
+      "all_APFD_prerequisites",
+      "validated_cost_definition_and_trace"
+    ],
+    "failure_diversity": [
+      "declared_signature_or_cluster_rule",
+      "distinctness_scope",
+      "no_equation_of_signatures_with_root_causes"
+    ],
+    "oracle_sensitivity": [
+      "configuration_specific_threshold_or_rule_variants",
+      "same_eligible_cases_or_justified_matching",
+      "recorded_or_reconstructible_outcomes",
+      "no_transfer_of_Taxi_sensitivity_to_other_tasks"
+    ],
+    "reporting_change_rule": "Do not silently remove a previously claimed primary metric. Explain its eligibility, correction or unavailability wherever the manuscript previously used it; undertake any new validated calculation as an explicit analysis step."
+  },
+  "displays": [
+    {
+      "id": "T1",
+      "placement": "main",
+      "name": "Subjects and evaluation contracts",
+      "scope": "Seven subjects, revised campaign identities, native testing scope, exact policy/environment/oracle, repetition unit and budget basis; detailed settings in supplement.",
+      "eligibility": "Extract configuration-specific definitions; leave unverified fields explicit."
+    },
+    {
+      "id": "T2",
+      "placement": "main",
+      "name": "Applicability and implementation-fidelity matrix",
+      "scope": "All 18 frameworks by seven subjects, showing native-procedure coverage, documented integration/deviations, applicability and evidence availability.",
+      "eligibility": "No inherited Taxi classifications or single validated/not-validated score."
+    },
+    {
+      "id": "F1",
+      "placement": "main_if_comparable_endpoint_available",
+      "name": "Common task-outcome overview",
+      "scope": "All framework slots; configuration panels; separate policy cohorts and incompatible budgets.",
+      "eligibility": "Do not force an 18-by-7 numeric heatmap if native protocols lack a defensible common endpoint. No grand average or league table."
+    },
+    {
+      "id": "F2",
+      "placement": "main_overview_with_supplemental_detail",
+      "name": "Injected-fault observability and matched exposure",
+      "scope": "Show stage-specific counts/denominators and separately show matched changes in task outcomes.",
+      "eligibility": "No funnel unless units are genuinely nested. No conversion of absent alarms into false negatives without native-target truth."
+    },
+    {
+      "id": "N1",
+      "placement": "main_text_overview_and_full_supplement",
+      "name": "Native alarms and reference-validation coverage",
+      "scope": "Native target, unit, evidence status, available agreement/confusion measures, and gaps for all frameworks.",
+      "eligibility": "Accuracy only for target-aligned independently supported references; no pooled FPR across different targets."
+    },
+    {
+      "id": "E1",
+      "placement": "main_text_summary_and_full_supplement",
+      "name": "Computational work and measured cost",
+      "scope": "All frameworks and applicable phases; physical work counts, hardware/session-qualified timing, and missingness coverage.",
+      "eligibility": "No reconstructed end-to-end wall time from overlapping timers or unsupported cross-cloud speed rank."
+    },
+    {
+      "id": "S1",
+      "placement": "supplement",
+      "name": "Complete variant/protocol catalogue",
+      "scope": "Native mechanisms, necessary interfaces, actual changes/omissions, source identities and status reasons for each revised framework-subject implementation.",
+      "eligibility": "Describe actual implementations and source-evidence levels."
+    },
+    {
+      "id": "S2",
+      "placement": "supplement",
+      "name": "Complete common and matched outcomes",
+      "scope": "All conditions and repetition-level results, denominators, exclusions, inherited/newly exposed failures, symptoms and eligible first-event measures.",
+      "eligibility": "Keep policy cohorts, event definitions, missingness and censoring explicit."
+    },
+    {
+      "id": "S3",
+      "placement": "supplement",
+      "name": "Native decisions and reference validation",
+      "scope": "Native targets, units, variants, references, available alarms, agreement or eligible confusion measures, and unresolved cases.",
+      "eligibility": "No pooled accuracy across unlike targets; no automatic clean-negative or fault-positive labels."
+    },
+    {
+      "id": "S4",
+      "placement": "supplement",
+      "name": "Statistical evidence and procedure audit",
+      "scope": "All specified comparisons, analysis units, matching, effects, intervals, families, corrections, native-procedure checks, and exclusions.",
+      "eligibility": "No legacy statistics inherited into revised results, top-five filtering, opportunistically changed revised families or equivalence claims from nonsignificance."
+    },
+    {
+      "id": "S5",
+      "placement": "supplement",
+      "name": "Costs and measurement coverage",
+      "scope": "All applicable phases/frameworks, physical work counts, reference replay, scope/hardware/session-qualified times and gaps.",
+      "eligibility": "No overlapping timer sums, fabricated end-to-end time or unsupported speed ranking."
+    },
+    {
+      "id": "S6",
+      "placement": "supplement_when_supported",
+      "name": "Oracle sensitivity and failure diversity",
+      "scope": "Configuration-specific threshold/rule sensitivity and signature/cluster diversity.",
+      "eligibility": "Report missing prerequisites; do not infer one configuration's result for another."
+    },
+    {
+      "id": "S7",
+      "placement": "supplement_only_if_validated",
+      "name": "APFD and APFD-time",
+      "scope": "Only defined and evidence-supported prioritization metrics relevant to this manuscript.",
+      "eligibility": "Binary failure streams alone are insufficient; explicitly explain any correction or unavailability of previously claimed metrics."
+    },
+    {
+      "id": "S8",
+      "placement": "artifact",
+      "name": "Reproducibility and generation receipts",
+      "scope": "Input, adapter, definition and output hashes; completeness; provenance; exclusions; code-generated captions.",
+      "eligibility": "No campaign mutation or overwrite of original results."
+    }
+  ],
+  "rendering_rules": {
+    "fixed_framework_order": "Use the study registry consistently; never reorder by observed performance.",
+    "configuration_order": [
+      "dynaq_taxi",
+      "dynaq_frozenlake",
+      "muzero_connect_four",
+      "muzero_cartpole",
+      "pets_pendulum",
+      "dreamerv3_crafter",
+      "muzero_lunarlander"
+    ],
+    "missingness": "Distinct visible symbols/legend for unknown, unavailable, not applicable, inconclusive and invalid; genuine zero remains numeric.",
+    "colors": "Only share a numeric color scale where units and meanings align. Matched differences use a zero-centered scale if appropriate.",
+    "typography": "Use one font, readable sizes at publication width, consistent abbreviations and labels.",
+    "uncertainty": "Label whether marks show repetition means, medians, counts or intervals and what units they summarize.",
+    "restricted_variants": "Preserve GMBT/MDPMorph scope labels in captions, legends, tables and discussion.",
+    "active_dataset": "All revised primary figures/tables must use the selected revised native-first campaign. Label any explicitly requested legacy comparison separately."
+  },
+  "integrity_rules": [
+    "Reject duplicate IDs, unsafe paths, broken joins, verified-hash mismatches and contradictory value/status combinations.",
+    "Require positive valid denominators for rates; undefined rates remain null with reasons.",
+    "Block only the affected metric or scientific claim when possible; retain other valid descriptive evidence.",
+    "Do not infer metadata, new controls, missing fault probes or missing clocks from configuration names.",
+    "Do not mark other configurations fully validated from the Taxi audit or from successful code execution.",
+    "Reject unintended joins across legacy and revised evidence generations, even when framework, task and condition names match.",
+    "Never infer native-procedure completeness from successful execution or from an interface being technically runnable.",
+    "Do not relabel substantive implementation changes or omitted native procedures as an unchanged native implementation."
+  ],
+  "implementation_status": "Specification clarification only. No campaign, manuscript, seven-configuration importer or statistical result was changed or executed.",
+  "sources": [
+    {
+      "url": "https://www2.sigsoft.org/EmpiricalStandards/",
+      "role": "General methodological/reporting guidance; not a journal-specific requirement for this proposed display layout."
+    },
+    {
+      "url": "https://www2.sigsoft.org/EmpiricalStandards/docs/standards",
+      "role": "Justified metrics, assumptions, statistics, infrastructure, uncertainty and evidence/interpretation distinctions."
+    }
+  ],
+  "study_scope": {
+    "purpose": "Assess applicability and observed behavior of the frameworks' native testing procedures on MBRL subjects, not develop adaptations that improve their detection.",
+    "permitted_integration": "Necessary environment/policy interfaces, input representations and execution plumbing, with semantics and limitations documented and checked.",
+    "no_added_detection_mechanisms": true,
+    "no_performance_driven_objective_or_oracle_substitution": true,
+    "local_reimplementation_errors": "Correct a local departure from the selected native procedure or disclose the incomplete reproduction; do not attribute an implementation omission to the native framework.",
+    "native_does_not_mean_unchanged_source": true,
+    "native_does_not_mean_all_procedures_evaluated": true,
+    "existing_deviations": "Disclose what was actually executed. Do not retrospectively relabel action projection, metric replacement, altered objectives or procedure subsets as semantics-preserving interfaces without evidence.",
+    "common_endpoint_measurement": "Separate researcher-defined outcome measurement from the native testing mechanism; do not imply that post-hoc task-failure labels drove its search or native alarms.",
+    "fault_challenges": "Injected MBRL faults challenge the subject under test; they do not justify changing the framework to exploit those faults."
+  },
+  "evidence_lineage": {
+    "active_evidence_generation": "revised_native_first_campaign",
+    "active_taxi_study_id": "taxi_complete_v1",
+    "legacy_manuscript_results_used_as_primary_evidence": false,
+    "legacy_estimates_intervals_pvalues_or_rankings_inherited": false,
+    "input_revised_campaign_results_modified": false,
+    "legacy_archives_preserved_for_traceability": true,
+    "revised_manuscript_results": "Replace the legacy adapted-framework results with eligible results from the selected revised native-first campaigns.",
+    "no_result_selection_based_on_performance": true,
+    "important_condition_label_rule": "A condition named 'published' or a reused policy checkpoint does not by itself identify legacy testing results. Determine lineage from campaign and framework-source provenance.",
+    "manuscript_update_status": "not_performed_by_reporting_specification"
+  }
+}
+

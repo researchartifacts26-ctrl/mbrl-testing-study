@@ -1,0 +1,26 @@
+{
+  "files": {
+    "metadata/configuration/inputs/revised/tables/muprl_scores.csv": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "metadata/configuration/inputs/validation/gmbt/d12e7ffac9716743/gmbt_gradient_diagnostic.json": "8493ec6dfc1ac969cfaea5cef6170f8fbee4ace088c596f1546ff8f56a8c3708",
+    "metadata/configuration/inputs/validation/provenance/2498fd8abfdc65d6/provenance_summary.json": "b257233b5382835bc2fc45efae23a9c044280256beb665a1713b4979fa1785f3",
+    "metadata/configuration/inputs/validation/run_context.json": "cb4fb332d682aaae580570a5ba83564c4ee8e1b5e4936d4c76252a9f202349e4",
+    "metadata/configuration/protocol/framework_scope.json": "b152c7fd673d094c8ef0b31e430faccfe7409624266cd94d3e7b23721dc59f0f",
+    "metadata/configuration/protocol/gmbt_retention_decision.json": "97551348f3b3519bc72c0516e69f5ac90cc394953bc58e28bfaf18991414e37c",
+    "metadata/configuration/protocol/mdpmorph_scope.json": "e217cdbf73ca6b2ca756dae634e54722d78a986a2050765ba580299fdae342f3",
+    "metadata/configuration/protocol/unified_reporting_contract.json": "078f4e40708b4b3bf0fff5279b0c0001bbc46c14d192398fadf051f583726772",
+    "metadata/input_layout.json": "c4d3840e734e4a52affdd56c310e103b4d1be9615717ebe724e469b2ae93b572",
+    "metadata/study_registry.json": "c32fd11b932164e1c5113b0b950ae6dacfaff55f121242bcc74fb9ff812c5f1a",
+    "source/build_tables.py": "6e02ef28247831dcd18d61e209c6ef7325f45a4645df9c719e18a95e047afa70",
+    "source/drive_reporting.py": "4e54b240fabf9f3617f039419be70a8f512583440a2d8448cad1d6847005f39a",
+    "source/evidence.py": "4bc152ccb76cb2cd4abe083b9b961c29905344b10b14b17e81ad00d02111ab9e",
+    "source/generate_figures.py": "438a6845434f551122f083fcf78ca295bdba7741d40ab9fedb6da1e67eeee4ea",
+    "source/drive_provenance.py": "eb08e9830b300872d23792a5029f9e32d4456892c5ff9ab55d41a335d5dc469c",
+    "source/statistics_audit.py": "bc280c52f8bc1abe80e43a4f84a5426f3f1464cc9cfb886580dbfc42ced9183c"
+  },
+  "recorded_reporting_code_sha256": {
+    "build_tables.py": "6e02ef28247831dcd18d61e209c6ef7325f45a4645df9c719e18a95e047afa70",
+    "generate_figures.py": "438a6845434f551122f083fcf78ca295bdba7741d40ab9fedb6da1e67eeee4ea",
+    "evidence.py": "4bc152ccb76cb2cd4abe083b9b961c29905344b10b14b17e81ad00d02111ab9e"
+  },
+  "target": "Saved Taxi publication_v1 tables and figure definitions; final supplements and manuscript pending"
+}

@@ -1,0 +1,110 @@
+{
+  "reporting_id": "muzero_connect_four",
+  "campaign_id": "db8951fd1544bc0d090e16bbb4ba715590c34d896fa42d7f3bc6ad4326468b79",
+  "study_id": "muzero_connect4_recovered64_20250723_182826_v1",
+  "analysis_created_at": "2026-11-18T09:48:44.188519+00:00",
+  "analysis_manifest_sha256": "231efdc3ef274e754b0ea16ded9d625a051f6520b6923191c4bad9cca6f044b1",
+  "selected_jobs": 664,
+  "status_counts": {
+    "complete": 660,
+    "inconclusive_data": 4
+  },
+  "frameworks": [
+    "QD-Testing",
+    "MDPFuzz",
+    "CureFuzz",
+    "Indago",
+    "GMBT",
+    "STARLA",
+    "NR-RL",
+    "pi-Fuzz",
+    "SBF",
+    "MDPMorph",
+    "DLBT",
+    "AdaStop",
+    "CUSUM-RL",
+    "F-Oracle",
+    "AlphaTest",
+    "RLMutation",
+    "μPRL",
+    "FS"
+  ],
+  "conditions": [
+    "clean",
+    "sham",
+    "dynamics_action_shift",
+    "reward_sign",
+    "backup_player_sign"
+  ],
+  "subject": {
+    "architecture": {
+      "action_space": 7,
+      "blocks": 3,
+      "channels": 64,
+      "downsample": false,
+      "fc_policy_layers": [
+        64
+      ],
+      "fc_reward_layers": [
+        64
+      ],
+      "fc_value_layers": [
+        64
+      ],
+      "observation_shape": [
+        3,
+        6,
+        7
+      ],
+      "reduced_channels_policy": 4,
+      "reduced_channels_reward": 2,
+      "reduced_channels_value": 2,
+      "stacked_observations": 0,
+      "support_size": 10
+    },
+    "checkpoint_sha256": "c29945ae1bc0e56640501e8eb58806899ca4effc1e8e33af4f6dbee49a617e49",
+    "checkpoint_source_commit": null,
+    "controller": "repaired_mcts_v1",
+    "controller_id": "controller_5d2812d26fa57eea1699505f064d050edbe9a06f0a3ddf0fd1dfa8092c1024c5",
+    "effective_planner": {
+      "c_puct": 1.25,
+      "discount": 1.0,
+      "interior_actions": "all_actions",
+      "root_legal_mask": true,
+      "root_noise": false,
+      "selection_rule": "constant_puct",
+      "simulations": 50,
+      "temperature": 0.0,
+      "tie_break": "seeded_uniform"
+    },
+    "network_source": "MuZero-General 0825bd544fc172a2e2dcc96d43711123222c4a2f",
+    "semantics": {
+      "action_mapping": "column_integer_0_to_6",
+      "observation_encoding": "absolute_player_planes",
+      "observation_evidence": "Source-supported prospective recovered-subject contract from the user's Chess.ipynb, cell 5, exact extracted games/connect.py SHA256 4fbde98493869435310cae93f3d27e21fdf3ddde835fc20c9deb0d22d074d5e1. The selected 2025-07-23--18-28-26 checkpoint SHA256 e48f4b7f43cda6e3795612fcc139910134cd4aad2bb5b82b78e701e9c2349fba has 64-channel compatible tensors and saved counters matching the notebook output. The historical checkout commit and complete execution lineage are not independently authenticated; this is not a claim of exact historical reproduction. Planes are +1 stones, -1 stones, and signed player to move.",
+      "observation_row_order": "row0_is_bottom",
+      "observation_row_order_evidence": "Source-supported prospective recovered-subject contract from the user's Chess.ipynb, cell 5, exact extracted games/connect.py SHA256 4fbde98493869435310cae93f3d27e21fdf3ddde835fc20c9deb0d22d074d5e1. The selected 2025-07-23--18-28-26 checkpoint SHA256 e48f4b7f43cda6e3795612fcc139910134cd4aad2bb5b82b78e701e9c2349fba has 64-channel compatible tensors and saved counters matching the notebook output. The historical checkout commit and complete execution lineage are not independently authenticated; this is not a claim of exact historical reproduction. Game.step fills row 0 first; get_observation uses this array unchanged. Only rendering flips rows.",
+      "reward_perspective": "previous_player",
+      "support_transform": "MuZero_inverse_epsilon_0.001",
+      "value_perspective": "current_player"
+    },
+    "subject_id": "subject_1085f2e350fe1b75cbf5ac4de6bf6516f91056b8bc04cbea2acc7d051a88a4ee",
+    "task_id": "muzero_connect4",
+    "weights_id": "weights_f96b7f7e8607f63ac8794654ffc95fc5f666afd93f9e0273da031b08e53b89d4"
+  },
+  "framework_source_verification": {
+    "status": "verified_within_declared_scope",
+    "release": "3.0.4",
+    "files_verified": 138,
+    "framework_source_id": "a379e1e5c0de91288f72c00d21dbb1c210b405065813c1875a25763b068fb18e",
+    "meaning": "Local recovered code matches declared release and indexed framework source ID; not proof of unavailable runtime bytes."
+  },
+  "input_files": 64,
+  "input_bytes": 1439185044,
+  "job_commit_references": 34066,
+  "auxiliary_commit_references": 82,
+  "raw_commit_chain_verification": "unverified_pending_original_chunks_and_manifest",
+  "checkpoint_bytes_verification": "unverified_pending_original_and_exported_weights",
+  "missing_not_zero": true,
+  "source_evidence_unchanged": true
+}

@@ -1,0 +1,21 @@
+{
+  "files": {
+    "frozen_payload.zip": "2722ddb37eb2ae2505536451bf66efe05c013925e478811d24f07b608275d52e",
+    "original_setup.py": "93d4ccc18adb4d460a3ad835f2b862b85ba2d5e9ddc3ba2520c852518d8262d5",
+    "pinned_child.py": "5daea4a2367d0eb81f25d85e661a88ed52e4a08290aba62527690cc3efd4bac3",
+    "runtime_bootstrap.py": "316856f63c418a9d8f9e8e8a68f2cd93a0b93a88a0a53afbbeaa9ea2c10581dc",
+    "runtime_launcher.py": "5d1d13d632b77fed4c55990f9065c3bc9d37e8d5c35214a62ab62512fff848e2"
+  },
+  "original_notebook_sha256": "59870527d473ab9c97b9506c3288d8e29e12f9741fcdc6e83c3c1024a3ba2378",
+  "original_payload_sha256": "2722ddb37eb2ae2505536451bf66efe05c013925e478811d24f07b608275d52e",
+  "original_review_archive_sha256": "e6edc28de4460508614b2d557414e8806381a1d69d136f5a497bf7b512b7b59e",
+  "paths": {
+    "DIAGNOSTIC_ROOT": "/content/drive/MyDrive/pets_pendulum_rlmutation_diagnostics",
+    "HANDOFF_PROJECT_ROOT": "/content/drive/MyDrive/mbrl-testing-revision-pets-rlmutation-msu-handoff-v1",
+    "OLD_C_PROJECT_ROOT": "/content/drive/MyDrive/mbrl-testing-revision-pets-rlmutation-guarded-v1",
+    "ORIGINAL_PROJECT_ROOT": "/content/drive/MyDrive/mbrl-testing-revision",
+    "RECOVERY_PROJECT_ROOT": "/content/drive/MyDrive/mbrl-testing-revision-pets-msu-block10-recovery-v1"
+  },
+  "schema": "pets_c_pinned_runtime_launcher_v1",
+  "scientific_modules_modified": false
+}

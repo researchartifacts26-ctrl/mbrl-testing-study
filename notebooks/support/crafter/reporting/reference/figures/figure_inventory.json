@@ -1,0 +1,295 @@
+[
+  {
+    "id": "F1",
+    "name": "F1_common_outcomes_all18",
+    "caption": "All 18 frameworks remain visible. Numeric cells show the six methods in the balanced H250 cohort (four conditions, ten tester repetitions, 500 charged physical executions per run). NA means this common comparison is unavailable or outside the native unit; reasons are in T3 and S3. DLBT target-gated subject outcomes remain separate. Values are the saved primary outcomes; the two known setup-only exclusions are a separately labelled reporting sensitivity. A common failure is not a framework-native alarm or a detected injected fault.",
+    "source_tables": [
+      "S3",
+      "T3"
+    ],
+    "files": [
+      "F1_common_outcomes_all18.pdf",
+      "F1_common_outcomes_all18.svg",
+      "F1_common_outcomes_all18.png"
+    ],
+    "style": {
+      "width_inches": 7.16,
+      "font": "DejaVu Sans",
+      "palette": [
+        "#F6FAF9",
+        "#E0F0EB",
+        "#B9DDD5",
+        "#83BDB5",
+        "#4C9396",
+        "#286A7D"
+      ],
+      "png_dpi": 600
+    }
+  },
+  {
+    "id": "F2",
+    "name": "F2_component_validation",
+    "caption": "Counts within the saved fixed 36-pair component panel. Each condition has 12 pairs. Stages measure different facts and are not a funnel or framework accuracy. The sham is intentionally inactive; its absent action-change field is NA. The saved checks do not establish fresh cross-session reproduction or resolve discovery-panel mismatches.",
+    "source_tables": [
+      "T4"
+    ],
+    "files": [
+      "F2_component_validation.pdf",
+      "F2_component_validation.svg",
+      "F2_component_validation.png"
+    ],
+    "style": {
+      "width_inches": 7.16,
+      "font": "DejaVu Sans",
+      "palette": [
+        "#F6FAF9",
+        "#E0F0EB",
+        "#B9DDD5",
+        "#83BDB5",
+        "#4C9396",
+        "#286A7D"
+      ],
+      "png_dpi": 600
+    }
+  },
+  {
+    "id": "F3",
+    "name": "F3_selected_matched_classifications",
+    "caption": "Saved classifications across the failure-focused discovery panels. Selection prioritizes up to 18 distinct failures and three nonfailures per panel. These counts are not unbiased failure prevalence, native detection accuracy, or numbers of distinct defects. Failed reproduction and unresolved composite interventions retain their saved unresolved categories.",
+    "source_tables": [
+      "S4"
+    ],
+    "files": [
+      "F3_selected_matched_classifications.pdf",
+      "F3_selected_matched_classifications.svg",
+      "F3_selected_matched_classifications.png"
+    ],
+    "style": {
+      "width_inches": 7.16,
+      "font": "DejaVu Sans",
+      "palette": [
+        "#F6FAF9",
+        "#E0F0EB",
+        "#B9DDD5",
+        "#83BDB5",
+        "#4C9396",
+        "#286A7D"
+      ],
+      "png_dpi": 600
+    }
+  },
+  {
+    "id": "SF1",
+    "name": "SF1_observable_symptoms",
+    "caption": "Observed symptoms under the two injected conditions. Counts of common-eligible policy trajectories with each recorded symptom are divided by H250 trajectories with available policy-outcome labels in the displayed conditions. Setup observations are excluded. A zero is shown only when the saved evidence supports an observed zero. These overlapping labels are not mutually exclusive task failures, established causes of death, or distinct defects. The two injected conditions are pooled for SF1; the per-condition values remain in S17.",
+    "source_tables": [
+      "S17",
+      "S3"
+    ],
+    "files": [
+      "SF1_observable_symptoms.pdf",
+      "SF1_observable_symptoms.svg",
+      "SF1_observable_symptoms.png"
+    ],
+    "style": {
+      "width_inches": 7.16,
+      "font": "DejaVu Sans",
+      "palette": [
+        "#F6FAF9",
+        "#E0F0EB",
+        "#B9DDD5",
+        "#83BDB5",
+        "#4C9396",
+        "#286A7D"
+      ],
+      "png_dpi": 600
+    }
+  },
+  {
+    "id": "SF2",
+    "name": "SF2_first_failure_and_censoring",
+    "caption": "The balanced common cohort uses physical execution order within each run. All runs have an observed common failure; a run with no event would be right-censored at its observed budget. Unavailable native endpoints are not assigned zero event time. Native first alarms and other units remain separate in S13. Elapsed times, where available, are execution-call prefixes and do not reconstruct missing wall-time tails.",
+    "source_tables": [
+      "S13"
+    ],
+    "files": [
+      "SF2_first_failure_and_censoring.pdf",
+      "SF2_first_failure_and_censoring.svg",
+      "SF2_first_failure_and_censoring.png"
+    ],
+    "style": {
+      "width_inches": 7.16,
+      "font": "DejaVu Sans",
+      "palette": [
+        "#F6FAF9",
+        "#E0F0EB",
+        "#B9DDD5",
+        "#83BDB5",
+        "#4C9396",
+        "#286A7D"
+      ],
+      "png_dpi": 600
+    }
+  },
+  {
+    "id": "SF3",
+    "name": "SF3_computational_cost_scopes",
+    "caption": "The accounting scopes overlap and must not be added. Execution-call time is nested inside broader invocation accounting. Invocation values are lower bounds; no reconstructed campaign makespan is supplied. All-recorded and production totals also overlap. The separately sampled resource windows are described in S26 and SF8; they do not complete invocation accounting. Hardware identities remain in S14, S15 and S21; a single GPU label is not assigned to the whole campaign.",
+    "source_tables": [
+      "S14",
+      "S15",
+      "S21",
+      "S26"
+    ],
+    "files": [
+      "SF3_computational_cost_scopes.pdf",
+      "SF3_computational_cost_scopes.svg",
+      "SF3_computational_cost_scopes.png"
+    ],
+    "style": {
+      "width_inches": 7.16,
+      "font": "DejaVu Sans",
+      "palette": [
+        "#F6FAF9",
+        "#E0F0EB",
+        "#B9DDD5",
+        "#83BDB5",
+        "#4C9396",
+        "#286A7D"
+      ],
+      "png_dpi": 600
+    }
+  },
+  {
+    "id": "SF4",
+    "name": "SF4_observable_symptoms",
+    "caption": "Observed symptoms under the clean condition. Counts of common-eligible policy trajectories with each recorded symptom are divided by H250 trajectories with available policy-outcome labels in the displayed conditions. Setup observations are excluded. A zero is shown only when the saved evidence supports an observed zero. These overlapping labels are not mutually exclusive task failures, established causes of death, or distinct defects. The two injected conditions are pooled for SF1; the per-condition values remain in S17.",
+    "source_tables": [
+      "S17",
+      "S3"
+    ],
+    "files": [
+      "SF4_observable_symptoms.pdf",
+      "SF4_observable_symptoms.svg",
+      "SF4_observable_symptoms.png"
+    ],
+    "style": {
+      "width_inches": 7.16,
+      "font": "DejaVu Sans",
+      "palette": [
+        "#F6FAF9",
+        "#E0F0EB",
+        "#B9DDD5",
+        "#83BDB5",
+        "#4C9396",
+        "#286A7D"
+      ],
+      "png_dpi": 600
+    }
+  },
+  {
+    "id": "SF5",
+    "name": "SF5_tester_run_stability",
+    "caption": "Each dot is one completed tester repetition. Horizontal ticks are arithmetic means. These repetitions vary tester/search randomness around one fixed subject checkpoint; they are not independently trained agents and are not paired merely because their repetition labels agree. The y-axis starts at 45%.",
+    "source_tables": [
+      "S3",
+      "S2"
+    ],
+    "files": [
+      "SF5_tester_run_stability.pdf",
+      "SF5_tester_run_stability.svg",
+      "SF5_tester_run_stability.png"
+    ],
+    "style": {
+      "width_inches": 7.16,
+      "font": "DejaVu Sans",
+      "palette": [
+        "#F6FAF9",
+        "#E0F0EB",
+        "#B9DDD5",
+        "#83BDB5",
+        "#4C9396",
+        "#286A7D"
+      ],
+      "png_dpi": 600
+    }
+  },
+  {
+    "id": "SF6",
+    "name": "SF6_independent_run_contrasts",
+    "caption": "Pointwise 95% percentile intervals from 2,000 independent-arm whole-run bootstrap resamples, as specified by the saved statistical configuration. No matching is inferred from repetition labels. The intervals are conditional on the fixed checkpoint and selected search procedures; they are not simultaneous intervals, native accuracy, or case-level causal effects. No new p-value family is introduced. Control intervals containing zero do not establish equivalence.",
+    "source_tables": [
+      "S11"
+    ],
+    "files": [
+      "SF6_independent_run_contrasts.pdf",
+      "SF6_independent_run_contrasts.svg",
+      "SF6_independent_run_contrasts.png"
+    ],
+    "style": {
+      "width_inches": 7.16,
+      "font": "DejaVu Sans",
+      "palette": [
+        "#F6FAF9",
+        "#E0F0EB",
+        "#B9DDD5",
+        "#83BDB5",
+        "#4C9396",
+        "#286A7D"
+      ],
+      "png_dpi": 600
+    }
+  },
+  {
+    "id": "SF7",
+    "name": "SF7_saved_horizon_sensitivity",
+    "caption": "The saved run summaries score prefixes at 100, 150, 200 and 250 policy steps from the already executed H250 trajectories. These curves describe within-trajectory horizon sensitivity. They do not reproduce a new adaptive campaign, justify changing the primary H250 endpoint after viewing results, or establish a literature-standard deadline. The native saved labels and their denominators are retained.",
+    "source_tables": [
+      "S19"
+    ],
+    "files": [
+      "SF7_saved_horizon_sensitivity.pdf",
+      "SF7_saved_horizon_sensitivity.svg",
+      "SF7_saved_horizon_sensitivity.png"
+    ],
+    "style": {
+      "width_inches": 7.16,
+      "font": "DejaVu Sans",
+      "palette": [
+        "#F6FAF9",
+        "#E0F0EB",
+        "#B9DDD5",
+        "#83BDB5",
+        "#4C9396",
+        "#286A7D"
+      ],
+      "png_dpi": 600
+    }
+  },
+  {
+    "id": "SF8",
+    "name": "SF8_recorded_resource_windows",
+    "caption": "Each row is one of 12 recorded worker observation windows, ordered by UTC start; labels show month-day, time and reported GPU. Median and 95th-percentile utilization are quantiles of recorded samples. Memory is the maximum sampled GPU memory use, converted from MiB to GiB; peaks between samples are not observed. These device observations have no run, framework or phase attribution. They are not a framework cost ranking, total campaign duration, energy integral or billing estimate. Complete values and window bounds are in S26.",
+    "source_tables": [
+      "S26"
+    ],
+    "files": [
+      "SF8_recorded_resource_windows.pdf",
+      "SF8_recorded_resource_windows.svg",
+      "SF8_recorded_resource_windows.png"
+    ],
+    "style": {
+      "width_inches": 7.16,
+      "font": "DejaVu Sans",
+      "palette": [
+        "#F6FAF9",
+        "#E0F0EB",
+        "#B9DDD5",
+        "#83BDB5",
+        "#4C9396",
+        "#286A7D"
+      ],
+      "png_dpi": 600
+    }
+  }
+]

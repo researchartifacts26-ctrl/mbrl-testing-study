@@ -1,0 +1,22 @@
+{
+  "format": "typed_csv_grouped_records_v1",
+  "rows": 58595,
+  "groups": 1,
+  "source_name": "case_verification_ledger.jsonl.gz",
+  "source_sha256": "125280765c8ed67d95e3f04cef926e39b07b5e684ec73ba4e5a4af1f806dd8f0",
+  "canonical_records_sha256": "2c1132f17adfab55f2d633f0e657a01557a8d22181a3f9e016493655cb25e297",
+  "shards": [
+    "records_001.csv",
+    "records_002.csv",
+    "records_003.csv",
+    "records_004.csv"
+  ],
+  "encoding": "CSV column labels are JSON key paths. Nonempty data cells contain JSON values. Empty cells mean absent or stored in group constants.",
+  "sha256": {
+    "records_003.csv": "0236f0e94ec74a83154c1dc78d72dc7cec70eb0557f18c7c785f67907d663f91",
+    "records_004.csv": "69e08dc1f4e764fa58cb5f4445b49133742b95fe324807f2f387275b81590a50",
+    "groups.csv": "b6ba0251a830b72605db7ae09ae19e4bdeb5b0eb78be1e1c2da8f6299f312d75",
+    "records_001.csv": "7a5ff1a14625657a7baa97bd1ec51219ab89bc8ac4c2404806292f41f6433588",
+    "records_002.csv": "54cc0c26794a33970993b05f85d47ab7e38025db252f4b457139e6e4cecaec17"
+  }
+}

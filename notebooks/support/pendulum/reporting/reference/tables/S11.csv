@@ -1,0 +1,6 @@
+﻿Condition,Planned,Computed,Held,Allocations,Holm rejects,Family,CI withheld
+clean,78,21,57,"[324,4320]",0,342,21
+sham,66,21,45,"[108,4320]",0,342,21
+cem_low_elites,66,21,45,"[144,2160]",0,342,21
+dyn_delta_0p9,66,21,45,"[162,2880]",0,342,21
+member_lock_0,66,21,45,"[324,4320]",0,342,21

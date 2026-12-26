@@ -1,0 +1,19 @@
+framework,within_condition_planned_contrasts,with_valid_current_p,unavailable_time_contrasts,status,unit,clean_fault_matched_inference
+QD-Testing,75,50,25,50 non-time contrasts available; 25 time contrasts unavailable,independent tester run conditional on fixed subject/shared assets,not declared; these compare frameworks within each condition
+MDPFuzz,75,50,25,50 non-time contrasts available; 25 time contrasts unavailable,independent tester run conditional on fixed subject/shared assets,not declared; these compare frameworks within each condition
+CureFuzz,75,50,25,50 non-time contrasts available; 25 time contrasts unavailable,independent tester run conditional on fixed subject/shared assets,not declared; these compare frameworks within each condition
+Indago,75,50,25,50 non-time contrasts available; 25 time contrasts unavailable,independent tester run conditional on fixed subject/shared assets,not declared; these compare frameworks within each condition
+GMBT,75,50,25,50 non-time contrasts available; 25 time contrasts unavailable,independent tester run conditional on fixed subject/shared assets,not declared; these compare frameworks within each condition
+STARLA,75,50,25,50 non-time contrasts available; 25 time contrasts unavailable,independent tester run conditional on fixed subject/shared assets,not declared; these compare frameworks within each condition
+NR-RL,0,0,0,"OUT: separate role, outside this common comparison",see native procedure unit,not declared; these compare frameworks within each condition
+pi-Fuzz,0,0,0,"OUT: separate role, outside this common comparison",see native procedure unit,not declared; these compare frameworks within each condition
+SBF,0,0,0,"OUT: separate role, outside this common comparison",see native procedure unit,not declared; these compare frameworks within each condition
+MDPMorph,0,0,0,"OUT: separate role, outside this common comparison",see native procedure unit,not declared; these compare frameworks within each condition
+DLBT,0,0,0,"OUT: separate role, outside this common comparison",see native procedure unit,not declared; these compare frameworks within each condition
+AdaStop,0,0,0,"OUT: separate role, outside this common comparison",see native procedure unit,not declared; these compare frameworks within each condition
+CUSUM-RL,0,0,0,"OUT: separate role, outside this common comparison",see native procedure unit,not declared; these compare frameworks within each condition
+F-Oracle,0,0,0,"OUT: separate role, outside this common comparison",see native procedure unit,not declared; these compare frameworks within each condition
+AlphaTest,0,0,0,"OUT: separate role, outside this common comparison",see native procedure unit,not declared; these compare frameworks within each condition
+RLMutation,0,0,0,"OUT: separate role, outside this common comparison",see native procedure unit,not declared; these compare frameworks within each condition
+μPRL,0,0,0,"OUT: separate role, outside this common comparison",see native procedure unit,not declared; these compare frameworks within each condition
+FS,0,0,0,"OUT: separate role, outside this common comparison",see native procedure unit,not declared; these compare frameworks within each condition

@@ -1,0 +1,2 @@
+activation,batch_size,bootstrap_members,data_stream,episode_len,episodes,learning_rate,loss,normalization,optimizer,train_batches_per_ep,training_start_episode,warmup_episodes
+"""relu""",256,true,"""online_pets_collection_v1""",200,20,0.001,"""mse""","""identity""","""Adam""",50,5,5

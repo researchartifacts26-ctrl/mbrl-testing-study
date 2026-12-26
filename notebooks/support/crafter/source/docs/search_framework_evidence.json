@@ -1,0 +1,445 @@
+{
+  "protocol": "neural_reuse_v3",
+  "rows": [
+    {
+      "framework": "DLBT",
+      "entrypoint": "crafter_revision.search_models.run_dlbt",
+      "native_mechanism": "IOAlergia; reachability setup; suffix safety; alternating native differential Fisher test and target early stopping",
+      "prerequisites": "Calibration traces; verified resident clean checkpoint serves as matched comparison subject",
+      "native_output_unit": "attempted_setup_and_policy_suffix",
+      "implementation_status": "implemented_conditional",
+      "limitations": "Source repeated Fisher looks are diagnostic; clean/sham are negative controls; comparison-control task outcomes are separate",
+      "default_settings": {
+        "epsilon": 0.05,
+        "aalpy_version": "2.0.0",
+        "setup_steps": 150,
+        "targets": [
+          "low_health",
+          "low_food",
+          "low_drink"
+        ],
+        "alpha": 0.05,
+        "comparison_subject": "clean",
+        "max_runs_per_target": null
+      },
+      "sources": [
+        {
+          "title": "Differential Safety Testing of Deep RL Agents Enabled by Automata Learning",
+          "locations": "Supplied DLBT.pdf, §§4.1–4.5, Algorithms 1–2",
+          "url": "https://github.com/mtappler/dlbt-smb-rl",
+          "doi": null
+        },
+        {
+          "repository": "https://github.com/mtappler/dlbt-smb-rl",
+          "commit": "7d1a01aa72fed46d83d7ce4d655e1e551b3951c4",
+          "release": null,
+          "note": null
+        },
+        {
+          "repository": "https://github.com/DES-Lab/AALpy",
+          "commit": "da5612c31c0c40a62eb371e0997e3b26f71bdbe0",
+          "release": "2.0.0",
+          "note": "Actual run_Alergia(..., automaton_type=\"mdp\") implementation dependency."
+        }
+      ],
+      "common_conditions": "clean/sham/acting-component panel when prerequisites allow actual full policy execution",
+      "unit_of_inference": "independent tester repetition conditional on fixed checkpoint/assets",
+      "local_verification": "development fixtures only; see validation/search_method_tests.log and validation/search_runtime_integration_tests.log",
+      "production_execution_verified": false
+    },
+    {
+      "framework": "QD-Testing",
+      "entrypoint": "crafter_revision.search_basic.run_qd",
+      "native_mechanism": "MAP-Elites; low-return quality; behaviour niches",
+      "prerequisites": "valid environment reset/history interface",
+      "native_output_unit": "executed_candidate",
+      "implementation_status": "implemented",
+      "limitations": "Declared semantic descriptors, not root-fault classes",
+      "default_settings": {
+        "initialization_executions": 50,
+        "descriptor_bins": [
+          10,
+          11
+        ]
+      },
+      "sources": [
+        {
+          "title": "Testing for Fault Diversity in Reinforcement Learning",
+          "locations": "Supplied QD.pdf, §§3–5, Algorithm 1",
+          "url": "https://doi.org/10.1145/3644032.3644458",
+          "doi": "10.1145/3644032.3644458"
+        },
+        {
+          "repository": "https://github.com/QuentinMaz/QD_Based_Testing_RL",
+          "commit": null,
+          "release": null,
+          "note": "Paper-based independent implementation. An author repository commit was not recorded in the available source audit; no pin is invented."
+        }
+      ],
+      "common_conditions": "clean/sham/acting-component panel when prerequisites allow actual full policy execution",
+      "unit_of_inference": "independent tester repetition conditional on fixed checkpoint/assets",
+      "local_verification": "development fixtures only; see validation/search_method_tests.log and validation/search_runtime_integration_tests.log",
+      "production_execution_verified": false
+    },
+    {
+      "framework": "STARLA",
+      "entrypoint": "crafter_revision.search_models.run_starla",
+      "native_mechanism": "Q-value abstraction; forest; MOSA; crossover; consistency replay",
+      "prerequisites": "actual per-action Q vector (absent in native Dreamer acting)",
+      "native_output_unit": "replayed_episode_candidate",
+      "implementation_status": "scientifically_inapplicable_default",
+      "limitations": "Full conditional code exists; scalar V and logits cannot substitute for Q",
+      "default_settings": {
+        "initialization_executions": 50,
+        "population_size": 30,
+        "abstraction_width": 0.5,
+        "trees": 100,
+        "crossover_probability": 0.75,
+        "mutation_probability": 0.1
+      },
+      "sources": [
+        {
+          "title": "A Search-Based Testing Approach for Deep Reinforcement Learning Agents",
+          "locations": "Supplied STARLA.pdf, §§IV.C–IV.F",
+          "url": "https://doi.org/10.1109/TSE.2023.3269804",
+          "doi": "10.1109/TSE.2023.3269804"
+        },
+        {
+          "repository": "https://github.com/amirhosseinzlf/STARLA",
+          "commit": "cb6de453e9301647b9ecd61956ea21f4c1d3079c",
+          "release": null,
+          "note": null
+        }
+      ],
+      "common_conditions": "clean/sham/acting-component panel when prerequisites allow actual full policy execution",
+      "unit_of_inference": "independent tester repetition conditional on fixed checkpoint/assets",
+      "local_verification": "development fixtures only; see validation/search_method_tests.log and validation/search_runtime_integration_tests.log",
+      "production_execution_verified": false
+    },
+    {
+      "framework": "Indago",
+      "entrypoint": "crafter_revision.search_models.run_indago",
+      "native_mechanism": "weighted predictor; history filter; failure seeds; saliency HC",
+      "prerequisites": "genuine model-identified learning history with both labels",
+      "native_output_unit": "selected_configuration",
+      "implementation_status": "pending_artifact_if_history_absent",
+      "limitations": "Explicit transfer history must be labelled; frozen calibration is not learning history",
+      "default_settings": {
+        "history_discard_fraction": 0.3,
+        "epochs": 100,
+        "learning_rate": 0.0003,
+        "hidden": 32,
+        "neighbors": 10,
+        "hc_steps": 25,
+        "batch_size": 64
+      },
+      "sources": [
+        {
+          "title": "Testing of Deep Reinforcement Learning Agents with Surrogate Models",
+          "locations": "Supplied indago.pdf, §§4.1–4.3, Algorithm 1",
+          "url": "https://doi.org/10.1145/3631970",
+          "doi": "10.1145/3631970"
+        },
+        {
+          "repository": "https://github.com/matteobiagiola/drl-testing-experiments",
+          "commit": "887bca5f26241dbe60cc10f7883fd46fa5d289a0",
+          "release": null,
+          "note": null
+        }
+      ],
+      "common_conditions": "clean/sham/acting-component panel when prerequisites allow actual full policy execution",
+      "unit_of_inference": "independent tester repetition conditional on fixed checkpoint/assets",
+      "local_verification": "development fixtures only; see validation/search_method_tests.log and validation/search_runtime_integration_tests.log",
+      "production_execution_verified": false
+    },
+    {
+      "framework": "NR-RL",
+      "entrypoint": "crafter_revision.search_oracles.run_nr",
+      "native_mechanism": "native heuristic observation channels; FGSM/PGD extension; controls",
+      "prerequisites": "same-carry actor gradient for gradient operators",
+      "native_output_unit": "matched_attack_control_pair",
+      "implementation_status": "implemented_observation_subset",
+      "limitations": "Categorical action-space MAS/additive operators unsupported",
+      "default_settings": {
+        "epsilon": [
+          0.025,
+          0.05,
+          0.1
+        ],
+        "gradient_methods": [
+          "fgsm",
+          "pgd"
+        ],
+        "pgd_steps": 25
+      },
+      "sources": [
+        {
+          "title": "A study of natural robustness of deep reinforcement learning algorithms towards adversarial perturbations",
+          "locations": "AI Open 5(2024),126–141, §3.2 and Figure 1; supplied NR_RL.pdf",
+          "url": "https://doi.org/10.1016/j.aiopen.2024.08.005",
+          "doi": "10.1016/j.aiopen.2024.08.005"
+        },
+        {
+          "repository": "https://github.com/super864/Natural-Robustness-RL",
+          "commit": "e97351595ce3bb324cec4a21d9156ea93ba18184",
+          "release": null,
+          "note": null
+        }
+      ],
+      "common_conditions": "clean/sham/acting-component panel when prerequisites allow actual full policy execution",
+      "unit_of_inference": "independent tester repetition conditional on fixed checkpoint/assets",
+      "local_verification": "development fixtures only; see validation/search_method_tests.log and validation/search_runtime_integration_tests.log",
+      "production_execution_verified": false
+    },
+    {
+      "framework": "SBF",
+      "entrypoint": "crafter_revision.search_oracles.run_sbf",
+      "native_mechanism": "DFS; boundary suites; 3-term genetic search; fresh reference-policy comparisons",
+      "prerequisites": "successful reference and actual full history/state fingerprints",
+      "native_output_unit": "native_transition_and_policy_test",
+      "implementation_status": "implemented_conditional",
+      "limitations": "Budget-limited unsuccessful DFS is inconclusive; sampled conditional boundaries",
+      "default_settings": {
+        "dfs_executions": 100,
+        "native_setup_max_steps": null,
+        "goal_achievements": 1,
+        "boundary_executions": 60,
+        "interval": 1,
+        "fuzz_population": 12,
+        "fuzz_executions": 60,
+        "transition_repetitions": 1,
+        "safety_executions": 80,
+        "crossover_probability": 0.25,
+        "mutation_stop_probability": 0.2,
+        "mutation_effect_size": 5,
+        "max_mutation_operations": 100,
+        "coverage_weight": 2.0,
+        "positive_reward_weight": 1.5,
+        "negative_reward_weight": 1.0,
+        "performance_prefix_step": 5
+      },
+      "sources": [
+        {
+          "title": "Search-Based Testing of Reinforcement Learning",
+          "locations": "Supplied SBF.pdf, §§3–6, Algorithms 1–3, full version appendix",
+          "url": "https://doi.org/10.24963/ijcai.2022/72",
+          "doi": "10.24963/ijcai.2022/72"
+        },
+        {
+          "repository": null,
+          "commit": null,
+          "release": null,
+          "note": "Paper-based independent implementation. No corresponding author artifact URL/commit was established in the supplied source audit."
+        }
+      ],
+      "common_conditions": "clean/sham/acting-component panel when prerequisites allow actual full policy execution",
+      "unit_of_inference": "independent tester repetition conditional on fixed checkpoint/assets",
+      "local_verification": "development fixtures only; see validation/search_method_tests.log and validation/search_runtime_integration_tests.log",
+      "production_execution_verified": false
+    },
+    {
+      "framework": "MDPFuzz",
+      "entrypoint": "crafter_revision.search_basic.run_mdpfuzz",
+      "native_mechanism": "online GMM sequence density; actual sensitivity; guided corpus",
+      "prerequisites": "Recorded physical-state descriptor trajectories and valid initial cases with completed sensitivity probes; a later rollout death does not invalidate an initial seed.",
+      "native_output_unit": "charged_execution",
+      "implementation_status": "implemented_adaptation",
+      "limitations": "Eight recorded physical-state descriptors are a declared abstraction, not full-state occupancy or an established Markov state. Categorical prefix edits and their edit-distance proxy are not physical state distance. Native crash is observed death; low achievement and temporal symptoms remain separate. All initialization/probe executions are charged; no subject retraining. Corrected initial admission requires a new run identity; legacy adaptive state is rejected. An uncompleted probe at the cap remains pending.",
+      "default_settings": {
+        "initialization_executions": 60,
+        "components": 10,
+        "gamma": 0.01,
+        "tau": 0.01,
+        "covariance_floor": 0.001
+      },
+      "sources": [
+        {
+          "title": "MDPFuzz: Testing Models Solving Markov Decision Processes",
+          "locations": "Original ISSTA 2022 Algorithms 1–3 and detailed Algorithms 4–5",
+          "url": "https://doi.org/10.1145/3533767.3534388",
+          "doi": "10.1145/3533767.3534388"
+        },
+        {
+          "title": "Policy Testing with MDPFuzz (Replicability Study)",
+          "locations": "Supplied MDPFuzz(2).pdf, §§2.2,4,5",
+          "url": "https://doi.org/10.1145/3650212.3680382",
+          "doi": "10.1145/3650212.3680382"
+        },
+        {
+          "repository": "https://github.com/QuentinMaz/MDPFuzz_Replication",
+          "commit": "68d717101b3a055f513cee309cb8c2290c4e7d03",
+          "release": null,
+          "note": null
+        }
+      ],
+      "common_conditions": "clean/sham/acting-component panel when prerequisites allow actual full policy execution",
+      "unit_of_inference": "independent tester repetition conditional on fixed checkpoint/assets",
+      "local_verification": "development fixtures only; see validation/search_method_tests.log and validation/search_runtime_integration_tests.log",
+      "production_execution_verified": false,
+      "current_profile_status": "requires_real_checkpoint_and_valid_probed_corpus",
+      "declared_adaptation": "Prospective mdpfuzz_initial_admission_v2 adaptation: valid initial cases are retained after real sensitivity probes even if their policy rollout dies. Later crashing mutations are recorded but not admitted. Online marginal/joint GMM coverage, lower-return guidance, and sensitivity-weighted corpus selection remain explicit task adaptations.",
+      "lifecycle_schema": "mdpfuzz_initial_admission_v2",
+      "verification_files": [
+        "tests/test_lifecycle_v2.py"
+      ]
+    },
+    {
+      "framework": "pi-Fuzz",
+      "entrypoint": "crafter_revision.search_oracles.run_pi_fuzz",
+      "native_mechanism": "reachable walks; diversity; proved relaxation oracle",
+      "prerequisites": "source-justified nontrivial Crafter relaxation (not supplied)",
+      "native_output_unit": "relaxation_pair",
+      "implementation_status": "scientifically_inapplicable_default",
+      "limitations": "No invented success-preserving relation",
+      "default_settings": {
+        "pool_executions": 60,
+        "walk_length": 5,
+        "distance_threshold": 0.25,
+        "oracle_trials": 5
+      },
+      "sources": [
+        {
+          "title": "Metamorphic Relations via Relaxations: An Approach to Obtain Oracles for Action-Policy Testing",
+          "locations": "Supplied pi-fuzz.pdf, §§3,6–7, Algorithms 1–2",
+          "url": "https://doi.org/10.1145/3533767.3534392",
+          "doi": "10.1145/3533767.3534392"
+        },
+        {
+          "repository": "https://github.com/Practical-Formal-Methods/pi-fuzz",
+          "commit": "89f597862e9a23fbee18bbcb62d90fbb78310559",
+          "release": null,
+          "note": null
+        }
+      ],
+      "common_conditions": "clean/sham/acting-component panel when prerequisites allow actual full policy execution",
+      "unit_of_inference": "independent tester repetition conditional on fixed checkpoint/assets",
+      "local_verification": "development fixtures only; see validation/search_method_tests.log and validation/search_runtime_integration_tests.log",
+      "production_execution_verified": false
+    },
+    {
+      "framework": "GMBT",
+      "entrypoint": "crafter_revision.search_models.run_gmbt",
+      "native_mechanism": "diffusion; terminal novelty; connected score-function correction",
+      "prerequisites": "valid discrete encoding; fitted CPU generator",
+      "native_output_unit": "charged_execution",
+      "implementation_status": "implemented_corrected_paper_objective_variant",
+      "limitations": "Released artifact detached gradient is not copied as effective guidance",
+      "default_settings": {
+        "initialization_executions": 60,
+        "initial_fit_steps": 2000,
+        "tune_fit_steps": 100,
+        "diffusion_steps": 50,
+        "learning_rate": 0.0003,
+        "tuning_interval": 50,
+        "normal_refresh": 20,
+        "novelty_lambda": 0.1,
+        "terminal_bins": [
+          9,
+          9,
+          9,
+          9,
+          10,
+          10,
+          22,
+          10
+        ]
+      },
+      "sources": [
+        {
+          "title": "Generative Model-Based Testing on Decision-Making Policies",
+          "locations": "Supplied GMBT.pdf, §III, Algorithm 1",
+          "url": "https://doi.org/10.1109/ASE56229.2023.00153",
+          "doi": "10.1109/ASE56229.2023.00153"
+        },
+        {
+          "repository": "https://github.com/lizhuo-1994/mdp_testing",
+          "commit": "db3f74fde1f40fe65d9e52f94f041b42ab2debff",
+          "release": null,
+          "note": "Pinned released artifact audited: detached novelty scalar has no generator gradient. This release implements an explicitly labelled corrected paper-objective score-function estimator."
+        }
+      ],
+      "common_conditions": "clean/sham/acting-component panel when prerequisites allow actual full policy execution",
+      "unit_of_inference": "independent tester repetition conditional on fixed checkpoint/assets",
+      "local_verification": "development fixtures only; see validation/search_method_tests.log and validation/search_runtime_integration_tests.log",
+      "production_execution_verified": false
+    },
+    {
+      "framework": "CureFuzz",
+      "entrypoint": "crafter_revision.search_basic.run_curefuzz",
+      "native_mechanism": "RND; sequential updates; robustness probes; three-term energy",
+      "prerequisites": "Recorded physical-state descriptor trajectories and valid initial cases with completed robustness probes; a later rollout death does not invalidate an initial seed.",
+      "native_output_unit": "charged_execution",
+      "implementation_status": "implemented_adaptation",
+      "limitations": "Eight recorded physical-state descriptors are a declared abstraction, not full-state occupancy or an established Markov state. Categorical prefix edits and their edit-distance proxy are not physical state distance. Native crash is observed death; low achievement and temporal symptoms remain separate. All initialization/probe executions are charged; no subject retraining. Paper Algorithm 2/Section 3.4 target, not exact equivalence with every author benchmark script; some scripts additionally use robustness admission thresholds and benchmark-specific corpus counters/crash conditions. Terminal Euclidean descriptor distance is the declared robustness measure. New run identity required; legacy adaptive state rejected.",
+      "default_settings": {
+        "initialization_executions": 60,
+        "hidden": 64,
+        "output": 64,
+        "learning_rate": 0.0001,
+        "l2": 0.0001,
+        "alpha": 0.1,
+        "beta": 1.0,
+        "gamma": 1.0,
+        "novelty_threshold": 1.0
+      },
+      "sources": [
+        {
+          "title": "Curiosity-Driven Testing for Sequential Decision-Making Process",
+          "locations": "Supplied CureFuzz.pdf, §§3.1–3.4, Algorithms 1–3, Eq.2",
+          "url": "https://doi.org/10.1145/3597503.3639149",
+          "doi": "10.1145/3597503.3639149"
+        },
+        {
+          "repository": "https://github.com/soarsmu/CureFuzz",
+          "commit": "0b9442cea39ceea4519019bc2d5ed27d378c3d0d",
+          "release": null,
+          "note": null
+        }
+      ],
+      "common_conditions": "clean/sham/acting-component panel when prerequisites allow actual full policy execution",
+      "unit_of_inference": "independent tester repetition conditional on fixed checkpoint/assets",
+      "local_verification": "development fixtures only; see validation/search_method_tests.log and validation/search_runtime_integration_tests.log",
+      "production_execution_verified": false,
+      "current_profile_status": "requires_real_checkpoint_and_valid_probed_corpus",
+      "declared_adaptation": "Prospective curefuzz_paper_lifecycle_v2 adaptation: valid initial cases are retained after real robustness probes even when their policy rollout dies. Later noncrashing mutations are admitted by novelty above threshold OR lower policy return than the selected parent. Robustness contributes to energy, without an extra admission threshold or corpus expiry. Selected-parent metadata survives resume.",
+      "lifecycle_schema": "curefuzz_paper_lifecycle_v2",
+      "verification_files": [
+        "tests/test_lifecycle_v2.py"
+      ]
+    },
+    {
+      "framework": "MDPMorph",
+      "entrypoint": "crafter_revision.search_oracles.run_mdpmorph",
+      "native_mechanism": "MR4 exact matched episode repeatability; optional threshold fit",
+      "prerequisites": "matched state/history/RNG; independent labels if threshold fitted",
+      "native_output_unit": "metamorphic_pair",
+      "implementation_status": "implemented_MR4_subset",
+      "limitations": "Other MR theorem premises not established; consistently wrong deterministic policies may pass",
+      "default_settings": {
+        "relation": "MR4",
+        "threshold": 0.0,
+        "numerical_tolerance": 0.0,
+        "threshold_manifest": null
+      },
+      "sources": [
+        {
+          "title": "MDPMorph: An MDP-Based Metamorphic Testing Framework for Deep Reinforcement Learning Agents",
+          "locations": "Full ISSRE 2025 paper, MR 4/MR 5; full primary PDF recovered beyond supplied short version",
+          "url": "https://valerio-terragni.github.io/assets/pdf/li-issre-2025.pdf",
+          "doi": "10.1109/ISSRE66568.2025.00028"
+        },
+        {
+          "repository": null,
+          "commit": null,
+          "release": null,
+          "note": "Paper-based MR4 matched complete episode/history/RNG repetition; other Crafter relation premises are not asserted."
+        }
+      ],
+      "common_conditions": "clean/sham/acting-component panel when prerequisites allow actual full policy execution",
+      "unit_of_inference": "independent tester repetition conditional on fixed checkpoint/assets",
+      "local_verification": "development fixtures only; see validation/search_method_tests.log and validation/search_runtime_integration_tests.log",
+      "production_execution_verified": false
+    }
+  ],
+  "prospective_v2_supersession": "MDPFuzz/CureFuzz initial-admission and CureFuzz paper-lifecycle descriptions below supersede the earlier noncrashing-initial-corpus gate. Prior validation logs remain historical; new checks are tests/test_lifecycle_v2.py. No production equivalence or effectiveness is established by fixture tests."
+}

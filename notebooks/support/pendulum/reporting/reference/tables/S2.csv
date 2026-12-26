@@ -1,0 +1,19 @@
+﻿Framework,Observed unit stores,Complete flags,Inconclusive,Retained episode records,Whole-cohort episodes,All statuses,Median within-run duplicate fraction
+QD-Testing,50,50,0,25000,25000,"{""complete"":50}",0.0
+MDPFuzz,50,50,0,24962,24962,"{""complete"":50}",0.0
+CureFuzz,50,50,0,25000,25000,"{""complete"":50}",0.0
+Indago,50,50,0,25000,25000,"{""complete"":50}",0.745
+GMBT,50,50,0,25000,25000,"{""complete"":50}",0.0
+STARLA,50,40,10,20640,0,"{""complete"":40,""inconclusive_tester_fit"":10}",
+NR-RL,10,10,0,4590,0,"{""complete"":10}",
+pi-Fuzz,50,50,0,24910,0,"{""complete"":50}",
+SBF,50,50,0,12500,0,"{""complete"":50}",
+MDPMorph,50,50,0,25300,25000,"{""complete"":50}",0.19999999999999996
+DLBT,50,50,0,21856,0,"{""complete"":50}",
+AdaStop,50,50,0,20020,0,"{""complete"":50}",
+CUSUM-RL,10,10,0,2000,0,"{""complete"":10}",
+F-Oracle,1,1,0,0,0,"{""complete"":1}",
+AlphaTest,1,1,0,2780,0,"{""complete"":1}",
+RLMutation,3,1,0,21962,0,"{""complete"":1,""pending_population"":1,""process_error"":1}",
+μPRL,11,0,0,2750,0,"{""no_eligible_nontrivial_killable_mutants"":1,""pending_population"":10}",
+FS,50,50,0,25000,25000,"{""complete"":50}",0.0

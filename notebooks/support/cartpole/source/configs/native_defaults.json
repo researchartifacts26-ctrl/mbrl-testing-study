@@ -1,0 +1,106 @@
+{
+  "F-Oracle": {
+    "intended_policies": 10,
+    "reference_points": 16,
+    "window": 5,
+    "state_threshold": 0.1,
+    "convergence_tolerance": 0.01,
+    "oracle_threshold": 0.7
+  },
+  "CUSUM-RL": {
+    "auxiliary_episodes": 100,
+    "behavior_epsilon": 0.5,
+    "bootstrap_samples": 2000
+  },
+  "AlphaTest": {
+    "training_blocks": 3,
+    "evaluation_episodes": 20,
+    "adaptation_return_threshold": 350.0,
+    "regression_return_threshold": 350.0,
+    "base_point": [
+      1.0,
+      0.1
+    ],
+    "upper_point": [
+      10.0,
+      4.0
+    ],
+    "max_search_points": 12,
+    "frontier_epsilon": 0.05,
+    "use_dominance": false,
+    "dominance_premise_declared": false
+  },
+  "RLMutation": {
+    "training_blocks": 10,
+    "evaluation_episodes": 30,
+    "boundary_precision": 0.05,
+    "max_boundary_iterations": 8,
+    "boundary_depth": 1,
+    "max_HOM": 2,
+    "lower_point": [
+      0.1,
+      0.01
+    ],
+    "upper_point": [
+      10.0,
+      4.0
+    ],
+    "alpha": 0.05,
+    "operators": [
+      {
+        "name": "RN",
+        "std": 0.5,
+        "probability": 0.5
+      },
+      {
+        "name": "NDF"
+      },
+      {
+        "name": "MTS"
+      },
+      {
+        "name": "ILF"
+      },
+      {
+        "name": "PAC"
+      },
+      {
+        "name": "POC",
+        "optimizer": "SGD"
+      }
+    ]
+  },
+  "μPRL": {
+    "training_blocks": 10,
+    "evaluation_episodes": 50,
+    "alpha": 0.05,
+    "operator_configurations": [
+      {
+        "name": "SDF",
+        "value": 0.95
+      },
+      {
+        "name": "SDF",
+        "value": 0.8
+      },
+      {
+        "name": "SDF",
+        "value": 0.5
+      },
+      {
+        "name": "NEI",
+        "episode_fraction": 0.5
+      },
+      {
+        "name": "NEI",
+        "episode_fraction": 0.25
+      },
+      {
+        "name": "SLS",
+        "episode_fraction": 0.5
+      }
+    ],
+    "kill_rate_threshold": 0.5,
+    "triviality_threshold": 0.9
+  }
+}

@@ -1,0 +1,2314 @@
+{
+  "adapter_sha256": "143a8ffe4b112758c602be8bd8c1b9df12379753713f18f19fafc679e065dc4f",
+  "adapter_version": "1.0.2",
+  "base_parity": {
+    "backend_identity": "adc2f7cff5887a879b2e8c4bf5fd6dd6155e65e5f8cac649b7981a91b725aed2",
+    "passed": true
+  },
+  "cpu_threads": 1,
+  "dependencies": {
+    "historical_final_python_version": "3.13.16",
+    "python_executable": "/tmp/lunar_muprl_cap1201_0d08f21e541a70e89426/execution_venv_be553564f83f891b07f3/bin/python",
+    "python_minor_matches": true,
+    "python_patch_differs_from_last_invocation": false,
+    "python_version": "3.13.16",
+    "scipy_pin_basis": "Declared continuation statistics version; historical SciPy version was not recorded",
+    "versions": {
+      "Box2D": "2.3.10",
+      "gym": "0.23.1",
+      "numpy": "2.4.6",
+      "scipy": "1.17.0",
+      "torch": "2.14.1+cu130"
+    }
+  },
+  "development_physical_steps": 1,
+  "development_resets": 1,
+  "efficiency_scope": "This one-worker CPU continuation is separately timed; do not pool its wall time with earlier mixed-device concurrent runs",
+  "equivalence_scope": "Exact observed same-CPU reference/adapter signatures on eight saved inputs for three weight sets; no exhaustive or CPU/GPU equivalence claim",
+  "execution_device": "cpu",
+  "hardware": {
+    "execution_device": "cpu",
+    "machine": "x86_64",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "python_version": "3.13.16"
+  },
+  "historical_execution": {
+    "earlier_gpu_in_invocation_history": "NVIDIA L4",
+    "historical_worker_count": 7,
+    "last_device": "cuda",
+    "last_gpu": "Tesla T4",
+    "last_python_version": "3.13.16",
+    "last_torch_version": "2.14.1+cu130"
+  },
+  "native_learning_enabled": false,
+  "network_parity": {
+    "bfec06d1c2499b58883b6181f57fad2634f971a8448b92c920ebea0286977963": {
+      "backend_identity": "39b02339d5002354a4364921bd544366e9b9a03c0d705c658ae6585c6cef9473",
+      "cached_network_loads": 1,
+      "device": "cpu",
+      "inference_weights_sha256": "5dfed961237b61c8454607b862c0cf2e4d2c47eebf5e0bc78a573688a0092610",
+      "network_weights_sha256": "e99c97452216ad84bf265cae40d847657df4bf96633894f07d9685d21342c056",
+      "passed": true,
+      "precision": "float32",
+      "source_network": "bfec06d1c2499b58883b6181f57fad2634f971a8448b92c920ebea0286977963"
+    },
+    "f85e09ee0712fca534ba9277f339dc75a2e1784b1201500f2e5b9c1374916c9a": {
+      "backend_identity": "464ab94847f6068bebd39e9c2366d37890425c14c315a366424ebc9db1f60083",
+      "cached_network_loads": 1,
+      "device": "cpu",
+      "inference_weights_sha256": "7bb24c8248b36ab0e1b270ce0b80853b36d154b52e0b58801fbf3c470f1b6b95",
+      "network_weights_sha256": "8cf2f61f838051e35804d8d2422497369419f43b996df76c5be912ec42c6b1f5",
+      "passed": true,
+      "precision": "float32",
+      "source_network": "f85e09ee0712fca534ba9277f339dc75a2e1784b1201500f2e5b9c1374916c9a"
+    }
+  },
+  "new_controller_optimizer_updates": 0,
+  "new_controller_training_episodes": 0,
+  "parity_physical_environment_steps": 0,
+  "parity_reports": {
+    "base": {
+      "comparison_fields": [
+        "action",
+        "details",
+        "evidence",
+        "rng"
+      ],
+      "comparisons": [
+        {
+          "condition": "clean",
+          "exact_fields": {
+            "action": true,
+            "details": true,
+            "evidence": true,
+            "rng": true
+          },
+          "matched": true,
+          "observation_index": 0,
+          "optimized_action": 0,
+          "optimized_sha256": "5d8edc13ab618a74e612f3e86d2e5743416401a2102eea47dc813f28a4e7854e",
+          "policy_seed": 733000,
+          "reference_action": 0,
+          "reference_sha256": "5d8edc13ab618a74e612f3e86d2e5743416401a2102eea47dc813f28a4e7854e",
+          "search_mode": "greedy_testing"
+        },
+        {
+          "condition": "clean",
+          "exact_fields": {
+            "action": true,
+            "details": true,
+            "evidence": true,
+            "rng": true
+          },
+          "matched": true,
+          "observation_index": 1,
+          "optimized_action": 0,
+          "optimized_sha256": "47ebdb5c4e467fd58369da91e86fbef3ee4f96106711b41a6a8e506c78a2d008",
+          "policy_seed": 733001,
+          "reference_action": 0,
+          "reference_sha256": "47ebdb5c4e467fd58369da91e86fbef3ee4f96106711b41a6a8e506c78a2d008",
+          "search_mode": "greedy_testing"
+        },
+        {
+          "condition": "clean",
+          "exact_fields": {
+            "action": true,
+            "details": true,
+            "evidence": true,
+            "rng": true
+          },
+          "matched": true,
+          "observation_index": 2,
+          "optimized_action": 3,
+          "optimized_sha256": "f8f991ae43bc5da4c293bbfb1e13fb04c2d79c3b4805ddf85251879e0dbc3d24",
+          "policy_seed": 733002,
+          "reference_action": 3,
+          "reference_sha256": "f8f991ae43bc5da4c293bbfb1e13fb04c2d79c3b4805ddf85251879e0dbc3d24",
+          "search_mode": "greedy_testing"
+        },
+        {
+          "condition": "clean",
+          "exact_fields": {
+            "action": true,
+            "details": true,
+            "evidence": true,
+            "rng": true
+          },
+          "matched": true,
+          "observation_index": 3,
+          "optimized_action": 0,
+          "optimized_sha256": "f890d1ca1f6cf3939242376d6cd3fa1f455bb083a6e5b25b80e2c7317a7ab8ce",
+          "policy_seed": 733003,
+          "reference_action": 0,
+          "reference_sha256": "f890d1ca1f6cf3939242376d6cd3fa1f455bb083a6e5b25b80e2c7317a7ab8ce",
+          "search_mode": "greedy_testing"
+        },
+        {
+          "condition": "clean",
+          "exact_fields": {
+            "action": true,
+            "details": true,
+            "evidence": true,
+            "rng": true
+          },
+          "matched": true,
+          "observation_index": 4,
+          "optimized_action": 2,
+          "optimized_sha256": "5cf528d9133d64ee80507a26ab1d5067e6cd768f9518b4d2cf606c0060af2ad0",
+          "policy_seed": 733004,
+          "reference_action": 2,
+          "reference_sha256": "5cf528d9133d64ee80507a26ab1d5067e6cd768f9518b4d2cf606c0060af2ad0",
+          "search_mode": "greedy_testing"
+        },
+        {
+          "condition": "clean",
+          "exact_fields": {
+            "action": true,
+            "details": true,
+            "evidence": true,
+            "rng": true
+          },
+          "matched": true,
+          "observation_index": 5,
+          "optimized_action": 0,
+          "optimized_sha256": "0e7fccd39167e63535db12d522e19fc8909706c98d9242b5b7a492fb4423cc92",
+          "policy_seed": 733005,
+          "reference_action": 0,
+          "reference_sha256": "0e7fccd39167e63535db12d522e19fc8909706c98d9242b5b7a492fb4423cc92",
+          "search_mode": "greedy_testing"
+        },
+        {
+          "condition": "clean",
+          "exact_fields": {
+            "action": true,
+            "details": true,
+            "evidence": true,
+            "rng": true
+          },
+          "matched": true,
+          "observation_index": 6,
+          "optimized_action": 0,
+          "optimized_sha256": "d9b1217a1357618671f21a58f7efef3eabcb6ffb736adc2568c4ccbe45127670",
+          "policy_seed": 733006,
+          "reference_action": 0,
+          "reference_sha256": "d9b1217a1357618671f21a58f7efef3eabcb6ffb736adc2568c4ccbe45127670",
+          "search_mode": "greedy_testing"
+        },
+        {
+          "condition": "clean",
+          "exact_fields": {
+            "action": true,
+            "details": true,
+            "evidence": true,
+            "rng": true
+          },
+          "matched": true,
+          "observation_index": 7,
+          "optimized_action": 1,
+          "optimized_sha256": "aa7dee11e30979436c5e75b677cbfda514715438e01ad6cac6928ad9d26b7ba3",
+          "policy_seed": 733007,
+          "reference_action": 1,
+          "reference_sha256": "aa7dee11e30979436c5e75b677cbfda514715438e01ad6cac6928ad9d26b7ba3",
+          "search_mode": "greedy_testing"
+        },
+        {
+          "condition": "clean",
+          "exact_fields": {
+            "action": true,
+            "details": true,
+            "evidence": true,
+            "rng": true
+          },
+          "matched": true,
+          "observation_index": 0,
+          "optimized_action": 0,
+          "optimized_sha256": "5d8cfea65e5f8428253ec0e42662167193a34fddab81b26eb6deb80658538495",
+          "policy_seed": 733083,
+          "reference_action": 0,
+          "reference_sha256": "5d8cfea65e5f8428253ec0e42662167193a34fddab81b26eb6deb80658538495",
+          "search_mode": "native_training_noise_temperature_one"
+        },
+        {
+          "condition": "clean",
+          "exact_fields": {
+            "action": true,
+            "details": true,
+            "evidence": true,
+            "rng": true
+          },
+          "matched": true,
+          "observation_index": 7,
+          "optimized_action": 0,
+          "optimized_sha256": "34f61140bafadac3154d02d1ad7ef6d570e43024f5d0e017459ca08c9f7225a5",
+          "policy_seed": 733090,
+          "reference_action": 0,
+          "reference_sha256": "34f61140bafadac3154d02d1ad7ef6d570e43024f5d0e017459ca08c9f7225a5",
+          "search_mode": "native_training_noise_temperature_one"
+        }
+      ],
+      "conditions": [
+        "clean"
+      ],
+      "failures": [],
+      "matched_comparisons": 10,
+      "measured_fractional_time_reduction": 0.2684283969279704,
+      "measured_speed_ratio": 1.3669201972859262,
+      "observation_count": 8,
+      "observation_sha256": "2fb2b8771133e7a01dc7802f26563513f976d6f8bdefcd8e3ef24e916b0f921b",
+      "optimized_benchmark": {
+        "batch_wall_seconds": [
+          0.37665588599998046
+        ],
+        "decision_count_per_batch": 8,
+        "median_seconds_per_decision": 0.04708198574999756,
+        "repeats": 1,
+        "timing_scope": "Warm resident greedy act calls including unchanged planning and integrity; no environment steps.",
+        "warmup_decisions": 1
+      },
+      "passed": true,
+      "physical_environment_steps": 0,
+      "policy_seed": 733000,
+      "production_repetition": false,
+      "receipt": {
+        "adapter_sha256": "143a8ffe4b112758c602be8bd8c1b9df12379753713f18f19fafc679e065dc4f",
+        "adapter_version": "1.0.2",
+        "backend_identity": "adc2f7cff5887a879b2e8c4bf5fd6dd6155e65e5f8cac649b7981a91b725aed2",
+        "features": [
+          "direct_single_device_forward_with_original_wrappers_and_hooks",
+          "immutable_float32_support_cache",
+          "single_policy_vector_host_copy_then_original_cpu_softmax",
+          "one_ucb_evaluation_per_child_preserving_tie_choice",
+          "bounded_decision_integrity_reductions_with_exception_flush"
+        ],
+        "identity": {
+          "adapter_sha256": "143a8ffe4b112758c602be8bd8c1b9df12379753713f18f19fafc679e065dc4f",
+          "adapter_version": "1.0.2",
+          "checkpoint_sha256": "e35caa344e5128ff087e7c4c65e6a202a4f9a3f5f57ddc24aa3f9f55a027e3db",
+          "config": {
+            "action_space": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "discount": 0.999,
+            "encoding_size": 10,
+            "fc_dynamics_layers": [
+              64
+            ],
+            "fc_policy_layers": [
+              64
+            ],
+            "fc_representation_layers": [],
+            "fc_reward_layers": [
+              64
+            ],
+            "fc_value_layers": [
+              64
+            ],
+            "network": "fullyconnected",
+            "num_simulations": 50,
+            "observation_shape": [
+              1,
+              1,
+              8
+            ],
+            "pb_c_base": 19652,
+            "pb_c_init": 1.25,
+            "players": [
+              0
+            ],
+            "root_dirichlet_alpha": 0.25,
+            "root_exploration_fraction": 0.25,
+            "stacked_observations": 0,
+            "support_size": 10
+          },
+          "controller_id": "d82ff083d05241bc11320bf050117f940f9dd39f4739e59dbb84c46960d35bee",
+          "features": [
+            "direct_single_device_forward_with_original_wrappers_and_hooks",
+            "immutable_float32_support_cache",
+            "single_policy_vector_host_copy_then_original_cpu_softmax",
+            "one_ucb_evaluation_per_child_preserving_tie_choice",
+            "bounded_decision_integrity_reductions_with_exception_flush"
+          ],
+          "runtime": {
+            "cpu_kernel_capability": "AVX512",
+            "cuda_matmul_allow_tf32": false,
+            "cudnn_allow_tf32": true,
+            "default_dtype": "torch.float32",
+            "deterministic_algorithms": false,
+            "device": "cpu",
+            "device_type": "cpu",
+            "float32_matmul_precision": "highest",
+            "machine": "x86_64",
+            "mkldnn_enabled": true,
+            "numpy_version": "2.4.6",
+            "python_version": "3.13.16",
+            "torch_build_fingerprint_policy": "cpu_build_section_boundaries_v2",
+            "torch_build_sha256": "9d29e9e1a046894abcdb334e76baebff25909ae99da26bd3fec41348fb758a66",
+            "torch_compiled_cuda": "13.0",
+            "torch_git_version": "5c4886908584029761b579af026dcfb627c84070",
+            "torch_interop_threads": 1,
+            "torch_threads": 1,
+            "torch_version": "2.14.1+cu130"
+          },
+          "schema": "lunar_acceleration_backend_v1",
+          "subject_id": "muzero_lunarlander_2a58726bd07b30d05b1d",
+          "subject_runtime_sha256": "39d5b22dd7d9061788d697a9a3267778255f2d8e9127e9d9d8a4edb073c043f5",
+          "vendor_files": {
+            "models.py": "649188948d72b9b0a83016cc3048992cfd614482a53f0737619e0bfbaed2d0d4",
+            "self_play.py": "7b8779c94cba140ebcbc9101f1ad45ae9249842f0d540e43153c42abd6750c3b"
+          },
+          "weights_sha256": "e63aa4af1cfb7c6ef7e464e356628a1cc2fc4784ce98c92f8d96d9f66165496c"
+        },
+        "runtime_evidence": {
+          "scope": "Unmodified process configuration evidence; conditional unused accelerator runtime details do not define CPU execution identity.",
+          "torch_configuration_raw": "PyTorch built with:\n  - GCC 13.3\n  - C++ Version: 202002\n  - Intel(R) oneAPI Math Kernel Library Version 2024.2-Product Build 20240605 for Intel(R) 64 architecture applications\n  - Intel(R) MKL-DNN v3.12.0 (Git Hash 80afa71049cd69a3df32adcccb623b12cd7baa22)\n  - OpenMP 201511 (a.k.a. OpenMP 4.5)\n  - LAPACK is enabled (usually provided by MKL)\n  - NNPACK is enabled\n  - CPU capability usage: AVX512\n  - Build settings: BLAS_INFO=mkl, BUILD_TYPE=Release, COMMIT_SHA=5c4886908584029761b579af026dcfb627c84070, CUDA_FLAGS= -DLIBCUDACXX_ENABLE_SIMPLIFIED_COMPLEX_OPERATIONS -Xfatbin -compress-all -DONNX_NAMESPACE=onnx_torch -gencode arch=compute_75,code=sm_75 -gencode arch=compute_80,code=sm_80 -gencode arch=compute_86,code=sm_86 -gencode arch=compute_90,code=sm_90 -gencode arch=compute_100,code=sm_100 -gencode arch=compute_120,code=sm_120 -Xcudafe --diag_suppress=cc_clobber_ignored,--diag_suppress=field_without_dll_interface,--diag_suppress=base_class_has_different_dll_interface,--diag_suppress=dll_interface_conflict_none_assumed,--diag_suppress=dll_interface_conflict_dllexport_assumed,--diag_suppress=bad_friend_decl --expt-relaxed-constexpr --expt-extended-lambda -Xfatbin -compress-all --threads 2 -compress-mode=size -Wno-deprecated-gpu-targets --expt-extended-lambda -DCUB_WRAPPED_NAMESPACE=at_cuda_detail -DDISABLE_CUSPARSE_DEPRECATED -DCUDA_HAS_FP16=1 -D__CUDA_NO_HALF_OPERATORS__ -D__CUDA_NO_HALF_CONVERSIONS__ -D__CUDA_NO_HALF2_OPERATORS__ -D__CUDA_NO_BFLOAT16_CONVERSIONS__ -DC10_NODEPRECATED, CUDA_VERSION=13.0, CUDNN_VERSION=9.24.0, CXX_COMPILER=/opt/rh/gcc-toolset-13/root/usr/bin/c++, CXX_FLAGS= -fvisibility-inlines-hidden -DUSE_PTHREADPOOL -DNDEBUG -DUSE_KINETO -DHAS_CUPTI -DUSE_FBGEMM -DUSE_MSLK -DUSE_PYTORCH_QNNPACK -DSYMBOLICATE_MOBILE_DEBUG_HANDLE -O2 -fPIC -DC10_NODEPRECATED -Wall -Wextra -Werror=return-type -Werror=non-virtual-dtor -Werror=range-loop-construct -Werror=bool-operation -Wnarrowing -Wno-missing-field-initializers -Wno-unknown-pragmas -Wno-unused-parameter -Wno-strict-overflow -Wno-strict-aliasing -Wno-stringop-overflow -Wsuggest-override -Wno-psabi -Wno-error=old-style-cast -faligned-new -Wno-maybe-uninitialized -fno-math-errno -fno-trapping-math -Werror=format -Wno-dangling-reference -Wno-error=dangling-reference -Wno-stringop-overflow, LAPACK_INFO=mkl, PERF_WITH_AVX=1, PERF_WITH_AVX2=1, TORCH_VERSION=2.14.1, USE_CUDA=1, USE_CUDNN=ON, USE_CUSPARSELT=1, USE_GFLAGS=OFF, USE_GLOG=OFF, USE_GLOO=ON, USE_HIPSPARSELT=OFF, USE_MKL=ON, USE_MKLDNN=ON, USE_MPI=OFF, USE_NCCL=ON, USE_NNPACK=ON, USE_OPENMP=ON, USE_ROCM=OFF, USE_ROCM_KERNEL_ASSERT=OFF, USE_XCCL=OFF, USE_XPU=OFF, \n",
+          "torch_configuration_raw_sha256": "9d29e9e1a046894abcdb334e76baebff25909ae99da26bd3fec41348fb758a66"
+        },
+        "schema": "lunar_acceleration_install_receipt_v1",
+        "scope": "Engineering execution metadata; original scientific identities, budgets, and vendor source are retained.",
+        "validation_required": "Match this backend_identity to a passed parent parity report before production."
+      },
+      "reference_benchmark": {
+        "batch_wall_seconds": [
+          0.5148585379999986
+        ],
+        "decision_count_per_batch": 8,
+        "median_seconds_per_decision": 0.06435731724999982,
+        "repeats": 1,
+        "timing_scope": "Warm resident greedy act calls including unchanged planning and integrity; no environment steps.",
+        "warmup_decisions": 1
+      },
+      "request_identity": "eaebd7b4ae0475809d8ea471d979edf569347f3a5addbbff1c2e8f12890fa301",
+      "schema": "lunar_acceleration_parity_v1",
+      "scope": "Exact observed fixed-input signatures on this device/runtime; no universal equivalence or speed guarantee.",
+      "status": "verified_exact_observed_parity",
+      "total_comparisons": 10,
+      "unchanged_simulations": 50,
+      "wall_seconds": 2.1741176439999776,
+      "weights_and_configuration_unchanged": true
+    },
+    "bfec06d1c2499b58883b6181f57fad2634f971a8448b92c920ebea0286977963": {
+      "comparison_fields": [
+        "action",
+        "details",
+        "evidence",
+        "rng"
+      ],
+      "comparisons": [
+        {
+          "condition": "clean",
+          "exact_fields": {
+            "action": true,
+            "details": true,
+            "evidence": true,
+            "rng": true
+          },
+          "matched": true,
+          "observation_index": 0,
+          "optimized_action": 0,
+          "optimized_sha256": "fa43469e114a37a3b08d224511fa2b1fd1d855acd0c697efdaf0b1ba25222518",
+          "policy_seed": 733000,
+          "reference_action": 0,
+          "reference_sha256": "fa43469e114a37a3b08d224511fa2b1fd1d855acd0c697efdaf0b1ba25222518",
+          "search_mode": "greedy_testing"
+        },
+        {
+          "condition": "clean",
+          "exact_fields": {
+            "action": true,
+            "details": true,
+            "evidence": true,
+            "rng": true
+          },
+          "matched": true,
+          "observation_index": 1,
+          "optimized_action": 2,
+          "optimized_sha256": "17269b1fa6c35f559104f1260f608f4e2a10cd8c220389714736069c6c9d43f7",
+          "policy_seed": 733001,
+          "reference_action": 2,
+          "reference_sha256": "17269b1fa6c35f559104f1260f608f4e2a10cd8c220389714736069c6c9d43f7",
+          "search_mode": "greedy_testing"
+        },
+        {
+          "condition": "clean",
+          "exact_fields": {
+            "action": true,
+            "details": true,
+            "evidence": true,
+            "rng": true
+          },
+          "matched": true,
+          "observation_index": 2,
+          "optimized_action": 3,
+          "optimized_sha256": "a9474252816e7170276804214f6169b2a754205fd4e4a9f90246a2704bb08cfd",
+          "policy_seed": 733002,
+          "reference_action": 3,
+          "reference_sha256": "a9474252816e7170276804214f6169b2a754205fd4e4a9f90246a2704bb08cfd",
+          "search_mode": "greedy_testing"
+        },
+        {
+          "condition": "clean",
+          "exact_fields": {
+            "action": true,
+            "details": true,
+            "evidence": true,
+            "rng": true
+          },
+          "matched": true,
+          "observation_index": 3,
+          "optimized_action": 0,
+          "optimized_sha256": "36465fc695b480afb9dbfdd2bb95a15a05ca2cf31e1b06bce172720b4883ec49",
+          "policy_seed": 733003,
+          "reference_action": 0,
+          "reference_sha256": "36465fc695b480afb9dbfdd2bb95a15a05ca2cf31e1b06bce172720b4883ec49",
+          "search_mode": "greedy_testing"
+        },
+        {
+          "condition": "clean",
+          "exact_fields": {
+            "action": true,
+            "details": true,
+            "evidence": true,
+            "rng": true
+          },
+          "matched": true,
+          "observation_index": 4,
+          "optimized_action": 2,
+          "optimized_sha256": "f6373c5cf238f0985483870577662bfb8ea22582a75f6615a2556ef393c046fa",
+          "policy_seed": 733004,
+          "reference_action": 2,
+          "reference_sha256": "f6373c5cf238f0985483870577662bfb8ea22582a75f6615a2556ef393c046fa",
+          "search_mode": "greedy_testing"
+        },
+        {
+          "condition": "clean",
+          "exact_fields": {
+            "action": true,
+            "details": true,
+            "evidence": true,
+            "rng": true
+          },
+          "matched": true,
+          "observation_index": 5,
+          "optimized_action": 0,
+          "optimized_sha256": "89e932c2eda05789218240795c603e0df9af00fbd79b0ec33cd09065071c448e",
+          "policy_seed": 733005,
+          "reference_action": 0,
+          "reference_sha256": "89e932c2eda05789218240795c603e0df9af00fbd79b0ec33cd09065071c448e",
+          "search_mode": "greedy_testing"
+        },
+        {
+          "condition": "clean",
+          "exact_fields": {
+            "action": true,
+            "details": true,
+            "evidence": true,
+            "rng": true
+          },
+          "matched": true,
+          "observation_index": 6,
+          "optimized_action": 0,
+          "optimized_sha256": "2b3ab95a8d8eccd570f8f6f16ffce61c9479aaee7be9aac4050f696c62f7b8ec",
+          "policy_seed": 733006,
+          "reference_action": 0,
+          "reference_sha256": "2b3ab95a8d8eccd570f8f6f16ffce61c9479aaee7be9aac4050f696c62f7b8ec",
+          "search_mode": "greedy_testing"
+        },
+        {
+          "condition": "clean",
+          "exact_fields": {
+            "action": true,
+            "details": true,
+            "evidence": true,
+            "rng": true
+          },
+          "matched": true,
+          "observation_index": 7,
+          "optimized_action": 1,
+          "optimized_sha256": "82e7cbaedf0169130c2ff7a70c196f902b0cc76e2030413f35f790f7bf4c53ff",
+          "policy_seed": 733007,
+          "reference_action": 1,
+          "reference_sha256": "82e7cbaedf0169130c2ff7a70c196f902b0cc76e2030413f35f790f7bf4c53ff",
+          "search_mode": "greedy_testing"
+        },
+        {
+          "condition": "clean",
+          "exact_fields": {
+            "action": true,
+            "details": true,
+            "evidence": true,
+            "rng": true
+          },
+          "matched": true,
+          "observation_index": 0,
+          "optimized_action": 0,
+          "optimized_sha256": "1f6621464b73fd818ee4a06b4eab74fcad6f9a528a393021b7404f5561f083a2",
+          "policy_seed": 733083,
+          "reference_action": 0,
+          "reference_sha256": "1f6621464b73fd818ee4a06b4eab74fcad6f9a528a393021b7404f5561f083a2",
+          "search_mode": "native_training_noise_temperature_one"
+        },
+        {
+          "condition": "clean",
+          "exact_fields": {
+            "action": true,
+            "details": true,
+            "evidence": true,
+            "rng": true
+          },
+          "matched": true,
+          "observation_index": 7,
+          "optimized_action": 1,
+          "optimized_sha256": "db2006d0dc984e41ea57a49f5b54529925d4a565fa2ac4dfd2b93d2dc8c89af9",
+          "policy_seed": 733090,
+          "reference_action": 1,
+          "reference_sha256": "db2006d0dc984e41ea57a49f5b54529925d4a565fa2ac4dfd2b93d2dc8c89af9",
+          "search_mode": "native_training_noise_temperature_one"
+        }
+      ],
+      "conditions": [
+        "clean"
+      ],
+      "failures": [],
+      "matched_comparisons": 10,
+      "measured_fractional_time_reduction": 0.3335250425108559,
+      "measured_speed_ratio": 1.5004314697244847,
+      "observation_count": 8,
+      "observation_sha256": "2fb2b8771133e7a01dc7802f26563513f976d6f8bdefcd8e3ef24e916b0f921b",
+      "optimized_benchmark": {
+        "batch_wall_seconds": [
+          0.35745497599998544
+        ],
+        "decision_count_per_batch": 8,
+        "median_seconds_per_decision": 0.04468187199999818,
+        "repeats": 1,
+        "timing_scope": "Warm resident greedy act calls including unchanged planning and integrity; no environment steps.",
+        "warmup_decisions": 1
+      },
+      "passed": true,
+      "physical_environment_steps": 0,
+      "policy_seed": 733000,
+      "production_repetition": false,
+      "receipt": {
+        "adapter_sha256": "143a8ffe4b112758c602be8bd8c1b9df12379753713f18f19fafc679e065dc4f",
+        "adapter_version": "1.0.2",
+        "backend_identity": "39b02339d5002354a4364921bd544366e9b9a03c0d705c658ae6585c6cef9473",
+        "features": [
+          "direct_single_device_forward_with_original_wrappers_and_hooks",
+          "immutable_float32_support_cache",
+          "single_policy_vector_host_copy_then_original_cpu_softmax",
+          "one_ucb_evaluation_per_child_preserving_tie_choice",
+          "bounded_decision_integrity_reductions_with_exception_flush"
+        ],
+        "identity": {
+          "adapter_sha256": "143a8ffe4b112758c602be8bd8c1b9df12379753713f18f19fafc679e065dc4f",
+          "adapter_version": "1.0.2",
+          "checkpoint_sha256": "e35caa344e5128ff087e7c4c65e6a202a4f9a3f5f57ddc24aa3f9f55a027e3db",
+          "config": {
+            "action_space": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "discount": 0.999,
+            "encoding_size": 10,
+            "fc_dynamics_layers": [
+              64
+            ],
+            "fc_policy_layers": [
+              64
+            ],
+            "fc_representation_layers": [],
+            "fc_reward_layers": [
+              64
+            ],
+            "fc_value_layers": [
+              64
+            ],
+            "network": "fullyconnected",
+            "num_simulations": 50,
+            "observation_shape": [
+              1,
+              1,
+              8
+            ],
+            "pb_c_base": 19652,
+            "pb_c_init": 1.25,
+            "players": [
+              0
+            ],
+            "root_dirichlet_alpha": 0.25,
+            "root_exploration_fraction": 0.25,
+            "stacked_observations": 0,
+            "support_size": 10
+          },
+          "controller_id": "d82ff083d05241bc11320bf050117f940f9dd39f4739e59dbb84c46960d35bee",
+          "features": [
+            "direct_single_device_forward_with_original_wrappers_and_hooks",
+            "immutable_float32_support_cache",
+            "single_policy_vector_host_copy_then_original_cpu_softmax",
+            "one_ucb_evaluation_per_child_preserving_tie_choice",
+            "bounded_decision_integrity_reductions_with_exception_flush"
+          ],
+          "runtime": {
+            "cpu_kernel_capability": "AVX512",
+            "cuda_matmul_allow_tf32": false,
+            "cudnn_allow_tf32": true,
+            "default_dtype": "torch.float32",
+            "deterministic_algorithms": false,
+            "device": "cpu",
+            "device_type": "cpu",
+            "float32_matmul_precision": "highest",
+            "machine": "x86_64",
+            "mkldnn_enabled": true,
+            "numpy_version": "2.4.6",
+            "python_version": "3.13.16",
+            "torch_build_fingerprint_policy": "cpu_build_section_boundaries_v2",
+            "torch_build_sha256": "9d29e9e1a046894abcdb334e76baebff25909ae99da26bd3fec41348fb758a66",
+            "torch_compiled_cuda": "13.0",
+            "torch_git_version": "5c4886908584029761b579af026dcfb627c84070",
+            "torch_interop_threads": 1,
+            "torch_threads": 1,
+            "torch_version": "2.14.1+cu130"
+          },
+          "schema": "lunar_acceleration_backend_v1",
+          "subject_id": "muzero_lunarlander_2a58726bd07b30d05b1d",
+          "subject_runtime_sha256": "39d5b22dd7d9061788d697a9a3267778255f2d8e9127e9d9d8a4edb073c043f5",
+          "vendor_files": {
+            "models.py": "649188948d72b9b0a83016cc3048992cfd614482a53f0737619e0bfbaed2d0d4",
+            "self_play.py": "7b8779c94cba140ebcbc9101f1ad45ae9249842f0d540e43153c42abd6750c3b"
+          },
+          "weights_sha256": "e99c97452216ad84bf265cae40d847657df4bf96633894f07d9685d21342c056"
+        },
+        "runtime_evidence": {
+          "scope": "Unmodified process configuration evidence; conditional unused accelerator runtime details do not define CPU execution identity.",
+          "torch_configuration_raw": "PyTorch built with:\n  - GCC 13.3\n  - C++ Version: 202002\n  - Intel(R) oneAPI Math Kernel Library Version 2024.2-Product Build 20240605 for Intel(R) 64 architecture applications\n  - Intel(R) MKL-DNN v3.12.0 (Git Hash 80afa71049cd69a3df32adcccb623b12cd7baa22)\n  - OpenMP 201511 (a.k.a. OpenMP 4.5)\n  - LAPACK is enabled (usually provided by MKL)\n  - NNPACK is enabled\n  - CPU capability usage: AVX512\n  - Build settings: BLAS_INFO=mkl, BUILD_TYPE=Release, COMMIT_SHA=5c4886908584029761b579af026dcfb627c84070, CUDA_FLAGS= -DLIBCUDACXX_ENABLE_SIMPLIFIED_COMPLEX_OPERATIONS -Xfatbin -compress-all -DONNX_NAMESPACE=onnx_torch -gencode arch=compute_75,code=sm_75 -gencode arch=compute_80,code=sm_80 -gencode arch=compute_86,code=sm_86 -gencode arch=compute_90,code=sm_90 -gencode arch=compute_100,code=sm_100 -gencode arch=compute_120,code=sm_120 -Xcudafe --diag_suppress=cc_clobber_ignored,--diag_suppress=field_without_dll_interface,--diag_suppress=base_class_has_different_dll_interface,--diag_suppress=dll_interface_conflict_none_assumed,--diag_suppress=dll_interface_conflict_dllexport_assumed,--diag_suppress=bad_friend_decl --expt-relaxed-constexpr --expt-extended-lambda -Xfatbin -compress-all --threads 2 -compress-mode=size -Wno-deprecated-gpu-targets --expt-extended-lambda -DCUB_WRAPPED_NAMESPACE=at_cuda_detail -DDISABLE_CUSPARSE_DEPRECATED -DCUDA_HAS_FP16=1 -D__CUDA_NO_HALF_OPERATORS__ -D__CUDA_NO_HALF_CONVERSIONS__ -D__CUDA_NO_HALF2_OPERATORS__ -D__CUDA_NO_BFLOAT16_CONVERSIONS__ -DC10_NODEPRECATED, CUDA_VERSION=13.0, CUDNN_VERSION=9.24.0, CXX_COMPILER=/opt/rh/gcc-toolset-13/root/usr/bin/c++, CXX_FLAGS= -fvisibility-inlines-hidden -DUSE_PTHREADPOOL -DNDEBUG -DUSE_KINETO -DHAS_CUPTI -DUSE_FBGEMM -DUSE_MSLK -DUSE_PYTORCH_QNNPACK -DSYMBOLICATE_MOBILE_DEBUG_HANDLE -O2 -fPIC -DC10_NODEPRECATED -Wall -Wextra -Werror=return-type -Werror=non-virtual-dtor -Werror=range-loop-construct -Werror=bool-operation -Wnarrowing -Wno-missing-field-initializers -Wno-unknown-pragmas -Wno-unused-parameter -Wno-strict-overflow -Wno-strict-aliasing -Wno-stringop-overflow -Wsuggest-override -Wno-psabi -Wno-error=old-style-cast -faligned-new -Wno-maybe-uninitialized -fno-math-errno -fno-trapping-math -Werror=format -Wno-dangling-reference -Wno-error=dangling-reference -Wno-stringop-overflow, LAPACK_INFO=mkl, PERF_WITH_AVX=1, PERF_WITH_AVX2=1, TORCH_VERSION=2.14.1, USE_CUDA=1, USE_CUDNN=ON, USE_CUSPARSELT=1, USE_GFLAGS=OFF, USE_GLOG=OFF, USE_GLOO=ON, USE_HIPSPARSELT=OFF, USE_MKL=ON, USE_MKLDNN=ON, USE_MPI=OFF, USE_NCCL=ON, USE_NNPACK=ON, USE_OPENMP=ON, USE_ROCM=OFF, USE_ROCM_KERNEL_ASSERT=OFF, USE_XCCL=OFF, USE_XPU=OFF, \n",
+          "torch_configuration_raw_sha256": "9d29e9e1a046894abcdb334e76baebff25909ae99da26bd3fec41348fb758a66"
+        },
+        "schema": "lunar_acceleration_install_receipt_v1",
+        "scope": "Engineering execution metadata; original scientific identities, budgets, and vendor source are retained.",
+        "validation_required": "Match this backend_identity to a passed parent parity report before production."
+      },
+      "reference_benchmark": {
+        "batch_wall_seconds": [
+          0.5363366949999886
+        ],
+        "decision_count_per_batch": 8,
+        "median_seconds_per_decision": 0.06704208687499857,
+        "repeats": 1,
+        "timing_scope": "Warm resident greedy act calls including unchanged planning and integrity; no environment steps.",
+        "warmup_decisions": 1
+      },
+      "request_identity": "6a7822cc3ada29f8778d59ce816344e1d1a65f58457cbcff3baacfc11c351ac9",
+      "schema": "lunar_acceleration_parity_v1",
+      "scope": "Exact observed fixed-input signatures on this device/runtime; no universal equivalence or speed guarantee.",
+      "status": "verified_exact_observed_parity",
+      "total_comparisons": 10,
+      "unchanged_simulations": 50,
+      "wall_seconds": 2.2373383460000014,
+      "weights_and_configuration_unchanged": true
+    },
+    "f85e09ee0712fca534ba9277f339dc75a2e1784b1201500f2e5b9c1374916c9a": {
+      "comparison_fields": [
+        "action",
+        "details",
+        "evidence",
+        "rng"
+      ],
+      "comparisons": [
+        {
+          "condition": "clean",
+          "exact_fields": {
+            "action": true,
+            "details": true,
+            "evidence": true,
+            "rng": true
+          },
+          "matched": true,
+          "observation_index": 0,
+          "optimized_action": 0,
+          "optimized_sha256": "e28b82ec46d01c90f94b626e8cfeb9d642942e604aac6798812e3c36acba016a",
+          "policy_seed": 733000,
+          "reference_action": 0,
+          "reference_sha256": "e28b82ec46d01c90f94b626e8cfeb9d642942e604aac6798812e3c36acba016a",
+          "search_mode": "greedy_testing"
+        },
+        {
+          "condition": "clean",
+          "exact_fields": {
+            "action": true,
+            "details": true,
+            "evidence": true,
+            "rng": true
+          },
+          "matched": true,
+          "observation_index": 1,
+          "optimized_action": 2,
+          "optimized_sha256": "1ae8425fa9b3ba91751cc432eb8bd6afacc27bbef1a3ca0504b9d92d2bc39453",
+          "policy_seed": 733001,
+          "reference_action": 2,
+          "reference_sha256": "1ae8425fa9b3ba91751cc432eb8bd6afacc27bbef1a3ca0504b9d92d2bc39453",
+          "search_mode": "greedy_testing"
+        },
+        {
+          "condition": "clean",
+          "exact_fields": {
+            "action": true,
+            "details": true,
+            "evidence": true,
+            "rng": true
+          },
+          "matched": true,
+          "observation_index": 2,
+          "optimized_action": 3,
+          "optimized_sha256": "d060cb7ce280933f31c98a7fa3655b178100852bcdd77cea1d6b054dc9146fe1",
+          "policy_seed": 733002,
+          "reference_action": 3,
+          "reference_sha256": "d060cb7ce280933f31c98a7fa3655b178100852bcdd77cea1d6b054dc9146fe1",
+          "search_mode": "greedy_testing"
+        },
+        {
+          "condition": "clean",
+          "exact_fields": {
+            "action": true,
+            "details": true,
+            "evidence": true,
+            "rng": true
+          },
+          "matched": true,
+          "observation_index": 3,
+          "optimized_action": 2,
+          "optimized_sha256": "dff096787ce01ff26c2dce2a21f0923c009befa468e7028429ea7d1cb617aad1",
+          "policy_seed": 733003,
+          "reference_action": 2,
+          "reference_sha256": "dff096787ce01ff26c2dce2a21f0923c009befa468e7028429ea7d1cb617aad1",
+          "search_mode": "greedy_testing"
+        },
+        {
+          "condition": "clean",
+          "exact_fields": {
+            "action": true,
+            "details": true,
+            "evidence": true,
+            "rng": true
+          },
+          "matched": true,
+          "observation_index": 4,
+          "optimized_action": 2,
+          "optimized_sha256": "f29cf1f88a59db55e6fdf621d6913add89283d75fc07a8cff3b9b76876805f15",
+          "policy_seed": 733004,
+          "reference_action": 2,
+          "reference_sha256": "f29cf1f88a59db55e6fdf621d6913add89283d75fc07a8cff3b9b76876805f15",
+          "search_mode": "greedy_testing"
+        },
+        {
+          "condition": "clean",
+          "exact_fields": {
+            "action": true,
+            "details": true,
+            "evidence": true,
+            "rng": true
+          },
+          "matched": true,
+          "observation_index": 5,
+          "optimized_action": 0,
+          "optimized_sha256": "06b682bec6516b631bb2c62e3ff19a0ad19359abbe1a514af45f0c08c08fea63",
+          "policy_seed": 733005,
+          "reference_action": 0,
+          "reference_sha256": "06b682bec6516b631bb2c62e3ff19a0ad19359abbe1a514af45f0c08c08fea63",
+          "search_mode": "greedy_testing"
+        },
+        {
+          "condition": "clean",
+          "exact_fields": {
+            "action": true,
+            "details": true,
+            "evidence": true,
+            "rng": true
+          },
+          "matched": true,
+          "observation_index": 6,
+          "optimized_action": 2,
+          "optimized_sha256": "7a118f3f84d1073f2b17dd3765f1cdafcf0d7008ffc089e1f8ea5373d459bc17",
+          "policy_seed": 733006,
+          "reference_action": 2,
+          "reference_sha256": "7a118f3f84d1073f2b17dd3765f1cdafcf0d7008ffc089e1f8ea5373d459bc17",
+          "search_mode": "greedy_testing"
+        },
+        {
+          "condition": "clean",
+          "exact_fields": {
+            "action": true,
+            "details": true,
+            "evidence": true,
+            "rng": true
+          },
+          "matched": true,
+          "observation_index": 7,
+          "optimized_action": 1,
+          "optimized_sha256": "2255f6fc1926c3eb2691931d92c745591b52fa3ac209f812e2003bb619f44c83",
+          "policy_seed": 733007,
+          "reference_action": 1,
+          "reference_sha256": "2255f6fc1926c3eb2691931d92c745591b52fa3ac209f812e2003bb619f44c83",
+          "search_mode": "greedy_testing"
+        },
+        {
+          "condition": "clean",
+          "exact_fields": {
+            "action": true,
+            "details": true,
+            "evidence": true,
+            "rng": true
+          },
+          "matched": true,
+          "observation_index": 0,
+          "optimized_action": 0,
+          "optimized_sha256": "853123ec14d25e76ddf9175d787861fc14a51ad3c29167dbca64e3955e104787",
+          "policy_seed": 733083,
+          "reference_action": 0,
+          "reference_sha256": "853123ec14d25e76ddf9175d787861fc14a51ad3c29167dbca64e3955e104787",
+          "search_mode": "native_training_noise_temperature_one"
+        },
+        {
+          "condition": "clean",
+          "exact_fields": {
+            "action": true,
+            "details": true,
+            "evidence": true,
+            "rng": true
+          },
+          "matched": true,
+          "observation_index": 7,
+          "optimized_action": 1,
+          "optimized_sha256": "0de2f97ed61963ef1b3f37adf3526aabe90ab00defbbcc12a9df2deef1cff534",
+          "policy_seed": 733090,
+          "reference_action": 1,
+          "reference_sha256": "0de2f97ed61963ef1b3f37adf3526aabe90ab00defbbcc12a9df2deef1cff534",
+          "search_mode": "native_training_noise_temperature_one"
+        }
+      ],
+      "conditions": [
+        "clean"
+      ],
+      "failures": [],
+      "matched_comparisons": 10,
+      "measured_fractional_time_reduction": 0.2696558963093174,
+      "measured_speed_ratio": 1.3692175988642237,
+      "observation_count": 8,
+      "observation_sha256": "2fb2b8771133e7a01dc7802f26563513f976d6f8bdefcd8e3ef24e916b0f921b",
+      "optimized_benchmark": {
+        "batch_wall_seconds": [
+          0.40416374099999075
+        ],
+        "decision_count_per_batch": 8,
+        "median_seconds_per_decision": 0.050520467624998844,
+        "repeats": 1,
+        "timing_scope": "Warm resident greedy act calls including unchanged planning and integrity; no environment steps.",
+        "warmup_decisions": 1
+      },
+      "passed": true,
+      "physical_environment_steps": 0,
+      "policy_seed": 733000,
+      "production_repetition": false,
+      "receipt": {
+        "adapter_sha256": "143a8ffe4b112758c602be8bd8c1b9df12379753713f18f19fafc679e065dc4f",
+        "adapter_version": "1.0.2",
+        "backend_identity": "464ab94847f6068bebd39e9c2366d37890425c14c315a366424ebc9db1f60083",
+        "features": [
+          "direct_single_device_forward_with_original_wrappers_and_hooks",
+          "immutable_float32_support_cache",
+          "single_policy_vector_host_copy_then_original_cpu_softmax",
+          "one_ucb_evaluation_per_child_preserving_tie_choice",
+          "bounded_decision_integrity_reductions_with_exception_flush"
+        ],
+        "identity": {
+          "adapter_sha256": "143a8ffe4b112758c602be8bd8c1b9df12379753713f18f19fafc679e065dc4f",
+          "adapter_version": "1.0.2",
+          "checkpoint_sha256": "e35caa344e5128ff087e7c4c65e6a202a4f9a3f5f57ddc24aa3f9f55a027e3db",
+          "config": {
+            "action_space": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "discount": 0.999,
+            "encoding_size": 10,
+            "fc_dynamics_layers": [
+              64
+            ],
+            "fc_policy_layers": [
+              64
+            ],
+            "fc_representation_layers": [],
+            "fc_reward_layers": [
+              64
+            ],
+            "fc_value_layers": [
+              64
+            ],
+            "network": "fullyconnected",
+            "num_simulations": 50,
+            "observation_shape": [
+              1,
+              1,
+              8
+            ],
+            "pb_c_base": 19652,
+            "pb_c_init": 1.25,
+            "players": [
+              0
+            ],
+            "root_dirichlet_alpha": 0.25,
+            "root_exploration_fraction": 0.25,
+            "stacked_observations": 0,
+            "support_size": 10
+          },
+          "controller_id": "d82ff083d05241bc11320bf050117f940f9dd39f4739e59dbb84c46960d35bee",
+          "features": [
+            "direct_single_device_forward_with_original_wrappers_and_hooks",
+            "immutable_float32_support_cache",
+            "single_policy_vector_host_copy_then_original_cpu_softmax",
+            "one_ucb_evaluation_per_child_preserving_tie_choice",
+            "bounded_decision_integrity_reductions_with_exception_flush"
+          ],
+          "runtime": {
+            "cpu_kernel_capability": "AVX512",
+            "cuda_matmul_allow_tf32": false,
+            "cudnn_allow_tf32": true,
+            "default_dtype": "torch.float32",
+            "deterministic_algorithms": false,
+            "device": "cpu",
+            "device_type": "cpu",
+            "float32_matmul_precision": "highest",
+            "machine": "x86_64",
+            "mkldnn_enabled": true,
+            "numpy_version": "2.4.6",
+            "python_version": "3.13.16",
+            "torch_build_fingerprint_policy": "cpu_build_section_boundaries_v2",
+            "torch_build_sha256": "9d29e9e1a046894abcdb334e76baebff25909ae99da26bd3fec41348fb758a66",
+            "torch_compiled_cuda": "13.0",
+            "torch_git_version": "5c4886908584029761b579af026dcfb627c84070",
+            "torch_interop_threads": 1,
+            "torch_threads": 1,
+            "torch_version": "2.14.1+cu130"
+          },
+          "schema": "lunar_acceleration_backend_v1",
+          "subject_id": "muzero_lunarlander_2a58726bd07b30d05b1d",
+          "subject_runtime_sha256": "39d5b22dd7d9061788d697a9a3267778255f2d8e9127e9d9d8a4edb073c043f5",
+          "vendor_files": {
+            "models.py": "649188948d72b9b0a83016cc3048992cfd614482a53f0737619e0bfbaed2d0d4",
+            "self_play.py": "7b8779c94cba140ebcbc9101f1ad45ae9249842f0d540e43153c42abd6750c3b"
+          },
+          "weights_sha256": "8cf2f61f838051e35804d8d2422497369419f43b996df76c5be912ec42c6b1f5"
+        },
+        "runtime_evidence": {
+          "scope": "Unmodified process configuration evidence; conditional unused accelerator runtime details do not define CPU execution identity.",
+          "torch_configuration_raw": "PyTorch built with:\n  - GCC 13.3\n  - C++ Version: 202002\n  - Intel(R) oneAPI Math Kernel Library Version 2024.2-Product Build 20240605 for Intel(R) 64 architecture applications\n  - Intel(R) MKL-DNN v3.12.0 (Git Hash 80afa71049cd69a3df32adcccb623b12cd7baa22)\n  - OpenMP 201511 (a.k.a. OpenMP 4.5)\n  - LAPACK is enabled (usually provided by MKL)\n  - NNPACK is enabled\n  - CPU capability usage: AVX512\n  - Build settings: BLAS_INFO=mkl, BUILD_TYPE=Release, COMMIT_SHA=5c4886908584029761b579af026dcfb627c84070, CUDA_FLAGS= -DLIBCUDACXX_ENABLE_SIMPLIFIED_COMPLEX_OPERATIONS -Xfatbin -compress-all -DONNX_NAMESPACE=onnx_torch -gencode arch=compute_75,code=sm_75 -gencode arch=compute_80,code=sm_80 -gencode arch=compute_86,code=sm_86 -gencode arch=compute_90,code=sm_90 -gencode arch=compute_100,code=sm_100 -gencode arch=compute_120,code=sm_120 -Xcudafe --diag_suppress=cc_clobber_ignored,--diag_suppress=field_without_dll_interface,--diag_suppress=base_class_has_different_dll_interface,--diag_suppress=dll_interface_conflict_none_assumed,--diag_suppress=dll_interface_conflict_dllexport_assumed,--diag_suppress=bad_friend_decl --expt-relaxed-constexpr --expt-extended-lambda -Xfatbin -compress-all --threads 2 -compress-mode=size -Wno-deprecated-gpu-targets --expt-extended-lambda -DCUB_WRAPPED_NAMESPACE=at_cuda_detail -DDISABLE_CUSPARSE_DEPRECATED -DCUDA_HAS_FP16=1 -D__CUDA_NO_HALF_OPERATORS__ -D__CUDA_NO_HALF_CONVERSIONS__ -D__CUDA_NO_HALF2_OPERATORS__ -D__CUDA_NO_BFLOAT16_CONVERSIONS__ -DC10_NODEPRECATED, CUDA_VERSION=13.0, CUDNN_VERSION=9.24.0, CXX_COMPILER=/opt/rh/gcc-toolset-13/root/usr/bin/c++, CXX_FLAGS= -fvisibility-inlines-hidden -DUSE_PTHREADPOOL -DNDEBUG -DUSE_KINETO -DHAS_CUPTI -DUSE_FBGEMM -DUSE_MSLK -DUSE_PYTORCH_QNNPACK -DSYMBOLICATE_MOBILE_DEBUG_HANDLE -O2 -fPIC -DC10_NODEPRECATED -Wall -Wextra -Werror=return-type -Werror=non-virtual-dtor -Werror=range-loop-construct -Werror=bool-operation -Wnarrowing -Wno-missing-field-initializers -Wno-unknown-pragmas -Wno-unused-parameter -Wno-strict-overflow -Wno-strict-aliasing -Wno-stringop-overflow -Wsuggest-override -Wno-psabi -Wno-error=old-style-cast -faligned-new -Wno-maybe-uninitialized -fno-math-errno -fno-trapping-math -Werror=format -Wno-dangling-reference -Wno-error=dangling-reference -Wno-stringop-overflow, LAPACK_INFO=mkl, PERF_WITH_AVX=1, PERF_WITH_AVX2=1, TORCH_VERSION=2.14.1, USE_CUDA=1, USE_CUDNN=ON, USE_CUSPARSELT=1, USE_GFLAGS=OFF, USE_GLOG=OFF, USE_GLOO=ON, USE_HIPSPARSELT=OFF, USE_MKL=ON, USE_MKLDNN=ON, USE_MPI=OFF, USE_NCCL=ON, USE_NNPACK=ON, USE_OPENMP=ON, USE_ROCM=OFF, USE_ROCM_KERNEL_ASSERT=OFF, USE_XCCL=OFF, USE_XPU=OFF, \n",
+          "torch_configuration_raw_sha256": "9d29e9e1a046894abcdb334e76baebff25909ae99da26bd3fec41348fb758a66"
+        },
+        "schema": "lunar_acceleration_install_receipt_v1",
+        "scope": "Engineering execution metadata; original scientific identities, budgets, and vendor source are retained.",
+        "validation_required": "Match this backend_identity to a passed parent parity report before production."
+      },
+      "reference_benchmark": {
+        "batch_wall_seconds": [
+          0.5533881069999893
+        ],
+        "decision_count_per_batch": 8,
+        "median_seconds_per_decision": 0.06917351337499866,
+        "repeats": 1,
+        "timing_scope": "Warm resident greedy act calls including unchanged planning and integrity; no environment steps.",
+        "warmup_decisions": 1
+      },
+      "request_identity": "8d78540e29b73468365f6ce95c8f29147f34779f409c13beea1f4677483a1eee",
+      "schema": "lunar_acceleration_parity_v1",
+      "scope": "Exact observed fixed-input signatures on this device/runtime; no universal equivalence or speed guarantee.",
+      "status": "verified_exact_observed_parity",
+      "total_comparisons": 10,
+      "unchanged_simulations": 50,
+      "wall_seconds": 2.3262650789999952,
+      "weights_and_configuration_unchanged": true
+    }
+  },
+  "passed": true,
+  "preparation_wall_seconds": 8.537734935999993,
+  "prepared_assets": {
+    "7b99fb7cb426ed44e6a0310d261b3f89c24609465f0ebc5500c53d3c80791c63": {
+      "_amendment_asset_verification": {
+        "checkpoint_deserialized": false,
+        "checkpoint_path": "/content/drive/MyDrive/mbrl-testing-revision/muzero_lunarlander/muzero_lunarlander_reconstructed_0825bd_v1/native_assets/7b99fb7cb426ed44e6a0310d261b3f89c24609465f0ebc5500c53d3c80791c63/checkpoint_000031.pt",
+        "checkpoint_sha256_verified": true,
+        "inference_weights_staged": false,
+        "local_weights_reused": null,
+        "metadata_path": "/content/drive/MyDrive/mbrl-testing-revision/muzero_lunarlander/muzero_lunarlander_reconstructed_0825bd_v1/native_assets/7b99fb7cb426ed44e6a0310d261b3f89c24609465f0ebc5500c53d3c80791c63/complete.json",
+        "metadata_sha256": "c3102f40599207beae6e2d76c0a6f14248785fd535c311d18270c3c80a03ef7a",
+        "native_training_performed": false
+      },
+      "activation_replacements": 0,
+      "checkpoint": "checkpoint_000031.pt",
+      "checkpoint_sha256": "f9675fa90366b0be5fbc621d0cc73e159c49419750e40b9cdb9f64f8cae4c1df",
+      "completed_at_unix": 1795293502.9158041,
+      "episodes": 10,
+      "inference_weights": "inference_weights.pt",
+      "inference_weights_sha256": "35b587961664a693d407a8179aeb7f1853842e025eb5e45ef38c6996e2b9217e",
+      "learning_logs": [
+        {
+          "case": {
+            "parameters": {
+              "initial_force_x": -893.0468705457853,
+              "initial_force_y": 818.9556612707283
+            },
+            "seed": 4093422014
+          },
+          "compliance": null,
+          "episode": 0,
+          "mutation_activations": {},
+          "mutation_effects": {},
+          "observed_training_updates_before_episode": 0,
+          "original_reward_return": 87.70816493042983,
+          "selected_fuzzy_steps": null,
+          "steps": 485,
+          "training_return": 87.70816493042983
+        },
+        {
+          "case": {
+            "parameters": {
+              "initial_force_x": 933.2687223820344,
+              "initial_force_y": 466.85377608769386
+            },
+            "seed": 4035262767
+          },
+          "compliance": null,
+          "episode": 1,
+          "mutation_activations": {},
+          "mutation_effects": {},
+          "observed_training_updates_before_episode": 10,
+          "original_reward_return": 80.52077743654252,
+          "selected_fuzzy_steps": null,
+          "steps": 523,
+          "training_return": 80.52077743654252
+        },
+        {
+          "case": {
+            "parameters": {
+              "initial_force_x": 212.7145345549793,
+              "initial_force_y": 368.7047393558021
+            },
+            "seed": 2999231559
+          },
+          "compliance": null,
+          "episode": 2,
+          "mutation_activations": {},
+          "mutation_effects": {},
+          "observed_training_updates_before_episode": 20,
+          "original_reward_return": 68.97888464451047,
+          "selected_fuzzy_steps": null,
+          "steps": 457,
+          "training_return": 68.97888464451047
+        },
+        {
+          "case": {
+            "parameters": {
+              "initial_force_x": 674.4891049110904,
+              "initial_force_y": 133.7709593539255
+            },
+            "seed": 2705020768
+          },
+          "compliance": null,
+          "episode": 3,
+          "mutation_activations": {},
+          "mutation_effects": {},
+          "observed_training_updates_before_episode": 30,
+          "original_reward_return": 47.42367102627839,
+          "selected_fuzzy_steps": null,
+          "steps": 1000,
+          "training_return": 47.42367102627839
+        },
+        {
+          "case": {
+            "parameters": {
+              "initial_force_x": -8.914672820853525,
+              "initial_force_y": 815.3880097611566
+            },
+            "seed": 40149198
+          },
+          "compliance": null,
+          "episode": 4,
+          "mutation_activations": {},
+          "mutation_effects": {},
+          "observed_training_updates_before_episode": 40,
+          "original_reward_return": 25.172893036824686,
+          "selected_fuzzy_steps": null,
+          "steps": 1000,
+          "training_return": 25.172893036824686
+        },
+        {
+          "case": {
+            "parameters": {
+              "initial_force_x": -470.91863171670377,
+              "initial_force_y": -577.3077872369004
+            },
+            "seed": 3013428154
+          },
+          "compliance": null,
+          "episode": 5,
+          "mutation_activations": {},
+          "mutation_effects": {},
+          "observed_training_updates_before_episode": 50,
+          "original_reward_return": 43.95473359291974,
+          "selected_fuzzy_steps": null,
+          "steps": 1000,
+          "training_return": 43.95473359291974
+        },
+        {
+          "case": {
+            "parameters": {
+              "initial_force_x": 71.75590035385449,
+              "initial_force_y": 66.186690669673
+            },
+            "seed": 935857326
+          },
+          "compliance": null,
+          "episode": 6,
+          "mutation_activations": {},
+          "mutation_effects": {},
+          "observed_training_updates_before_episode": 60,
+          "original_reward_return": 28.07023379642665,
+          "selected_fuzzy_steps": null,
+          "steps": 1000,
+          "training_return": 28.07023379642665
+        },
+        {
+          "case": {
+            "parameters": {
+              "initial_force_x": 659.9723046260983,
+              "initial_force_y": 147.61780721369905
+            },
+            "seed": 1958301805
+          },
+          "compliance": null,
+          "episode": 7,
+          "mutation_activations": {},
+          "mutation_effects": {},
+          "observed_training_updates_before_episode": 70,
+          "original_reward_return": 23.019001343759157,
+          "selected_fuzzy_steps": null,
+          "steps": 1000,
+          "training_return": 23.019001343759157
+        },
+        {
+          "case": {
+            "parameters": {
+              "initial_force_x": 805.766983671476,
+              "initial_force_y": 184.6885772468113
+            },
+            "seed": 11200125
+          },
+          "compliance": null,
+          "episode": 8,
+          "mutation_activations": {},
+          "mutation_effects": {},
+          "observed_training_updates_before_episode": 80,
+          "original_reward_return": -11.548982472669238,
+          "selected_fuzzy_steps": null,
+          "steps": 179,
+          "training_return": -11.548982472669238
+        },
+        {
+          "case": {
+            "parameters": {
+              "initial_force_x": -554.5284964432803,
+              "initial_force_y": -735.3508051906579
+            },
+            "seed": 2171853496
+          },
+          "compliance": null,
+          "episode": 9,
+          "mutation_activations": {},
+          "mutation_effects": {},
+          "observed_training_updates_before_episode": 90,
+          "original_reward_return": -22.888005378286934,
+          "selected_fuzzy_steps": null,
+          "steps": 132,
+          "training_return": -22.888005378286934
+        }
+      ],
+      "observed_seconds_lower_bound": 666.1028166280012,
+      "origin": "verified_pretrained_weights_fresh_optimizer_fresh_replay",
+      "phase": "complete",
+      "previous_commit": {
+        "checkpoint": "checkpoint_000030.pt",
+        "checkpoint_sha256": "538a3990db9634a52afe7157ff01a68cdcb196ec181950675f5025aa0e47b4e8",
+        "sequence": 30
+      },
+      "replay_episodes_retained": 10,
+      "reused": true,
+      "root": "/content/drive/MyDrive/mbrl-testing-revision/muzero_lunarlander/muzero_lunarlander_reconstructed_0825bd_v1/native_assets/7b99fb7cb426ed44e6a0310d261b3f89c24609465f0ebc5500c53d3c80791c63",
+      "schema": "native_training_commit_v1",
+      "sequence": 31,
+      "spec": {
+        "claim_scope": "continuation_window",
+        "environment": {},
+        "learner_version": "muzero_synchronous_continuation_v1",
+        "learning": {
+          "batch_size": 16,
+          "checkpoint_updates": 10,
+          "gradient_scale": 0.5,
+          "learning_rate": 0.0005,
+          "max_grad_norm": 10.0,
+          "optimizer": "Adam",
+          "origin": "verified_pretrained_weights_fresh_optimizer_fresh_replay",
+          "replay_capacity_episodes": 100,
+          "root_exploration_noise": true,
+          "scope": "continuation_window",
+          "source_note": "MuZero recurrent loss; finite synchronous continuation adaptation, not historical from-start reproduction",
+          "td_steps": 10,
+          "training_episodes": 10,
+          "training_temperature": 1.0,
+          "unroll_steps": 5,
+          "updates_per_episode": 10,
+          "value_loss_weight": 0.25,
+          "weight_decay": 0.0001
+        },
+        "mutations": [
+          {
+            "discount": 0.9,
+            "operator": "SDF"
+          }
+        ],
+        "origin_checkpoint": "e35caa344e5128ff087e7c4c65e6a202a4f9a3f5f57ddc24aa3f9f55a027e3db",
+        "reward_policy": null,
+        "source_identity": "3441c9468e206c6f0abff269951fbb7dc522b00ef69e9de080a46fb6f98ea0c6",
+        "subject_id": "muzero_lunarlander_2a58726bd07b30d05b1d",
+        "subject_identity": "2a58726bd07b30d05b1d93aa7b270055c7262888e242340f11fe87dabcd3079c",
+        "training_instance_id": "7b99fb7cb426ed44e6a0310d261b3f89c24609465f0ebc5500c53d3c80791c63",
+        "training_seed": 2786211399,
+        "training_stream": {
+          "episode_seed_derivation": "sha256(training_seed,episode_index)",
+          "matched_prefix": "original/mutant share reset and search seeds; policy-dependent trajectories may diverge"
+        }
+      },
+      "status": "complete",
+      "timing_incomplete": false,
+      "training_environment_inputs": [
+        {
+          "parameters": {
+            "initial_force_x": -893.0468705457853,
+            "initial_force_y": 818.9556612707283
+          },
+          "seed": 4093422014
+        },
+        {
+          "parameters": {
+            "initial_force_x": 933.2687223820344,
+            "initial_force_y": 466.85377608769386
+          },
+          "seed": 4035262767
+        },
+        {
+          "parameters": {
+            "initial_force_x": 212.7145345549793,
+            "initial_force_y": 368.7047393558021
+          },
+          "seed": 2999231559
+        },
+        {
+          "parameters": {
+            "initial_force_x": 674.4891049110904,
+            "initial_force_y": 133.7709593539255
+          },
+          "seed": 2705020768
+        },
+        {
+          "parameters": {
+            "initial_force_x": -8.914672820853525,
+            "initial_force_y": 815.3880097611566
+          },
+          "seed": 40149198
+        },
+        {
+          "parameters": {
+            "initial_force_x": -470.91863171670377,
+            "initial_force_y": -577.3077872369004
+          },
+          "seed": 3013428154
+        },
+        {
+          "parameters": {
+            "initial_force_x": 71.75590035385449,
+            "initial_force_y": 66.186690669673
+          },
+          "seed": 935857326
+        },
+        {
+          "parameters": {
+            "initial_force_x": 659.9723046260983,
+            "initial_force_y": 147.61780721369905
+          },
+          "seed": 1958301805
+        },
+        {
+          "parameters": {
+            "initial_force_x": 805.766983671476,
+            "initial_force_y": 184.6885772468113
+          },
+          "seed": 11200125
+        },
+        {
+          "parameters": {
+            "initial_force_x": -554.5284964432803,
+            "initial_force_y": -735.3508051906579
+          },
+          "seed": 2171853496
+        }
+      ],
+      "training_instance_id": "7b99fb7cb426ed44e6a0310d261b3f89c24609465f0ebc5500c53d3c80791c63",
+      "updates": 100
+    },
+    "bfec06d1c2499b58883b6181f57fad2634f971a8448b92c920ebea0286977963": {
+      "_amendment_asset_verification": {
+        "checkpoint_deserialized": false,
+        "checkpoint_path": "/content/drive/MyDrive/mbrl-testing-revision/muzero_lunarlander/muzero_lunarlander_reconstructed_0825bd_v1/native_assets/bfec06d1c2499b58883b6181f57fad2634f971a8448b92c920ebea0286977963/checkpoint_prefix.pt",
+        "checkpoint_sha256_verified": true,
+        "inference_weights_staged": true,
+        "local_weights_reused": false,
+        "metadata_path": "/content/drive/MyDrive/mbrl-testing-revision/muzero_lunarlander/muzero_lunarlander_reconstructed_0825bd_v1/native_assets/bfec06d1c2499b58883b6181f57fad2634f971a8448b92c920ebea0286977963/complete.json",
+        "metadata_sha256": "eaf6610db95f3d6f3004cf0c944d497fd24f59f3a860b055cb484692bf8fb153",
+        "native_training_performed": false
+      },
+      "additional_native_training_seconds": 0.0,
+      "checkpoint": "checkpoint_prefix.pt",
+      "checkpoint_sha256": "d9360d970f8d6e371ad81aebb4fba2dd15a143f45eef9d99b3cdede859246119",
+      "cost_attribution": "all prefix physical training charged once to original; mutant incurs only import/persistence",
+      "episodes": 5,
+      "inference_weights": "inference_weights.pt",
+      "inference_weights_sha256": "5dfed961237b61c8454607b862c0cf2e4d2c47eebf5e0bc78a573688a0092610",
+      "learning_logs": [
+        {
+          "case": {
+            "parameters": {
+              "initial_force_x": -893.0468705457853,
+              "initial_force_y": 818.9556612707283
+            },
+            "seed": 4093422014
+          },
+          "compliance": null,
+          "episode": 0,
+          "mutation_activations": {},
+          "mutation_effects": {},
+          "observed_training_updates_before_episode": 0,
+          "original_reward_return": 87.70816493042983,
+          "selected_fuzzy_steps": null,
+          "steps": 485,
+          "training_return": 87.70816493042983
+        },
+        {
+          "case": {
+            "parameters": {
+              "initial_force_x": 933.2687223820344,
+              "initial_force_y": 466.85377608769386
+            },
+            "seed": 4035262767
+          },
+          "compliance": null,
+          "episode": 1,
+          "mutation_activations": {},
+          "mutation_effects": {},
+          "observed_training_updates_before_episode": 10,
+          "original_reward_return": 5.750455825195868,
+          "selected_fuzzy_steps": null,
+          "steps": 430,
+          "training_return": 5.750455825195868
+        },
+        {
+          "case": {
+            "parameters": {
+              "initial_force_x": 212.7145345549793,
+              "initial_force_y": 368.7047393558021
+            },
+            "seed": 2999231559
+          },
+          "compliance": null,
+          "episode": 2,
+          "mutation_activations": {},
+          "mutation_effects": {},
+          "observed_training_updates_before_episode": 20,
+          "original_reward_return": 71.90735003805494,
+          "selected_fuzzy_steps": null,
+          "steps": 440,
+          "training_return": 71.90735003805494
+        },
+        {
+          "case": {
+            "parameters": {
+              "initial_force_x": 674.4891049110904,
+              "initial_force_y": 133.7709593539255
+            },
+            "seed": 2705020768
+          },
+          "compliance": null,
+          "episode": 3,
+          "mutation_activations": {},
+          "mutation_effects": {},
+          "observed_training_updates_before_episode": 30,
+          "original_reward_return": -4.971269150828739,
+          "selected_fuzzy_steps": null,
+          "steps": 345,
+          "training_return": -4.971269150828739
+        },
+        {
+          "case": {
+            "parameters": {
+              "initial_force_x": -8.914672820853525,
+              "initial_force_y": 815.3880097611566
+            },
+            "seed": 40149198
+          },
+          "compliance": null,
+          "episode": 4,
+          "mutation_activations": {},
+          "mutation_effects": {},
+          "observed_training_updates_before_episode": 40,
+          "original_reward_return": 72.01507753033461,
+          "selected_fuzzy_steps": null,
+          "steps": 462,
+          "training_return": 72.01507753033461
+        }
+      ],
+      "observed_seconds_lower_bound": 189.73664416399697,
+      "prefix_reused_from": "f85e09ee0712fca534ba9277f339dc75a2e1784b1201500f2e5b9c1374916c9a",
+      "replay_episodes_retained": 5,
+      "reused": true,
+      "root": "/tmp/lunar_muprl_cap1201_0d08f21e541a70e89426/work/muprl_cap1201_assets/bfec06d1c2499b58883b6181f57fad2634f971a8448b92c920ebea0286977963",
+      "spec": {
+        "claim_scope": "continuation_window",
+        "environment": {},
+        "learner_version": "muzero_synchronous_continuation_v1",
+        "learning": {
+          "batch_size": 16,
+          "checkpoint_updates": 10,
+          "gradient_scale": 0.5,
+          "learning_rate": 0.0005,
+          "max_grad_norm": 10.0,
+          "optimizer": "Adam",
+          "origin": "verified_pretrained_weights_fresh_optimizer_fresh_replay",
+          "replay_capacity_episodes": 100,
+          "root_exploration_noise": true,
+          "scope": "continuation_window",
+          "source_note": "MuZero recurrent loss; finite synchronous continuation adaptation, not historical from-start reproduction",
+          "td_steps": 10,
+          "training_episodes": 10,
+          "training_temperature": 1.0,
+          "unroll_steps": 5,
+          "updates_per_episode": 10,
+          "value_loss_weight": 0.25,
+          "weight_decay": 0.0001
+        },
+        "mutations": [
+          {
+            "fraction": 0.5,
+            "operator": "NEI"
+          }
+        ],
+        "origin_checkpoint": "e35caa344e5128ff087e7c4c65e6a202a4f9a3f5f57ddc24aa3f9f55a027e3db",
+        "reward_policy": null,
+        "source_identity": "3441c9468e206c6f0abff269951fbb7dc522b00ef69e9de080a46fb6f98ea0c6",
+        "subject_id": "muzero_lunarlander_2a58726bd07b30d05b1d",
+        "subject_identity": "2a58726bd07b30d05b1d93aa7b270055c7262888e242340f11fe87dabcd3079c",
+        "training_instance_id": "bfec06d1c2499b58883b6181f57fad2634f971a8448b92c920ebea0286977963",
+        "training_seed": 2786211399,
+        "training_stream": {
+          "episode_seed_derivation": "sha256(training_seed,episode_index)",
+          "matched_prefix": "original/mutant share reset and search seeds; policy-dependent trajectories may diverge"
+        }
+      },
+      "status": "complete",
+      "timing_incomplete": false,
+      "training_environment_inputs": [
+        {
+          "parameters": {
+            "initial_force_x": -893.0468705457853,
+            "initial_force_y": 818.9556612707283
+          },
+          "seed": 4093422014
+        },
+        {
+          "parameters": {
+            "initial_force_x": 933.2687223820344,
+            "initial_force_y": 466.85377608769386
+          },
+          "seed": 4035262767
+        },
+        {
+          "parameters": {
+            "initial_force_x": 212.7145345549793,
+            "initial_force_y": 368.7047393558021
+          },
+          "seed": 2999231559
+        },
+        {
+          "parameters": {
+            "initial_force_x": 674.4891049110904,
+            "initial_force_y": 133.7709593539255
+          },
+          "seed": 2705020768
+        },
+        {
+          "parameters": {
+            "initial_force_x": -8.914672820853525,
+            "initial_force_y": 815.3880097611566
+          },
+          "seed": 40149198
+        }
+      ],
+      "training_instance_id": "bfec06d1c2499b58883b6181f57fad2634f971a8448b92c920ebea0286977963",
+      "updates": 50
+    },
+    "f85e09ee0712fca534ba9277f339dc75a2e1784b1201500f2e5b9c1374916c9a": {
+      "_amendment_asset_verification": {
+        "checkpoint_deserialized": false,
+        "checkpoint_path": "/content/drive/MyDrive/mbrl-testing-revision/muzero_lunarlander/muzero_lunarlander_reconstructed_0825bd_v1/native_assets/f85e09ee0712fca534ba9277f339dc75a2e1784b1201500f2e5b9c1374916c9a/checkpoint_000031.pt",
+        "checkpoint_sha256_verified": true,
+        "inference_weights_staged": true,
+        "local_weights_reused": false,
+        "metadata_path": "/content/drive/MyDrive/mbrl-testing-revision/muzero_lunarlander/muzero_lunarlander_reconstructed_0825bd_v1/native_assets/f85e09ee0712fca534ba9277f339dc75a2e1784b1201500f2e5b9c1374916c9a/complete.json",
+        "metadata_sha256": "36a8c240c77c14144a32c9c09dfab237963f3c09d1297141612f36c3b476c001",
+        "native_training_performed": false
+      },
+      "activation_replacements": 0,
+      "checkpoint": "checkpoint_000031.pt",
+      "checkpoint_sha256": "f6c1fff5cccbefe3a52e87f5465106ebe31aebfd40009f92c3ee08b9834aa710",
+      "completed_at_unix": 1794835094.0395856,
+      "episodes": 10,
+      "inference_weights": "inference_weights.pt",
+      "inference_weights_sha256": "7bb24c8248b36ab0e1b270ce0b80853b36d154b52e0b58801fbf3c470f1b6b95",
+      "learning_logs": [
+        {
+          "case": {
+            "parameters": {
+              "initial_force_x": -893.0468705457853,
+              "initial_force_y": 818.9556612707283
+            },
+            "seed": 4093422014
+          },
+          "compliance": null,
+          "episode": 0,
+          "mutation_activations": {},
+          "mutation_effects": {},
+          "observed_training_updates_before_episode": 0,
+          "original_reward_return": 87.70816493042983,
+          "selected_fuzzy_steps": null,
+          "steps": 485,
+          "training_return": 87.70816493042983
+        },
+        {
+          "case": {
+            "parameters": {
+              "initial_force_x": 933.2687223820344,
+              "initial_force_y": 466.85377608769386
+            },
+            "seed": 4035262767
+          },
+          "compliance": null,
+          "episode": 1,
+          "mutation_activations": {},
+          "mutation_effects": {},
+          "observed_training_updates_before_episode": 10,
+          "original_reward_return": 5.750455825195868,
+          "selected_fuzzy_steps": null,
+          "steps": 430,
+          "training_return": 5.750455825195868
+        },
+        {
+          "case": {
+            "parameters": {
+              "initial_force_x": 212.7145345549793,
+              "initial_force_y": 368.7047393558021
+            },
+            "seed": 2999231559
+          },
+          "compliance": null,
+          "episode": 2,
+          "mutation_activations": {},
+          "mutation_effects": {},
+          "observed_training_updates_before_episode": 20,
+          "original_reward_return": 71.90735003805494,
+          "selected_fuzzy_steps": null,
+          "steps": 440,
+          "training_return": 71.90735003805494
+        },
+        {
+          "case": {
+            "parameters": {
+              "initial_force_x": 674.4891049110904,
+              "initial_force_y": 133.7709593539255
+            },
+            "seed": 2705020768
+          },
+          "compliance": null,
+          "episode": 3,
+          "mutation_activations": {},
+          "mutation_effects": {},
+          "observed_training_updates_before_episode": 30,
+          "original_reward_return": -4.971269150828739,
+          "selected_fuzzy_steps": null,
+          "steps": 345,
+          "training_return": -4.971269150828739
+        },
+        {
+          "case": {
+            "parameters": {
+              "initial_force_x": -8.914672820853525,
+              "initial_force_y": 815.3880097611566
+            },
+            "seed": 40149198
+          },
+          "compliance": null,
+          "episode": 4,
+          "mutation_activations": {},
+          "mutation_effects": {},
+          "observed_training_updates_before_episode": 40,
+          "original_reward_return": 72.01507753033461,
+          "selected_fuzzy_steps": null,
+          "steps": 462,
+          "training_return": 72.01507753033461
+        },
+        {
+          "case": {
+            "parameters": {
+              "initial_force_x": -470.91863171670377,
+              "initial_force_y": -577.3077872369004
+            },
+            "seed": 3013428154
+          },
+          "compliance": null,
+          "episode": 5,
+          "mutation_activations": {},
+          "mutation_effects": {},
+          "observed_training_updates_before_episode": 50,
+          "original_reward_return": 73.67572273071903,
+          "selected_fuzzy_steps": null,
+          "steps": 479,
+          "training_return": 73.67572273071903
+        },
+        {
+          "case": {
+            "parameters": {
+              "initial_force_x": 71.75590035385449,
+              "initial_force_y": 66.186690669673
+            },
+            "seed": 935857326
+          },
+          "compliance": null,
+          "episode": 6,
+          "mutation_activations": {},
+          "mutation_effects": {},
+          "observed_training_updates_before_episode": 60,
+          "original_reward_return": -11.644942259988907,
+          "selected_fuzzy_steps": null,
+          "steps": 393,
+          "training_return": -11.644942259988907
+        },
+        {
+          "case": {
+            "parameters": {
+              "initial_force_x": 659.9723046260983,
+              "initial_force_y": 147.61780721369905
+            },
+            "seed": 1958301805
+          },
+          "compliance": null,
+          "episode": 7,
+          "mutation_activations": {},
+          "mutation_effects": {},
+          "observed_training_updates_before_episode": 70,
+          "original_reward_return": 77.439720922426,
+          "selected_fuzzy_steps": null,
+          "steps": 504,
+          "training_return": 77.439720922426
+        },
+        {
+          "case": {
+            "parameters": {
+              "initial_force_x": 805.766983671476,
+              "initial_force_y": 184.6885772468113
+            },
+            "seed": 11200125
+          },
+          "compliance": null,
+          "episode": 8,
+          "mutation_activations": {},
+          "mutation_effects": {},
+          "observed_training_updates_before_episode": 80,
+          "original_reward_return": 80.79611906605054,
+          "selected_fuzzy_steps": null,
+          "steps": 520,
+          "training_return": 80.79611906605054
+        },
+        {
+          "case": {
+            "parameters": {
+              "initial_force_x": -554.5284964432803,
+              "initial_force_y": -735.3508051906579
+            },
+            "seed": 2171853496
+          },
+          "compliance": null,
+          "episode": 9,
+          "mutation_activations": {},
+          "mutation_effects": {},
+          "observed_training_updates_before_episode": 90,
+          "original_reward_return": 80.41980416193577,
+          "selected_fuzzy_steps": null,
+          "steps": 432,
+          "training_return": 80.41980416193577
+        }
+      ],
+      "observed_seconds_lower_bound": 395.6946959199995,
+      "origin": "verified_pretrained_weights_fresh_optimizer_fresh_replay",
+      "phase": "complete",
+      "previous_commit": {
+        "checkpoint": "checkpoint_000030.pt",
+        "checkpoint_sha256": "78c8e2529e2c9c2e5b1668bac8852a49ed01198da376fa33dadd4a364df786e6",
+        "sequence": 30
+      },
+      "replay_episodes_retained": 10,
+      "reused": true,
+      "root": "/tmp/lunar_muprl_cap1201_0d08f21e541a70e89426/work/muprl_cap1201_assets/f85e09ee0712fca534ba9277f339dc75a2e1784b1201500f2e5b9c1374916c9a",
+      "schema": "native_training_commit_v1",
+      "sequence": 31,
+      "spec": {
+        "claim_scope": "continuation_window",
+        "environment": {},
+        "learner_version": "muzero_synchronous_continuation_v1",
+        "learning": {
+          "batch_size": 16,
+          "checkpoint_updates": 10,
+          "gradient_scale": 0.5,
+          "learning_rate": 0.0005,
+          "max_grad_norm": 10.0,
+          "optimizer": "Adam",
+          "origin": "verified_pretrained_weights_fresh_optimizer_fresh_replay",
+          "replay_capacity_episodes": 100,
+          "root_exploration_noise": true,
+          "scope": "continuation_window",
+          "source_note": "MuZero recurrent loss; finite synchronous continuation adaptation, not historical from-start reproduction",
+          "td_steps": 10,
+          "training_episodes": 10,
+          "training_temperature": 1.0,
+          "unroll_steps": 5,
+          "updates_per_episode": 10,
+          "value_loss_weight": 0.25,
+          "weight_decay": 0.0001
+        },
+        "mutations": [],
+        "origin_checkpoint": "e35caa344e5128ff087e7c4c65e6a202a4f9a3f5f57ddc24aa3f9f55a027e3db",
+        "reward_policy": null,
+        "source_identity": "3441c9468e206c6f0abff269951fbb7dc522b00ef69e9de080a46fb6f98ea0c6",
+        "subject_id": "muzero_lunarlander_2a58726bd07b30d05b1d",
+        "subject_identity": "2a58726bd07b30d05b1d93aa7b270055c7262888e242340f11fe87dabcd3079c",
+        "training_instance_id": "f85e09ee0712fca534ba9277f339dc75a2e1784b1201500f2e5b9c1374916c9a",
+        "training_seed": 2786211399,
+        "training_stream": {
+          "episode_seed_derivation": "sha256(training_seed,episode_index)",
+          "matched_prefix": "original/mutant share reset and search seeds; policy-dependent trajectories may diverge"
+        }
+      },
+      "status": "complete",
+      "timing_incomplete": false,
+      "training_environment_inputs": [
+        {
+          "parameters": {
+            "initial_force_x": -893.0468705457853,
+            "initial_force_y": 818.9556612707283
+          },
+          "seed": 4093422014
+        },
+        {
+          "parameters": {
+            "initial_force_x": 933.2687223820344,
+            "initial_force_y": 466.85377608769386
+          },
+          "seed": 4035262767
+        },
+        {
+          "parameters": {
+            "initial_force_x": 212.7145345549793,
+            "initial_force_y": 368.7047393558021
+          },
+          "seed": 2999231559
+        },
+        {
+          "parameters": {
+            "initial_force_x": 674.4891049110904,
+            "initial_force_y": 133.7709593539255
+          },
+          "seed": 2705020768
+        },
+        {
+          "parameters": {
+            "initial_force_x": -8.914672820853525,
+            "initial_force_y": 815.3880097611566
+          },
+          "seed": 40149198
+        },
+        {
+          "parameters": {
+            "initial_force_x": -470.91863171670377,
+            "initial_force_y": -577.3077872369004
+          },
+          "seed": 3013428154
+        },
+        {
+          "parameters": {
+            "initial_force_x": 71.75590035385449,
+            "initial_force_y": 66.186690669673
+          },
+          "seed": 935857326
+        },
+        {
+          "parameters": {
+            "initial_force_x": 659.9723046260983,
+            "initial_force_y": 147.61780721369905
+          },
+          "seed": 1958301805
+        },
+        {
+          "parameters": {
+            "initial_force_x": 805.766983671476,
+            "initial_force_y": 184.6885772468113
+          },
+          "seed": 11200125
+        },
+        {
+          "parameters": {
+            "initial_force_x": -554.5284964432803,
+            "initial_force_y": -735.3508051906579
+          },
+          "seed": 2171853496
+        }
+      ],
+      "training_instance_id": "f85e09ee0712fca534ba9277f339dc75a2e1784b1201500f2e5b9c1374916c9a",
+      "updates": 100
+    }
+  },
+  "production_episodes_during_preparation": 0,
+  "runtime_install_receipt": {
+    "adapter_sha256": "143a8ffe4b112758c602be8bd8c1b9df12379753713f18f19fafc679e065dc4f",
+    "adapter_version": "1.0.2",
+    "backend_identity": "adc2f7cff5887a879b2e8c4bf5fd6dd6155e65e5f8cac649b7981a91b725aed2",
+    "features": [
+      "direct_single_device_forward_with_original_wrappers_and_hooks",
+      "immutable_float32_support_cache",
+      "single_policy_vector_host_copy_then_original_cpu_softmax",
+      "one_ucb_evaluation_per_child_preserving_tie_choice",
+      "bounded_decision_integrity_reductions_with_exception_flush"
+    ],
+    "identity": {
+      "adapter_sha256": "143a8ffe4b112758c602be8bd8c1b9df12379753713f18f19fafc679e065dc4f",
+      "adapter_version": "1.0.2",
+      "checkpoint_sha256": "e35caa344e5128ff087e7c4c65e6a202a4f9a3f5f57ddc24aa3f9f55a027e3db",
+      "config": {
+        "action_space": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "discount": 0.999,
+        "encoding_size": 10,
+        "fc_dynamics_layers": [
+          64
+        ],
+        "fc_policy_layers": [
+          64
+        ],
+        "fc_representation_layers": [],
+        "fc_reward_layers": [
+          64
+        ],
+        "fc_value_layers": [
+          64
+        ],
+        "network": "fullyconnected",
+        "num_simulations": 50,
+        "observation_shape": [
+          1,
+          1,
+          8
+        ],
+        "pb_c_base": 19652,
+        "pb_c_init": 1.25,
+        "players": [
+          0
+        ],
+        "root_dirichlet_alpha": 0.25,
+        "root_exploration_fraction": 0.25,
+        "stacked_observations": 0,
+        "support_size": 10
+      },
+      "controller_id": "d82ff083d05241bc11320bf050117f940f9dd39f4739e59dbb84c46960d35bee",
+      "features": [
+        "direct_single_device_forward_with_original_wrappers_and_hooks",
+        "immutable_float32_support_cache",
+        "single_policy_vector_host_copy_then_original_cpu_softmax",
+        "one_ucb_evaluation_per_child_preserving_tie_choice",
+        "bounded_decision_integrity_reductions_with_exception_flush"
+      ],
+      "runtime": {
+        "cpu_kernel_capability": "AVX512",
+        "cuda_matmul_allow_tf32": false,
+        "cudnn_allow_tf32": true,
+        "default_dtype": "torch.float32",
+        "deterministic_algorithms": false,
+        "device": "cpu",
+        "device_type": "cpu",
+        "float32_matmul_precision": "highest",
+        "machine": "x86_64",
+        "mkldnn_enabled": true,
+        "numpy_version": "2.4.6",
+        "python_version": "3.13.16",
+        "torch_build_fingerprint_policy": "cpu_build_section_boundaries_v2",
+        "torch_build_sha256": "9d29e9e1a046894abcdb334e76baebff25909ae99da26bd3fec41348fb758a66",
+        "torch_compiled_cuda": "13.0",
+        "torch_git_version": "5c4886908584029761b579af026dcfb627c84070",
+        "torch_interop_threads": 1,
+        "torch_threads": 1,
+        "torch_version": "2.14.1+cu130"
+      },
+      "schema": "lunar_acceleration_backend_v1",
+      "subject_id": "muzero_lunarlander_2a58726bd07b30d05b1d",
+      "subject_runtime_sha256": "39d5b22dd7d9061788d697a9a3267778255f2d8e9127e9d9d8a4edb073c043f5",
+      "vendor_files": {
+        "models.py": "649188948d72b9b0a83016cc3048992cfd614482a53f0737619e0bfbaed2d0d4",
+        "self_play.py": "7b8779c94cba140ebcbc9101f1ad45ae9249842f0d540e43153c42abd6750c3b"
+      },
+      "weights_sha256": "e63aa4af1cfb7c6ef7e464e356628a1cc2fc4784ce98c92f8d96d9f66165496c"
+    },
+    "runtime_evidence": {
+      "scope": "Unmodified process configuration evidence; conditional unused accelerator runtime details do not define CPU execution identity.",
+      "torch_configuration_raw": "PyTorch built with:\n  - GCC 13.3\n  - C++ Version: 202002\n  - Intel(R) oneAPI Math Kernel Library Version 2024.2-Product Build 20240605 for Intel(R) 64 architecture applications\n  - Intel(R) MKL-DNN v3.12.0 (Git Hash 80afa71049cd69a3df32adcccb623b12cd7baa22)\n  - OpenMP 201511 (a.k.a. OpenMP 4.5)\n  - LAPACK is enabled (usually provided by MKL)\n  - NNPACK is enabled\n  - CPU capability usage: AVX512\n  - Build settings: BLAS_INFO=mkl, BUILD_TYPE=Release, COMMIT_SHA=5c4886908584029761b579af026dcfb627c84070, CUDA_FLAGS= -DLIBCUDACXX_ENABLE_SIMPLIFIED_COMPLEX_OPERATIONS -Xfatbin -compress-all -DONNX_NAMESPACE=onnx_torch -gencode arch=compute_75,code=sm_75 -gencode arch=compute_80,code=sm_80 -gencode arch=compute_86,code=sm_86 -gencode arch=compute_90,code=sm_90 -gencode arch=compute_100,code=sm_100 -gencode arch=compute_120,code=sm_120 -Xcudafe --diag_suppress=cc_clobber_ignored,--diag_suppress=field_without_dll_interface,--diag_suppress=base_class_has_different_dll_interface,--diag_suppress=dll_interface_conflict_none_assumed,--diag_suppress=dll_interface_conflict_dllexport_assumed,--diag_suppress=bad_friend_decl --expt-relaxed-constexpr --expt-extended-lambda -Xfatbin -compress-all --threads 2 -compress-mode=size -Wno-deprecated-gpu-targets --expt-extended-lambda -DCUB_WRAPPED_NAMESPACE=at_cuda_detail -DDISABLE_CUSPARSE_DEPRECATED -DCUDA_HAS_FP16=1 -D__CUDA_NO_HALF_OPERATORS__ -D__CUDA_NO_HALF_CONVERSIONS__ -D__CUDA_NO_HALF2_OPERATORS__ -D__CUDA_NO_BFLOAT16_CONVERSIONS__ -DC10_NODEPRECATED, CUDA_VERSION=13.0, CUDNN_VERSION=9.24.0, CXX_COMPILER=/opt/rh/gcc-toolset-13/root/usr/bin/c++, CXX_FLAGS= -fvisibility-inlines-hidden -DUSE_PTHREADPOOL -DNDEBUG -DUSE_KINETO -DHAS_CUPTI -DUSE_FBGEMM -DUSE_MSLK -DUSE_PYTORCH_QNNPACK -DSYMBOLICATE_MOBILE_DEBUG_HANDLE -O2 -fPIC -DC10_NODEPRECATED -Wall -Wextra -Werror=return-type -Werror=non-virtual-dtor -Werror=range-loop-construct -Werror=bool-operation -Wnarrowing -Wno-missing-field-initializers -Wno-unknown-pragmas -Wno-unused-parameter -Wno-strict-overflow -Wno-strict-aliasing -Wno-stringop-overflow -Wsuggest-override -Wno-psabi -Wno-error=old-style-cast -faligned-new -Wno-maybe-uninitialized -fno-math-errno -fno-trapping-math -Werror=format -Wno-dangling-reference -Wno-error=dangling-reference -Wno-stringop-overflow, LAPACK_INFO=mkl, PERF_WITH_AVX=1, PERF_WITH_AVX2=1, TORCH_VERSION=2.14.1, USE_CUDA=1, USE_CUDNN=ON, USE_CUSPARSELT=1, USE_GFLAGS=OFF, USE_GLOG=OFF, USE_GLOO=ON, USE_HIPSPARSELT=OFF, USE_MKL=ON, USE_MKLDNN=ON, USE_MPI=OFF, USE_NCCL=ON, USE_NNPACK=ON, USE_OPENMP=ON, USE_ROCM=OFF, USE_ROCM_KERNEL_ASSERT=OFF, USE_XCCL=OFF, USE_XPU=OFF, \n",
+      "torch_configuration_raw_sha256": "9d29e9e1a046894abcdb334e76baebff25909ae99da26bd3fec41348fb758a66"
+    },
+    "schema": "lunar_acceleration_install_receipt_v1",
+    "scope": "Engineering execution metadata; original scientific identities, budgets, and vendor source are retained.",
+    "validation_required": "Match this backend_identity to a passed parent parity report before production."
+  },
+  "saved_observations": {
+    "count": 8,
+    "provenance": {
+      "capsule_member": "evidence/study/units/125883bfb6127f196e0b/events/001156_1f5c101140f8a1046d0cdb50933d9dc8ee41c78b23b7654a221a8136aeb6bc39.json.gz",
+      "compressed_sha256": "44298ff03117752743d3b1a71e8dbe07661c40a63cfb659017d1c3be6860dc7d",
+      "event_payload_sha256": "1f5c101140f8a1046d0cdb50933d9dc8ee41c78b23b7654a221a8136aeb6bc39",
+      "observation_indices": [
+        0,
+        62,
+        125,
+        187,
+        250,
+        312,
+        375,
+        437
+      ],
+      "purpose": "Reference versus accelerated CPU MCTS parity; not a claim of exhaustive or cross-hardware equivalence"
+    },
+    "sha256": "2fb2b8771133e7a01dc7802f26563513f976d6f8bdefcd8e3ef24e916b0f921b"
+  },
+  "schema": "lunar_muprl_runtime_v1",
+  "single_worker": true,
+  "source": {
+    "file_count": 23,
+    "files": {
+      "src/lunar_revision/__init__.py": "0dd366b38cd4afdb2754fdd45a3200d1162db8bcf2b31bf97109ccd462acc95c",
+      "src/lunar_revision/analysis.py": "b976e2507cbad26abc984f4ea20e1e990183b1990758ede34ae2500cbec59013",
+      "src/lunar_revision/campaign.py": "1a368c0c3c52583c7151ba65840904f720ad2f1f3cfcfa822dd72f763fccfd95",
+      "src/lunar_revision/config.py": "7dc4552a8d71291789d16bdd0486c6644b1baf7836f4ca86fe0ee6f7cea71eca",
+      "src/lunar_revision/context.py": "adfb4cec529a76145f40f383bd3d4670d7d7b1e120ad17d5608392f0306a4b52",
+      "src/lunar_revision/environment.py": "b14e7529e0b7d64ee018cc26a640a764d00b2451db055800c9f36119a4bd1ba0",
+      "src/lunar_revision/io.py": "650ba13334ba1fa07fe1a9137b1190cfb783119dad26fa4b09a183986472f235",
+      "src/lunar_revision/native_frameworks.py": "e935c244f17a27fcb9114ddaee0009bc8236985d209608794a0b0efc031f2b8e",
+      "src/lunar_revision/native_learning.py": "397bb974cbc267b51ce332aa8b2f34d9d0335a92bed996866b8ce10db2a898ca",
+      "src/lunar_revision/native_statistics.py": "3d8ea26c8ee893c74f430e18f2a0abb903fd4a4dfc1d6470df759b4564728823",
+      "src/lunar_revision/persistence.py": "191f903a09cafa21b7af4cfe1be419697784c791186ecbef554f26af57503af9",
+      "src/lunar_revision/progress.py": "43cd82ebfa6719c4c2b9f40611f46c4bc8718980c5facb5ae9673d98f9da0d42",
+      "src/lunar_revision/provenance.py": "bd47a86b6d8d1e5e18d2114449c6481a5283ac827b56cb5abf3284874af1017a",
+      "src/lunar_revision/search_frameworks.py": "88941906124adb989f3d7a60220c302e3555838d3716a6c2b8354778698f6daa",
+      "src/lunar_revision/search_support.py": "34504314f342d96a3fc59406fa0d25e7d00f54226088f969c64c3458ca22c62d",
+      "src/lunar_revision/subject.py": "39d5b22dd7d9061788d697a9a3267778255f2d8e9127e9d9d8a4edb073c043f5",
+      "src/lunar_revision/visual_style.py": "9db9f8aadba1c94475e486280f974c221285f37ae94b09dd301fe147b7a338d0",
+      "vendor/muzero_general_0825bd/SOURCE_MANIFEST.json": "489b4a9b47149d2f0b3e1f926159119b48931df05d6da71e068f8ff000773c9d",
+      "vendor/muzero_general_0825bd/games/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "vendor/muzero_general_0825bd/games/abstract_game.py": "b33830eacf6b6e91646e6b72d9ba79abc2daaf58f61e18fae849ef7e380456bd",
+      "vendor/muzero_general_0825bd/games/lunarlander.py": "5ce3a640afef27922a969ead1254807595a1765abd1034b973fa76ad0896807c",
+      "vendor/muzero_general_0825bd/models.py": "649188948d72b9b0a83016cc3048992cfd614482a53f0737619e0bfbaed2d0d4",
+      "vendor/muzero_general_0825bd/self_play.py": "7b8779c94cba140ebcbc9101f1ad45ae9249842f0d540e43153c42abd6750c3b"
+    },
+    "package_root": "/tmp/lunar_muprl_resume_source_57cf485af3418efc77ae/scientific_source",
+    "passed": true,
+    "source_id": "88e8e479f53a4cc19ea9cc7d75390ffbba9e9a9027632ea5c825d4cab741aa37"
+  },
+  "statistics_verification": {
+    "contingency_tables_checked": 286,
+    "decision_comparisons": "All native Fisher and paired McNemar decisions at alpha=0.05",
+    "matched_cases_per_suite": 10,
+    "maximum_absolute_p_value_error": 1.1102230246251565e-16,
+    "passed": true,
+    "scipy_version": "1.17.0",
+    "scope": "Complete binary count-table domain for the unchanged ten-case suites; no historical SciPy version claim"
+  },
+  "subject_verification": {
+    "checkpoint_sha256": "e35caa344e5128ff087e7c4c65e6a202a4f9a3f5f57ddc24aa3f9f55a027e3db",
+    "controller_id": "d82ff083d05241bc11320bf050117f940f9dd39f4739e59dbb84c46960d35bee",
+    "environment_preflight": {
+      "case_seed": 972001,
+      "development_physical_steps": 1,
+      "environment_manifest": {
+        "action_mapping": [
+          "noop",
+          "left_orientation_engine",
+          "main_engine",
+          "right_orientation_engine"
+        ],
+        "box2d_version": "2.3.10",
+        "game_class": "Game",
+        "game_source_sha256": "5ce3a640afef27922a969ead1254807595a1765abd1034b973fa76ad0896807c",
+        "gym_version": "0.23.1",
+        "horizon_owner": "experiment_harness",
+        "numpy_version": "2.4.6",
+        "observation_fields": [
+          "x",
+          "y",
+          "vx",
+          "vy",
+          "angle",
+          "angular_velocity",
+          "left_leg_contact",
+          "right_leg_contact"
+        ],
+        "outer_wrappers": [
+          "DeterministicLunarLander"
+        ],
+        "raw_class": "DeterministicLunarLander",
+        "raw_observation_shape": [
+          8
+        ],
+        "reward_scale": 0.3333333333333333,
+        "source_environment": "recovered_Game_wrapper",
+        "spec_id": null,
+        "turbulence_power": null,
+        "wind_enabled": false,
+        "wind_power": null
+      },
+      "probe": {
+        "action": 0,
+        "done": false,
+        "observation": [
+          [
+            [
+              -0.00842275656759739,
+              1.41237211227417,
+              -0.4259878695011139,
+              0.019409891217947006,
+              0.009661076590418816,
+              0.09550078213214874,
+              0.0,
+              0.0
+            ]
+          ]
+        ],
+        "physical": {
+          "game_over": false,
+          "gravity": [
+            0.0,
+            -10.0
+          ],
+          "helipad": [
+            8.0,
+            12.0,
+            3.3333333333333335
+          ],
+          "lander": {
+            "angle": 0.009661076590418816,
+            "angular_velocity": 0.23875196278095245,
+            "awake": true,
+            "ground_contact": false,
+            "position": [
+              9.915772438049316,
+              13.34914779663086
+            ],
+            "velocity": [
+              -2.129939317703247,
+              0.1455741822719574
+            ]
+          },
+          "legs": [
+            {
+              "angle": 0.49703630805015564,
+              "angular_velocity": -0.05893011763691902,
+              "awake": true,
+              "ground_contact": false,
+              "position": [
+                10.78786563873291,
+                13.139629364013672
+              ],
+              "velocity": [
+                -2.1180386543273926,
+                0.09428529441356659
+              ]
+            },
+            {
+              "angle": -0.47511741518974304,
+              "angular_velocity": 0.5349751710891724,
+              "awake": true,
+              "ground_contact": false,
+              "position": [
+                9.048480987548828,
+                13.120566368103027
+              ],
+              "velocity": [
+                -1.988438606262207,
+                -0.319569855928421
+              ]
+            }
+          ],
+          "previous_shaping": -184.84881951375914,
+          "restorable_full_physics_state": false
+        },
+        "raw_reward": -0.27199701068627746,
+        "wrapped_reward": -0.09066567022875915
+      },
+      "production_repetition": false,
+      "reset_evidence": {
+        "case": {
+          "intervention": {},
+          "parameters": {},
+          "seed": 972001
+        },
+        "episode_boundary_only": true,
+        "initial_force": [
+          {
+            "applied": -527.560630786739,
+            "axis": "initial_force_x",
+            "overridden": false,
+            "source_draw": -527.560630786739
+          },
+          {
+            "applied": 133.43586235942576,
+            "axis": "initial_force_y",
+            "overridden": false,
+            "source_draw": 133.43586235942576
+          }
+        ],
+        "observation": [
+          [
+            [
+              -0.004211139865219593,
+              1.4119348526000977,
+              -0.42656415700912476,
+              0.045089107006788254,
+              0.0048865070566535,
+              0.09662322700023651,
+              0.0,
+              0.0
+            ]
+          ]
+        ],
+        "physical": {
+          "game_over": false,
+          "gravity": [
+            0.0,
+            -10.0
+          ],
+          "helipad": [
+            8.0,
+            12.0,
+            3.3333333333333335
+          ],
+          "lander": {
+            "angle": 0.0048865070566535,
+            "angular_velocity": 0.24155806005001068,
+            "awake": true,
+            "ground_contact": false,
+            "position": [
+              9.95788860321045,
+              13.346232414245605
+            ],
+            "velocity": [
+              -2.1328208446502686,
+              0.33816829323768616
+            ]
+          },
+          "legs": [
+            {
+              "angle": 0.498215913772583,
+              "angular_velocity": 0.24155831336975098,
+              "awake": true,
+              "ground_contact": false,
+              "position": [
+                10.830228805541992,
+                13.13774299621582
+              ],
+              "velocity": [
+                -1.9555470943450928,
+                0.4917619824409485
+              ]
+            },
+            {
+              "angle": -0.48581650853157043,
+              "angular_velocity": 0.24155130982398987,
+              "awake": true,
+              "ground_contact": false,
+              "position": [
+                9.088196754455566,
+                13.126943588256836
+              ],
+              "velocity": [
+                -1.9555469751358032,
+                0.18457446992397308
+              ]
+            }
+          ],
+          "previous_shaping": -184.57682250307286,
+          "restorable_full_physics_state": false
+        },
+        "reset_id": "d3948d3d936367fef21a555856a27faa51bebcc1f726eaebf4fe295411f8582b",
+        "rng_after": {
+          "kind": "PCG64",
+          "state": {
+            "bit_generator": "PCG64",
+            "has_uint32": 0,
+            "state": {
+              "inc": 101616800699507608053952111989005255171,
+              "state": 314612173006226915561970755350065046281
+            },
+            "uinteger": 0
+          }
+        },
+        "rng_before": {
+          "kind": "PCG64",
+          "state": {
+            "bit_generator": "PCG64",
+            "has_uint32": 0,
+            "state": {
+              "inc": 101616800699507608053952111989005255171,
+              "state": 174721403700133153825796464081385753423
+            },
+            "uinteger": 0
+          }
+        }
+      },
+      "semantic_limit": "runtime identity and reset/step API, not a reconstruction of missing historical version evidence",
+      "status": "verified_reset_and_one_step"
+    },
+    "environment_preflight_exact_match": true,
+    "passed": true,
+    "physical_environment_steps": 1,
+    "production_episodes": 0,
+    "subject_id": "muzero_lunarlander_2a58726bd07b30d05b1d"
+  },
+  "torch_interop_threads": 1
+}

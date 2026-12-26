@@ -1,0 +1,274 @@
+[
+  {
+    "framework": "AdaStop",
+    "source_urls": [
+      "https://arxiv.org/abs/2306.10882",
+      "https://pypi.org/project/adastop/0.1.3/"
+    ],
+    "source_sections": [
+      "Supplied AdaStop.pdf §3.2, §4, Eqs.7–9 and Algorithm3",
+      "Author adastop0.1.3 compare_agents.py compute_mean_diffs/compare"
+    ],
+    "entry_point": "pets_revision.methods_learning.run_adastop",
+    "mechanism": "Cumulative absolute permutation-path statistic, surviving-path sequential error expenditure, identity permutation, step-down comparison family.",
+    "adaptation": "Independent physical episode scores conditional on two fixed restored controllers; no independent-learning-population inference. N10 per arm/25looks at500 total physical executions;10,000 data-independent permutation paths.",
+    "prerequisites": [
+      "Verified historical controller and tested condition",
+      "Independent reset and planner score streams per arm"
+    ],
+    "supported_conditions": [
+      "clean",
+      "sham",
+      "active inference component/planner conditions"
+    ],
+    "unit": "One sequential return-law comparison per eligible condition and tester trial",
+    "limitations": [
+      "Nonrejection is not equivalence. Episode task success is not truth for a return-law alarm. No automatic mapping from a rejection to an episode failure.",
+      "Paper absolute-statistic boundaries are authoritative; author package signed statistic handling is not copied as certification."
+    ],
+    "verification": [
+      "Development same-law nonrejection fixture",
+      "Three-arm step-down fixture",
+      "Interrupted/resumed sequential RNG and evidence equivalence; actual user checkpoint unverified locally"
+    ],
+    "reviewer_requirements": [
+      "E.C1",
+      "E.C2",
+      "R5.C6",
+      "R5.C7",
+      "R5.C8"
+    ],
+    "supplied_paper_sha256": "3bfbb8840ccd890cb2cd8418b8723493928666986ba2478231b2dbea5f7d64da",
+    "verification_status": "code_and_bounded_development_fixtures_verified; no_user_checkpoint_or_production_run_claim",
+    "audit_date": "2026-11-11"
+  },
+  {
+    "framework": "F-Oracle",
+    "source_urls": [
+      "https://arxiv.org/abs/2406.19812",
+      "https://github.com/QixinWangCpsLab/RL-testing-new/tree/b8da2cbffb95f2b9e22f7a27fca35dcbadc185a2/RLTesting"
+    ],
+    "source_sections": [
+      "Supplied F_Oracle.pdf Eqs.3–8, Algorithms1–3",
+      "Pinned author log_parser.py and training_scripts/continous_env/Fuzzy_Env.py"
+    ],
+    "entry_point": "pets_revision.methods_learning.run_foracle",
+    "mechanism": "Stochastic intended policies, actual reward-variant online learning, fuzzy state/action membership, epoch compliance, convergence/trend and program passing fraction.",
+    "adaptation": "Physical cylinder state metric, half-minimum-anchor-spacing support, exponential state membership and triangular continuous torque membership. Reward variation changes the active CEM objective and collected online dynamics-training stream. One panel of10 genuine policy learning jobs;20online epochs+5warmup each. Recovered source Eq9/text versus Algorithm2 disagreement resolved in favor of Algorithm2 state-membership filter.",
+    "prerequisites": [
+      "Actual executable online PETS-style learner",
+      "Pre-action reward policy active in planner and environment",
+      "Genuine state/action training epochs with exact policy identity"
+    ],
+    "supported_conditions": [
+      "native reward-policy program panel",
+      "Explicit separately identified learning-program operators when configured"
+    ],
+    "unit": "Intended-policy learning trial and one learning-program panel verdict",
+    "limitations": [
+      "No policy-network reward update exists; a reward field mutation alone is inactive in delta MSE learning.",
+      "Source is the supplied arXiv paper; no unverified peer-review assertion. Author continuous-environment example contains incompatible copied branches and is not deployed unmodified.",
+      "Source raw zero-support behavior is retained alongside inconclusive support diagnosis; clean label does not independently establish a universal program oracle."
+    ],
+    "verification": [
+      "Fuzzy state support and action-mismatch fixture",
+      "Algorithm3 increasing/decreasing trend fixtures",
+      "True trace consumer and unique-asset reuse orchestration fixture; production learning not run locally",
+      "Real bounded integration: actual online reward-policy training; environment rewards and planner helper agree with native fuzzy reward; native context strict JSON commits."
+    ],
+    "reviewer_requirements": [
+      "E.C1",
+      "E.C2",
+      "R4.C1",
+      "R5.C6",
+      "R5.C7"
+    ],
+    "supplied_paper_sha256": "d493752febfc1e81f180456ea2cd27e8a4aba93655ef1e2671c7879b5893ef56",
+    "verification_status": "code_and_bounded_development_fixtures_verified; no_user_checkpoint_or_production_run_claim",
+    "audit_date": "2026-11-11"
+  },
+  {
+    "framework": "CUSUM-RL",
+    "source_urls": [
+      "https://arxiv.org/abs/2203.01707",
+      "https://github.com/limengbinggz/CUSUM-RL/tree/bb3bdd9fca98b208977e741c282084bc1a9a72f2/functions"
+    ],
+    "source_sections": [
+      "Supplied CUSUM_RL.pdf §2.5, §3.1–3.3, Eqs.5,7,10–14, Algorithm1",
+      "Pinned author compute_test_statistics.py and compute_test_statistics_separateA.py"
+    ],
+    "entry_point": "pets_revision.methods_learning.run_cusum",
+    "mechanism": "Segment-wise sieve fitted-Q iteration, empirical-L1 CUSUM scan, fitted TD influence matrix and common Gaussian multipliers across candidate split times.",
+    "adaptation": "Separate auxiliary torque-grid MDP because native §3.2 assumes discrete actions; grid[-2,-1,0,1,2], recorded nearest-grid projection, epsilon-mixture behavior, continuous Fourier×Legendre state sieve.100full200-step trajectories per stationary/reward-change control,2controls per independent dataset block. The original continuous PETS subject is not discretized in other methods.",
+    "prerequisites": [
+      "Actual equally long independent chronological trajectories",
+      "Explicit finite-grid action/environment identity",
+      "FQI convergence, finite action-basis support, nonsingular influence matrix, nondegenerate residuals and observed unique-greedy-action diagnostics"
+    ],
+    "supported_conditions": [
+      "stationary auxiliary-grid environment",
+      "prespecified physical reward-scale change atstep100"
+    ],
+    "unit": "One optimal-Q stationarity decision per chronological dataset",
+    "limitations": [
+      "Inference applies to grid-restricted physical MDP optimalQ, not internal PETS faults or continuous-action-controller robustness.",
+      "Global smoothness, uniqueness, mixing and asymptotic sample adequacy are not proved by sample diagnostics; p-values remain conditional asymptotic evidence.",
+      "Artificial TimeLimit boundary is an observation window, not absorbing task termination. Inadequate inference yields null p-value plus reason, never a fabricated negative."
+    ],
+    "verification": [
+      "Explicit grid violation rejection",
+      "Known stochastic-MDP stationary and changed-reward fixtures",
+      "Completed-control resume does not repeat fitting; actual Pendulum inference premises require Colab evidence"
+    ],
+    "reviewer_requirements": [
+      "E.C1",
+      "E.C2",
+      "R1.C1",
+      "R1.C2",
+      "R5.C6",
+      "R5.C7"
+    ],
+    "supplied_paper_sha256": "3b94174a3665d42e86a520926d87c11d486c27a654cd5d47332095eaeb1d69a2",
+    "verification_status": "code_and_bounded_development_fixtures_verified; no_user_checkpoint_or_production_run_claim",
+    "audit_date": "2026-11-11"
+  },
+  {
+    "framework": "AlphaTest",
+    "source_urls": [
+      "https://doi.org/10.1145/3511701",
+      "https://github.com/testingautomated-usi/rl-plasticity-experiments/tree/69fb22d6cfd604b52294af28e9a9dab1ec5d7c5c"
+    ],
+    "source_sections": [
+      "Supplied AlphaTest.pdf Definition1/Eq1 and Algorithms1–4",
+      "Pinned author src/algo/alphatest.py, get_binary_search_candidate.py, pendulum_eval_callback.py and env_params/pendulum/sac.yml"
+    ],
+    "entry_point": "pets_revision.methods_learning.run_alphatest",
+    "mechanism": "Baseline capability check, source permitted frozen multiplier calibration, genuine repeated continual adaptation, regression on original environment, exponential grid, binary frontier and nearest-neighbor volume.",
+    "adaptation": "Mass/length ranges[1,4] each; task-based mean-return baseline>-300, Ac>-360 and Rc>-315. Three independent recovered continuations per point,20online episodes each. New online buffer/fresh optimizer produces a distinct recovered-continuation identity. Source average relative parameter distance retained; joint midpoint binary candidate is documented. No unverified dominance skip or automatic range expansion.",
+    "prerequisites": [
+      "Verified actual baseline capability",
+      "Explicit recovered-continuation policy or full compatible historical continuation artifact",
+      "Profiled exact native workload"
+    ],
+    "supported_conditions": [
+      "native changed-environment continuation frontier conditional on historical baseline"
+    ],
+    "unit": "One frontier conditional on its identified continuation population; three independent learning trials per point",
+    "limitations": [
+      "A failed baseline precondition is reported instead of silently retraining the historical agent.",
+      "First validation completes at most one changed point and leaves pending frontier for continuation.",
+      "Interpolated volumes are not exhaustive truth; bounds and unresolved frontiers remain visible."
+    ],
+    "verification": [
+      "First-point true preparation and three-seed fixture",
+      "Checkpointed frontier continuation fixture",
+      "Source relative-distance calculation; actual baseline capability unverified locally"
+    ],
+    "reviewer_requirements": [
+      "E.C2",
+      "R4.C1",
+      "R5.C6",
+      "R5.C7",
+      "R5.C8"
+    ],
+    "supplied_paper_sha256": "5c7158d7288bf7ca7f14c610f6513e8399429ee1e2f7c260bd0a2760f8fe983b",
+    "verification_status": "code_and_bounded_development_fixtures_verified; no_user_checkpoint_or_production_run_claim",
+    "audit_date": "2026-11-11"
+  },
+  {
+    "framework": "RLMutation",
+    "source_urls": [
+      "https://github.com/FlowSs/RLMutation/tree/2acbd105005a01313cbb186c4c007ccdd71dbc6c",
+      "https://arxiv.org/abs/2301.05651"
+    ],
+    "source_sections": [
+      "Supplied RLMutation.pdf §II-B/II-C, Eq2, §III, Algorithms1–2",
+      "Pinned author RLMT/utils.py, mutated_env.py, mutated_algorithms.py, settings.py"
+    ],
+    "entry_point": "pets_revision.methods_learning.run_rlmutation",
+    "mechanism": "Genuine first-order training-program mutations, shared independent original populations, source boundary-environment search, native GLM/effect killing, nontrivial FOM selection, genuine second-order training and source coupling/subsumption checks.",
+    "adaptation": "M/Ra/R/MSU active collected-transition sites; ILF/PAC/POC explicitly relocated to deterministic dynamics network, with MSE→L1, ReLU→Tanh and Adam→SGD.10configurations×10 independent blocks; original population reused μPRL. M and Ra reward subsite is unused and active next-state projections are an operator-equivalent group, not two independent MBRL fault mechanisms.",
+    "prerequisites": [
+      "Actual from-start reconstructed learning programs and independent matched seeds",
+      "Ten matched original/mutant blocks",
+      "Whole original population for source boundary calibration",
+      "Source-selected eligible parent FOMs before HOM jobs"
+    ],
+    "supported_conditions": [
+      "native first-order program mutants",
+      "native source-selected higher-order mutants"
+    ],
+    "unit": "Original/mutant independent training population per operator configuration and environment",
+    "limitations": [
+      "RN,NDF,MTS,NR have no compatible active native site in identified learner; operator-specific reasons are recorded.",
+      "Gaussian-GLM source convention, matched sign-flip diagnostic and power assumptions remain separate. Author d-as-ANOVA-f convention and corrected balanced d/2 diagnostic are both saved.",
+      "Negative-return ratio killing is uninterpretable for this task and stays undefined. Source Algorithm1 uses raw Eq2 IsDifferent; post-hoc power diagnostics are separately retained.",
+      "Dynamic HOM bounds can be substantial and must be measured before execution; first validation does not construct missing population blocks."
+    ],
+    "verification": [
+      "Source analytical Gaussian GLM/effect fixture",
+      "Undefined-variance and negative-ratio cases",
+      "Two-block end-to-end boundary, FOM selection and genuine combined-request HOM fixture; actual production populations not run",
+      "Real bounded integration: active M/Ra produce identical projected dynamics weights/actions with unused-reward RNG isolated; active loss/activation/optimizer and R/MSU sites execute genuine training."
+    ],
+    "reviewer_requirements": [
+      "E.C1",
+      "E.C2",
+      "E.C5",
+      "R4.C1",
+      "R5.C6",
+      "R5.C7",
+      "R5.C8"
+    ],
+    "supplied_paper_sha256": "150853864526ff687b061d6060160ba1c6db68ca2c92b97a156ad51f2b66bf7e",
+    "verification_status": "code_and_bounded_development_fixtures_verified; no_user_checkpoint_or_production_run_claim",
+    "audit_date": "2026-11-11"
+  },
+  {
+    "framework": "μPRL",
+    "source_urls": [
+      "https://arxiv.org/abs/2408.15150",
+      "https://github.com/testingautomated-usi/muPRL/tree/3fcf3c5c22b4e6b1cea0a51cf28352cf743ad93d"
+    ],
+    "source_sections": [
+      "Supplied muPRL.pdf TableII, §IV-B, Eq1–2 and §V-B",
+      "Pinned author mutants/n_timesteps_mutant.py, learning_starts_mutant.py, stats.py, mutation_utils.py and test_generation/test_generator.py"
+    ],
+    "entry_point": "pets_revision.methods_learning.run_muprl",
+    "mechanism": "Matched original/mutant training prefixes, actual original-training-start replay, source Fisher pair killing, weaker-original exclusion, population killability/likely-equivalence and triviality, closest eligible configuration, genuine failure predictor and Weak/Strong test generators.",
+    "adaptation": "Source implemented-eight profile: NEI reduces real online learning iterations, SLS changes episode-aligned initial-data/learning boundary at fixed25totalepisodes. Five configurations per eligible operator presampled before outcomes;10independent blocks. WeakQOC is minimum remaining cumulative-cost margin under task oracle. Source Strong100cases each max-predicted among500fresh candidates; Weak selects50from200actual original executions; equal-length Strong50prefix diagnostic also saved.",
+    "prerequisites": [
+      "Genuine matched original/mutant training artifacts",
+      "Exact original training starts, including warmup and any prefix relation",
+      "Complete calibrated independent pair population",
+      "Actual two-class failure data for informative Strong predictor"
+    ],
+    "supported_conditions": [
+      "native learning-program mutation population and generator comparison"
+    ],
+    "unit": "Matched training pair; native configuration population; one generator mutation score over selected operators",
+    "limitations": [
+      "SDF,SNR,SEC,SNU,SPV,SMR lack native targets; seven proposed-only source operators remain outside implemented-eight replication profile.",
+      "Exact NEI checkpoint reuse requires matching entire prefix identity; no late-branch substitution for from-start loss/transition mutations.",
+      "Native Fisher and paired-input McNemar diagnostics are both retained; training pairs and test episodes are not interchangeable independent samples.",
+      "Unknown original-success denominators, one-class predictor data, zero Strong score and absent eligible mutants produce explicit undefined/inconclusive output."
+    ],
+    "verification": [
+      "Fisher/McNemar/weak-original/triviality fixtures",
+      "Actual-prefix identity and full pending-block pipeline fixture",
+      "Real fitted Torch failure predictor plus Weak/Strong generator orchestration fixture; actual populations unexecuted locally",
+      "Real bounded integration: interrupted original resumed at durable boundary; exact NEI earlier checkpoint reused with zero physical epochs and correct exposure; SLS changes update onset at fixed total episodes."
+    ],
+    "reviewer_requirements": [
+      "E.C1",
+      "E.C2",
+      "R4.C1",
+      "R5.C6",
+      "R5.C7",
+      "R5.C8"
+    ],
+    "supplied_paper_sha256": "31fa73117e64ed84a6b61174c6a76e8610fa0bb9e1dc8969de7fbc82af845354",
+    "verification_status": "code_and_bounded_development_fixtures_verified; no_user_checkpoint_or_production_run_claim",
+    "audit_date": "2026-11-11"
+  }
+]

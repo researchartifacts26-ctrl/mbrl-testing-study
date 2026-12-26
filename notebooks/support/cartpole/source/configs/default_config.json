@@ -1,0 +1,106 @@
+{
+  "mode": "preflight",
+  "study_id": "muzero_cartpole_neural_reuse_v3",
+  "original_agents_root": null,
+  "checkpoint_path": null,
+  "expected_checkpoint_sha256": "809d2ecc76e1227c3047343105e642c7d4babf9d058e561cffcd9b7b701560cd",
+  "project_root": "/content/drive/MyDrive/mbrl-testing-revision",
+  "local_work_root": "/content/mbrl_testing_revision/muzero_cartpole",
+  "first_repetition": 1,
+  "first_native_block": 1,
+  "repetitions": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "frameworks": [
+    "AdaStop",
+    "F-Oracle",
+    "CUSUM-RL",
+    "DLBT",
+    "QD-Testing",
+    "STARLA",
+    "Indago",
+    "AlphaTest",
+    "NR-RL",
+    "SBF",
+    "MDPFuzz",
+    "pi-Fuzz",
+    "GMBT",
+    "CureFuzz",
+    "RLMutation",
+    "FS",
+    "MDPMorph",
+    "μPRL"
+  ],
+  "controllers": [
+    "historical_head",
+    "declared_mcts25"
+  ],
+  "conditions": [
+    "clean",
+    "sham",
+    "dynamics_action_swap",
+    "reward_sign",
+    "value_sign",
+    "planner_discount_zero"
+  ],
+  "stages": [
+    "validation",
+    "testing",
+    "native"
+  ],
+  "planning_profile": {
+    "num_simulations": 25,
+    "discount": 0.99,
+    "pb_c_base": 19652,
+    "pb_c_init": 1.25,
+    "root_dirichlet_alpha": 0.3,
+    "root_exploration_fraction": 0.25,
+    "temperature": 0.0,
+    "evaluation_noise": false
+  },
+  "accept_declared_planning_profile": false,
+  "budget": 500,
+  "prefix": 300,
+  "horizon": 500,
+  "bounds": [
+    [
+      -0.05,
+      -0.05,
+      -0.05,
+      -0.05
+    ],
+    [
+      0.05,
+      0.05,
+      0.05,
+      0.05
+    ]
+  ],
+  "base_seed": 20261110,
+  "device": "cpu",
+  "torch_threads": 1,
+  "worker_index": 0,
+  "worker_count": 1,
+  "worker_id": "worker_00",
+  "commit_every_episodes": 10,
+  "commit_every_seconds": 120.0,
+  "heartbeat_seconds": 30.0,
+  "max_session_hours": 22.0,
+  "validation_episodes": 20,
+  "profile_episodes": 2,
+  "profile_inferences": 30,
+  "profile_native_updates": 2,
+  "allow_native_learning": false,
+  "native_settings": {},
+  "framework_settings": {},
+  "trusted_legacy_pickle": false
+}

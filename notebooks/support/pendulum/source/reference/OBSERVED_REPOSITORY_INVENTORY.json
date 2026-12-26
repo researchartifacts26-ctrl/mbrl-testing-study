@@ -1,0 +1,41 @@
+{
+  "subject_id": "pets_pendulum",
+  "source": "local public-repository snapshot; not a live Drive inventory",
+  "repository_commit": "b4c355843a64639c0b56bf9f2f0f9bd0aa953e2f",
+  "original_notebook": "Phase_1_MBRL_Testing/N05_PETS_Pendulum.ipynb",
+  "notebook_sha256": "1f63fdf8153551eda0835ffac5f386108bf41e9b1510069c0803a4f5e00534ce",
+  "original_agents_root_receiver": "/content/drive/MyDrive/agents",
+  "original_agents_root_owner": "/content/drive/MyDrive/mbrl-testing-frameworks-empirical-study/agents",
+  "subject_relative_directory": "pets/pendulum/pets_pendulum_base",
+  "public_directory_present": true,
+  "observed_files": [
+    {
+      "path": "checkpoint/ensemble.pt",
+      "bytes": 361197,
+      "sha256": "3006fb3cc289142dd30e07e4f309a4a29899e90a9d7b50bb53bb9eee93eb09f2"
+    },
+    {
+      "path": "components_manifest.json",
+      "bytes": 904,
+      "sha256": "902f073f73a4b4ea84591fa9de512f7d812e54088eb31dbf9b7fc9c0c418cc71"
+    },
+    {
+      "path": "config.json",
+      "bytes": 484,
+      "sha256": "541a125798ba297c80fd393fbc154e0a0cb54e67fc1869453acdc96787f76a54"
+    },
+    {
+      "path": "env_spec.json",
+      "bytes": 195,
+      "sha256": "982992d321c067341c193d9647e9fecbcb86d0830f1720ad78355ac99a6abed3"
+    },
+    {
+      "path": "logs/metrics.jsonl",
+      "bytes": 1528
+    },
+    {
+      "path": "trajectories/eval_rollouts.pkl.gz",
+      "bytes": 22852
+    }
+  ]
+}

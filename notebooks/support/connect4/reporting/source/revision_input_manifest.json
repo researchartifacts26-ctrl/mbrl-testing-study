@@ -1,0 +1,200 @@
+{
+  "schema": "connect4_saved_report_revision_inputs_v3_saved_observations",
+  "original_campaign_id": "db8951fd1544bc0d090e16bbb4ba715590c34d896fa42d7f3bc6ad4326468b79",
+  "base_drive_path": "/content/drive/MyDrive/mbrl-connect4-reporting-releases/connect4_validation_20261120T030212680114Z/reports_run_20261121T005849419054Z/publication",
+  "base_publication": [
+    {
+      "path": "publication_data.json",
+      "bytes": 2809497,
+      "sha256": "fc23c6111329a95fcdec8e6d0d8359d262617c127d8784edea360692a63b1c8e"
+    },
+    {
+      "path": "tables/publication_tables.json",
+      "bytes": 1795299,
+      "sha256": "4c19222403157c278dfcee989d63a9f517f3e381440e70c9075e9b8690cf6bf2"
+    },
+    {
+      "path": "publication_manifest.json",
+      "bytes": 31098,
+      "sha256": "0893c1f765e33c6c90c802762e3a2a151b63de717fb6f14b07c64ba47e83fb6b"
+    },
+    {
+      "path": "protocol/analysis_protocol.json",
+      "bytes": 5866,
+      "sha256": "30b3b6eaf5148f23e87d31f99e15519b0683d04d9528c4da7a4934e53cb87334"
+    },
+    {
+      "path": "protocol/audit_context.json",
+      "bytes": 81886,
+      "sha256": "127681d44e95ef566e20ed73646edd004e41405b5e38eb3ed765546f739d189c"
+    },
+    {
+      "path": "protocol/audit_input_hashes.json",
+      "bytes": 2168,
+      "sha256": "7cf4deb16fbb8d6eec6fdba136a104f68071db7487e159a1962119e63e109e2d"
+    },
+    {
+      "path": "protocol/cusum_native_records.json",
+      "bytes": 60441,
+      "sha256": "ecd98a8f21f7df7192cfef9c8caa3f54b81fd385cc3e4e65569a0f6793f0d3ac"
+    },
+    {
+      "path": "protocol/cusum_summary.json",
+      "bytes": 649,
+      "sha256": "c5f1ddb1aa61832516094196fb334a28c4b5809c691b24de1d2c21d0603bdea8"
+    },
+    {
+      "path": "protocol/evaluated_config_notebook.json",
+      "bytes": 69393,
+      "sha256": "970ac4b720bb680e6e0fee2a8436246433469230a24607b88b4a6a58d03a3d1d"
+    },
+    {
+      "path": "protocol/export_contract.json",
+      "bytes": 12172,
+      "sha256": "83e3e1b8b03276540532665eb81586a38f6b6e661ce7f2f2acc68dece11ea25b"
+    },
+    {
+      "path": "protocol/framework_fidelity.json",
+      "bytes": 437218,
+      "sha256": "d6c22680eb89d6355dd37b53d4025273415685ec1f605084be2843e519bc2ae3"
+    },
+    {
+      "path": "protocol/fs_audit.json",
+      "bytes": 2116,
+      "sha256": "d69600ebf87cbc0222ec9c188f454231ce2966d3fdb56405b59866b09413af82"
+    },
+    {
+      "path": "protocol/gmbt_guidance_audit.json",
+      "bytes": 749,
+      "sha256": "6dd03414949d5a565251e606f2607d8cb2bc8e15a4cc1603ad83c10f1728aa4e"
+    },
+    {
+      "path": "protocol/mdpmorph_audit.json",
+      "bytes": 10795,
+      "sha256": "83d94bdf915fcca042e12525779900836ed57d8704436f304bd4360022680eb4"
+    },
+    {
+      "path": "protocol/mdpmorph_relation_coverage.json",
+      "bytes": 7040,
+      "sha256": "f2e22ddfaeda52fac249a0c6b545b597e21847c7c3c98c924be898736dee4df7"
+    },
+    {
+      "path": "protocol/muprl_operator_mapping.json",
+      "bytes": 9109,
+      "sha256": "1791424f816af268ac553d3ffad0fb54d8495862b0fc4090c10f65303f3f8aa1"
+    },
+    {
+      "path": "protocol/native_event_audit.json",
+      "bytes": 25711,
+      "sha256": "4ae643cf08e5a9553f9083d9266eafc692b18796e92eaf45b6a6c018e21df6c6"
+    },
+    {
+      "path": "protocol/primary_source_ledger.json",
+      "bytes": 9776,
+      "sha256": "13a66ad60167952b1d892468b6a10be44a4f3ea9c685060eea9f2b894c7460b3"
+    },
+    {
+      "path": "protocol/reviewer_comment_map.json",
+      "bytes": 49073,
+      "sha256": "1387b9c1b0816433c3a4fb6814bf1536f2b217f703eacc83dce906ef82475ee4"
+    },
+    {
+      "path": "protocol/semantics.json",
+      "bytes": 21591,
+      "sha256": "5a76a56b9c392ced8f3ece72d68a832abfc16623d5cbd0404fe68f13e8df50ef"
+    },
+    {
+      "path": "audit/illustrative_saved_examples.json",
+      "bytes": 6271,
+      "sha256": "032a3c32e8ca00945bce99cfdaf7f7b78ce0b1090b9fcacbd7c594c0ceb80e7b"
+    },
+    {
+      "path": "audit/audit_numeric_summary.json",
+      "bytes": 4152,
+      "sha256": "0639cf8d59b69acf5bdc9595508682cca937be5c10024ba46fae18db49af0e7d"
+    },
+    {
+      "path": "audit/independent_evidence_assumptions_summary.json",
+      "bytes": 2495,
+      "sha256": "5f346aebc006720f37812340d089601509f19edb4f1a923d4ec4111287e81714"
+    },
+    {
+      "path": "audit/input_verification.json",
+      "bytes": 4651,
+      "sha256": "44bf18b092816f78e31f43d2ab3c6dc258840bd317d85dfcc1ab60de8619b930"
+    },
+    {
+      "path": "audit/cost_audit_summary.json",
+      "bytes": 1150,
+      "sha256": "ea8573a12d09adaae53529d9a4a93c0f3ce1d85cf2854a3c1769da868462b931"
+    },
+    {
+      "path": "audit/audit_run_metrics.csv",
+      "bytes": 725892,
+      "sha256": "cac42a2661dd9666a9830243a5437bc7abff39430422b1e0f6f051427e48599e"
+    },
+    {
+      "path": "audit/complete_cohort_descriptive.csv",
+      "bytes": 82522,
+      "sha256": "551cab4850eb33c8276040f4c2634d54056b6cf89dc61537ceac73bacc09d9c2"
+    },
+    {
+      "path": "audit/statistics_reconciliation.csv",
+      "bytes": 171311,
+      "sha256": "ef76ee0740a181e1f416b5c3c300a977c18a55dab044fc1ac01f3e236810b182"
+    },
+    {
+      "path": "audit/oracle_sensitivity_saved_outcomes.csv",
+      "bytes": 704302,
+      "sha256": "be6c5ff083cd91235da1f542f93394fdd611b87ad3bd81b1cd0fa7a793807235"
+    }
+  ],
+  "amendments": {
+    "starla": {
+      "filename": "connect4_starla_selector_v2_report.zip",
+      "bytes": 10939574,
+      "sha256": "3316b950ba71740acb69dc5d9fe32d26ff422bc951b1c918b200b3f274ea8144",
+      "drive_path": "/content/drive/MyDrive/mbrl-connect4-starla-selector-fix/connect4_starla_selector_v2_94f76dd85911cbf1/connect4_starla_selector_v2_report.zip"
+    },
+    "native": {
+      "filename": "connect4_native_fidelity_closure_report.zip",
+      "bytes": 2278345,
+      "sha256": "ec4e2f92e6701f8d78b694a11af2e30c04a537081d59cac34053f41cff3c7224",
+      "drive_path": "/content/drive/MyDrive/mbrl-connect4-native-fidelity-verification/connect4_native_fidelity_closure_v1_e35975c0fd8e969b/invocations/20261121T000845814554Z_c041ef60/connect4_native_fidelity_closure_report.zip"
+    },
+    "muprl": {
+      "filename": "connect4_muprl_verification_retry_report.zip",
+      "bytes": 366132,
+      "sha256": "d430d7691ebbd2e12b30fa07ab37442ba4cc06aeedff6dfae98f05fa5964199d",
+      "drive_path": "/content/drive/MyDrive/mbrl-connect4-native-fidelity-verification/connect4_muprl_verification_retry_v2_ed0c0dcbdc19cf36/invocations/20261121T020037476932Z_cbd2fd78/connect4_muprl_verification_retry_report.zip"
+    },
+    "observations": {
+      "filename": "starla_v2_missing_observations.zip",
+      "bytes": 2029331,
+      "sha256": "a027c910b3565e10f9284810d322c3c6c4b9c6774ece8ac3f8cb7d4a728a7a4b",
+      "drive_path": null,
+      "path_policy": "Explicit path or notebook upload required; the export's timestamped destination is not present in the returned payload. Never guess or scan Drive."
+    }
+  },
+  "receipts": {
+    "audit_return": {
+      "filename": "AUDIT_RETURN.json",
+      "bytes": 10496,
+      "sha256": "391aa73f9effd0c42dd14a058a0ebb68afebc73b408b1df7b858b74821a8ad3a",
+      "drive_path": "/content/drive/MyDrive/mbrl-connect4-reporting-releases/connect4_validation_20261120T030212680114Z/AUDIT_RETURN.json"
+    },
+    "checkpoint": {
+      "filename": "checkpoint_byte_audit.json",
+      "bytes": 368,
+      "sha256": "23f10188f9eedbcf63e14fcb854c5093b13e9cdcc3c762d26b94b722b5285068",
+      "drive_path": "/content/drive/MyDrive/mbrl-connect4-reporting-releases/connect4_validation_20261120T030212680114Z/checkpoint_byte_audit.json"
+    },
+    "raw_prefix": {
+      "filename": "raw_prefix_audit.json",
+      "bytes": 5197,
+      "sha256": "5e7470761eb60cd782928a28427c39bdf4d604d76c00820d14bbac158970cd42",
+      "drive_path": "/content/drive/MyDrive/mbrl-connect4-reporting-releases/connect4_validation_20261120T030212680114Z/raw_prefix/raw_prefix_audit.json"
+    }
+  },
+  "scope": "Selected original saved-report objects, recorded run-level statistics/oracle evidence and completed separately versioned amendments, including the reviewed STARLA saved-observation export. Current independent-tester inference and descriptive oracle sensitivity are recomputed from saved observations; no experiment, full raw-archive recovery or raw-index rerun."
+}

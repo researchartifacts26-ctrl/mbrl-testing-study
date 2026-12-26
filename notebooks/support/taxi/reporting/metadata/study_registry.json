@@ -1,0 +1,12 @@
+{
+  "scope": "Taxi reporting and verification only; other configurations are registered but not processed",
+  "configurations": [
+    {"id": "dynaq_taxi", "agent": "Dyna-Q", "task": "Taxi", "adapter": "taxi_saved_evidence", "enabled": true},
+    {"id": "dynaq_frozenlake", "agent": "Dyna-Q", "task": "FrozenLake", "adapter": null, "enabled": false},
+    {"id": "muzero_connect_four", "agent": "MuZero", "task": "Connect Four", "adapter": null, "enabled": false},
+    {"id": "muzero_cartpole", "agent": "MuZero", "task": "CartPole", "adapter": null, "enabled": false},
+    {"id": "pets_pendulum", "agent": "PETS-style", "task": "Pendulum", "adapter": null, "enabled": false},
+    {"id": "dreamerv3_crafter", "agent": "DreamerV3", "task": "Crafter", "adapter": null, "enabled": false},
+    {"id": "muzero_lunarlander", "agent": "MuZero", "task": "LunarLander", "adapter": null, "enabled": false}
+  ]
+}

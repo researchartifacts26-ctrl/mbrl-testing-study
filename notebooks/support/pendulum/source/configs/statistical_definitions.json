@@ -1,0 +1,28 @@
+{
+  "first_repetition": "Descriptive only",
+  "tester_estimand": "Run-level performance conditional on fixed subject, declared faults and shared preparation",
+  "independent_units": {
+    "common_endpoints": "tester_repetition",
+    "native_learning": "actual training block or native program panel",
+    "CUSUM-RL": "chronological dataset",
+    "native_population": "actual original/mutant population"
+  },
+  "bootstrap": {
+    "method": "run-level percentile mean interval",
+    "resamples": 2000,
+    "one_run_interval": null
+  },
+  "comparisons": {
+    "method": "independent run-label permutation of mean differences",
+    "resamples": 9999,
+    "multiplicity": "Holm over all eligible framework pairs within each condition and endpoint",
+    "effect_size": "mean difference",
+    "paired_analysis_requires": "verified block manifest and complete matched blocks"
+  },
+  "TTF": "Right-censor no-failure observations; separate physical execution time from complete active time/lower bounds",
+  "FPR": "Claim- and native-unit-specific known-negative denominator; unknown truth remains visible",
+  "APFD_APFDc": "Undefined without an independently justified fault catalogue and ordered test-fault detection matrix",
+  "timing": "Hierarchical exclusive scopes; do not sum parents and children; no missing-time imputation",
+  "confound": "One architecture/task pair cannot identify a universal causal architecture ranking",
+  "details": "docs/STATISTICS_AND_COST.md"
+}

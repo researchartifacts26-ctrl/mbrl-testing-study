@@ -1,0 +1,16 @@
+{
+  "role": "Validation targets only; never used as computation inputs",
+  "source_manuscript": "MBRL_testing_empirical_study__EMSE___revised_ (5)(1).pdf",
+  "source_sha256": "ca1e4665a4362c90c20fd4eb8a644ea554f4eff0329362b19380f9bee18bbba6",
+  "table_pages": {
+    "3": 19,
+    "4": 22,
+    "5": 28,
+    "8": 34,
+    "9": 36,
+    "10": 38,
+    "11": 38
+  },
+  "target_cells": 275,
+  "target_sha256": "9e18351108311023c8c9582259d99acaa700d96f43f0ca381a58a202cda86219"
+}

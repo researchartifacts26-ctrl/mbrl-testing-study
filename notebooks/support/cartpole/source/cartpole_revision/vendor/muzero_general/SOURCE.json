@@ -1,0 +1,28 @@
+{
+  "repository": "https://github.com/werner-duvaud/muzero-general",
+  "commit": "0c4c335d0492d48f7cb8979d479b2761b5d267fb",
+  "note": "Last models.py commit before recovered checkpoint date; compatible source reference, original training revision not proven.",
+  "files": [
+    {
+      "path": "models.py",
+      "sha256": "649188948d72b9b0a83016cc3048992cfd614482a53f0737619e0bfbaed2d0d4"
+    },
+    {
+      "path": "self_play.py",
+      "sha256": "7b8779c94cba140ebcbc9101f1ad45ae9249842f0d540e43153c42abd6750c3b"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "eb36d617632c1e0fc8baf147c7ea942c5a3dc63bee95ea8aecafa328f1711e69"
+    },
+    {
+      "path": "games/cartpole.py",
+      "sha256": "63a5e5181c93e09268aed07601bbe39bcf0a8a688fc80ca5531dc26825a02358"
+    },
+    {
+      "path": "search_reference.py",
+      "derivation": "Verbatim MCTS,Node,MinMaxStats class extraction only",
+      "sha256": "656f0665f4becaced180b3bbe4c400c8fdf4181c15fd601ea536fe010dc3dc00"
+    }
+  ]
+}

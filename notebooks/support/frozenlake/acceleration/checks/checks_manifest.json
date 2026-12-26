@@ -1,0 +1,466 @@
+{
+  "release_id": "dynaq_frozenlake_speedup_checks_20261113_v1",
+  "purpose": "engineering verification; no production overlay installed",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "5f5d9b571e2e07fb30263787fbe7ba579207c8471bbdb3cdd8420285d0d33927",
+      "bytes": 7234
+    },
+    {
+      "path": "README_NATIVE_PROFILE.md",
+      "sha256": "904a237cf2b27d7df04405a7f0bd93abcbeec5b064fda30abeba9fd02be2ab36",
+      "bytes": 8816
+    },
+    {
+      "path": "cost_and_validation_review.md",
+      "sha256": "a720c29a717fd372768f25b0f86d7e9e740dbad6ce81503a001c78f03b47c67b",
+      "bytes": 17389
+    },
+    {
+      "path": "evidence/cached_validation_verification.json",
+      "sha256": "34d598e52faf7b0afdc33aa28f8c82a2631f40c3274031a89b9a466c92501905",
+      "bytes": 1013
+    },
+    {
+      "path": "evidence/io_cost_notes.json",
+      "sha256": "268ff79158fe02906028af842d13e8b58a183ef7df937deb349cd38153faeaec",
+      "bytes": 19272
+    },
+    {
+      "path": "frozen_source/agents/dynaq_frozenlake/new8x8_base/arrays.npz",
+      "sha256": "bd56015d1972e9138a3e33c6fb13f469ddf1286c8d2d5b7088c2ef61e3512fe3",
+      "bytes": 4655
+    },
+    {
+      "path": "frozen_source/agents/dynaq_frozenlake/new8x8_base/state.json",
+      "sha256": "d85ad5daf7db3f46c7898714c2e1d333400aa58e10c13edae2b38e442eeb6e04",
+      "bytes": 3181
+    },
+    {
+      "path": "frozen_source/configs/dynaq_frozenlake/aux_history_training_v2.json",
+      "sha256": "f36e2568e1b26ef2d06e0e25334f21b6d117477b0d2a79b4b9576d76e9b71453",
+      "bytes": 1351
+    },
+    {
+      "path": "frozen_source/configs/dynaq_frozenlake/fault_plan_v1.json",
+      "sha256": "33bc7abcba7620d07052a7ed39b48ffd6125db88c5706c7a69481b8d3d023ef7",
+      "bytes": 2055
+    },
+    {
+      "path": "frozen_source/configs/dynaq_frozenlake/fault_plan_v2.json",
+      "sha256": "9d7dbff0054c38768d1f08cb03b7ff00688c43c82a78c18a0e2485e88e384e3e",
+      "bytes": 2046
+    },
+    {
+      "path": "frozen_source/configs/dynaq_frozenlake/framework_registry.json",
+      "sha256": "b3abda7fbcb46d0e161f462035269a79884eaf1296b28f111c3c20d063355668",
+      "bytes": 38435
+    },
+    {
+      "path": "frozen_source/configs/dynaq_frozenlake/new_training_v2.json",
+      "sha256": "12a34e4482779d67c907c73299b4a6c45d73fcda0e1f48cec046dc5fbbfae06b",
+      "bytes": 1283
+    },
+    {
+      "path": "frozen_source/configs/dynaq_frozenlake/oracle_v1.json",
+      "sha256": "8ac9d4f203bf80b9dc90bcbb51b1ac513316a44e3f9cff7e698060d1a07e5b04",
+      "bytes": 1246
+    },
+    {
+      "path": "frozen_source/configs/dynaq_frozenlake/oracle_v2.json",
+      "sha256": "cfb238a5e0e4b4c4b1cf2b862a3bce9a13791ad3bbbdf2367fc6817deec8059c",
+      "bytes": 1224
+    },
+    {
+      "path": "frozen_source/configs/dynaq_frozenlake/prospective_500_v1.json",
+      "sha256": "2578f4fb15bd1c56f51a252c83620ae715fb6718337b20c1c7e29c3ea543c19e",
+      "bytes": 2306
+    },
+    {
+      "path": "frozen_source/configs/dynaq_frozenlake/prospective_500_v2.json",
+      "sha256": "bc484e83169c0034c73dd0c0f0ddd716e540c94376dc7d070047a0591e8d9ad7",
+      "bytes": 11480
+    },
+    {
+      "path": "frozen_source/configs/dynaq_frozenlake/resolved_fault_panel_v2.json",
+      "sha256": "da3df8fa89bd9fbb02b96f3c118a07ad41755bbf672f267269989aba45c751a2",
+      "bytes": 746
+    },
+    {
+      "path": "frozen_source/configs/dynaq_frozenlake/result_schema_v1.json",
+      "sha256": "b76e971ac5fd1949d4b5a7a505a0357e2901921b4c5f436a0e6fc75de3d62fd0",
+      "bytes": 2113
+    },
+    {
+      "path": "frozen_source/configs/dynaq_frozenlake/result_schema_v2.json",
+      "sha256": "e120e93699a1bbc450a621f049690b6fa7b83eb8da4fce1c2e1639cd1dc5a02c",
+      "bytes": 1196
+    },
+    {
+      "path": "frozen_source/configs/dynaq_frozenlake/subject_resolution.template.json",
+      "sha256": "82a946fc89e49956a0234dca581305862cf6a444186ef033cc026c19f3c52c47",
+      "bytes": 973
+    },
+    {
+      "path": "frozen_source/configs/dynaq_frozenlake/subject_resolution_v2.json",
+      "sha256": "b6769bd1dbdf15003f793ca6c778a4f2f7d6057b557e8f24fa3babad6d2ac97a",
+      "bytes": 3902
+    },
+    {
+      "path": "frozen_source/configs/dynaq_frozenlake/visual_identity.json",
+      "sha256": "13c76859d4fbd59e048151eb8649832f7d212145674940b343f774537154137a",
+      "bytes": 1707
+    },
+    {
+      "path": "frozen_source/requirements-lock-cpu-py312.txt",
+      "sha256": "07a9f9da21b6f2ac672316ef20464b808173699507504b3d72a2b8017bc7217e",
+      "bytes": 746
+    },
+    {
+      "path": "frozen_source/src/frozenlake_revision/__init__.py",
+      "sha256": "924183f9ec43dfd8828a787d9e07a5933ca2687920e13c2f3075019982b9601c",
+      "bytes": 153
+    },
+    {
+      "path": "frozen_source/src/frozenlake_revision/analysis.py",
+      "sha256": "317251570126728de16bec9aeb5ddbcfec3b641b85db8c06a026bbb943846379",
+      "bytes": 58069
+    },
+    {
+      "path": "frozen_source/src/frozenlake_revision/campaign.py",
+      "sha256": "e33ac919ef08950f73c5ff5cd54e8538e698f8e6d62e681c0d24bc62d497d006",
+      "bytes": 18868
+    },
+    {
+      "path": "frozen_source/src/frozenlake_revision/cli.py",
+      "sha256": "1ebca7e5fd3819cacdd60f621c4cc47d0f83ed6d7bca0e53fc248beb634504ef",
+      "bytes": 26184
+    },
+    {
+      "path": "frozen_source/src/frozenlake_revision/command_costs.py",
+      "sha256": "47ac21209506441283c6ae99a6f14c250e7c47ce1c3665c5abda542696c14f2a",
+      "bytes": 14747
+    },
+    {
+      "path": "frozen_source/src/frozenlake_revision/costs.py",
+      "sha256": "a4d7092741e72967927f0e284db5fe1dca1fc295da67e278f49caced8db635a9",
+      "bytes": 14638
+    },
+    {
+      "path": "frozen_source/src/frozenlake_revision/engine.py",
+      "sha256": "6a46687c19335bdc076feb0a71d39cf302cfa6bd75247fe024708ca884e57028",
+      "bytes": 4494
+    },
+    {
+      "path": "frozen_source/src/frozenlake_revision/env.py",
+      "sha256": "e223270f61db59272284122f77c96a6088ad40bd4fd195b474982d6bb896dd6d",
+      "bytes": 20858
+    },
+    {
+      "path": "frozen_source/src/frozenlake_revision/faults.py",
+      "sha256": "54b7dcac162e876f88c15fd754c696308e3050e3f4647ff5b3d4a50a76dff6f4",
+      "bytes": 10805
+    },
+    {
+      "path": "frozen_source/src/frozenlake_revision/formal_properties.py",
+      "sha256": "248d179beb5a6ccbcd0b4eab49b1c738430cfc42c5ac02cd1222a98413b34650",
+      "bytes": 22395
+    },
+    {
+      "path": "frozen_source/src/frozenlake_revision/formal_runner.py",
+      "sha256": "4ae30542c01dff959ceb071a9c1b86fb68c174514cf8c75bbc61fc60cc3555b9",
+      "bytes": 20310
+    },
+    {
+      "path": "frozen_source/src/frozenlake_revision/framework_guidance.py",
+      "sha256": "6e3532a1b925e7b11ea1d8192730c4be6a955aa4a4b7eb5addea3ed51c44b220",
+      "bytes": 13209
+    },
+    {
+      "path": "frozen_source/src/frozenlake_revision/framework_statistics.py",
+      "sha256": "7faf285c7c637ecc0ec9a218be054128b38b99a059b726a6bd6ecd6fd0ff3b91",
+      "bytes": 26277
+    },
+    {
+      "path": "frozen_source/src/frozenlake_revision/identity.py",
+      "sha256": "a86115921f41483970e2cf9608267fa5981cc95e1da088d5b77ef370d29c4eca",
+      "bytes": 11144
+    },
+    {
+      "path": "frozen_source/src/frozenlake_revision/inventory.py",
+      "sha256": "ba5e665fc2ff5b5035713a21bc5f60fc744076f57ae6eaab9aba0ec5e3cf8a7a",
+      "bytes": 5870
+    },
+    {
+      "path": "frozen_source/src/frozenlake_revision/learned_automata.py",
+      "sha256": "0df8a462b1a41507a53d7c4a095ec7e47246f9e3ffcbb08bcd7df1845d23c4e3",
+      "bytes": 24115
+    },
+    {
+      "path": "frozen_source/src/frozenlake_revision/learner.py",
+      "sha256": "7eeaba70013749d29ef53bb8b5bd558009a63e9e8198e759d5921436a28e3472",
+      "bytes": 19125
+    },
+    {
+      "path": "frozen_source/src/frozenlake_revision/learning_native.py",
+      "sha256": "b8d20f1519907b03da6c3bfae4f9f64e108edfc348749f0e2292ab0d8b077741",
+      "bytes": 28169
+    },
+    {
+      "path": "frozen_source/src/frozenlake_revision/mutation_native.py",
+      "sha256": "32dbecff0f9a05e1b706d260636f3df6a3b58879821fc81cd965618d849f5a79",
+      "bytes": 55452
+    },
+    {
+      "path": "frozen_source/src/frozenlake_revision/native_execution.py",
+      "sha256": "f4046de6b970fd4ac85dd82a3d43668b8edc341a1df6f0ed80b0e1ba2d5cec13",
+      "bytes": 12999
+    },
+    {
+      "path": "frozen_source/src/frozenlake_revision/native_runtime.py",
+      "sha256": "8e2f5dced5e9cd3c1254b675c0931237117bcf5a20f14500f71a941755bf3a88",
+      "bytes": 22577
+    },
+    {
+      "path": "frozen_source/src/frozenlake_revision/native_statistics_runner.py",
+      "sha256": "b4212172c9bbb0fbae38fd343fc4d0e6140a1e8f6c401ef4b34c0f88c6af8c9a",
+      "bytes": 13544
+    },
+    {
+      "path": "frozen_source/src/frozenlake_revision/native_training.py",
+      "sha256": "e4efdc20f47d3b908a16f2996176b611f845d5681229dfcc15ba2cdf23fc3070",
+      "bytes": 18339
+    },
+    {
+      "path": "frozen_source/src/frozenlake_revision/neural_search.py",
+      "sha256": "4bcfe72821a637d6b58111bf95d2c3ce77d74f5e70602a39b7e4402a8a54e538",
+      "bytes": 34318
+    },
+    {
+      "path": "frozen_source/src/frozenlake_revision/oracle.py",
+      "sha256": "3af050a1ae4f4e44e2302408deeb3472b47feffe94a65db5800cb054630c0450",
+      "bytes": 14843
+    },
+    {
+      "path": "frozen_source/src/frozenlake_revision/population.py",
+      "sha256": "8797e2ec566fbf678730bda9357c594b72743442195920417f52fdb49feae642",
+      "bytes": 12373
+    },
+    {
+      "path": "frozen_source/src/frozenlake_revision/preparation.py",
+      "sha256": "bdbec18431bf60864aa7452adccd8505985df3b07628ec893652b0e565ad9540",
+      "bytes": 9504
+    },
+    {
+      "path": "frozen_source/src/frozenlake_revision/producer.py",
+      "sha256": "73d5fb12f623f6a4dd080d8e3ee22582975960f3d3af9c0998af056d723ce7c7",
+      "bytes": 8770
+    },
+    {
+      "path": "frozen_source/src/frozenlake_revision/profiling.py",
+      "sha256": "d708bb38ae75fedfbdaa258b73bd6de4d73e35dcb835996ea307f08acc12705b",
+      "bytes": 4583
+    },
+    {
+      "path": "frozen_source/src/frozenlake_revision/relational.py",
+      "sha256": "9fc29a8084b9b3c46b626499b78d1674796133cc2317cb0087e03f0728d3a538",
+      "bytes": 28236
+    },
+    {
+      "path": "frozen_source/src/frozenlake_revision/robustness_native.py",
+      "sha256": "0a49047c5806a32d8b5d7c4d8eb9607052c45554406a641a4418588a38cc20b9",
+      "bytes": 25340
+    },
+    {
+      "path": "frozen_source/src/frozenlake_revision/search.py",
+      "sha256": "da174f5a407f086b6369e32f5300856bc46cb06543aef225ff0775f11b4937d7",
+      "bytes": 28194
+    },
+    {
+      "path": "frozen_source/src/frozenlake_revision/serialization.py",
+      "sha256": "155aa6b5b27210c615dc935c0a07c0c597a4c3582c9c8eb2f211b0f325333120",
+      "bytes": 2456
+    },
+    {
+      "path": "frozen_source/src/frozenlake_revision/stochastic_relations.py",
+      "sha256": "dd7684a17dddca6e10c711559bb794a8a2bcaaa2618a40bcdc52030c4acffa7e",
+      "bytes": 23358
+    },
+    {
+      "path": "frozen_source/src/frozenlake_revision/storage.py",
+      "sha256": "b0ab6102c54da6795c76d0d45adb379a147363a2a79495e3e371b5f992e04e83",
+      "bytes": 11634
+    },
+    {
+      "path": "frozen_source/src/frozenlake_revision/subject_bundle.py",
+      "sha256": "b4288782903d848811c58bf96d59d482eb5c6adfe729f4fc2c8e59c086970778",
+      "bytes": 8548
+    },
+    {
+      "path": "frozen_source/src/frozenlake_revision/tensor_state.py",
+      "sha256": "44d3f75c058bb07fc01c1ab9f0f625502a80f4c9e7c1171a74bcd7694bc46656",
+      "bytes": 2453
+    },
+    {
+      "path": "frozen_source/src/frozenlake_revision/training.py",
+      "sha256": "988cb2fb74f6cb2d8ca7b0c93d9ad3a631f2c9e0da28369d59a111f12128314d",
+      "bytes": 9318
+    },
+    {
+      "path": "frozen_source/src/frozenlake_revision/trajectory_search.py",
+      "sha256": "d82e82995741bc3564e8fcbd1609f808c83d6af681284f6b4c119a4e26b6880e",
+      "bytes": 26752
+    },
+    {
+      "path": "frozen_source/src/frozenlake_revision/transfer.py",
+      "sha256": "3c33bd35d0c9253481dcd5eac8fbc3a16f06b3b58d9c7a70ff7ce0f24918d717",
+      "bytes": 36338
+    },
+    {
+      "path": "frozen_source/src/frozenlake_revision/validation.py",
+      "sha256": "673e96026f3d837cc11b513f38223b7f246a8b06d4819ee6c8199bc6095d47f6",
+      "bytes": 10452
+    },
+    {
+      "path": "frozen_source_provenance.json",
+      "sha256": "f0b8dc052067988667af5bdcfb98905a7a582d48f12dca06871f16d8b0047f21",
+      "bytes": 9404
+    },
+    {
+      "path": "native_profile_evidence/executed_source/benchmark_native_candidates.py",
+      "sha256": "3367dd3b787671a5185d67e96885c5616247a762c9931f7f5348e2fb163744dd",
+      "bytes": 18930
+    },
+    {
+      "path": "native_profile_evidence/executed_source/native_profile_candidate.py",
+      "sha256": "9b17dcded40e4f60de6cde242a9e32211eae4aa55cff8492e11bd882c1c338cf",
+      "bytes": 5025
+    },
+    {
+      "path": "native_profile_evidence/first_iteration/fused_bulk_rng_scalar_reduction.prof",
+      "sha256": "e276d4193454ecfe197e19b3491a31813929715537e0eb792287fe5b1ca190e6",
+      "bytes": 46523
+    },
+    {
+      "path": "native_profile_evidence/first_iteration/fused_bulk_rng_scalar_reduction_profile.txt",
+      "sha256": "77f950d5b927192887716df1d8114fc4f8394889f307445b6a092fcfc7e21c82",
+      "bytes": 5646
+    },
+    {
+      "path": "native_profile_evidence/first_iteration/native_profile_report.json",
+      "sha256": "5a797c092306efbbe01752902a8cc5a6892258207fdefae58cfd97b4146b1fbe",
+      "bytes": 49410
+    },
+    {
+      "path": "native_profile_evidence/first_iteration/original.prof",
+      "sha256": "92df7b11ef38a50092c8c508f441a605a4203c04b992d3cdfc8291471884a984",
+      "bytes": 45544
+    },
+    {
+      "path": "native_profile_evidence/first_iteration/original_profile.txt",
+      "sha256": "934d7bc5707f8e62b0845b3dafb6d823a3360e2fbf60e3334e0c7dff24a7e23d",
+      "bytes": 5611
+    },
+    {
+      "path": "native_profile_evidence/first_iteration/run.log",
+      "sha256": "781072979d05c45a572789139dd7d2cc54c2dbd38ac73662c624f8794943e2d4",
+      "bytes": 3600
+    },
+    {
+      "path": "native_profile_evidence/fused_bulk_rng_python_indices_scalar_reduction.prof",
+      "sha256": "f87726002ac4fd5c243ce0316392389929ca3de20a322a7b5339baa1ad7a6ce4",
+      "bytes": 46648
+    },
+    {
+      "path": "native_profile_evidence/fused_bulk_rng_python_indices_scalar_reduction_profile.txt",
+      "sha256": "0959ad4ed5663632234f070ec11736e278b38af02c1311f93315d339652a8374",
+      "bytes": 5632
+    },
+    {
+      "path": "native_profile_evidence/fused_bulk_rng_scalar_reduction.prof",
+      "sha256": "e276d4193454ecfe197e19b3491a31813929715537e0eb792287fe5b1ca190e6",
+      "bytes": 46523
+    },
+    {
+      "path": "native_profile_evidence/fused_bulk_rng_scalar_reduction_profile.txt",
+      "sha256": "77f950d5b927192887716df1d8114fc4f8394889f307445b6a092fcfc7e21c82",
+      "bytes": 5646
+    },
+    {
+      "path": "native_profile_evidence/native_profile_report.json",
+      "sha256": "766f6d351e25dbe6d7db2931ac5d5de2256af271f76c9c619be43f6cedf563e9",
+      "bytes": 51627
+    },
+    {
+      "path": "native_profile_evidence/original.prof",
+      "sha256": "cee54b543ec18ab46cb8c598d50ac968881c802972fbba6b7c74bd254b957290",
+      "bytes": 45544
+    },
+    {
+      "path": "native_profile_evidence/original_profile.txt",
+      "sha256": "793203c3588ba6d0cf82828bb16290d002451fdb00bc832e860163215baed98b",
+      "bytes": 5611
+    },
+    {
+      "path": "native_profile_evidence/portable_cli_help.txt",
+      "sha256": "e0a0c581dd6de8fad3da83c4170b4c87afda9437c8aa655068c4a44ade0ff91b",
+      "bytes": 1500
+    },
+    {
+      "path": "native_profile_evidence/portable_path_delta.json",
+      "sha256": "6eb52428ed390360e4b8e75714a87ee77b31c2486317430e29456fc9c47476e5",
+      "bytes": 2697
+    },
+    {
+      "path": "native_profile_evidence/run.log",
+      "sha256": "2bcc823faeefe389c57702e2db0fa18c1ed27e47f5f9e860fb769ec5d0b3a15a",
+      "bytes": 3704
+    },
+    {
+      "path": "native_profile_sha256.json",
+      "sha256": "e7226d1412ab7e89acb425b7e3cd48723fd6288fdec0b3e06f60faa840a0c7f7",
+      "bytes": 3527
+    },
+    {
+      "path": "parallel_feasibility.md",
+      "sha256": "daa84612d9024a7ad4f3b5f4d6a3749fe904ea1fdd11217dbc5f2fd5a5b8fd38",
+      "bytes": 6294
+    },
+    {
+      "path": "profile/benchmark_native_candidates.py",
+      "sha256": "4bd3b58f9a80e449b61a6c903e9c7b43be05f28e1651e6a2bcf5d6ae792bafa7",
+      "bytes": 20690
+    },
+    {
+      "path": "profile/native_profile_candidate.py",
+      "sha256": "9b17dcded40e4f60de6cde242a9e32211eae4aa55cff8492e11bd882c1c338cf",
+      "bytes": 5025
+    },
+    {
+      "path": "requirements-profile-py312.txt",
+      "sha256": "62f0726ff9b8f1f548a0dba3e41783bf7e07fe2a823aecace5b7d0d0afaf7027",
+      "bytes": 104
+    },
+    {
+      "path": "tests/test_cached_validation.py",
+      "sha256": "b30651103a39f74f5a1a0a08f67fb4125989a85e460c6d5658db80cb97b26b0b",
+      "bytes": 19317
+    },
+    {
+      "path": "validation/frozenlake_analysis_recovery.py",
+      "sha256": "dca487b167f72b8510354ce5f9c92d76a848ddec4b2354daeffadaf335311383",
+      "bytes": 33735
+    },
+    {
+      "path": "validation/frozenlake_cached_validation.py",
+      "sha256": "b03a89c4bc5b727a6b86e6d6d8f88d9a265b151457946a2cee8f7ceffb62c8b7",
+      "bytes": 10834
+    },
+    {
+      "path": "validation/frozenlake_campaign_bridge.py",
+      "sha256": "49e10942f5cb9309da60df01b967db89a5e8974e8fc23dd7dc44b436bee6ae9d",
+      "bytes": 57909
+    }
+  ]
+}

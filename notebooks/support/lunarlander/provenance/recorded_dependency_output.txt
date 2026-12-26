@@ -1,0 +1,17 @@
+Installing once for this runtime: ['aalpy==2.0.0', 'gym==0.23.1', 'Box2D==2.3.10']
+Dependency installation wall time: 10.6s
+{
+  "numpy": "2.4.6",
+  "scipy": "1.16.3",
+  "pandas": "2.2.3",
+  "matplotlib": "3.10.0",
+  "scikit-learn": "1.6.1",
+  "aalpy": "2.0.0",
+  "gym": "0.23.1",
+  "Box2D": "2.3.10",
+  "torch": "2.14.1+cu130"
+}
+Gym0.23.1/Box2D2.3.10 are tested reconstruction dependencies, not proof of historical versions. Preflight checks any historical environment manifest.
+Active source release: 1.0.1
+Source is read-only: /content/drive/MyDrive/mbrl-testing-frameworks-empirical-study/agents
+New outputs: /content/drive/MyDrive/mbrl-testing-revision/muzero_lunarlander/muzero_lunarlander_reconstructed_0825bd_v1

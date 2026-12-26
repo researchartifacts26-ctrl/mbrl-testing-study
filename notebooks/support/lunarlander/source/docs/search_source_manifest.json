@@ -1,0 +1,89 @@
+{
+  "source_type": "supplied primary PDFs with two supplied-version distinctions",
+  "files": [
+    {
+      "filename": "QD_Testing.pdf",
+      "sha256": "552217fdf087c82c44b340adc2288d162c1c0140d831b85a9dcd8e67f59a9257",
+      "bytes": 1084434
+    },
+    {
+      "filename": "STARLA.pdf",
+      "sha256": "36354736d715009fd23a5ff5492fde9c8914814bb6ea080804a1ddcdbce70c8b",
+      "bytes": 2313512
+    },
+    {
+      "filename": "Indago.pdf",
+      "sha256": "71ba5846bba664804fb5bbf2d08d4aae8994e6d2ca407a959739ef358cd1aa50",
+      "bytes": 1800421
+    },
+    {
+      "filename": "NR_RL.pdf",
+      "sha256": "8f65881fa2840aa92ad996da35b747fdae99e944b0aea4899791ba5d8ea90223",
+      "bytes": 7005137
+    },
+    {
+      "filename": "SBF.pdf",
+      "sha256": "121f14ddb01357d7c37fa4ea4203a2cf487262ed777495a5eec689bf844c11a3",
+      "bytes": 7133960
+    },
+    {
+      "filename": "CureFuzz.pdf",
+      "sha256": "9c05798021bb8e13494b521ff45995b80640125dce11a1d1776ac860c3e5d42b",
+      "bytes": 1012091
+    },
+    {
+      "filename": "GMBT.pdf",
+      "sha256": "3da8663bcf6440b521aa87ed0f1318dd0bed460f96c7463604750bf08b00503d",
+      "bytes": 1744475
+    },
+    {
+      "filename": "DLBT.pdf",
+      "sha256": "e2970ddd855215cb52efcaaa1fec25b028871027ad101920d814490e15a25ef8",
+      "bytes": 1216572
+    },
+    {
+      "filename": "pi_Fuzz.pdf",
+      "sha256": "de0f0fdb483f7404bf285a8e423b417d0bc7cb2843ecb4d7f8a3604ae723764e",
+      "bytes": 762052
+    },
+    {
+      "filename": "FS.pdf",
+      "sha256": "a61e1a4604d0c9e50b5c1d83bfc1188f682938afab1ef4df102bb179cec44d78",
+      "bytes": 530173
+    },
+    {
+      "filename": "MDPMorph_supplied_paper.pdf",
+      "sha256": "d6ceb2e663999dcb074dcc9c4f9b5ade07b2530c4593a82dd49cd06e1e80c3e6",
+      "bytes": 353918
+    },
+    {
+      "filename": "MDPFuzz_supplied_paper.pdf",
+      "sha256": "17b0638cb5749306db9f1be1cad0cb5962fb3dcb1a35825502cc6b613acc7f19",
+      "bytes": 2087760
+    }
+  ],
+  "additional_original_sources": [
+    {
+      "url": "https://arxiv.org/pdf/2112.02807",
+      "sha256": "5d3ad3ca7919787fd8844da36821fc02fac3c080446265c32844d73a401c6bf3",
+      "bytes": 25857152,
+      "retrieved_for_audit": true
+    },
+    {
+      "url": "https://valerio-terragni.github.io/assets/pdf/li-issre-2025.pdf",
+      "sha256": "f5f27273e7a05f0a31982da51437e978a1b4177bd69998b773c2e113ff0292e8",
+      "bytes": 1004803,
+      "retrieved_for_audit": true
+    }
+  ],
+  "implementation_files": [
+    {
+      "path": "src/lunar_revision/search_frameworks.py",
+      "sha256": "88941906124adb989f3d7a60220c302e3555838d3716a6c2b8354778698f6daa"
+    },
+    {
+      "path": "src/lunar_revision/search_support.py",
+      "sha256": "34504314f342d96a3fc59406fa0d25e7d00f54226088f969c64c3458ca22c62d"
+    }
+  ]
+}

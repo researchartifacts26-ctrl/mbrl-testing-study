@@ -1,0 +1,11 @@
+{
+  "controller_id": "controller_5d2812d26fa57eea1699505f064d050edbe9a06f0a3ddf0fd1dfa8092c1024c5",
+  "data_scope": "genuine learning interaction configurations; no held-out test outcomes",
+  "episode_count": 256,
+  "oracle": "terminal loss from the balanced learner perspective; draws are separate, not failures",
+  "role": "native_training",
+  "sha256": "eb533d96ddc1cc629b3044892d61cf7a16e031b7612ab4049374e04f5c1f5fd4",
+  "subject_id": "subject_1085f2e350fe1b75cbf5ac4de6bf6516f91056b8bc04cbea2acc7d051a88a4ee",
+  "training_instance_id": "training_461460ce647e583339dc16df4925f2f01cf5c81694a526eeb0239a1ab5b8edea",
+  "training_source": "synchronous_muzero_reuse_v3_20261110"
+}

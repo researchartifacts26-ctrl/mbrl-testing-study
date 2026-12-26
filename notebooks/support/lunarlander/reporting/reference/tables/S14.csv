@@ -1,0 +1,26 @@
+view,group,condition,seconds,known_units,total_units,status,scope
+native_training_lower_bound,changed_environment_continuation,native_learning,9319.274663702005,24,24,captured_metadata_only,unique training identity; not additive to parent invocation
+native_training_lower_bound,derived_prefix,native_learning,0,10,10,captured_metadata_only,unique training identity; not additive to parent invocation
+native_training_lower_bound,fuzzy_reward_continuation,native_learning,10559.295332096995,30,30,captured_metadata_only,unique training identity; not additive to parent invocation
+native_training_lower_bound,mutation_MTS,native_learning,4205.0084015810025,10,10,captured_metadata_only,unique training identity; not additive to parent invocation
+native_training_lower_bound,mutation_RN,native_learning,4454.479647963006,10,10,captured_metadata_only,unique training identity; not additive to parent invocation
+native_training_lower_bound,mutation_SDF,native_learning,5174.54286351199,10,10,captured_metadata_only,unique training identity; not additive to parent invocation
+native_training_lower_bound,shared_original_continuation,native_learning,4307.502063786003,10,10,captured_metadata_only,unique training identity; not additive to parent invocation
+tester_invocation_lower_bound,QD-Testing,all_planned_conditions,1204840.54051017,60,60,recorded_lower_bound,parent view includes nested child work; hardware and complete-clock gates govern comparisons
+tester_invocation_lower_bound,MDPFuzz,all_planned_conditions,1273129.564931863,60,60,recorded_lower_bound,parent view includes nested child work; hardware and complete-clock gates govern comparisons
+tester_invocation_lower_bound,CureFuzz,all_planned_conditions,1362596.063376354,60,60,recorded_lower_bound,parent view includes nested child work; hardware and complete-clock gates govern comparisons
+tester_invocation_lower_bound,Indago,all_planned_conditions,749.7902118110057,60,60,recorded_lower_bound,parent view includes nested child work; hardware and complete-clock gates govern comparisons
+tester_invocation_lower_bound,GMBT,all_planned_conditions,1509017.7910755049,60,60,recorded_lower_bound,parent view includes nested child work; hardware and complete-clock gates govern comparisons
+tester_invocation_lower_bound,STARLA,all_planned_conditions,820504.4722410641,60,60,recorded_lower_bound,parent view includes nested child work; hardware and complete-clock gates govern comparisons
+tester_invocation_lower_bound,NR-RL,all_planned_conditions,799370.753237834,60,60,recorded_lower_bound,parent view includes nested child work; hardware and complete-clock gates govern comparisons
+tester_invocation_lower_bound,pi-Fuzz,all_planned_conditions,363.6638295089663,60,60,recorded_lower_bound,parent view includes nested child work; hardware and complete-clock gates govern comparisons
+tester_invocation_lower_bound,SBF,all_planned_conditions,63994.363113658,60,60,recorded_lower_bound,parent view includes nested child work; hardware and complete-clock gates govern comparisons
+tester_invocation_lower_bound,MDPMorph,all_planned_conditions,1677338.023319208,60,60,recorded_lower_bound,parent view includes nested child work; hardware and complete-clock gates govern comparisons
+tester_invocation_lower_bound,DLBT,all_planned_conditions,32982.563898526,60,60,recorded_lower_bound,parent view includes nested child work; hardware and complete-clock gates govern comparisons
+tester_invocation_lower_bound,AdaStop,all_planned_conditions,400559.64938894997,60,60,recorded_lower_bound,parent view includes nested child work; hardware and complete-clock gates govern comparisons
+tester_invocation_lower_bound,CUSUM-RL,all_planned_conditions,1585.791526211983,10,10,recorded_lower_bound,parent view includes nested child work; hardware and complete-clock gates govern comparisons
+tester_invocation_lower_bound,F-Oracle,all_planned_conditions,10146.02130986501,10,10,recorded_lower_bound,parent view includes nested child work; hardware and complete-clock gates govern comparisons
+tester_invocation_lower_bound,AlphaTest,all_planned_conditions,128689.65246629798,10,10,recorded_lower_bound,parent view includes nested child work; hardware and complete-clock gates govern comparisons
+tester_invocation_lower_bound,RLMutation,all_planned_conditions,350705.103253491,10,10,recorded_lower_bound,parent view includes nested child work; hardware and complete-clock gates govern comparisons
+tester_invocation_lower_bound,μPRL,all_planned_conditions,511825.53539808,10,10,recorded_lower_bound,parent view includes nested child work; hardware and complete-clock gates govern comparisons; six CPU amended-continuation invocations are separately identified and not a hardware-comparable speed benchmark
+tester_invocation_lower_bound,FS,all_planned_conditions,42174.19095514607,60,60,recorded_lower_bound,parent view includes nested child work; hardware and complete-clock gates govern comparisons

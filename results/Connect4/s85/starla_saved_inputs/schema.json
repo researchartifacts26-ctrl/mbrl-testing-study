@@ -1,0 +1,18 @@
+{
+  "format": "typed_csv_grouped_records_v1",
+  "rows": 25000,
+  "groups": 50,
+  "source_name": "selected_inputs.jsonl.gz",
+  "source_sha256": "b12fb027ab8f594de58dee78dff887fc3a4220c6a1a381e202cdbf88446f7a28",
+  "canonical_records_sha256": "1e299c5cd7124a406a7f8fed8586ec29c910ef9924deadba9fb9084a6aede9b4",
+  "shards": [
+    "records_001.csv",
+    "records_002.csv"
+  ],
+  "encoding": "CSV column labels are JSON key paths. Nonempty data cells contain JSON values. Empty cells mean absent or stored in group constants.",
+  "sha256": {
+    "groups.csv": "8f47b191c5dac2df9589b9e2f9b9e7aaecb4e2058954907d26ea6f5bee23d5c0",
+    "records_002.csv": "1f0f9d085b0b1339ec128b6b3171edd506ffd3039045a4440039a6889a49e21f",
+    "records_001.csv": "db8f98689b8961a5743bd6764b4cb4a8d55c9ac91db6f2ea74761f5ef5afb102"
+  }
+}

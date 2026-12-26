@@ -1,0 +1,112 @@
+{
+  "source_archive": "FrozenLake_CSV_Recovered_Publication_20261222T011522Z.zip",
+  "source_archive_sha256": "0ec1cdce210c0cd23a1a4265cd98b6af995d62545fc5419cf4d47b1de42e01cd",
+  "input_files": [
+    {
+      "file": "run_metrics.csv",
+      "source_member": "tables/run_metrics.csv",
+      "source_archive": "FrozenLake_CSV_Recovered_Publication_20261222T011522Z.zip",
+      "bytes": 1514791,
+      "sha256": "6e199b57839ebab9ef68968bf758012666a55dc0605597427653513cd94418a2"
+    },
+    {
+      "file": "budget_prefixes.csv",
+      "source_member": "tables/budget_prefixes.csv",
+      "source_archive": "FrozenLake_CSV_Recovered_Publication_20261222T011522Z.zip",
+      "bytes": 1121615,
+      "sha256": "58a0d89afa4061c1f9ab0bd538b56622c5b669495bcd434f252a7372ea76e83c"
+    },
+    {
+      "file": "failure_types_by_run.csv",
+      "source_member": "tables/failure_types_by_run.csv",
+      "source_archive": "FrozenLake_CSV_Recovered_Publication_20261222T011522Z.zip",
+      "bytes": 201474,
+      "sha256": "35512300719129e520f39fdf3c3bd1dc98b99e237ec7d50bea97f6e406f285d1"
+    },
+    {
+      "file": "native_alarm_validation.csv",
+      "source_member": "tables/native_alarm_validation.csv",
+      "source_archive": "FrozenLake_CSV_Recovered_Publication_20261222T011522Z.zip",
+      "bytes": 317288,
+      "sha256": "40c6a38bd459ed10edd11e3e13051e15bed2ec9f4d4a2da14ac6ff98c90c9570"
+    },
+    {
+      "file": "matched_validation_summary.csv",
+      "source_member": "tables/matched_validation_summary.csv",
+      "source_archive": "FrozenLake_CSV_Recovered_Publication_20261222T011522Z.zip",
+      "bytes": 217758,
+      "sha256": "17a14f473003c5c0600765c334598d642b603487a80827ae0e597c045d1644a8"
+    },
+    {
+      "file": "fault_panel_summary.csv",
+      "source_member": "tables/fault_panel_summary.csv",
+      "source_archive": "FrozenLake_CSV_Recovered_Publication_20261222T011522Z.zip",
+      "bytes": 44096,
+      "sha256": "27d65afa7bdcf6e6ae80246d83bd080fc0edb35a68d97c294ed1292cd8876ff4"
+    },
+    {
+      "file": "native_population_status.csv",
+      "source_member": "tables/native_population_status.csv",
+      "source_archive": "FrozenLake_CSV_Recovered_Publication_20261222T011522Z.zip",
+      "bytes": 4277,
+      "sha256": "d1d028045033945b65bf535ee31698840cd1993dd8443b56691758dbfa7768f3"
+    },
+    {
+      "file": "reference/framework_by_task.csv",
+      "source_member": "tables/framework_by_task.csv",
+      "source_archive": "FrozenLake_CSV_Recovered_Publication_20261222T011522Z.zip",
+      "bytes": 33995,
+      "sha256": "2ddd110d5568397c3bbae2928bfd19bbd917b8d35988b7fb331093ad87779a09"
+    },
+    {
+      "file": "reference/pairwise_statistics.csv",
+      "source_member": "tables/pairwise_statistics.csv",
+      "source_archive": "FrozenLake_CSV_Recovered_Publication_20261222T011522Z.zip",
+      "bytes": 28966,
+      "sha256": "f4cceb838dfe2aa4eb68157dc3e621883798aa7a9aefc440cf4460547e654b50"
+    },
+    {
+      "file": "reference/framework_by_condition_coverage.csv",
+      "source_member": "tables/framework_by_condition_coverage.csv",
+      "source_archive": "FrozenLake_CSV_Recovered_Publication_20261222T011522Z.zip",
+      "bytes": 7259,
+      "sha256": "0d88f74544e1f4578378fa29985def06fa1f13e552ca7ed8b513a6fa538840b7"
+    },
+    {
+      "file": "reference/computational_cost_by_framework.csv",
+      "source_member": "tables/computational_cost_by_framework.csv",
+      "source_archive": "FrozenLake_CSV_Recovered_Publication_20261222T011522Z.zip",
+      "bytes": 18908,
+      "sha256": "9e4e4d6e204e1056a7ccd67309a712d6e3b6ec362a166097525ce89836aee796"
+    },
+    {
+      "file": "mdpmorph_record_counts.csv",
+      "source_member": "analysis_tables.json:_recovery_mdp_counts",
+      "source_archive": "FrozenLake_CSV_Recovered_Publication_20261222T011522Z.zip",
+      "bytes": 194,
+      "sha256": "c172b4dff0dce5dbd9d6ffd7bb2f4f8c60cf93da3da4058ea8f8cebf178b4e4a"
+    },
+    {
+      "file": "reference/final_R82_reported.csv",
+      "source_member": "Table R82, PDF page 43",
+      "source_archive": "Online_Resource_2_Detailed_Results(1).pdf",
+      "bytes": 1055,
+      "sha256": "9f5e48935a464d53c8a34060cf77141295485927293c1b8cd01342fbdc94cc69",
+      "role": "published comparison target; intervals are not recalculated values"
+    }
+  ],
+  "reporting_source": {
+    "file": "original_analysis.py",
+    "source_archive": "FrozenLake_Analyzer_Recovery_Source.zip",
+    "source_member": "analyzer/analysis.py",
+    "sha256": "ef62ed260c7ce03d25dffca93eb4e1fa7113e39997d61e26ab9071716eeab495"
+  },
+  "status": "compact_saved_analysis_inputs",
+  "raw_episode_reexecution": false,
+  "known_limits": [
+    "Source recovery supplies analysis-unit CSVs; this export does not independently revalidate full trajectories.",
+    "Main muPRL population files contain saved native outcomes; only separate successor/reward final-stage blocks support independent native reaggregation.",
+    "Final OR2 R82 added 10000-resample diversity CI seed/code has not yet been located."
+  ],
+  "mdpmorph_counts_scope": "Aggregate counts from recovered native records; zero positive total and exact run-level binary counts establish zero positive count in every included run."
+}

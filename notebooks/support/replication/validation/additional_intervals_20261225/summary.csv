@@ -1,0 +1,10 @@
+table_id,interval_pairs_checked,whole_pairs_matching,whole_pairs_differing,bounds_matching,bounds_differing
+R82,10,10,0,20,0
+R83,18,2,16,10,26
+R84,10,2,8,8,12
+R87,12,7,5,16,8
+R88,29,13,16,35,23
+R105,17,4,13,13,21
+R107,18,17,1,35,1
+R108,34,11,23,30,38
+R111,11,8,3,17,5

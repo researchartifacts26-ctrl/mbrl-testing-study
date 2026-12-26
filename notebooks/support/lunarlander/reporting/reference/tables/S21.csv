@@ -1,0 +1,39 @@
+setting,value,source
+reporting.numpy,2.3.5,"reporting runtime, not evaluated experiment"
+reporting.scipy,1.17.0,"reporting runtime, not evaluated experiment"
+reporting.matplotlib,3.10.8,"reporting runtime, not evaluated experiment"
+reporting.reportlab,4.4.9,"reporting runtime, not evaluated experiment"
+recorded_experiment.subject.checkpoint_sha256,e35caa344e5128ff087e7c4c65e6a202a4f9a3f5f57ddc24aa3f9f55a027e3db,current frozen manifest
+recorded_experiment.subject.effective_config.action_space,"[0,1,2,3]",current frozen manifest
+recorded_experiment.subject.effective_config.discount,0.999,current frozen manifest
+recorded_experiment.subject.effective_config.encoding_size,10,current frozen manifest
+recorded_experiment.subject.effective_config.fc_dynamics_layers,[64],current frozen manifest
+recorded_experiment.subject.effective_config.fc_policy_layers,[64],current frozen manifest
+recorded_experiment.subject.effective_config.fc_representation_layers,[],current frozen manifest
+recorded_experiment.subject.effective_config.fc_reward_layers,[64],current frozen manifest
+recorded_experiment.subject.effective_config.fc_value_layers,[64],current frozen manifest
+recorded_experiment.subject.effective_config.network,fullyconnected,current frozen manifest
+recorded_experiment.subject.effective_config.num_simulations,50,current frozen manifest
+recorded_experiment.subject.effective_config.observation_shape,"[1,1,8]",current frozen manifest
+recorded_experiment.subject.effective_config.pb_c_base,19652,current frozen manifest
+recorded_experiment.subject.effective_config.pb_c_init,1.25,current frozen manifest
+recorded_experiment.subject.effective_config.players,[0],current frozen manifest
+recorded_experiment.subject.effective_config.root_dirichlet_alpha,0.25,current frozen manifest
+recorded_experiment.subject.effective_config.root_exploration_fraction,0.25,current frozen manifest
+recorded_experiment.subject.effective_config.stacked_observations,0,current frozen manifest
+recorded_experiment.subject.effective_config.support_size,10,current frozen manifest
+recorded_experiment.subject.environment_manifest.action_mapping,"[""noop"",""left_orientation_engine"",""main_engine"",""right_orientation_engine""]",current frozen manifest
+recorded_experiment.subject.environment_manifest.box2d_version,2.3.10,current frozen manifest
+recorded_experiment.subject.environment_manifest.game_source_sha256,5ce3a640afef27922a969ead1254807595a1765abd1034b973fa76ad0896807c,current frozen manifest
+recorded_experiment.subject.environment_manifest.gym_version,0.23.1,current frozen manifest
+recorded_experiment.subject.environment_manifest.outer_wrappers,"[""DeterministicLunarLander""]",current frozen manifest
+recorded_experiment.subject.environment_manifest.raw_class,DeterministicLunarLander,current frozen manifest
+recorded_experiment.subject.environment_manifest.raw_observation_shape,[8],current frozen manifest
+recorded_experiment.subject.environment_manifest.reward_scale,0.3333333333333333,current frozen manifest
+recorded_experiment.subject.environment_manifest.wind_enabled,False,current frozen manifest
+recorded_experiment.subject.reconstruction_rationale,"Prospective evaluation of the existing saved MuZero checkpoint, requiring a match to the recorded public-artifact SHA-256, using the pinned bundled source, configuration and environment candidate. The original historical source/configuration/environment remain unverified. Results use this separate reconstruction identity.",current frozen manifest
+recorded_experiment.subject.source_commit,0825bd544fc172a2e2dcc96d43711123222c4a2f,current frozen manifest
+recorded_experiment.subject.subject_identity_mode,reconstructed_declared,current frozen manifest
+amended_continuation.execution_device,cpu,returned RUNTIME_RECEIPT; separate from earlier mixed-device workload
+amended_continuation.physical_cap,1201,authorized six-unit amendment; original scientific config retained
+amended_continuation.controller_native_mutant_training_updates,0,frozen reused assets; small failure-predictor calibration remains part of executed method

@@ -1,0 +1,2 @@
+python,platform,packages,scope,source_agents_executed,policies_executed
+"""3.13.18""","""Linux-6.6.159+-x86_64-with-glibc2.39""","{""Pillow"":""13.0.0"",""matplotlib"":""3.10.8"",""numpy"":""2.3.5"",""pandas"":""2.2.3"",""pypdf"":""6.21.4"",""reportlab"":""4.4.9"",""scipy"":""1.17.0""}","""Reporting runtime; not the experimental environment""",false,false

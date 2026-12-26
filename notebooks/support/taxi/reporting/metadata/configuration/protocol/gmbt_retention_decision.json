@@ -1,0 +1,94 @@
+{
+  "decision_id": "gmbt_native_artifact_retention_v2",
+  "decision_status": "accepted_by_user",
+  "decision_date": "2026-11-19",
+  "timezone": "Asia/Riyadh",
+  "study": "Are Current RL Testing Frameworks Suitable for Model-Based RL? An Empirical Applicability Study",
+  "selected_option": "Retain the revised native-first campaign's artifact-derived GMBT evaluation with its confirmed guidance limitation; do not add a new detection mechanism.",
+  "operative_scope": {
+    "retain_existing_numerical_evidence": true,
+    "replace_existing_gmbt_results": false,
+    "develop_active_guidance_reconstruction": false,
+    "launch_gmbt_rerun": false,
+    "expand_mdpmorph_mr_subset": false,
+    "launch_model_free_rl_comparison": false,
+    "modify_current_campaigns": false,
+    "process_remaining_configurations_in_this_package": false,
+    "revise_manuscript_automatically": false,
+    "retain_existing_numerical_evidence_scope": "Completed revised native-first campaign and its validated derived analyses; not legacy manuscript estimates.",
+    "replace_existing_gmbt_results_scope": "No replacement of the revised campaign's GMBT evidence by a new guidance variant; the manuscript's superseded legacy results will still be replaced."
+  },
+  "gmbt": {
+    "taxi_variant": "released_artifact_diffusion_Taxi_detached_guidance",
+    "presentation_label": "GMBT (artifact-derived Taxi implementation; inactive novelty guidance)",
+    "finding": "The inspected Taxi implementation and the user-supplied upstream training/integration text share a novelty loss independent of the optimized denoiser parameters.",
+    "finding_scope": "Guidance-path semantics, not full implementation equivalence.",
+    "origin_classification": "Present in the supplied upstream implementation; not established as an MBRL-specific defect.",
+    "source_evidence_status": "user_supplied_source_text_semantically_reviewed",
+    "pinned_repository_byte_identity_independently_verified": false,
+    "author_acknowledgment_or_approval_claimed": false,
+    "source_faithful_operational_repair_established": false,
+    "operational_repair_pursued_under_this_decision": false,
+    "permitted_claims": [
+      "Observed behavior and measured costs of the actual version evaluated.",
+      "An identified implementation limitation of the supplied artifact-derived guidance path.",
+      "Implementation-level comparisons within explicitly compatible evaluation cohorts."
+    ],
+    "prohibited_claims": [
+      "The complete actively novelty-guided paper method was evaluated.",
+      "The implementation was repaired or has effective novelty guidance.",
+      "The guidance defect is caused by model-based RL.",
+      "The pasted source proves byte identity with the declared repository commit.",
+      "A new weighted or score-function variant can silently replace the archived results.",
+      "Taxi source findings automatically apply to the other six configurations."
+    ],
+    "historical_diagnostics": "Preserve the completed revised-campaign validation/reporting evidence. Keep legacy submitted-study evidence separately; do not import its numerical estimates or statistical conclusions into the revised primary results.",
+    "separate_representation_adaptation": "Taxi uses a consistent encoded representation for normal and generated feedback. Do not conflate this with a novelty-guidance repair.",
+    "retained_result_generation": "revised_native_first_campaign"
+  },
+  "mdpmorph": {
+    "taxi_variant": "MR4_MR5_deterministic_Taxi",
+    "retained_scope": "Restricted exact state/reward repeatability under the documented deterministic Taxi protocol.",
+    "all_nine_relations_evaluated": false,
+    "new_mutant_threshold_calibration_required_for_selected_scope": false,
+    "native_task_fault_accuracy_established": false,
+    "omission_rationale": "Document all nine relations; describe omitted relations as uninstantiated or unvalidated in this protocol, including potentially applicable MR2.",
+    "automatic_transfer_to_other_configurations": false,
+    "native_procedure_coverage": "restricted_MR4_MR5_subset_not_full_MDPMorph",
+    "partial_coverage_caveat": "Report absent or unvalidated native procedures as coverage limitations, not evidence that the full native framework failed."
+  },
+  "statistical_safeguard": {
+    "selected_revised_estimates_and_adjustments_modified_by_this_clarification": false,
+    "shrink_already_analyzed_revised_holm_families_due_only_to_relabeling": false,
+    "reuse_legacy_manuscript_statistics_on_revised_data": false,
+    "note": "Every revised estimate, interval and p-value must be bound to its revised campaign and analysis. Preserve appropriate recorded revised-analysis families; do not carry old manuscript tests across changed implementations, outcomes, units or datasets. Any necessary new analysis must be explicit and versioned."
+  },
+  "next_work": "Map the selected revised native-first evidence for all seven subjects into the common reporting structure; disclose applicable native scope, interfaces, omissions, execution constraints and measurement limits.",
+  "supersedes_decision_id": "gmbt_artifact_retention_v1",
+  "clarification_revision": 2,
+  "evidence_lineage": {
+    "active_evidence_generation": "revised_native_first_campaign",
+    "active_taxi_study_id": "taxi_complete_v1",
+    "legacy_manuscript_results_used_as_primary_evidence": false,
+    "legacy_estimates_intervals_pvalues_or_rankings_inherited": false,
+    "input_revised_campaign_results_modified": false,
+    "legacy_archives_preserved_for_traceability": true,
+    "revised_manuscript_results": "Replace the legacy adapted-framework results with eligible results from the selected revised native-first campaigns.",
+    "no_result_selection_based_on_performance": true,
+    "important_condition_label_rule": "A condition named 'published' or a reused policy checkpoint does not by itself identify legacy testing results. Determine lineage from campaign and framework-source provenance.",
+    "manuscript_update_status": "not_performed_by_reporting_specification"
+  },
+  "native_first_scope": {
+    "purpose": "Assess applicability and observed behavior of the frameworks' native testing procedures on MBRL subjects, not develop adaptations that improve their detection.",
+    "permitted_integration": "Necessary environment/policy interfaces, input representations and execution plumbing, with semantics and limitations documented and checked.",
+    "no_added_detection_mechanisms": true,
+    "no_performance_driven_objective_or_oracle_substitution": true,
+    "local_reimplementation_errors": "Correct a local departure from the selected native procedure or disclose the incomplete reproduction; do not attribute an implementation omission to the native framework.",
+    "native_does_not_mean_unchanged_source": true,
+    "native_does_not_mean_all_procedures_evaluated": true,
+    "existing_deviations": "Disclose what was actually executed. Do not retrospectively relabel action projection, metric replacement, altered objectives or procedure subsets as semantics-preserving interfaces without evidence.",
+    "common_endpoint_measurement": "Separate researcher-defined outcome measurement from the native testing mechanism; do not imply that post-hoc task-failure labels drove its search or native alarms.",
+    "fault_challenges": "Injected MBRL faults challenge the subject under test; they do not justify changing the framework to exploit those faults."
+  }
+}
+

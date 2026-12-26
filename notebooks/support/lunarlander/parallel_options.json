@@ -1,0 +1,6 @@
+{
+  "cpu_worker_limit": 6,
+  "native_device": "auto",
+  "runtime_optimizations": true,
+  "heartbeat_seconds": 15
+}

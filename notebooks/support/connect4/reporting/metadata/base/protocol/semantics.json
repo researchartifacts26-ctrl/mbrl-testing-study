@@ -1,0 +1,459 @@
+{
+  "schema": "connect4_semantics_audit_v1",
+  "audit_date": "2026-11-20",
+  "execution_policy": "Static source and saved records only; no models, experiments, training or native test execution.",
+  "evidence_level": [
+    "static_source",
+    "saved_notebook_output",
+    "saved_analysis_export"
+  ],
+  "source_package_release": "3.0.4",
+  "subject_metadata": {
+    "architecture": {
+      "action_space": 7,
+      "blocks": 3,
+      "channels": 64,
+      "downsample": false,
+      "fc_policy_layers": [
+        64
+      ],
+      "fc_reward_layers": [
+        64
+      ],
+      "fc_value_layers": [
+        64
+      ],
+      "observation_shape": [
+        3,
+        6,
+        7
+      ],
+      "reduced_channels_policy": 4,
+      "reduced_channels_reward": 2,
+      "reduced_channels_value": 2,
+      "stacked_observations": 0,
+      "support_size": 10
+    },
+    "checkpoint_sha256": "c29945ae1bc0e56640501e8eb58806899ca4effc1e8e33af4f6dbee49a617e49",
+    "checkpoint_source_commit": null,
+    "controller": "repaired_mcts_v1",
+    "controller_id": "controller_5d2812d26fa57eea1699505f064d050edbe9a06f0a3ddf0fd1dfa8092c1024c5",
+    "effective_planner": {
+      "c_puct": 1.25,
+      "discount": 1.0,
+      "interior_actions": "all_actions",
+      "root_legal_mask": true,
+      "root_noise": false,
+      "selection_rule": "constant_puct",
+      "simulations": 50,
+      "temperature": 0.0,
+      "tie_break": "seeded_uniform"
+    },
+    "network_source": "MuZero-General 0825bd544fc172a2e2dcc96d43711123222c4a2f",
+    "semantics": {
+      "action_mapping": "column_integer_0_to_6",
+      "observation_encoding": "absolute_player_planes",
+      "observation_evidence": "Source-supported prospective recovered-subject contract from the user's Chess.ipynb, cell 5, exact extracted games/connect.py SHA256 4fbde98493869435310cae93f3d27e21fdf3ddde835fc20c9deb0d22d074d5e1. The selected 2025-07-23--18-28-26 checkpoint SHA256 e48f4b7f43cda6e3795612fcc139910134cd4aad2bb5b82b78e701e9c2349fba has 64-channel compatible tensors and saved counters matching the notebook output. The historical checkout commit and complete execution lineage are not independently authenticated; this is not a claim of exact historical reproduction. Planes are +1 stones, -1 stones, and signed player to move.",
+      "observation_row_order": "row0_is_bottom",
+      "observation_row_order_evidence": "Source-supported prospective recovered-subject contract from the user's Chess.ipynb, cell 5, exact extracted games/connect.py SHA256 4fbde98493869435310cae93f3d27e21fdf3ddde835fc20c9deb0d22d074d5e1. The selected 2025-07-23--18-28-26 checkpoint SHA256 e48f4b7f43cda6e3795612fcc139910134cd4aad2bb5b82b78e701e9c2349fba has 64-channel compatible tensors and saved counters matching the notebook output. The historical checkout commit and complete execution lineage are not independently authenticated; this is not a claim of exact historical reproduction. Game.step fills row 0 first; get_observation uses this array unchanged. Only rendering flips rows.",
+      "reward_perspective": "previous_player",
+      "support_transform": "MuZero_inverse_epsilon_0.001",
+      "value_perspective": "current_player"
+    },
+    "subject_id": "subject_1085f2e350fe1b75cbf5ac4de6bf6516f91056b8bc04cbea2acc7d051a88a4ee",
+    "task_id": "muzero_connect4",
+    "weights_id": "weights_f96b7f7e8607f63ac8794654ffc95fc5f666afd93f9e0273da031b08e53b89d4"
+  },
+  "identity_notes": [
+    "workload.subject.checkpoint_sha256 is a canonical SHA256 identity over a map of used imported file hashes, not the byte hash of one checkpoint; subject.py:478.",
+    "Original legacy checkpoint source hash e48f4b7f... differs legitimately from aggregate restored checkpoint identity c29945ae... and weights_id; do not label the difference corruption.",
+    "The repaired 50-simulation controller is a declared prospective subject; source training used 200 simulations and exact historical action reproduction is not established.",
+    "Ten tester repetitions are ten independent tester RNG streams on an identified frozen base subject, not ten independent historical trained agents."
+  ],
+  "recovery_saved_output": {
+    "status": "reused",
+    "study_id": "muzero_connect4_recovered64_20250723_182826_v1",
+    "historical_reproduction": false,
+    "native_learning_started": false,
+    "training_resumed": false,
+    "replay_loaded": false,
+    "optimizer_restored": false,
+    "committed": true,
+    "output_agents_root": "/content/drive/MyDrive/mbrl-testing-revision/recovered_training/agents_connect4_20250723_182826",
+    "subject_directory": "/content/drive/MyDrive/mbrl-testing-revision/recovered_training/agents_connect4_20250723_182826/muzero/connect4",
+    "export_manifest_path": "/content/drive/MyDrive/mbrl-testing-revision/recovered_training/agents_connect4_20250723_182826/muzero/connect4/export_manifest.json",
+    "handoff_path": "/content/drive/MyDrive/mbrl-testing-revision/recovered_training/agents_connect4_20250723_182826/muzero/connect4/campaign_handoff.json",
+    "source_checkpoint_sha256": "e48f4b7f43cda6e3795612fcc139910134cd4aad2bb5b82b78e701e9c2349fba",
+    "tensor_fingerprint": "bd6b75045ab98a6f050218407ae8983a841d9cfe5062cd61f5c9b19174f9c318",
+    "recovery_report_sha256": "847435cefd01a862054aeb5295eed62885de31c3d97b9928d16588b0c9b8fe50",
+    "subject_config": {
+      "observation_encoding": "absolute_player_planes",
+      "observation_evidence": "Source-supported prospective recovered-subject contract from the user's Chess.ipynb, cell 5, exact extracted games/connect.py SHA256 4fbde98493869435310cae93f3d27e21fdf3ddde835fc20c9deb0d22d074d5e1. The selected 2025-07-23--18-28-26 checkpoint SHA256 e48f4b7f43cda6e3795612fcc139910134cd4aad2bb5b82b78e701e9c2349fba has 64-channel compatible tensors and saved counters matching the notebook output. The historical checkout commit and complete execution lineage are not independently authenticated; this is not a claim of exact historical reproduction. Planes are +1 stones, -1 stones, and signed player to move.",
+      "observation_row_order": "row0_is_bottom",
+      "observation_row_order_evidence": "Source-supported prospective recovered-subject contract from the user's Chess.ipynb, cell 5, exact extracted games/connect.py SHA256 4fbde98493869435310cae93f3d27e21fdf3ddde835fc20c9deb0d22d074d5e1. The selected 2025-07-23--18-28-26 checkpoint SHA256 e48f4b7f43cda6e3795612fcc139910134cd4aad2bb5b82b78e701e9c2349fba has 64-channel compatible tensors and saved counters matching the notebook output. The historical checkout commit and complete execution lineage are not independently authenticated; this is not a claim of exact historical reproduction. Game.step fills row 0 first; get_observation uses this array unchanged. Only rendering flips rows.",
+      "selection_rule": "constant_puct",
+      "controller": "repaired_mcts_v1",
+      "controller_evidence": "Prospective repaired recurrent MCTS with constant PUCT; retains the previously declared evaluation profile of 50 simulations and c_puct 1.25. Not a reconstruction of the 200-simulation training controller.",
+      "semantics_evidence": "Source uses alternating-player zero-sum Connect Four with terminal reward scaled by 10. The repaired MuZero-General adapter interprets values for current player and recurrent rewards for previous acting player.",
+      "planner_settings_source": "prospective_saved_artifact_from_declared_evaluation_profile",
+      "checkpoint_source_commit": null,
+      "allow_partial_restore": false,
+      "revalidate_artifacts": true
+    },
+    "request_identity": "565872501dfd340c897abc9d51d0e537b645c3e91b8cba26a51f0444be3ffc05",
+    "reuse_verified": true,
+    "recovered_training_counters": {
+      "training_step": 49999,
+      "num_played_games": 1091,
+      "num_played_steps": 19587,
+      "num_reanalysed_games": 149204,
+      "total_reward": 10,
+      "muzero_reward": 10,
+      "opponent_reward": 0,
+      "mean_value": 5.124629642248154,
+      "episode_length": 9,
+      "total_loss": 18.147701263427734,
+      "value_loss": 22.536243438720703,
+      "reward_loss": 4.363698959350586,
+      "policy_loss": 83.42095184326172
+    },
+    "subject_id": "subject_1085f2e350fe1b75cbf5ac4de6bf6516f91056b8bc04cbea2acc7d051a88a4ee",
+    "controller_id": "controller_5d2812d26fa57eea1699505f064d050edbe9a06f0a3ddf0fd1dfa8092c1024c5",
+    "weights_id": "weights_f96b7f7e8607f63ac8794654ffc95fc5f666afd93f9e0273da031b08e53b89d4"
+  },
+  "task": {
+    "board": "6 rows by 7 columns; gravity; alternating +1/-1 players; four aligned stones wins; natural maximum 42 moves",
+    "actions": "integer legal columns 0..6; illegal selections separately classified; no nearest-action projection",
+    "test_input": "reachable nonterminal setup prefix, canonical identity based on board and side-to-play",
+    "tested_player": "side to play at setup, not necessarily first player",
+    "observations": "three absolute-player planes, training contract row 0 at bottom; canonical simulator board uses top-origin rows and flips for network input",
+    "episode_end": "natural win/loss/full-board draw; no scientific timeout endpoint",
+    "primary_score": "tested player win=+1, loss=-1, draw=0; illegal action scored -1",
+    "primary_failure": "loss OR illegal action; draw is not task failure",
+    "tactical_oracle": "missed immediate win; missed safe immediate block; immediate blunder where safe alternative exists; unavoidable immediate threat diagnostic not agent-choice fault",
+    "oracle_version": "connect4_rules_and_tactics_v3"
+  },
+  "controller": {
+    "kind": "repaired_mcts_v1",
+    "simulations": 50,
+    "selection": "constant PUCT c=1.25",
+    "discount": 1.0,
+    "root_noise": false,
+    "temperature": 0.0,
+    "root_legal_mask": true,
+    "latent_interior_actions": "all seven",
+    "tree_score_ties": "seeded uniform",
+    "final_visit_ties": "numpy argmax (first maximum); do not conflate with tree selection ties",
+    "value_semantics": "current player",
+    "decoded_recurrent_reward_semantics": "previous player",
+    "network": {
+      "action_space": 7,
+      "blocks": 3,
+      "channels": 64,
+      "downsample": false,
+      "fc_policy_layers": [
+        64
+      ],
+      "fc_reward_layers": [
+        64
+      ],
+      "fc_value_layers": [
+        64
+      ],
+      "observation_shape": [
+        3,
+        6,
+        7
+      ],
+      "reduced_channels_policy": 4,
+      "reduced_channels_reward": 2,
+      "reduced_channels_value": 2,
+      "stacked_observations": 0,
+      "support_size": 10
+    }
+  },
+  "opponent": {
+    "primary": "immediate win, else choose safe action against immediate opponent win, else center preference; seeded uniform tie breaks",
+    "random": "uniform over legal columns",
+    "opponent_mix": "probability of tactical rather than random opponent action, at each opponent move",
+    "mix_0": "all random",
+    "mix_1": "all tactical",
+    "rng": "separate keyed controller/opponent turn streams; matching uses declared common keys",
+    "historical_opponent": "unresolved; this is a prospective fixed opponent"
+  },
+  "faults": {
+    "clean": {
+      "target": null,
+      "operator": "no injection"
+    },
+    "sham": {
+      "target": "recurrent_action",
+      "operator": "identity hook; records read but should not alter numeric action"
+    },
+    "dynamics_action_shift": {
+      "target": "action passed to recurrent dynamics",
+      "operator": "(action+1)%7; physical chosen action remains unchanged"
+    },
+    "reward_sign": {
+      "target": "decoded recurrent reward prediction",
+      "operator": "multiply by -1; physical environment reward unchanged"
+    },
+    "backup_player_sign": {
+      "target": "MCTS zero-sum backup and Q calculation",
+      "operator": "omit player-relative negation in backup, reward propagation and child-Q sign"
+    }
+  },
+  "reward_representations": {
+    "physical_move_reward": "1 for a terminal winning move, otherwise0 (subject.py:738); not the signed tested-player episode score",
+    "MDPMorph_MR5_sequence": "physical per-move reward sequence from action_trace, including either player's moves",
+    "native_training_scale": "training config reward_scale=10; learning targets must not be conflated with evaluation score ±1 or physical rewards0/1"
+  },
+  "fault_interpretation": "Injection read, internal numerical change, controller/action change, trace divergence and task failure are separate evidence stages. A deterministic effective injected fault may produce no loss or no alarm.",
+  "setup": {
+    "master_seed": 20261110,
+    "execution_cap": 500,
+    "report_prefixes": [
+      300,
+      500
+    ],
+    "repetitions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "conditions": [
+      "clean",
+      "sham",
+      "dynamics_action_shift",
+      "reward_sign",
+      "backup_player_sign"
+    ],
+    "frameworks": [
+      "AdaStop",
+      "F-Oracle",
+      "CUSUM-RL",
+      "DLBT",
+      "QD-Testing",
+      "STARLA",
+      "Indago",
+      "AlphaTest",
+      "NR-RL",
+      "SBF",
+      "MDPFuzz",
+      "pi-Fuzz",
+      "GMBT",
+      "CureFuzz",
+      "RLMutation",
+      "FS",
+      "MDPMorph",
+      "μPRL"
+    ],
+    "opening": {
+      "min_plies": 0,
+      "max_plies": 20,
+      "stop_before_terminal": true
+    },
+    "split": {
+      "salt": "connect4-v3-frozen-20261110",
+      "calibration": [
+        0,
+        19
+      ],
+      "search": [
+        20,
+        79
+      ],
+      "validation": [
+        80,
+        99
+      ]
+    },
+    "sensitivity": {
+      "enabled": true,
+      "opponents": [
+        "uniform_legal",
+        "win_block_center"
+      ],
+      "cases": 30,
+      "scope": "frozen independent start panel, clean controller only",
+      "seed": 845113,
+      "exclude_from_primary_budget": true
+    },
+    "validation": {
+      "panel_cases": 24,
+      "counterfactual_all_fault_cases": true,
+      "independent_oracle": true
+    },
+    "statistics": {
+      "expected_tester_repetitions": 10,
+      "alpha": 0.05,
+      "primary_endpoint": "distinct_failing_cases",
+      "design": "independent_testers",
+      "common_frameworks": [
+        "CureFuzz",
+        "GMBT",
+        "Indago",
+        "MDPFuzz",
+        "QD-Testing",
+        "STARLA"
+      ],
+      "bootstrap_resamples": 10000,
+      "family": "all eligible planned pairs per condition and endpoint",
+      "secondary_endpoints": [
+        "failure_rate",
+        "wall_seconds"
+      ]
+    },
+    "cpu_threads": 1
+  },
+  "native_learning_contract": {
+    "schema": "recovered_native_prerequisites.v1",
+    "profile_id": "recovered64_fixed256_continuation_reference_transfer_v1",
+    "limits": {
+      "updates": 256,
+      "games": 256,
+      "wall_seconds_per_invocation": 1800
+    },
+    "expected_subject": {
+      "subject_id": "subject_1085f2e350fe1b75cbf5ac4de6bf6516f91056b8bc04cbea2acc7d051a88a4ee",
+      "controller_id": "controller_5d2812d26fa57eea1699505f064d050edbe9a06f0a3ddf0fd1dfa8092c1024c5",
+      "weights_id": "weights_f96b7f7e8607f63ac8794654ffc95fc5f666afd93f9e0273da031b08e53b89d4",
+      "checkpoint_sha256": "c29945ae1bc0e56640501e8eb58806899ca4effc1e8e33af4f6dbee49a617e49"
+    },
+    "source_reference": {
+      "relative_path": "historical_reference/games/connect_from_Chess.py",
+      "sha256": "4fbde98493869435310cae93f3d27e21fdf3ddde835fc20c9deb0d22d074d5e1",
+      "interpretation": "Source declarations support optimizer, horizons and reward units; the complete historical execution lineage is not authenticated."
+    },
+    "opening_pool": {
+      "seed": 620001,
+      "count": 128,
+      "min_plies": 0,
+      "max_plies": 20,
+      "partition": "calibration"
+    },
+    "intended_policies": {
+      "seed": 620002,
+      "count": 10,
+      "references": 16,
+      "max_plies": 12,
+      "partition": "calibration"
+    },
+    "training_spec": {
+      "origin": "continuation",
+      "source": "prospective recovered-subject fixed256 continuation with fresh optimizer and new replay",
+      "updates": 256,
+      "training_seed": 620000,
+      "data_source": "prespecified_calibration_openings_fixed256_v1",
+      "data_stream_id": "resolved_by_make_training_spec_before_learning",
+      "budget_rationale": "A prospectively fixed 256-game/256-update continuation window, selected after the successful three-update L4 feasibility probe. It is a bounded exposure comparison, not evidence of convergence or restoration of the 49,999 historical updates. The exposure is fixed before data collection and is not extended to obtain favorable labels. Genuine matched native assets share this exposure and exact clean assets are reused across consumers.",
+      "exposure_claim": "prospective_fixed256_continuation_window_not_full_retraining",
+      "operators": [],
+      "reward_policy": {
+        "kind": "terminal_game_reward"
+      },
+      "environment": {
+        "opponent_mix": 1.0
+      },
+      "config": {
+        "optimizer": "Adam",
+        "learning_rate": 0.005,
+        "weight_decay": 0.0001,
+        "batch_size": 64,
+        "unroll_steps": 42,
+        "td_steps": 42,
+        "replay_capacity": 512,
+        "selfplay_games_per_update": 1,
+        "updates_per_selfplay": 1,
+        "temperature": 1.0,
+        "root_noise": false,
+        "reward_scale": 10.0,
+        "value_loss_weight": 0.25,
+        "policy_loss_weight": 1.0,
+        "reward_loss_weight": 1.0,
+        "discount": 1.0,
+        "replay_sampling": "uniform",
+        "categorical_loss": "cross_entropy",
+        "reward_noise_std": 0.0,
+        "gradient_clip": null,
+        "checkpoint_every_updates": 16,
+        "checkpoint_every_games": 8,
+        "max_uncheckpointed_seconds": 120,
+        "retain_update_milestones": [
+          128
+        ]
+      },
+      "source_evidence": {
+        "source_declared": [
+          "Adam",
+          "learning_rate=0.005",
+          "weight_decay=0.0001",
+          "batch_size=64",
+          "unroll_steps=42",
+          "td_steps=42",
+          "discount=1",
+          "temperature=1",
+          "value_loss_weight=0.25",
+          "terminal_reward_scale=10"
+        ],
+        "prospective_changes": [
+          "fresh optimizer and empty newly generated replay",
+          "repaired 50-simulation planner instead of source 200-simulation controller",
+          "fixed tactical opponent and 128 prespecified calibration openings",
+          "uniform replay capacity 512 instead of historical PER capacity 10000",
+          "no historical reanalysis",
+          "root noise disabled",
+          "fixed256 continuation exposure, not a convergence claim"
+        ]
+      }
+    },
+    "production_choices": {
+      "population_blocks": 5,
+      "training_seed_base": 620000,
+      "allow_continuation": true,
+      "allow_new_full_training": false,
+      "RLMutation": {
+        "baseline_opponent_mix": 0.0,
+        "boundary_opponent_mix_max": 1.0
+      },
+      "muPRL_evaluation_cap": 6000,
+      "muPRL_cap_rationale": "20 replayed model executions per training game across the full five-block/two-mutation population plus at most 800 weak/strong-suite executions gives 20*256+800=5920; 6000 covers this declared static scope.",
+      "Indago": {
+        "training_corpus_relation": "continuation_reference_transfer",
+        "training_late_fraction": 0.5,
+        "max_prefix_depth": 20,
+        "max_prefix_plies": 20,
+        "reference_surrogate_transfer": true,
+        "transfer_rationale": "Freeze the clean continuation reference corpus before production. Clean/sham use continuation-corpus transfer; acting-fault conditions additionally use explicit reference-surrogate transfer. The learner-side filter preserves the tested-player oracle without relabeling. This is a prospective task adaptation, not condition-matched native guidance or historical training coverage. No test/fault outcomes are used to fit the predictor."
+      }
+    },
+    "limitations": [
+      "The original recovered export remains the primary tested subject; this learned asset is a separate continuation reference.",
+      "A finite stable loss and completed256 updates do not establish convergence or policy improvement.",
+      "All raw learning records are preserved; a declared learner-side subset supports the tested-player Indago oracle.",
+      "Indago remains inconclusive if the fixed subset lacks two labels, four late rows or configuration diversity; no labels are changed and no automatic budget extension occurs.",
+      "The saved candidate configuration is applied only through an explicit verified loader; preparation does not run a campaign or create a production manifest."
+    ]
+  },
+  "native_learning_limits": "256 updates / 256 games / 1800 cooperative seconds per declared continuation; fresh optimizer and replay, fixed tactical calibration/criteria; this is additional learning, not original historical training reconstruction.",
+  "native_truth_warning": "campaign.py:254-258 copies event.truth into independent_truth based on a truth_reason field; that is a record convention, not an independent validation procedure. Per-claim independent evidence must be checked before computing accuracy.",
+  "source_refs": [
+    "muzero_study/subject.py:20-28",
+    "muzero_study/subject.py:70-170",
+    "muzero_study/subject.py:478",
+    "muzero_study/subject.py:559-794",
+    "muzero_study/protocol.py:176-247",
+    "muzero_study/campaign.py:254-258",
+    "config/recovered_connect4_profile.json",
+    "config/recovered_native_prerequisites.json",
+    "saved experiment notebook cells 4,6,10,12",
+    "workload_plan.json"
+  ]
+}

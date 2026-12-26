@@ -1,0 +1,7 @@
+framework,configurations,lowest_mean_fr_pct,highest_mean_fr_pct
+QD-Testing,6,47.07 (LunarLander),96.04 (CartPole)
+Indago,3,86.28 (Connect-4),98.16 (FrozenLake)
+MDPFuzz,6,17.19 (LunarLander),79.64 (CartPole)
+GMBT,6,16.22 (LunarLander),95.12 (Connect-4)
+CureFuzz,6,10.60 (LunarLander),89.66 (Connect-4)
+MDPMorph,3,13.17 (LunarLander),75.84 (Crafter)

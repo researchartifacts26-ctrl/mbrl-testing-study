@@ -1,0 +1,56 @@
+{
+  "subject_route": "acting_cache",
+  "acting_cache_root": null,
+  "mode": "continue_campaign",
+  "repetitions": null,
+  "frameworks": null,
+  "conditions": null,
+  "stages": null,
+  "profile_before_first": true,
+  "read_only_native_asset_audit": true,
+  "cpu_threads": 2,
+  "overrides": {
+    "study_id": "dreamerv3_crafter_revision_v2_h250",
+    "project_root": null,
+    "local_work_root": null,
+    "source": {
+      "agents_root": null
+    },
+    "backend": {
+      "source_root": "/content/dreamerv3-pinned",
+      "platform": "cuda",
+      "pip_cache_dir": null,
+      "reuse_inference_export": null
+    },
+    "reference": {
+      "training_history_manifest": null,
+      "chronological_dataset_manifest": null
+    },
+    "native_learning": {
+      "allow_new_learning": false,
+      "steps": null,
+      "max_updates": null,
+      "max_new_jobs_this_invocation": 1,
+      "allowed_training_job_ids": [],
+      "allowed_job_families": [],
+      "source_training_manifest": null,
+      "replay_manifest": null,
+      "saved_assets_manifest": null
+    },
+    "execution": {
+      "worker_index": 0,
+      "worker_count": 1,
+      "worker_id": "worker_0",
+      "native_blocks": null,
+      "online_analysis": true,
+      "full_review_at_end": false,
+      "online_analysis_options": {
+        "every_episodes": 100,
+        "every_seconds": 600
+      },
+      "online_rollup_seconds": 900,
+      "session_stop_seconds": 79200,
+      "reserve_seconds": 300
+    }
+  }
+}

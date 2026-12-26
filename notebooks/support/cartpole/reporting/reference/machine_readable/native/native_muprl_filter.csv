@@ -1,0 +1,7 @@
+configuration_index,operator,status,native_alarm,source_killing_rate,paired_sensitivity_killing_rate,pairs,eligible_pairs,weaker_original_pairs,triviality_fraction,trivial,empty_original_success_pairs,killable,eligible_after_filtering,exclusion_reason,source_file
+0,"{""name"":""SDF"",""value"":0.95}",computed,True,1.0,1.0,10,10,0,0.818279965184727,False,0,True,True,,metadata/metadata/inputs/assets/native/native_reports/μPRL_5f10953b599f5cb4.json
+1,"{""name"":""SDF"",""value"":0.8}",computed,True,1.0,1.0,10,9,1,0.6140112462493414,False,0,True,True,,metadata/metadata/inputs/assets/native/native_reports/μPRL_5f10953b599f5cb4.json
+2,"{""name"":""SDF"",""value"":0.5}",computed,True,0.9,0.9,10,10,0,0.7603211708925995,False,0,True,True,,metadata/metadata/inputs/assets/native/native_reports/μPRL_5f10953b599f5cb4.json
+3,"{""episodes"":50,""name"":""NEI""}",computed,False,0.0,0.0,10,6,4,0.0030618556701030924,False,0,False,False,likely_equivalent,metadata/metadata/inputs/assets/native/native_reports/μPRL_5f10953b599f5cb4.json
+4,"{""episodes"":25,""name"":""NEI""}",computed,False,0.2857142857142857,0.2857142857142857,10,7,3,0.10904102884515254,False,0,False,False,likely_equivalent,metadata/metadata/inputs/assets/native/native_reports/μPRL_5f10953b599f5cb4.json
+5,"{""episodes"":50,""name"":""SLS""}",computed,True,0.625,0.625,10,8,2,0.17142815064169997,False,0,True,True,,metadata/metadata/inputs/assets/native/native_reports/μPRL_5f10953b599f5cb4.json

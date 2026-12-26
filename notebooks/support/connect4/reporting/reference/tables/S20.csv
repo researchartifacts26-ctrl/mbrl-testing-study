@@ -1,0 +1,14 @@
+identity,value,verification
+Campaign,db8951fd1544bc0d090e16bbb4ba715590c34d896fa42d7f3bc6ad4326468b79,analysis manifest / indexes
+Framework source,a379e1e5c0de91288f72c00d21dbb1c210b405065813c1875a25763b068fb18e,local source fingerprint matches indexed source
+Original source checkpoint,e48f4b7f43cda6e3795612fcc139910134cd4aad2bb5b82b78e701e9c2349fba,Saved 00 receipt records matching actual/expected bytes; not repeated or deserialized here.
+Aggregate imported checkpoint identity,c29945ae1bc0e56640501e8eb58806899ca4effc1e8e33af4f6dbee49a617e49,canonical mapping of used imported file hashes; not a single file hash
+Weights identity,weights_f96b7f7e8607f63ac8794654ffc95fc5f666afd93f9e0273da031b08e53b89d4,recorded subject
+Controller identity,controller_5d2812d26fa57eea1699505f064d050edbe9a06f0a3ddf0fd1dfa8092c1024c5,recorded repaired evaluation contract
+Analysis export,231efdc3ef274e754b0ea16ded9d625a051f6520b6923191c4bad9cca6f044b1,local SHA256
+Input files / bytes,64 / 1439185044,local hashes; original chunks not included
+Correction lineage,Original evidence preserved; corrected STARLA-v2 replaces old STARLA in current descriptives and planned common comparisons.,"Subject/controller and task/statistical contracts match; saved-run/oracle reconciliation only, no policy replay or new hypothesis family."
+starla amendment ZIP,3316b950ba71740acb69dc5d9fe32d26ff422bc951b1c918b200b3f274ea8144,Exact uploaded handoff bytes checked; not full raw trajectory or author-equivalence certification
+native_closure amendment ZIP,ec4e2f92e6701f8d78b694a11af2e30c04a537081d59cac34053f41cff3c7224,Exact uploaded handoff bytes checked; not full raw trajectory or author-equivalence certification
+muprl amendment ZIP,d430d7691ebbd2e12b30fa07ab37442ba4cc06aeedff6dfae98f05fa5964199d,Exact uploaded handoff bytes checked; not full raw trajectory or author-equivalence certification
+STARLA saved-observation export,a027c910b3565e10f9284810d322c3c6c4b9c6774ece8ac3f8cb7d4a728a7a4b,"Exact returned bytes, campaign/subject/job identities, saved-outcome order and read receipts reconciled; no new experiment or independent raw-journal replay."

@@ -1,0 +1,66 @@
+{
+  "format": "pendulum_typed_csv_objects_v1",
+  "objects": {
+    "blocks": {
+      "kind": "records",
+      "rows": 9,
+      "files": [
+        {
+          "path": "blocks_001.csv",
+          "rows": 9,
+          "sha256": "f7ff36b595b21f60bd572e70b1bd7fbd49cbc21dbf3f25881605bad6ecdb442c"
+        }
+      ],
+      "canonical_sha256": "5bf5aca35ce801c59109376322db00365f5decd29ce8d724a47dab9c9144e89c"
+    },
+    "suites": {
+      "kind": "records",
+      "rows": 99,
+      "files": [
+        {
+          "path": "suites_001.csv",
+          "rows": 99,
+          "sha256": "333d4d54cfd275bb22adf9a971ae71eb8abf9b741ed4770401ad1f03193ba00b"
+        }
+      ],
+      "canonical_sha256": "75085705acef952d5f2155f63e718163deb853255a08d911bcdd20e4a54175fa"
+    },
+    "starts": {
+      "kind": "records",
+      "rows": 180,
+      "files": [
+        {
+          "path": "starts_001.csv",
+          "rows": 180,
+          "sha256": "1060bf199d7a06a7e08e2986b0b469db7d940cfa389ba20c16bdd89b0f54ea27"
+        }
+      ],
+      "canonical_sha256": "732506cbe01d223f433fabe37fd30fa764ed4fe75695e62990cb46443ed96a58"
+    },
+    "episodes": {
+      "kind": "records",
+      "rows": 1980,
+      "files": [
+        {
+          "path": "episodes_001.csv",
+          "rows": 1980,
+          "sha256": "c0e40685678a43a60475e6a2e8eee2a8880ab169515a24320dd2e6cdb9e81ae4"
+        }
+      ],
+      "canonical_sha256": "5f5d42f912d7f630c156cba3c6c880f21b23f945f0bfbfb4cf5aa55e75480b4e"
+    },
+    "lineages": {
+      "kind": "records",
+      "rows": 9,
+      "files": [
+        {
+          "path": "lineages_001.csv",
+          "rows": 9,
+          "sha256": "2efc6f0de52aea9853244f6cd4887e865db2a5bd65ecff5d8c4faef70f6c0e45"
+        }
+      ],
+      "canonical_sha256": "660cf1819a04b7af05872ab39d4904bb70f8275436d55af0ac875ff095ef8bf6"
+    }
+  },
+  "encoding": "Nonempty cells contain JSON values; empty cells mean an absent key. Null, false and zero are distinct."
+}

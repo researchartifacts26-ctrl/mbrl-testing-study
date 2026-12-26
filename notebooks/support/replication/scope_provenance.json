@@ -1,0 +1,62 @@
+{
+  "scope": "Review index of retained framework mechanisms and limitations; no new classifications or scientific procedures.",
+  "files": [
+    {
+      "configuration": "Taxi",
+      "source": "work/taxi_notebook/support/taxi/framework_scope.csv",
+      "output": "fidelity/Taxi_framework_scope.csv",
+      "sha256": "12b48281d83e3c58d1c3cf87bd37e283fdf49b2bb37a137dcddef7e9a5808208",
+      "rows": 18,
+      "operation": "unchanged copy of reviewed scope"
+    },
+    {
+      "configuration": "Connect4",
+      "source": "work/connect4_framework_scope.csv",
+      "output": "fidelity/Connect4_framework_scope.csv",
+      "sha256": "414185269b37e3669e858690ee7ff1b5964f8f56e4027d1507387959fbff2a95",
+      "rows": 18,
+      "operation": "unchanged copy of reviewed scope"
+    },
+    {
+      "configuration": "Cartpole",
+      "source": "work/cartpole_framework_scope.csv",
+      "output": "fidelity/Cartpole_framework_scope.csv",
+      "sha256": "2f0b6744be8cc45fafba73b56a94f671e6066757a11d2bf0a02ea9a4911cf706",
+      "rows": 18,
+      "operation": "unchanged copy of reviewed scope"
+    },
+    {
+      "configuration": "LunarLander",
+      "source": "work/lunarlander_framework_scope.csv",
+      "output": "fidelity/LunarLander_framework_scope.csv",
+      "sha256": "a7f2d3eb7e5d60a26f93fbc347682494265f56162184392c2f76eb5b82eacf0d",
+      "rows": 18,
+      "operation": "unchanged copy of reviewed scope"
+    },
+    {
+      "configuration": "Crafter",
+      "source": "work/crafter_framework_scope.csv",
+      "output": "fidelity/Crafter_framework_scope.csv",
+      "sha256": "919c1bfde6a84d68fd875476d4a4aa45dfe6de27794657867573c2c5cfb133ff",
+      "rows": 18,
+      "operation": "unchanged copy of reviewed scope"
+    },
+    {
+      "configuration": "Pendulum",
+      "source": "work/pendulum_framework_scope.csv",
+      "output": "fidelity/Pendulum_framework_scope.csv",
+      "sha256": "0b3a1e5814ac9ea3737b619e5722e4f51a8b8e949b62238709d360a71484415d",
+      "rows": 18,
+      "operation": "unchanged copy of reviewed scope"
+    },
+    {
+      "configuration": "FrozenLake",
+      "source": "work/frozenlake_asset_audit/source/tasks/dynaq_frozenlake/framework_source_audit_v2.json",
+      "source_sha256": "ca592bdbf0e9f4f5975aa27ca522db0a96eac8ef150f7f507a91f524058d4f66",
+      "output": "fidelity/FrozenLake_framework_scope.csv",
+      "sha256": "d4e712227f43418cc6d40f0ddc1e3146a89af29fe23662c17502c56be738ca4a",
+      "rows": 18,
+      "operation": "exact selected fields from the reviewed v2 source contract; this is the protocol scope, with final result availability recorded separately"
+    }
+  ]
+}

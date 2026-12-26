@@ -1,0 +1,56 @@
+{
+  "schema": "connect4_saved_data_analysis_amendment_v3_observations",
+  "date": "2026-11-21",
+  "status": "retrospective_saved_data_analysis_not_preregistration",
+  "purpose": "Close analytical omissions after replacing original STARLA with the separately completed selector-v2 cohort. No selection by significance or result direction.",
+  "new_experiments": false,
+  "new_framework_adaptations": false,
+  "raw_index_reconstruction": false,
+  "saved_observation_recovery": {
+    "source_zip": "starla_v2_missing_observations.zip",
+    "source_sha256": "a027c910b3565e10f9284810d322c3c6c4b9c6774ece8ac3f8cb7d4a728a7a4b",
+    "scope": "Reconcile the returned20completeclean/sham primary journals and50first-failure clock records with the pinned completed STARLA-v2 handoff. The export contains derived saved records and read receipts, not raw journal chunks.",
+    "symptom_count_rule": "Label present on a verified common-failing primary game; denominator all500eligiblegames perrun. Do not count tactical labels on winning games or use matched clean counterparts.",
+    "time_rule": "Active cumulative marginal testing seconds at the first common failure, conditional on no recorded session gap. Not native-alarm time or total cost. Do not subtract separately sampled observed/marginal clocks, infer complete timer coverage, or change any of the75ineligible time contrasts.",
+    "source_inputs_modified": false,
+    "new_experiments": false,
+    "independent_trajectory_replay": false
+  },
+  "statistics": {
+    "original_recorded_design": "independent_testers",
+    "unit": "complete tester run conditional on the fixed subject and shared assets; repetition integers do not certify pairing",
+    "expected_runs_per_method_condition": 10,
+    "common_frameworks": ["CureFuzz", "GMBT", "Indago", "MDPFuzz", "QD-Testing", "STARLA"],
+    "conditions": ["clean", "sham", "dynamics_action_shift", "reward_sign", "backup_player_sign"],
+    "recorded_primary_endpoint": "distinct_failing_cases",
+    "recorded_secondary_endpoints": ["failure_rate", "wall_seconds"],
+    "case_definition": "distinct failing generated start-case IDs, not distinct underlying defects",
+    "pairwise": "exact independent-label permutation, two-sided absolute mean-difference tail; mean difference and Cliff's delta",
+    "intervals": "pointwise 95% percentile bootstrap, 10000 independent run-level resamples, original deterministic seed rule",
+    "multiplicity": "Holm alpha 0.05, 15 planned pairs within each condition/endpoint family; retain unavailable contrasts in the family",
+    "planned_contrasts": 225,
+    "planned_families": 15,
+    "time_gate": "No complete ten-run hardware-comparable pair is available. Keep all wall-time comparisons unavailable; no favorable hardware or repetition subset is selected.",
+    "omnibus": "Kruskal-Wallis for eligible complete non-time panels only, exploratory and unadjusted across panels",
+    "limitations": ["Exact arithmetic does not establish exchangeability or independence.", "Shared calibration and fixed subject restrict the inference scope.", "Hardware/load differences do not authorize causal attribution to framework alone.", "Non-rejection does not establish equivalence.", "Old STARLA observations are archived, not pooled or carried forward as current inference."]
+  },
+  "oracle_sensitivity": {
+    "scope": "retrospective descriptive reclassification of saved full-game outcomes, no new games and no outcome-driven threshold tuning",
+    "rules": ["declared_loss_or_illegal", "loss_only", "common_plus_draw"],
+    "primary_rule_unchanged": "declared_loss_or_illegal",
+    "common_plus_draw_definition": "terminal loss OR illegal action OR draw",
+    "loss_only_gate": "Requires explicit separate loss and illegal-action labels; a STARLA score of -1 alone cannot separate them.",
+    "aggregation": "Unweighted means and sample SD of eligible complete-run fractions; pooled counts are descriptive and never the independent unit.",
+    "timing": "Ordered score records can support execution-index sensitivity, not elapsed TTF. No timing imputation.",
+    "diversity": "All-game draw counts are not inserted into failure-conditioned tactical symptom counts. Matched clean counterparts are not primary clean/sham runs."
+  },
+  "availability": {
+    "OUT": "outside the specified common assay; a separate native-role measurement may exist",
+    "NE": "condition or auxiliary job type not evaluated",
+    "UD": "required data unavailable in the verified handoff",
+    "INC": "attempted procedure inconclusive",
+    "zero": "applicable observed zero with a valid denominator, never an imputed missing value"
+  },
+  "preserved_limits": ["No independent native-alarm ground truth is manufactured.", "No APFD or APFD-time without a validated fault universe, test-fault matrix and required ordering/costs.", "No seven-configuration causal algorithm comparison from this single subject.", "No need to recover the unrelated 20808 reusable-asset metadata files for these calculations."],
+  "method_reference_urls": ["https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.permutation_test.html", "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.kruskal.html", "https://www.statsmodels.org/stable/generated/statsmodels.stats.multitest.multipletests.html"]
+}

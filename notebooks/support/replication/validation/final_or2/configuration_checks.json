@@ -1,0 +1,22 @@
+{
+  "tables": 58,
+  "checked_cells": 3948,
+  "matching_calculated_or_scope_cells": 3676,
+  "recorded_interval_cells_matching_only": 42,
+  "unrecalculated_interval_cells": 230,
+  "mismatches": 0,
+  "scope": "Named PDF table rows/fields and explicit denominators; recorded-only interval matches do not establish interval recomputation.",
+  "source_modes": {
+    "regenerated_analysis_output": 3447,
+    "final_interval_recipe_gap": 230,
+    "saved_csv_reduction": 171,
+    "explicit_row_identity_check": 58,
+    "recorded_interval_only": 42
+  },
+  "source_pdf_sha256": "dc204dd90eb5c032b076b3a92e7ba20a134a3c225f1e2cc76609e0c545c386bd",
+  "audit_script_sha256": "fb3fc96d35e461709cf37911a9f9718be9e0d76c6b740f68497352b3bccab2f4",
+  "status": "named_final_values_match_with_explicit_interval_limits",
+  "public_check_file": "cell_checks.csv",
+  "public_table_file": "table_checks.csv",
+  "public_source_manifest": "source_manifest.csv"
+}

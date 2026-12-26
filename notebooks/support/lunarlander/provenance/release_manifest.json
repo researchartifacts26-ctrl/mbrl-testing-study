@@ -1,0 +1,389 @@
+{
+  "release": "1.0.1",
+  "root_directory": "MuZero_LunarLander_Complete",
+  "production_repetitions": 0,
+  "file_count_excluding_manifest": 76,
+  "validation_record": "validation/release_validation_1_0_1.json",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 16395,
+      "sha256": "531bc47c63f7291f37f82fff57f139b3938b4352c4200b68551c5e83289ab42d"
+    },
+    {
+      "path": "bootstrap.py",
+      "bytes": 4456,
+      "sha256": "efee52d864c541bc07090df318301a167cf9b3f5c58d730dbe9d280094cf7594"
+    },
+    {
+      "path": "build_notebooks.py",
+      "bytes": 20494,
+      "sha256": "889d2abff6155da654cb234e05069dd3b8f6e99bf8677cea178e53ad7767e26e"
+    },
+    {
+      "path": "configs/default_config.json",
+      "bytes": 2707,
+      "sha256": "b80070bc4207cc32d8058d034b270c4aef6e6a890bfa0694b4f0eb0ade3716d1"
+    },
+    {
+      "path": "configs/historical_subject_provenance_TEMPLATE.json",
+      "bytes": 550,
+      "sha256": "d31fc0bba455187b33bebc959709e5aadd4c5abbf454eeed609238e28258a1b9"
+    },
+    {
+      "path": "configs/reconstructed_subject_EXAMPLE.json",
+      "bytes": 1922,
+      "sha256": "cc14894b2f5ffa2b2652b657c53ab06d5832c412b21a637c0e1705e9c02f9a6a"
+    },
+    {
+      "path": "configs/visual_identity.json",
+      "bytes": 1707,
+      "sha256": "13c76859d4fbd59e048151eb8649832f7d212145674940b343f774537154137a"
+    },
+    {
+      "path": "docs/Historical_N07_Muzero_Lunalander.ipynb",
+      "bytes": 60268,
+      "sha256": "36bd635f097b882a678302ff47447143f06a60b9c97e0f97b222ec054dedb78c"
+    },
+    {
+      "path": "docs/device_placement_fix_1_0_1.md",
+      "bytes": 4347,
+      "sha256": "fcfd224c2396ca807dd1dc0cccd37c4f9138ac6ad53613b48eb5df28edd04394"
+    },
+    {
+      "path": "docs/framework_evidence.csv",
+      "bytes": 36536,
+      "sha256": "c910394970f25c9a12d1c213095b658929091180c75c2f0e7cf11d70eba65628"
+    },
+    {
+      "path": "docs/framework_evidence.json",
+      "bytes": 48711,
+      "sha256": "4a8c6533a19016b3c355c37a3c04890b4aedc418e44a3bcaacb1682feb1db2e9"
+    },
+    {
+      "path": "docs/framework_search_evidence.md",
+      "bytes": 19822,
+      "sha256": "19e32e5817922604529d7e10ad5aa805e2fac53ed41558c87ac8473218374ee4"
+    },
+    {
+      "path": "docs/historical_repository_inventory.json",
+      "bytes": 793,
+      "sha256": "3d68525c054914be96ac56c80cd1479a4da8d95c79d507ca2e1b6ba4c18ef898"
+    },
+    {
+      "path": "docs/native_evidence.md",
+      "bytes": 13188,
+      "sha256": "f1c4667cdd68953d41690f43a23c407f4e9b3f8418ac31bf580ec581d9d54bf8"
+    },
+    {
+      "path": "docs/reviewer_ledger.md",
+      "bytes": 8953,
+      "sha256": "408836abebe610cc19647641497c85f621a63f1490289633c3a8697436be8f6e"
+    },
+    {
+      "path": "docs/search_source_manifest.json",
+      "bytes": 2763,
+      "sha256": "63f9d017259581a9d482a02508274a0f8afb9eb37ac8cca2d6608216d0ff7e3f"
+    },
+    {
+      "path": "docs/subject_runtime_audit.md",
+      "bytes": 10475,
+      "sha256": "270cc29f47badc468b30b5b837c2e8d363a3481a1cf4b2f93863679cc220f996"
+    },
+    {
+      "path": "docs/supplied_paper_hashes.json",
+      "bytes": 2519,
+      "sha256": "2c538cda4a7f6914c714bd7868d77552ac80d45ae29f51ecd63d0dd8b752e5d4"
+    },
+    {
+      "path": "notebooks/MuZero_LunarLander_Complete_Experiments.ipynb",
+      "bytes": 19071,
+      "sha256": "8bb7de9e40117816c34f52d1b8cb8461bc20a9edf506b84cc4fb216841db5c9f"
+    },
+    {
+      "path": "notebooks/MuZero_LunarLander_Review_and_Analysis.ipynb",
+      "bytes": 10861,
+      "sha256": "d5dbfa8f8bedc0b8fb809b2ab6265b72b8cb5612a3c0571aa55ff69eb611d017"
+    },
+    {
+      "path": "requirements-runtime.txt",
+      "bytes": 312,
+      "sha256": "98242d14c445cb36df2ab02fb54f733dc287bab393ac1fe97c6f1a21658b90c2"
+    },
+    {
+      "path": "run.py",
+      "bytes": 438,
+      "sha256": "7d1f9fa8150cd15ffeb00d57742ccafb73edaa39283306a30bf4b64be16d5a58"
+    },
+    {
+      "path": "src/lunar_revision/__init__.py",
+      "bytes": 139,
+      "sha256": "0dd366b38cd4afdb2754fdd45a3200d1162db8bcf2b31bf97109ccd462acc95c"
+    },
+    {
+      "path": "src/lunar_revision/analysis.py",
+      "bytes": 52607,
+      "sha256": "b976e2507cbad26abc984f4ea20e1e990183b1990758ede34ae2500cbec59013"
+    },
+    {
+      "path": "src/lunar_revision/campaign.py",
+      "bytes": 47969,
+      "sha256": "1a368c0c3c52583c7151ba65840904f720ad2f1f3cfcfa822dd72f763fccfd95"
+    },
+    {
+      "path": "src/lunar_revision/config.py",
+      "bytes": 7197,
+      "sha256": "7dc4552a8d71291789d16bdd0486c6644b1baf7836f4ca86fe0ee6f7cea71eca"
+    },
+    {
+      "path": "src/lunar_revision/context.py",
+      "bytes": 16064,
+      "sha256": "adfb4cec529a76145f40f383bd3d4670d7d7b1e120ad17d5608392f0306a4b52"
+    },
+    {
+      "path": "src/lunar_revision/environment.py",
+      "bytes": 17975,
+      "sha256": "b14e7529e0b7d64ee018cc26a640a764d00b2451db055800c9f36119a4bd1ba0"
+    },
+    {
+      "path": "src/lunar_revision/io.py",
+      "bytes": 4016,
+      "sha256": "650ba13334ba1fa07fe1a9137b1190cfb783119dad26fa4b09a183986472f235"
+    },
+    {
+      "path": "src/lunar_revision/native_frameworks.py",
+      "bytes": 53013,
+      "sha256": "e935c244f17a27fcb9114ddaee0009bc8236985d209608794a0b0efc031f2b8e"
+    },
+    {
+      "path": "src/lunar_revision/native_learning.py",
+      "bytes": 45212,
+      "sha256": "397bb974cbc267b51ce332aa8b2f34d9d0335a92bed996866b8ce10db2a898ca"
+    },
+    {
+      "path": "src/lunar_revision/native_statistics.py",
+      "bytes": 23797,
+      "sha256": "3d8ea26c8ee893c74f430e18f2a0abb903fd4a4dfc1d6470df759b4564728823"
+    },
+    {
+      "path": "src/lunar_revision/persistence.py",
+      "bytes": 10714,
+      "sha256": "191f903a09cafa21b7af4cfe1be419697784c791186ecbef554f26af57503af9"
+    },
+    {
+      "path": "src/lunar_revision/progress.py",
+      "bytes": 4957,
+      "sha256": "43cd82ebfa6719c4c2b9f40611f46c4bc8718980c5facb5ae9673d98f9da0d42"
+    },
+    {
+      "path": "src/lunar_revision/provenance.py",
+      "bytes": 13132,
+      "sha256": "bd47a86b6d8d1e5e18d2114449c6481a5283ac827b56cb5abf3284874af1017a"
+    },
+    {
+      "path": "src/lunar_revision/search_frameworks.py",
+      "bytes": 85328,
+      "sha256": "88941906124adb989f3d7a60220c302e3555838d3716a6c2b8354778698f6daa"
+    },
+    {
+      "path": "src/lunar_revision/search_support.py",
+      "bytes": 31756,
+      "sha256": "34504314f342d96a3fc59406fa0d25e7d00f54226088f969c64c3458ca22c62d"
+    },
+    {
+      "path": "src/lunar_revision/subject.py",
+      "bytes": 61006,
+      "sha256": "39d5b22dd7d9061788d697a9a3267778255f2d8e9127e9d9d8a4edb073c043f5"
+    },
+    {
+      "path": "src/lunar_revision/visual_style.py",
+      "bytes": 1557,
+      "sha256": "9db9f8aadba1c94475e486280f974c221285f37ae94b09dd301fe147b7a338d0"
+    },
+    {
+      "path": "tests/test_analysis_native_evidence.py",
+      "bytes": 8337,
+      "sha256": "091a4b5aaaf6ea09dafd23ef28731703f6df4a5df510fe6561621944596ce655"
+    },
+    {
+      "path": "tests/test_core.py",
+      "bytes": 5938,
+      "sha256": "8b6bdb5d1cb4154797f4d3ba6ccf5807f4330f0a3c013105af025cebee4ee58c"
+    },
+    {
+      "path": "tests/test_device_placement.py",
+      "bytes": 10848,
+      "sha256": "343b12eb48718e0f93583c3cceef1607a1f9dbbc1ef7814335520f25677607a4"
+    },
+    {
+      "path": "tests/test_native_mechanisms.py",
+      "bytes": 10801,
+      "sha256": "ef8f5784c4c8b47813727d97665df06d7d513b2db8dc1b77c75c58a52b8c2b91"
+    },
+    {
+      "path": "tests/test_native_root_integration.py",
+      "bytes": 5645,
+      "sha256": "37eccd5f3e1cd9e30b8f338ca11093bf915bed8e83050b9f69acfa7cb8ba0abc"
+    },
+    {
+      "path": "tests/test_notebook_release.py",
+      "bytes": 4259,
+      "sha256": "76bd46cd1b2300ef35628492edf6882775e16139ff750ead9c4caf09cba98790"
+    },
+    {
+      "path": "tests/test_preflight_gate.py",
+      "bytes": 1791,
+      "sha256": "84ef2dc41e86cb223ddf2da080dddd87c5c440019ed82a1ac4f4fc04c233c55b"
+    },
+    {
+      "path": "tests/test_recovery_integrity.py",
+      "bytes": 5662,
+      "sha256": "d7206332703231bdcd67a1ce9d36c27ffb6a36e425137bf43135abbe1708346e"
+    },
+    {
+      "path": "tests/test_search_frameworks.py",
+      "bytes": 13375,
+      "sha256": "32112a882a4e3de10e5fe3dbdde220b5152c092ba5b7a3dee49c6470e3263081"
+    },
+    {
+      "path": "tests/test_subject_runtime.py",
+      "bytes": 15470,
+      "sha256": "f0a798db48440e03da1746c36989a08e94f9f36fd60cefd927b406f53ab8b9dc"
+    },
+    {
+      "path": "tests/test_validation_resume.py",
+      "bytes": 10537,
+      "sha256": "023c7e3fb97ccc83591da636b0683f3ee98c62925a2854bce27de51e8b2ad5eb"
+    },
+    {
+      "path": "tests/test_workload_projection.py",
+      "bytes": 5131,
+      "sha256": "c1592fe53ec0cf6c1ceaa7326a30cca0625fe544577fdbce96b35e4bf48c4a10"
+    },
+    {
+      "path": "validation/RELEASE_VALIDATION.md",
+      "bytes": 3216,
+      "sha256": "e2a75ddaa297e1606bede565b8a1e41ab6e5996e44d3744b3f4a7cf093b72d32"
+    },
+    {
+      "path": "validation/final_preflight_component_development.json",
+      "bytes": 300262,
+      "sha256": "73dfdc301bdc6bfd8838a1e8a7f0264ccf4540617d50162319f816d490696cbc"
+    },
+    {
+      "path": "validation/full_suite.log",
+      "bytes": 12907,
+      "sha256": "50e1f2eccb482371ce3354e13def901913e4605a3b9fd9bf81176a155ae53cc4"
+    },
+    {
+      "path": "validation/full_suite_v1_0_1.log",
+      "bytes": 14827,
+      "sha256": "bd2662c8cf99938eb48428770d78fd62cb52271ed922a1b84401a30d2802cb8c"
+    },
+    {
+      "path": "validation/native_mechanisms.json",
+      "bytes": 561,
+      "sha256": "270d12b02bd7cd28d70fc0b20447b52d45de28ec2ac0f4d6296c5a9982d84c94"
+    },
+    {
+      "path": "validation/native_root_integration.json",
+      "bytes": 870,
+      "sha256": "d8646b10befadc77e564cba65f175c2deb413f6ab21b8670cf5e67ff8d54b6b4"
+    },
+    {
+      "path": "validation/orchestrator_development_profile.json",
+      "bytes": 19421,
+      "sha256": "71d94531b7c0d31dd6c5fd723674ec02933356f05ecebf2334100ec8c25c31a8"
+    },
+    {
+      "path": "validation/public_checkpoint_development_report.json",
+      "bytes": 47533,
+      "sha256": "ea25ad7eb17ea56128acfac83ebf226fe3b4d4c9586102baa9fca8fceeb9a57a"
+    },
+    {
+      "path": "validation/public_checkpoint_full_episode_development.json.gz",
+      "bytes": 218621,
+      "sha256": "eac6f425a79476d042f47fcffca7f380953796730ca34e471dc7bcdd85e2a34d"
+    },
+    {
+      "path": "validation/real_subject_context_resume_audit.json",
+      "bytes": 692,
+      "sha256": "2b2fac54c509b85ad51357d06d7a8a62ea7327aa548395df3f4d3ea59e4846db"
+    },
+    {
+      "path": "validation/release_validation.json",
+      "bytes": 3734,
+      "sha256": "b1500a65c27eefe01ed401378551639d595c0256fe4f80503bd3e1441a266e1b"
+    },
+    {
+      "path": "validation/release_validation_1_0_1.json",
+      "bytes": 2387,
+      "sha256": "db7b3be11d66f92effa08c50477cb0a4eabc5bfcb3d05c8210bc6aec3e55e0dc"
+    },
+    {
+      "path": "validation/resource_projection_development.json",
+      "bytes": 18779,
+      "sha256": "49d0cfb01b32712ec9762104a7bd8779b8ed14b2ef0c715aa8efd0f7857dbb7b"
+    },
+    {
+      "path": "validation/resume_workload_tests.log",
+      "bytes": 6660,
+      "sha256": "2a47957b3538d6ec89d7b3a2610e2f066579e05331815bca5b3b50ca28e0a184"
+    },
+    {
+      "path": "validation/runtime_hook_integration.json",
+      "bytes": 1776,
+      "sha256": "05eff6ce1b6e853e72faec74019fd0423ce5da94ff3d8534fa3f754cb79d4477"
+    },
+    {
+      "path": "validation/search_integration_report.json",
+      "bytes": 9504,
+      "sha256": "b79be3f217cfe012945b4afdfe31d8184e5b1413b639a8b122434bffb3fbc218"
+    },
+    {
+      "path": "validation/search_tests.log",
+      "bytes": 2609,
+      "sha256": "e93c6e70f7447902577327f5b6948a7541a45a7b42f9c5c41f15d1f305bb7b3d"
+    },
+    {
+      "path": "validation/subject_fixture_tests.log",
+      "bytes": 2215,
+      "sha256": "aebe6d303c1b548fa65f17015965e2f9068215768eeae8721d2cd226402a401b"
+    },
+    {
+      "path": "vendor/muzero_general_0825bd/LICENSE",
+      "bytes": 1069,
+      "sha256": "eb36d617632c1e0fc8baf147c7ea942c5a3dc63bee95ea8aecafa328f1711e69"
+    },
+    {
+      "path": "vendor/muzero_general_0825bd/SOURCE_MANIFEST.json",
+      "bytes": 759,
+      "sha256": "489b4a9b47149d2f0b3e1f926159119b48931df05d6da71e068f8ff000773c9d"
+    },
+    {
+      "path": "vendor/muzero_general_0825bd/games/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "vendor/muzero_general_0825bd/games/abstract_game.py",
+      "bytes": 2732,
+      "sha256": "b33830eacf6b6e91646e6b72d9ba79abc2daaf58f61e18fae849ef7e380456bd"
+    },
+    {
+      "path": "vendor/muzero_general_0825bd/games/lunarlander.py",
+      "bytes": 25665,
+      "sha256": "5ce3a640afef27922a969ead1254807595a1765abd1034b973fa76ad0896807c"
+    },
+    {
+      "path": "vendor/muzero_general_0825bd/models.py",
+      "bytes": 22899,
+      "sha256": "649188948d72b9b0a83016cc3048992cfd614482a53f0737619e0bfbaed2d0d4"
+    },
+    {
+      "path": "vendor/muzero_general_0825bd/self_play.py",
+      "bytes": 21137,
+      "sha256": "7b8779c94cba140ebcbc9101f1ad45ae9249842f0d540e43153c42abd6750c3b"
+    }
+  ]
+}

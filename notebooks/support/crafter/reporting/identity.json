@@ -1,0 +1,11 @@
+{
+  "evaluated_source.zip": "0d6ee848921d4a28ea1d7271015eba987ee83ab194d2c80d965e85b96d887a5b",
+  "requirements.txt": "67afada023effeec6aa4e0356e55221d99a7580f0d9ab6d1186dff10b7a70669",
+  "source/audit_all18.py": "237c15820ed09f76f78eccf94a3e6cd73074b27fe9fad22f1ca7de14e0254fc3",
+  "source/audit_episode_rows.py": "2cd79e06534985eca8b3f31121dbd5cd153ecf42434c39af5f05841aa9b59cf7",
+  "source/publication.py": "3abde8197c73e2eb93d36e8b828a1c30804b7e6fba6777e0f74e4503487e440a",
+  "source/build_crafter_tables.py": "f13876952fad5d6f992bbdeb4cf8c72d33373250a9070522eff62ebd34ba617f",
+  "source/audit_saved_replay_traces.py": "42fb082a6b803a10c6b77d3eb2262766a833305f7a61370c16eff50494687ad7",
+  "source/audit_resources.py": "2cba7930d0e9a832e53d203cdc24ae42b3835408129a98d6b2a3f9d46bddd9dd",
+  "source/reconstruct_statistics.py": "372cc0c493659b534771bdcf1fd66550e9c55387d91d49f3d21fdcf5ad1621e8"
+}

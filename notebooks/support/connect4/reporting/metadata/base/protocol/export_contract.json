@@ -1,0 +1,331 @@
+{
+  "schema": "connect4_supplied_export_contract_v1",
+  "campaign_id": "db8951fd1544bc0d090e16bbb4ba715590c34d896fa42d7f3bc6ad4326468b79",
+  "analysis_created_at": "2026-11-18T09:48:44.188519+00:00",
+  "files": [
+    {
+      "path": "Review_all_repetitions.md",
+      "sha256": "01279cab74ba7f16b151e99b5ca2beae629bc2e5c0ae3aa9c648ad8969573397",
+      "size_bytes": 2572
+    },
+    {
+      "path": "analysis_manifest_all_repetitions.json",
+      "sha256": "231efdc3ef274e754b0ea16ded9d625a051f6520b6923191c4bad9cca6f044b1",
+      "size_bytes": 2343810
+    },
+    {
+      "path": "asset_uses_all_repetitions.csv",
+      "sha256": "422ab51a75af12712d31f04cdb7c59058128fca1846e10d3b25ca521d0ccf479",
+      "size_bytes": 369578
+    },
+    {
+      "path": "auxiliary_asset_uses_all_repetitions.csv",
+      "sha256": "55e97088796336418ec6231333e8bcd3dcb2acfb718c450f024eb5295ec5a2d8",
+      "size_bytes": 111831
+    },
+    {
+      "path": "auxiliary_cost_segments_all_repetitions.csv",
+      "sha256": "b847b47277f42e5c19106697050df1944db12dcee9b8c7e3dc92bc5f2049d599",
+      "size_bytes": 171303
+    },
+    {
+      "path": "auxiliary_prerequisite_status_all_repetitions.csv",
+      "sha256": "f134077f3a3bde6ea589969ef779753bb5096ae6c8880c7102fd77d0b0a54851",
+      "size_bytes": 1148
+    },
+    {
+      "path": "auxiliary_status_all_repetitions.csv",
+      "sha256": "9c01172ed39251ee1d88ee7a6693f1a999c9d165751eaf85f27a4e4e7ed92a1f",
+      "size_bytes": 18345
+    },
+    {
+      "path": "budget_prefixes_all_repetitions.csv",
+      "sha256": "bf687a6fe8b4f7c16c71be7ef0fe8905c9032a3cc933a0e8d260bb35db389f01",
+      "size_bytes": 434954
+    },
+    {
+      "path": "budget_table.json",
+      "sha256": "cf3e3576312f06f67bce9209ed238594f0e572e1951e1a84bd76bb19e4d427da",
+      "size_bytes": 11457
+    },
+    {
+      "path": "campaign_cost_accounting_all_repetitions.csv",
+      "sha256": "d85c5a089d199262643be4b22a6cd524d9e34031dc0ba8e0aeafb536370dd49d",
+      "size_bytes": 518
+    },
+    {
+      "path": "campaign_initialization_cost_all_repetitions.csv",
+      "sha256": "3b586f424431b18ecdee45acb0330326e2609a69fae6fb310ffcb5dba11fb9e4",
+      "size_bytes": 7797
+    },
+    {
+      "path": "cost_measurement_gaps_all_repetitions.csv",
+      "sha256": "1fae7e48930c3783b5851d500e70e299fa96033b7d4ca4e9dcfcf23062b481cd",
+      "size_bytes": 1147
+    },
+    {
+      "path": "cost_scope_totals_all_repetitions.csv",
+      "sha256": "90128f18d2c80533e67773a6a7fa3fefeed1779b598d9fb5f77c34470d5188e5",
+      "size_bytes": 574242
+    },
+    {
+      "path": "cost_segments_all_repetitions.csv",
+      "sha256": "69d70ea3e6e8fa5da358772b0224f34adade02e8ef97fe2d5d36333df4fade6b",
+      "size_bytes": 194396180
+    },
+    {
+      "path": "counterfactual_validation_coverage_all_repetitions.csv",
+      "sha256": "e9de987c9e758a10a9894f819ee00821f10d10a2413390e6e6f20125dcbb1e90",
+      "size_bytes": 40343
+    },
+    {
+      "path": "coverage_progress_all_repetitions.csv",
+      "sha256": "01c5847441326a9bb5e40e84a18d663b5f70932c3f3cef44e0a9d485e08ed62c",
+      "size_bytes": 32995716
+    },
+    {
+      "path": "discovery_progress_backup_player_sign_all_repetitions.png",
+      "sha256": "4074fb7683d3a0005bf56c9a1572304f80ef8ed3a8175cb958162aa16847e627",
+      "size_bytes": 258160
+    },
+    {
+      "path": "discovery_progress_clean_all_repetitions.png",
+      "sha256": "8427ec5ec5dc895134e5f7913c4e3494ff493565b22d3c039c813ee04927d931",
+      "size_bytes": 276803
+    },
+    {
+      "path": "discovery_progress_dynamics_action_shift_all_repetitions.png",
+      "sha256": "659c9aafe7f16d99b2c90f078a0c3997167e0e70703c3db3efcb0b5c1f6c2874",
+      "size_bytes": 262567
+    },
+    {
+      "path": "discovery_progress_reward_sign_all_repetitions.png",
+      "sha256": "883eefdf91f54fe2e062fd39c66d268d1986932abfd356b25f5f460f1e992519",
+      "size_bytes": 249768
+    },
+    {
+      "path": "discovery_progress_sham_all_repetitions.png",
+      "sha256": "60f11f5d63c6514ff07bb1ed0930b7ffb7572279f264548d83f064d1fa7be7ac",
+      "size_bytes": 269484
+    },
+    {
+      "path": "effectiveness_efficiency_association_all_repetitions.csv",
+      "sha256": "5d9490dda12aa7d271c5573b082bb3c61891c7633b2f60ad919ee30c0211b50d",
+      "size_bytes": 4498
+    },
+    {
+      "path": "effectiveness_efficiency_frontier_all_repetitions.csv",
+      "sha256": "ea153db5895ac185b90758afdc6c379a868657c68bd44fcaa9201b8d2bde729d",
+      "size_bytes": 3804
+    },
+    {
+      "path": "eligibility.json",
+      "sha256": "34ccd3e4442a19ae7f891c7293c76e8d7f7d08594583c8b83dc4ea0d12468eae",
+      "size_bytes": 25863
+    },
+    {
+      "path": "episode_index_all_repetitions.csv",
+      "sha256": "128ce86e73f179ba4065e1f3f8dc5398d001df17685a486bf5260d9981ec2806",
+      "size_bytes": 641458414
+    },
+    {
+      "path": "failing_case_complementarity_all_repetitions.csv",
+      "sha256": "5dcc1fd0de886e0011d91b406470de42f6464a3c85229d624d8c26816df42d97",
+      "size_bytes": 26254
+    },
+    {
+      "path": "failure_discovery_backup_player_sign_all_repetitions.pdf",
+      "sha256": "d2553751131629709cd1b1adaebdcec183ea13e66dba2c4830d3e850c51fc80a",
+      "size_bytes": 18958
+    },
+    {
+      "path": "failure_discovery_backup_player_sign_all_repetitions.png",
+      "sha256": "8043f04030e2ac16f3bf45c3ed7db851fcf52b04d22061d7531edf2b88ed74f6",
+      "size_bytes": 53013
+    },
+    {
+      "path": "failure_discovery_backup_player_sign_all_repetitions.svg",
+      "sha256": "69388d12a08163355bd628baf88448b4bbfd38e0d80b81ad6f9e7d17b407289d",
+      "size_bytes": 53747
+    },
+    {
+      "path": "failure_discovery_clean_all_repetitions.pdf",
+      "sha256": "70fe9bb5c0329b0e005e9668ac418abcaa79c1b15e0fa1bc7daaac0291a6c25a",
+      "size_bytes": 18605
+    },
+    {
+      "path": "failure_discovery_clean_all_repetitions.png",
+      "sha256": "2a0dba41867d287a8f1253cf1d74e5012ed93ae3f8f90691cd66024eb071eb2c",
+      "size_bytes": 56446
+    },
+    {
+      "path": "failure_discovery_clean_all_repetitions.svg",
+      "sha256": "3859399de62e45ad3d6a11fbbc4e2789e211537ad1185450c67c3f829eed22f2",
+      "size_bytes": 54876
+    },
+    {
+      "path": "failure_discovery_dynamics_action_shift_all_repetitions.pdf",
+      "sha256": "8ff15359a85b3667b095bfecb9d3aeb9d7a441c256bde0b1391f438470a8cb88",
+      "size_bytes": 19384
+    },
+    {
+      "path": "failure_discovery_dynamics_action_shift_all_repetitions.png",
+      "sha256": "0795f9cf50863560c55b72aae8c6c64fd3bc9e3e0638df0e5447decff7adb77e",
+      "size_bytes": 52953
+    },
+    {
+      "path": "failure_discovery_dynamics_action_shift_all_repetitions.svg",
+      "sha256": "3ba2fc89ffd55633787ed40d1484ee5da4f8a1e92017550a628ac9c9e9fd7964",
+      "size_bytes": 55463
+    },
+    {
+      "path": "failure_discovery_reward_sign_all_repetitions.pdf",
+      "sha256": "12bf6d88d632f61f6e83729612407949e88b17a1f1df45e6510026f43759acfd",
+      "size_bytes": 18975
+    },
+    {
+      "path": "failure_discovery_reward_sign_all_repetitions.png",
+      "sha256": "96855ae1e91138275d97d68099400ee89363559117a6edc18c1acccb06edc85d",
+      "size_bytes": 51428
+    },
+    {
+      "path": "failure_discovery_reward_sign_all_repetitions.svg",
+      "sha256": "a149d8fb8ac1534203ca7b068bcc82351c7bcc3bcb98e68687a93196aaea76a2",
+      "size_bytes": 53994
+    },
+    {
+      "path": "failure_discovery_sham_all_repetitions.pdf",
+      "sha256": "c3096007d5c9f7e17d2895d577e24b21eaf1f4e6c862282b27edda1e1c3e7d82",
+      "size_bytes": 19233
+    },
+    {
+      "path": "failure_discovery_sham_all_repetitions.png",
+      "sha256": "f32295b559b70fbf5871fce79af688505922fb4c003311fa445eb01eec782708",
+      "size_bytes": 55956
+    },
+    {
+      "path": "failure_discovery_sham_all_repetitions.svg",
+      "sha256": "eddd619e361c71b1baf92bf3a52e7ac220a5bd8987aa97a6efcfe6ee981cc5c2",
+      "size_bytes": 56479
+    },
+    {
+      "path": "failure_diversity_all_repetitions.csv",
+      "sha256": "f76504275a2060cc32cbb2a8165280393751e108326ce80083c087f0356d4128",
+      "size_bytes": 276523
+    },
+    {
+      "path": "failure_semantic_groups_all_repetitions.csv",
+      "sha256": "e5f6483ec63892bbd5b8d31eaa4ef99b9c67b41a06294d19d076620992e33915",
+      "size_bytes": 5749226
+    },
+    {
+      "path": "fault_exposure_summary_all_repetitions.csv",
+      "sha256": "af6154dd966a74e2812712adf6b1135bd7ac2e22aaf2b01e7480bf819d92f78d",
+      "size_bytes": 48790
+    },
+    {
+      "path": "framework_by_task_all_repetitions.csv",
+      "sha256": "9e2ae426655e79608eff5a4f88837f868243ddb2360043f31ec91ad1f9b2a43c",
+      "size_bytes": 710304
+    },
+    {
+      "path": "framework_completion_all_repetitions.csv",
+      "sha256": "6b3753a1520c1027e3c8e2c6c0388d8ffea011fb2c6e5f222f16971077cb8ad7",
+      "size_bytes": 1992
+    },
+    {
+      "path": "independent_fault_panel_all_repetitions.csv",
+      "sha256": "a8044991497e7f6cc3be1a32fb5cb020c77be638e77d126f6c2cb9c1fbd42129",
+      "size_bytes": 121935
+    },
+    {
+      "path": "matched_counterfactuals_all_repetitions.csv",
+      "sha256": "cc43b0b081bc7bcbec563524d8b999d6c8ce7a11c1364e21cdc88ec381257077",
+      "size_bytes": 201420397
+    },
+    {
+      "path": "method_variants_all_repetitions.csv",
+      "sha256": "289b1adbd0efa84b603ba2a1ad98347804bc7ae1adae2e05b5ec0be846b9676a",
+      "size_bytes": 1773
+    },
+    {
+      "path": "native_claim_validation_all_repetitions.csv",
+      "sha256": "91088aab795ab1668f1a516a25207584dd19e4b8b56f7eb39efc28d631cd0a3d",
+      "size_bytes": 16567
+    },
+    {
+      "path": "native_decisions_all_repetitions.csv",
+      "sha256": "056073d2c19e24dd2bec1ebd4081031adc5b854bc4f1bee5620c75b010aeaba2",
+      "size_bytes": 336316358
+    },
+    {
+      "path": "native_execution_metrics_all_repetitions.csv",
+      "sha256": "710c547e223e8dd6feaf322bbc7842fb9eecea57ac82d6ed4fcde6a260558d55",
+      "size_bytes": 451626
+    },
+    {
+      "path": "native_failure_diversity_all_repetitions.csv",
+      "sha256": "3d8a8c56260571fa7570689abf3cc2c6b156d0700dc3abc7539a50cf8e130293",
+      "size_bytes": 1840433
+    },
+    {
+      "path": "omnibus_statistics_all_repetitions.csv",
+      "sha256": "2f3b4fc37209a3d640d6bac8d4352e3c896f3a8f8d34de3c46fe73deea689cc5",
+      "size_bytes": 19167
+    },
+    {
+      "path": "opponent_sensitivity_all_repetitions.csv",
+      "sha256": "cd238b3b2f27b1ebb132e0a176a6694596cdb67eb4d1cf7dc1a125503550aca4",
+      "size_bytes": 14589
+    },
+    {
+      "path": "pairwise_statistics_all_repetitions.csv",
+      "sha256": "1c86d80dbc69aa2d6679aec83d9a416805195d6e82aa6703b7082319dc469c6b",
+      "size_bytes": 137493
+    },
+    {
+      "path": "population_decisions_all_repetitions.csv",
+      "sha256": "753e9b1c75a0c98b57882fb91c93ccbc80364770a6d4f8af2ee933307ef41023",
+      "size_bytes": 11712593
+    },
+    {
+      "path": "process_and_prerequisite_status_all_repetitions.csv",
+      "sha256": "ec6ecc6043cee5de8ac56f08223879ab5bc68469fb512c50224640c072840c84",
+      "size_bytes": 25949
+    },
+    {
+      "path": "representative_traces_all_repetitions.json.gz",
+      "sha256": "db2fe3001df7670caf87b570650834de83cd0a992bfc726bf5d31790c7356f49",
+      "size_bytes": 3952927
+    },
+    {
+      "path": "run_aggregates_all_repetitions.csv",
+      "sha256": "75c65b26480c52cb03fc30cc73aebea7c6362d9bbf34df8787c799a2ee192e0d",
+      "size_bytes": 48515
+    },
+    {
+      "path": "run_metrics_all_repetitions.csv",
+      "sha256": "fdd84554339ac4780cb73d6a31baeda5aa07bb036a8977e712426df4ac9bbb54",
+      "size_bytes": 699669
+    },
+    {
+      "path": "shared_asset_accounting_all_repetitions.csv",
+      "sha256": "2df797cb13892d4df7e99b84160d861f8c3ed970ef949e68efe757b2fb5bf9ef",
+      "size_bytes": 31064
+    },
+    {
+      "path": "shared_validation_cost_all_repetitions.csv",
+      "sha256": "7e946388430e1daf7ca742df944dfb91a445ed5618f63fd92d28609fd828d4c9",
+      "size_bytes": 341
+    },
+    {
+      "path": "workload_plan.json",
+      "sha256": "1e4629cf3fb07933bb40c941a7841d2e59a6ac30d1b8761e03a7303b7782477d",
+      "size_bytes": 630747
+    }
+  ],
+  "file_count": 64,
+  "scope": "Byte-equivalent export selection; raw-campaign verification is a separate stage",
+  "policy_executions": 0,
+  "manual_result_values": false
+}

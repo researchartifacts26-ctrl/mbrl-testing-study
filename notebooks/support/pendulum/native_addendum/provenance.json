@@ -1,0 +1,207 @@
+{
+  "format": "pendulum_native_origin_refit_addendum_v1",
+  "source_archive": "PETS_C_MSU_Handoff_Review_d160fa23ba9f.zip",
+  "source_archive_sha256": "d3191b75adf5777ab4a2d958aa5063f12878075ebc6d69648986bb2e0c03016f",
+  "source_members": {
+    "foreign_blocks/block_01.json": {
+      "sha256": "4e8576bf7766d7123f3bc9a493d8f9dc3ea25dabcb6c0fdd0e0f3682bbf49071",
+      "block_evidence_sha256": "2043eee32a2cfab28a6a663ab5821d0fcb10ec5ec81d3e2af3310e80029fb3f2",
+      "lineage_sha256": "2b3b91aded9651be7e195e25701880a5e150475f97c2b0f471937a347e06b785"
+    },
+    "foreign_blocks/block_02.json": {
+      "sha256": "87fa197603080d71646891d9128dc2b92eb9df5d99ad49f5f71ffe0492ccee0e",
+      "block_evidence_sha256": "3149f5f798cbd059b5c9a68a3703b0ef308b39bfc13d05e6cdae1cd511c2c390",
+      "lineage_sha256": "f69a8cfb9fe9b2f3c302383f424cd70f1c31893c454e9fca66865bb31aa5e215"
+    },
+    "foreign_blocks/block_03.json": {
+      "sha256": "ba8b4e34c2cc3fe74897e92f256645a53989eb07051bf6f69cd21bc95bcef35d",
+      "block_evidence_sha256": "d8b90c570d5b2ffd41de11657ee9d77475cdfce048e96067a5283986f55f0512",
+      "lineage_sha256": "7f5a7e6482e3935deae93a81fb06958b764bae924609a0d0279f1602195017f3"
+    },
+    "foreign_blocks/block_04.json": {
+      "sha256": "6b286529a56abe8a3b55785b01b76037867ffe638bc36fbddf60aea61edcf0f6",
+      "block_evidence_sha256": "a5012e1d0224413bcff2eff6e5d14a944855426882494289f7e52352a1feeb21",
+      "lineage_sha256": "1499fee8118f08521fb1ba6a0ef42a127d66d2e094de52d278add1d903c09572"
+    },
+    "foreign_blocks/block_05.json": {
+      "sha256": "de75b050cff2a68dd795bbe00d8931593c5d9049bdbe5d3bc629974cb8e2fe4a",
+      "block_evidence_sha256": "7229851cebbb3686f98b9783792ceb9f01527b5e0d4c89d2f97bffa9bd470252",
+      "lineage_sha256": "9952b02ca2bde2836d255b6c2f1d3318698349447af272413a786df1e4f83f07"
+    },
+    "foreign_blocks/block_06.json": {
+      "sha256": "01192e5480d5e4d13e43b9b94699ba3e82fec9ddb3587846059dd6ce547731f6",
+      "block_evidence_sha256": "9ea8cda28d331026ce853ce2df844ace23aad4faa88a9ddb1aea3265123db6bb",
+      "lineage_sha256": "b7ac945dbce4b95e7e543442aba34d1d282efcd1fd2ef2e2d4a0f3559a724c6f"
+    },
+    "foreign_blocks/block_07.json": {
+      "sha256": "35a810699c171f81413e3a775e38519bf5b7acac9791d504ac76aeab5b0a7f87",
+      "block_evidence_sha256": "a10cf57793cb7d4bf82dfc4b27dbbe61b006a710d82592e1461dfd22797ebc05",
+      "lineage_sha256": "83593e0bf24cac4dc0b193ba4f5a1b9688d49c2aba2ceebfa7fef42ef0ec42dc"
+    },
+    "foreign_blocks/block_08.json": {
+      "sha256": "70af8ba5980bfa7ece9ce94b46255e287a67412dbfc52e123842dee08fefe040",
+      "block_evidence_sha256": "cd3c5dad7ffcd6bd22996c2809d5fe1153ac6584cee33616c59aad0ef0c46841",
+      "lineage_sha256": "6a10982100699397cff8f39fc19bd61b4af1fb5c529e8229dbc73e8d811b098c"
+    },
+    "foreign_blocks/block_09.json": {
+      "sha256": "d38df52e7d1ec2bc9eec83c834677fff549cac83023b15c2affd2d30a6789f69",
+      "block_evidence_sha256": "1ab613fd141987cf82727a97f86198ef48021b7cb0dceb41b1c0e836f5c97a4e",
+      "lineage_sha256": "46adebc916652a6ab58903050d0c7a4fa8c0713c2c09b44965f0ae9fd3d3edaf"
+    }
+  },
+  "population_identity": {
+    "evaluation_policy": "unchanged corrected C completed-asset evaluator",
+    "execution_id": "c09c3d0ae7f9649114a69da5d2ce8d13343db96e5f03f323f632bc6b4a95135d",
+    "foreign_cost_policy": "source-owned costs retained; importing evidence creates no physical observation",
+    "foreign_lineage_sha256_by_block": {
+      "1": "2b3b91aded9651be7e195e25701880a5e150475f97c2b0f471937a347e06b785",
+      "2": "f69a8cfb9fe9b2f3c302383f424cd70f1c31893c454e9fca66865bb31aa5e215",
+      "3": "7f5a7e6482e3935deae93a81fb06958b764bae924609a0d0279f1602195017f3",
+      "4": "1499fee8118f08521fb1ba6a0ef42a127d66d2e094de52d278add1d903c09572",
+      "5": "9952b02ca2bde2836d255b6c2f1d3318698349447af272413a786df1e4f83f07",
+      "6": "b7ac945dbce4b95e7e543442aba34d1d282efcd1fd2ef2e2d4a0f3559a724c6f",
+      "7": "83593e0bf24cac4dc0b193ba4f5a1b9688d49c2aba2ceebfa7fef42ef0ec42dc",
+      "8": "6a10982100699397cff8f39fc19bd61b4af1fb5c529e8229dbc73e8d811b098c",
+      "9": "46adebc916652a6ab58903050d0c7a4fa8c0713c2c09b44965f0ae9fd3d3edaf"
+    },
+    "freshly_evaluated_training_blocks": [
+      10
+    ],
+    "imported_training_blocks": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "native_settings_sha256": "6579de4851386beebf40e82e9e2c87ad81a559c5c921ebb578c3a71d45e13fb5",
+    "old_partial_block10_imported": false,
+    "population_verdict_id": "rlmutation_handoff_population_b47b5b97173281e7ea1459a1",
+    "predecessor_population_id": "rlmutation_population_8d38057f5934024e913cf7e7",
+    "recovered_learner_source_id": "e954bdac55a77c0ae7855a8ef01515b7b10fe346fe57db0980f558dd776653c0",
+    "recovery_mapping": {
+      "completion_sha256": "967d88bcd33ad8441fd78e85f34734e8416b3e8dd6ad8ca6d3639989c1d4c82e",
+      "logical_training_instance_id": "e2a3c08769820c8ab0f870151e6e1df632a52b974a6a85ecf2a691af268a599f",
+      "mode": "explicit_variant_alias_not_an_original_asset_replacement",
+      "physical_source_id": "e954bdac55a77c0ae7855a8ef01515b7b10fe346fe57db0980f558dd776653c0",
+      "physical_training_instance_id": "99e4af0df285a3cd36d1e45c3e0edc61f7f4768fbebac9473d5cfe11018ab2e4"
+    },
+    "sampling_policy": "predecessor baseline evaluation seeds retained for all ten blocks",
+    "sampling_population_id": "rlmutation_population_8d38057f5934024e913cf7e7",
+    "schema": "pets_c_msu_recovery_population_handoff_v1",
+    "statistical_policy": "frozen RLMutation boundary, GLM/effect/power and HOM selection rules unchanged",
+    "training_policy": "frozen native assets except one explicitly identified guarded MSU block-10 recovery"
+  },
+  "exported_rows": {
+    "blocks": 9,
+    "suites": 99,
+    "starts": 180,
+    "episodes": 1980,
+    "lineages": 9
+  },
+  "source_refit_sha256": "19266c3eea74ca3cfc00e80dbd80b03b7985a6fe35b30bb24283f84e12286a96",
+  "main_csv_reader_sha256": "2b3cbc20ed273b4648ce73cd856c01a756b062eaf9a7921f982a815da24675bd",
+  "main_normalized_schema_sha256": "60ce699bdce38f343bcbb819a6f8191de338535ec2dea778d19c0a1c97c42389",
+  "main_ordered_schema_sha256": "738dd59d610e75fff7412efb940fc093c55793736ccda91dd3404cd6d90abb21",
+  "addendum_schema_sha256": "b6289de62bbf65d098240c8ca5f118a5687e1fa1b81b2d87ee2b3701afe4cb58",
+  "block10_store_id": "2e6fb0c6842d0223c24cdf7934eabd0e1ae20ed121ac9b9fb3f76335c8029fee",
+  "scope": "Saved scalar scores and source-recorded lineage; no raw physical trajectory replay or native asset loading.",
+  "original_v2_outputs_replaced": false,
+  "saved_decisions_replaced": false,
+  "experiments_started": false,
+  "execution_identity": {
+    "core_source_id": "31dfafdf8f6ce79f6adce9ce49d54d63d9b90607ec333664d1b9c0268d2c4f83",
+    "evaluation_policy": {
+      "accumulation": "original_float32_order",
+      "action_fallback": "none",
+      "controller_helper_sha256": "6d1c6770c4c89e6cc342c7b8bea994eb635f5d164e755172f7770fe0db674051",
+      "finite_candidate_scores": "bitwise_equality_required_after_recomputation",
+      "finite_population": "frozen_evaluator_returned_unchanged",
+      "frozen_core_source_id": "31dfafdf8f6ce79f6adce9ce49d54d63d9b90607ec333664d1b9c0268d2c4f83",
+      "neural_dtype": "float32",
+      "nonfinite_population": "same_candidates_and_member_recomputed_with_verified_conditional_reward_correction",
+      "numerical_helper_sha256": "e099003115dd5e64a99f17799313532a6b72db76d53ad97141270736c5255fdf",
+      "protocol": "pets_rlmutation_guarded_native_evaluation_v1",
+      "scope": "completed_native_asset_evaluation_only; frozen_learning_unchanged",
+      "state_projection": "none",
+      "unresolved_numerical_values": "preserve_frozen_error"
+    },
+    "execution_id": "c09c3d0ae7f9649114a69da5d2ce8d13343db96e5f03f323f632bc6b4a95135d",
+    "module_hashes": {
+      "PETS_RLMutation_Numerical_Check.py": "e099003115dd5e64a99f17799313532a6b72db76d53ad97141270736c5255fdf",
+      "pets_c_handoff_assets_v1.py": "eb54527fe6062f9a959d56351a2ffceb99d2941946a1d506aa22ceac68db08b1",
+      "pets_c_handoff_population_v1.py": "8497fbf60035d0586a8538dba56acb0933326954c00cae6c0b0034a47a94250f",
+      "pets_c_handoff_v1.py": "6120dfb9e6a52a7fa05b437a02758c098246dff11c5752530179e9252d0103e7",
+      "pets_c_msu_recovery_v1.py": "e02bc5613f674da50b1b68fb11d41e6d82a3ceb52010b9ab206ac0e721e076ef",
+      "pets_parallel.py": "41e1fed01cf30cddc9e2746124b67d7a361d0854563dd13b2a52d20743e2d77f",
+      "pets_rl_c.py": "9e6636f8ec68dfe8cc2a9c3546ea4709420cc533c6c7bfe0ced99162d23faadf",
+      "pets_rl_c_assets.py": "61499f47b9a1d8b99ffcae4537ff7885687ff6f20f0602798a3af7eddf5a6a13",
+      "pets_rl_c_controller.py": "6d1c6770c4c89e6cc342c7b8bea994eb635f5d164e755172f7770fe0db674051",
+      "pets_rl_c_multigpu_v2.py": "f1507fd29b1f0e504fe89a6b5ade8e15d805ccc71d7aed5afb0e2110305b8232",
+      "pets_rlmutation_diagnostic.py": "10ca2c997c954885961cc812fa485e1c3bf0cf72f620326668e3e7f527dd459d"
+    },
+    "policy": {
+      "analysis_and_core_merge": false,
+      "automatic_retry": false,
+      "common_testing_rerun": false,
+      "evaluation": "existing completed-asset conditional reward guard, same neural FP32 computation",
+      "new_block10": "re-evaluate full matched original plus ten FOM baseline suites",
+      "old_blocks_1_9": "foreign completed evidence with verified provenance; no new physical episodes",
+      "old_failure": "retained unchanged; no automatic retry under its failed ID",
+      "old_partial_block10": "retained as predecessor cost/evidence, not imported as new observations",
+      "population": "new verdict identity binds recovery, implementation and foreign evidence",
+      "recovered_MSU": "only block10 logical request maps to separately identified physical recovery asset",
+      "sampling": "retain predecessor population sampling identity for all baseline starts",
+      "schema": "pets_rlmutation_explicit_msu_handoff_v1",
+      "shared_originals": "A-only read-only dependencies; never trained by this handoff",
+      "statistics_and_HOM_selection": "unchanged frozen RLMutation procedure and settings",
+      "timing": "retain actual hardware and predecessor/validation/new-work costs separately; no cross-GPU pooling",
+      "training": "all other missing declared FOM/HOM requests use the unchanged frozen learner"
+    },
+    "predecessor_execution_identity": {
+      "core_source_id": "31dfafdf8f6ce79f6adce9ce49d54d63d9b90607ec333664d1b9c0268d2c4f83",
+      "evaluation_policy": {
+        "accumulation": "original_float32_order",
+        "action_fallback": "none",
+        "controller_helper_sha256": "6d1c6770c4c89e6cc342c7b8bea994eb635f5d164e755172f7770fe0db674051",
+        "finite_candidate_scores": "bitwise_equality_required_after_recomputation",
+        "finite_population": "frozen_evaluator_returned_unchanged",
+        "frozen_core_source_id": "31dfafdf8f6ce79f6adce9ce49d54d63d9b90607ec333664d1b9c0268d2c4f83",
+        "neural_dtype": "float32",
+        "nonfinite_population": "same_candidates_and_member_recomputed_with_verified_conditional_reward_correction",
+        "numerical_helper_sha256": "e099003115dd5e64a99f17799313532a6b72db76d53ad97141270736c5255fdf",
+        "protocol": "pets_rlmutation_guarded_native_evaluation_v1",
+        "scope": "completed_native_asset_evaluation_only; frozen_learning_unchanged",
+        "state_projection": "none",
+        "unresolved_numerical_values": "preserve_frozen_error"
+      },
+      "execution_id": "b0b3d1640f71b8101dc2ff2de7edee5ce6b9daa4f59385a05731a08a2f37d327",
+      "module_hashes": {
+        "asset_broker": "61499f47b9a1d8b99ffcae4537ff7885687ff6f20f0602798a3af7eddf5a6a13",
+        "controller": "6d1c6770c4c89e6cc342c7b8bea994eb635f5d164e755172f7770fe0db674051",
+        "coordinator": "9e6636f8ec68dfe8cc2a9c3546ea4709420cc533c6c7bfe0ced99162d23faadf",
+        "diagnostic_helper": "10ca2c997c954885961cc812fa485e1c3bf0cf72f620326668e3e7f527dd459d",
+        "numerical_diagnostic": "e099003115dd5e64a99f17799313532a6b72db76d53ad97141270736c5255fdf",
+        "parallel_helper": "41e1fed01cf30cddc9e2746124b67d7a361d0854563dd13b2a52d20743e2d77f"
+      },
+      "native_sampling": "unchanged_frozen_RLMutation_population_and_start_generation",
+      "protocol": "pets_rlmutation_separate_corrected_native_execution_v1",
+      "scientific_config_id": "ed0625b39bc06c051cd9356ecdcf23105eaa34aeaa38657b8719c5cdb8d2c82b",
+      "training_policy": "unchanged_frozen_learner; A_owns_shared_originals; C_owns_new_RLMutation_mutants"
+    },
+    "recovery_mapping": {
+      "completion_sha256": "967d88bcd33ad8441fd78e85f34734e8416b3e8dd6ad8ca6d3639989c1d4c82e",
+      "logical_training_instance_id": "e2a3c08769820c8ab0f870151e6e1df632a52b974a6a85ecf2a691af268a599f",
+      "mode": "explicit_variant_alias_not_an_original_asset_replacement",
+      "physical_source_id": "e954bdac55a77c0ae7855a8ef01515b7b10fe346fe57db0980f558dd776653c0",
+      "physical_training_instance_id": "99e4af0df285a3cd36d1e45c3e0edc61f7f4768fbebac9473d5cfe11018ab2e4"
+    },
+    "schema": "pets_rlmutation_explicit_msu_handoff_v1",
+    "scientific_config_id": "ed0625b39bc06c051cd9356ecdcf23105eaa34aeaa38657b8719c5cdb8d2c82b"
+  },
+  "execution_manifest_sha256": "6297e8d536ecdfa3d36a71e109b6b28e5e0cae0332e10183da7473df6a9ab415"
+}

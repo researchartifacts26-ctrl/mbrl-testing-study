@@ -1,0 +1,2 @@
+scope,main_session_seconds_observed,auxiliary_session_seconds_observed,combined_session_seconds_observed,marginal_testing_seconds_observed,measurement_gaps,complete_wall_time,scope_notes
+selected committed testing sessions plus indexed preparation/validation followups,484296.673645671,32264.30502996798,516560.97867563897,442817.7704846538,6,,"Active session time, not calendar makespan. Shared panels and controller restore are separate explicit rows. Historical training and unobserved crash tails remain unknown."

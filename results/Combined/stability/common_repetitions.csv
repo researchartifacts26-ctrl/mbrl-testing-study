@@ -1,0 +1,841 @@
+profile,framework,repetition,episodes,failures,budget
+Taxi,QD-Testing,1,1500,0,full
+Taxi,QD-Testing,2,1500,0,full
+Taxi,QD-Testing,3,1500,0,full
+Taxi,QD-Testing,4,1500,0,full
+Taxi,QD-Testing,5,1500,0,full
+Taxi,QD-Testing,6,1500,0,full
+Taxi,QD-Testing,7,1500,0,full
+Taxi,QD-Testing,8,1500,0,full
+Taxi,QD-Testing,9,1500,0,full
+Taxi,QD-Testing,10,1500,0,full
+Taxi,Indago,1,1500,0,full
+Taxi,Indago,2,1500,0,full
+Taxi,Indago,3,1500,0,full
+Taxi,Indago,4,1500,0,full
+Taxi,Indago,5,1500,0,full
+Taxi,Indago,6,1500,0,full
+Taxi,Indago,7,1500,0,full
+Taxi,Indago,8,1500,0,full
+Taxi,Indago,9,1500,0,full
+Taxi,Indago,10,1500,0,full
+Taxi,MDPFuzz,1,1500,0,full
+Taxi,MDPFuzz,2,1500,0,full
+Taxi,MDPFuzz,3,1500,0,full
+Taxi,MDPFuzz,4,1500,0,full
+Taxi,MDPFuzz,5,1500,0,full
+Taxi,MDPFuzz,6,1500,0,full
+Taxi,MDPFuzz,7,1500,0,full
+Taxi,MDPFuzz,8,1500,0,full
+Taxi,MDPFuzz,9,1500,0,full
+Taxi,MDPFuzz,10,1500,0,full
+Taxi,GMBT,1,1500,0,full
+Taxi,GMBT,2,1500,0,full
+Taxi,GMBT,3,1500,0,full
+Taxi,GMBT,4,1500,0,full
+Taxi,GMBT,5,1500,0,full
+Taxi,GMBT,6,1500,0,full
+Taxi,GMBT,7,1500,0,full
+Taxi,GMBT,8,1500,0,full
+Taxi,GMBT,9,1500,0,full
+Taxi,GMBT,10,1500,0,full
+Taxi,CureFuzz,1,1500,0,full
+Taxi,CureFuzz,2,1500,0,full
+Taxi,CureFuzz,3,1500,0,full
+Taxi,CureFuzz,4,1500,0,full
+Taxi,CureFuzz,5,1500,0,full
+Taxi,CureFuzz,6,1500,0,full
+Taxi,CureFuzz,7,1500,0,full
+Taxi,CureFuzz,8,1500,0,full
+Taxi,CureFuzz,9,1500,0,full
+Taxi,CureFuzz,10,1500,0,full
+FrozenLake,QD-Testing,1,500,434,full
+FrozenLake,QD-Testing,2,500,348,full
+FrozenLake,QD-Testing,3,500,444,full
+FrozenLake,QD-Testing,4,500,500,full
+FrozenLake,QD-Testing,5,500,409,full
+FrozenLake,QD-Testing,6,500,500,full
+FrozenLake,QD-Testing,7,500,480,full
+FrozenLake,QD-Testing,8,500,462,full
+FrozenLake,QD-Testing,9,500,462,full
+FrozenLake,QD-Testing,10,500,481,full
+FrozenLake,Indago,1,500,494,full
+FrozenLake,Indago,2,500,481,full
+FrozenLake,Indago,3,500,494,full
+FrozenLake,Indago,4,500,487,full
+FrozenLake,Indago,5,500,487,full
+FrozenLake,Indago,6,500,485,full
+FrozenLake,Indago,7,500,498,full
+FrozenLake,Indago,8,500,495,full
+FrozenLake,Indago,9,500,490,full
+FrozenLake,Indago,10,500,497,full
+FrozenLake,MDPFuzz,1,500,287,full
+FrozenLake,MDPFuzz,2,500,172,full
+FrozenLake,MDPFuzz,3,500,211,full
+FrozenLake,MDPFuzz,4,500,500,full
+FrozenLake,MDPFuzz,5,500,329,full
+FrozenLake,MDPFuzz,6,500,500,full
+FrozenLake,MDPFuzz,7,500,381,full
+FrozenLake,MDPFuzz,8,500,98,full
+FrozenLake,MDPFuzz,9,500,217,full
+FrozenLake,MDPFuzz,10,500,241,full
+FrozenLake,GMBT,1,500,427,full
+FrozenLake,GMBT,2,500,433,full
+FrozenLake,GMBT,3,500,435,full
+FrozenLake,GMBT,4,500,436,full
+FrozenLake,GMBT,5,500,422,full
+FrozenLake,GMBT,6,500,443,full
+FrozenLake,GMBT,7,500,451,full
+FrozenLake,GMBT,8,500,452,full
+FrozenLake,GMBT,9,500,434,full
+FrozenLake,GMBT,10,500,439,full
+FrozenLake,CureFuzz,1,500,397,full
+FrozenLake,CureFuzz,2,500,439,full
+FrozenLake,CureFuzz,3,500,403,full
+FrozenLake,CureFuzz,4,500,433,full
+FrozenLake,CureFuzz,5,500,396,full
+FrozenLake,CureFuzz,6,500,417,full
+FrozenLake,CureFuzz,7,500,425,full
+FrozenLake,CureFuzz,8,500,422,full
+FrozenLake,CureFuzz,9,500,410,full
+FrozenLake,CureFuzz,10,500,385,full
+Connect-4,CureFuzz,1,500,422,full
+Connect-4,CureFuzz,2,500,437,full
+Connect-4,CureFuzz,3,500,452,full
+Connect-4,CureFuzz,4,500,459,full
+Connect-4,CureFuzz,5,500,429,full
+Connect-4,CureFuzz,6,500,485,full
+Connect-4,CureFuzz,7,500,451,full
+Connect-4,CureFuzz,8,500,442,full
+Connect-4,CureFuzz,9,500,466,full
+Connect-4,CureFuzz,10,500,440,full
+Connect-4,GMBT,1,500,480,full
+Connect-4,GMBT,2,500,473,full
+Connect-4,GMBT,3,500,478,full
+Connect-4,GMBT,4,500,479,full
+Connect-4,GMBT,5,500,477,full
+Connect-4,GMBT,6,500,479,full
+Connect-4,GMBT,7,500,480,full
+Connect-4,GMBT,8,500,474,full
+Connect-4,GMBT,9,500,463,full
+Connect-4,GMBT,10,500,473,full
+Connect-4,Indago,1,500,440,full
+Connect-4,Indago,2,500,427,full
+Connect-4,Indago,3,500,429,full
+Connect-4,Indago,4,500,430,full
+Connect-4,Indago,5,500,439,full
+Connect-4,Indago,6,500,432,full
+Connect-4,Indago,7,500,426,full
+Connect-4,Indago,8,500,433,full
+Connect-4,Indago,9,500,426,full
+Connect-4,Indago,10,500,432,full
+Connect-4,MDPFuzz,1,499,436,full
+Connect-4,MDPFuzz,2,499,413,full
+Connect-4,MDPFuzz,3,499,470,full
+Connect-4,MDPFuzz,4,499,262,full
+Connect-4,MDPFuzz,5,499,320,full
+Connect-4,MDPFuzz,6,499,324,full
+Connect-4,MDPFuzz,7,499,289,full
+Connect-4,MDPFuzz,8,499,409,full
+Connect-4,MDPFuzz,9,499,301,full
+Connect-4,MDPFuzz,10,499,367,full
+Connect-4,QD-Testing,1,500,408,full
+Connect-4,QD-Testing,2,500,418,full
+Connect-4,QD-Testing,3,500,442,full
+Connect-4,QD-Testing,4,500,416,full
+Connect-4,QD-Testing,5,500,447,full
+Connect-4,QD-Testing,6,500,433,full
+Connect-4,QD-Testing,7,500,423,full
+Connect-4,QD-Testing,8,500,447,full
+Connect-4,QD-Testing,9,500,421,full
+Connect-4,QD-Testing,10,500,432,full
+Connect-4,STARLA,1,500,436,full
+Connect-4,STARLA,2,500,439,full
+Connect-4,STARLA,3,500,434,full
+Connect-4,STARLA,4,500,442,full
+Connect-4,STARLA,5,500,422,full
+Connect-4,STARLA,6,500,429,full
+Connect-4,STARLA,7,500,443,full
+Connect-4,STARLA,8,500,450,full
+Connect-4,STARLA,9,500,424,full
+Connect-4,STARLA,10,500,438,full
+LunarLander,QD-Testing,1,500,222,full
+LunarLander,QD-Testing,2,500,213,full
+LunarLander,QD-Testing,3,500,241,full
+LunarLander,QD-Testing,4,499,224,full
+LunarLander,QD-Testing,5,500,213,full
+LunarLander,QD-Testing,6,500,292,full
+LunarLander,QD-Testing,7,500,211,full
+LunarLander,QD-Testing,8,500,234,full
+LunarLander,QD-Testing,9,500,261,full
+LunarLander,QD-Testing,10,500,242,full
+LunarLander,MDPFuzz,1,499,84,full
+LunarLander,MDPFuzz,2,500,116,full
+LunarLander,MDPFuzz,3,500,84,full
+LunarLander,MDPFuzz,4,499,45,full
+LunarLander,MDPFuzz,5,500,67,full
+LunarLander,MDPFuzz,6,499,42,full
+LunarLander,MDPFuzz,7,499,183,full
+LunarLander,MDPFuzz,8,500,52,full
+LunarLander,MDPFuzz,9,500,92,full
+LunarLander,MDPFuzz,10,500,94,full
+LunarLander,GMBT,1,500,72,full
+LunarLander,GMBT,2,500,75,full
+LunarLander,GMBT,3,500,86,full
+LunarLander,GMBT,4,500,83,full
+LunarLander,GMBT,5,500,78,full
+LunarLander,GMBT,6,500,81,full
+LunarLander,GMBT,7,500,83,full
+LunarLander,GMBT,8,499,75,full
+LunarLander,GMBT,9,500,83,full
+LunarLander,GMBT,10,500,95,full
+LunarLander,CureFuzz,1,500,38,full
+LunarLander,CureFuzz,2,500,50,full
+LunarLander,CureFuzz,3,500,39,full
+LunarLander,CureFuzz,4,500,18,full
+LunarLander,CureFuzz,5,500,19,full
+LunarLander,CureFuzz,6,500,99,full
+LunarLander,CureFuzz,7,500,176,full
+LunarLander,CureFuzz,8,499,40,full
+LunarLander,CureFuzz,9,499,28,full
+LunarLander,CureFuzz,10,500,23,full
+LunarLander,MDPMorph,1,500,50,full
+LunarLander,MDPMorph,2,498,66,full
+LunarLander,MDPMorph,3,500,64,full
+LunarLander,MDPMorph,4,500,58,full
+LunarLander,MDPMorph,5,500,68,full
+LunarLander,MDPMorph,6,500,66,full
+LunarLander,MDPMorph,7,500,88,full
+LunarLander,MDPMorph,8,500,56,full
+LunarLander,MDPMorph,9,500,66,full
+LunarLander,MDPMorph,10,500,76,full
+CartPole (MCTS),QD-Testing,1,500,494,full
+CartPole (MCTS),MDPFuzz,1,500,456,full
+CartPole (MCTS),CureFuzz,1,500,227,full
+CartPole (MCTS),GMBT,1,500,455,full
+CartPole (MCTS),QD-Testing,2,500,461,full
+CartPole (MCTS),MDPFuzz,2,500,362,full
+CartPole (MCTS),CureFuzz,2,500,284,full
+CartPole (MCTS),GMBT,2,500,462,full
+CartPole (MCTS),QD-Testing,3,500,468,full
+CartPole (MCTS),MDPFuzz,3,500,365,full
+CartPole (MCTS),CureFuzz,3,500,198,full
+CartPole (MCTS),GMBT,3,500,458,full
+CartPole (MCTS),QD-Testing,4,500,479,full
+CartPole (MCTS),MDPFuzz,4,500,480,full
+CartPole (MCTS),CureFuzz,4,500,304,full
+CartPole (MCTS),GMBT,4,500,459,full
+CartPole (MCTS),QD-Testing,5,500,492,full
+CartPole (MCTS),MDPFuzz,5,500,418,full
+CartPole (MCTS),CureFuzz,5,500,288,full
+CartPole (MCTS),GMBT,5,500,458,full
+CartPole (MCTS),QD-Testing,6,500,476,full
+CartPole (MCTS),MDPFuzz,6,500,433,full
+CartPole (MCTS),CureFuzz,6,500,338,full
+CartPole (MCTS),GMBT,6,500,467,full
+CartPole (MCTS),QD-Testing,7,500,478,full
+CartPole (MCTS),MDPFuzz,7,500,380,full
+CartPole (MCTS),CureFuzz,7,500,399,full
+CartPole (MCTS),GMBT,7,500,458,full
+CartPole (MCTS),QD-Testing,8,500,495,full
+CartPole (MCTS),MDPFuzz,8,500,359,full
+CartPole (MCTS),CureFuzz,8,500,207,full
+CartPole (MCTS),GMBT,8,500,460,full
+CartPole (MCTS),QD-Testing,9,500,480,full
+CartPole (MCTS),MDPFuzz,9,500,423,full
+CartPole (MCTS),CureFuzz,9,500,316,full
+CartPole (MCTS),GMBT,9,500,461,full
+CartPole (MCTS),QD-Testing,10,500,479,full
+CartPole (MCTS),MDPFuzz,10,500,306,full
+CartPole (MCTS),CureFuzz,10,500,253,full
+CartPole (MCTS),GMBT,10,500,447,full
+CartPole (policy head),QD-Testing,1,500,389,full
+CartPole (policy head),MDPFuzz,1,500,361,full
+CartPole (policy head),CureFuzz,1,500,159,full
+CartPole (policy head),GMBT,1,500,403,full
+CartPole (policy head),QD-Testing,2,500,354,full
+CartPole (policy head),MDPFuzz,2,500,285,full
+CartPole (policy head),CureFuzz,2,500,178,full
+CartPole (policy head),GMBT,2,500,397,full
+CartPole (policy head),QD-Testing,3,500,320,full
+CartPole (policy head),MDPFuzz,3,500,479,full
+CartPole (policy head),CureFuzz,3,500,150,full
+CartPole (policy head),GMBT,3,500,407,full
+CartPole (policy head),CureFuzz,4,500,215,full
+CartPole (policy head),QD-Testing,4,500,361,full
+CartPole (policy head),MDPFuzz,4,500,207,full
+CartPole (policy head),GMBT,4,500,425,full
+CartPole (policy head),QD-Testing,5,500,425,full
+CartPole (policy head),MDPFuzz,5,500,478,full
+CartPole (policy head),CureFuzz,5,500,197,full
+CartPole (policy head),GMBT,5,500,393,full
+CartPole (policy head),QD-Testing,6,500,470,full
+CartPole (policy head),MDPFuzz,6,500,287,full
+CartPole (policy head),CureFuzz,6,500,116,full
+CartPole (policy head),GMBT,6,500,395,full
+CartPole (policy head),QD-Testing,7,500,435,full
+CartPole (policy head),MDPFuzz,7,500,363,full
+CartPole (policy head),CureFuzz,7,500,163,full
+CartPole (policy head),GMBT,7,500,393,full
+CartPole (policy head),QD-Testing,8,500,307,full
+CartPole (policy head),MDPFuzz,8,500,486,full
+CartPole (policy head),CureFuzz,8,500,232,full
+CartPole (policy head),GMBT,8,500,392,full
+CartPole (policy head),QD-Testing,9,500,368,full
+CartPole (policy head),MDPFuzz,9,500,302,full
+CartPole (policy head),CureFuzz,9,500,162,full
+CartPole (policy head),GMBT,9,500,384,full
+CartPole (policy head),QD-Testing,10,500,374,full
+CartPole (policy head),MDPFuzz,10,500,398,full
+CartPole (policy head),CureFuzz,10,500,122,full
+CartPole (policy head),GMBT,10,500,401,full
+Crafter,QD-Testing,1,500,308,full
+Crafter,QD-Testing,2,500,356,full
+Crafter,QD-Testing,3,500,341,full
+Crafter,QD-Testing,4,500,379,full
+Crafter,QD-Testing,5,500,262,full
+Crafter,QD-Testing,6,500,343,full
+Crafter,QD-Testing,7,500,379,full
+Crafter,QD-Testing,8,500,402,full
+Crafter,QD-Testing,9,500,324,full
+Crafter,QD-Testing,10,500,342,full
+Crafter,NR-RL,1,500,355,full
+Crafter,NR-RL,2,500,370,full
+Crafter,NR-RL,3,500,361,full
+Crafter,NR-RL,4,500,350,full
+Crafter,NR-RL,5,500,354,full
+Crafter,NR-RL,6,500,345,full
+Crafter,NR-RL,7,500,341,full
+Crafter,NR-RL,8,500,368,full
+Crafter,NR-RL,9,500,356,full
+Crafter,NR-RL,10,500,348,full
+Crafter,MDPFuzz,1,500,327,full
+Crafter,MDPFuzz,2,500,366,full
+Crafter,MDPFuzz,3,500,375,full
+Crafter,MDPFuzz,4,500,355,full
+Crafter,MDPFuzz,5,500,419,full
+Crafter,MDPFuzz,6,500,390,full
+Crafter,MDPFuzz,7,500,394,full
+Crafter,MDPFuzz,8,500,377,full
+Crafter,MDPFuzz,9,500,353,full
+Crafter,MDPFuzz,10,500,365,full
+Crafter,GMBT,1,500,350,full
+Crafter,GMBT,2,500,355,full
+Crafter,GMBT,3,500,358,full
+Crafter,GMBT,4,500,352,full
+Crafter,GMBT,5,500,364,full
+Crafter,GMBT,6,500,359,full
+Crafter,GMBT,7,500,354,full
+Crafter,GMBT,8,500,345,full
+Crafter,GMBT,9,500,348,full
+Crafter,GMBT,10,500,354,full
+Crafter,CureFuzz,1,500,405,full
+Crafter,CureFuzz,2,500,404,full
+Crafter,CureFuzz,3,500,339,full
+Crafter,CureFuzz,4,500,375,full
+Crafter,CureFuzz,5,500,347,full
+Crafter,CureFuzz,6,500,346,full
+Crafter,CureFuzz,7,500,380,full
+Crafter,CureFuzz,8,500,339,full
+Crafter,CureFuzz,9,500,387,full
+Crafter,CureFuzz,10,500,349,full
+Crafter,MDPMorph,1,500,396,full
+Crafter,MDPMorph,2,500,380,full
+Crafter,MDPMorph,3,500,376,full
+Crafter,MDPMorph,4,500,378,full
+Crafter,MDPMorph,5,500,368,full
+Crafter,MDPMorph,6,500,386,full
+Crafter,MDPMorph,7,500,390,full
+Crafter,MDPMorph,8,500,378,full
+Crafter,MDPMorph,9,500,364,full
+Crafter,MDPMorph,10,500,376,full
+Pendulum,FS,1,500,131,full
+Pendulum,CureFuzz,9,500,10,full
+Pendulum,CureFuzz,1,500,214,full
+Pendulum,GMBT,1,500,137,full
+Pendulum,MDPFuzz,5,499,396,full
+Pendulum,CureFuzz,8,500,10,full
+Pendulum,Indago,9,500,485,full
+Pendulum,QD-Testing,4,500,243,full
+Pendulum,MDPMorph,6,500,123,full
+Pendulum,QD-Testing,3,500,282,full
+Pendulum,MDPMorph,9,500,138,full
+Pendulum,GMBT,4,500,145,full
+Pendulum,Indago,1,500,481,full
+Pendulum,MDPFuzz,8,499,250,full
+Pendulum,Indago,6,500,484,full
+Pendulum,Indago,8,500,480,full
+Pendulum,MDPMorph,8,500,195,full
+Pendulum,GMBT,6,500,149,full
+Pendulum,MDPFuzz,1,500,448,full
+Pendulum,MDPMorph,3,500,129,full
+Pendulum,MDPFuzz,4,499,396,full
+Pendulum,MDPMorph,5,500,135,full
+Pendulum,GMBT,3,500,167,full
+Pendulum,MDPMorph,1,500,165,full
+Pendulum,CureFuzz,3,500,21,full
+Pendulum,FS,3,500,141,full
+Pendulum,MDPFuzz,7,499,443,full
+Pendulum,QD-Testing,8,500,274,full
+Pendulum,FS,6,500,123,full
+Pendulum,GMBT,9,500,158,full
+Pendulum,GMBT,7,500,119,full
+Pendulum,GMBT,10,500,132,full
+Pendulum,Indago,5,500,473,full
+Pendulum,FS,10,500,145,full
+Pendulum,CureFuzz,4,500,10,full
+Pendulum,MDPMorph,10,500,154,full
+Pendulum,MDPFuzz,9,499,4,full
+Pendulum,MDPMorph,2,500,138,full
+Pendulum,Indago,2,500,486,full
+Pendulum,GMBT,2,500,148,full
+Pendulum,Indago,3,500,481,full
+Pendulum,FS,2,500,149,full
+Pendulum,CureFuzz,10,500,14,full
+Pendulum,Indago,7,500,481,full
+Pendulum,FS,7,500,144,full
+Pendulum,CureFuzz,7,500,33,full
+Pendulum,QD-Testing,7,500,263,full
+Pendulum,Indago,4,500,488,full
+Pendulum,FS,9,500,133,full
+Pendulum,Indago,10,500,488,full
+Pendulum,MDPFuzz,2,500,459,full
+Pendulum,CureFuzz,2,500,430,full
+Pendulum,MDPMorph,7,500,133,full
+Pendulum,QD-Testing,1,500,290,full
+Pendulum,GMBT,5,500,142,full
+Pendulum,QD-Testing,6,500,282,full
+Pendulum,QD-Testing,5,500,276,full
+Pendulum,GMBT,8,500,135,full
+Pendulum,MDPMorph,4,500,93,full
+Pendulum,MDPFuzz,10,499,439,full
+Pendulum,MDPFuzz,6,499,420,full
+Pendulum,CureFuzz,5,500,8,full
+Pendulum,MDPFuzz,3,499,15,full
+Pendulum,QD-Testing,9,500,289,full
+Pendulum,CureFuzz,6,500,12,full
+Pendulum,QD-Testing,2,500,289,full
+Pendulum,FS,8,500,132,full
+Pendulum,QD-Testing,10,500,284,full
+Pendulum,FS,5,500,133,full
+Pendulum,FS,4,500,150,full
+Taxi,QD-Testing,1,300,0,300
+Taxi,QD-Testing,2,300,0,300
+Taxi,QD-Testing,3,300,0,300
+Taxi,QD-Testing,4,300,0,300
+Taxi,QD-Testing,5,300,0,300
+Taxi,QD-Testing,6,300,0,300
+Taxi,QD-Testing,7,300,0,300
+Taxi,QD-Testing,8,300,0,300
+Taxi,QD-Testing,9,300,0,300
+Taxi,QD-Testing,10,300,0,300
+Taxi,Indago,1,300,0,300
+Taxi,Indago,2,300,0,300
+Taxi,Indago,3,300,0,300
+Taxi,Indago,4,300,0,300
+Taxi,Indago,5,300,0,300
+Taxi,Indago,6,300,0,300
+Taxi,Indago,7,300,0,300
+Taxi,Indago,8,300,0,300
+Taxi,Indago,9,300,0,300
+Taxi,Indago,10,300,0,300
+Taxi,MDPFuzz,1,300,0,300
+Taxi,MDPFuzz,2,300,0,300
+Taxi,MDPFuzz,3,300,0,300
+Taxi,MDPFuzz,4,300,0,300
+Taxi,MDPFuzz,5,300,0,300
+Taxi,MDPFuzz,6,300,0,300
+Taxi,MDPFuzz,7,300,0,300
+Taxi,MDPFuzz,8,300,0,300
+Taxi,MDPFuzz,9,300,0,300
+Taxi,MDPFuzz,10,300,0,300
+Taxi,GMBT,1,300,0,300
+Taxi,GMBT,2,300,0,300
+Taxi,GMBT,3,300,0,300
+Taxi,GMBT,4,300,0,300
+Taxi,GMBT,5,300,0,300
+Taxi,GMBT,6,300,0,300
+Taxi,GMBT,7,300,0,300
+Taxi,GMBT,8,300,0,300
+Taxi,GMBT,9,300,0,300
+Taxi,GMBT,10,300,0,300
+Taxi,CureFuzz,1,300,0,300
+Taxi,CureFuzz,2,300,0,300
+Taxi,CureFuzz,3,300,0,300
+Taxi,CureFuzz,4,300,0,300
+Taxi,CureFuzz,5,300,0,300
+Taxi,CureFuzz,6,300,0,300
+Taxi,CureFuzz,7,300,0,300
+Taxi,CureFuzz,8,300,0,300
+Taxi,CureFuzz,9,300,0,300
+Taxi,CureFuzz,10,300,0,300
+FrozenLake,QD-Testing,1,300,264,300
+FrozenLake,QD-Testing,2,300,198,300
+FrozenLake,QD-Testing,3,300,268,300
+FrozenLake,QD-Testing,4,300,300,300
+FrozenLake,QD-Testing,5,300,240,300
+FrozenLake,QD-Testing,6,300,300,300
+FrozenLake,QD-Testing,7,300,284,300
+FrozenLake,QD-Testing,8,300,280,300
+FrozenLake,QD-Testing,9,300,277,300
+FrozenLake,QD-Testing,10,300,290,300
+FrozenLake,Indago,1,300,296,300
+FrozenLake,Indago,2,300,291,300
+FrozenLake,Indago,3,300,295,300
+FrozenLake,Indago,4,300,290,300
+FrozenLake,Indago,5,300,288,300
+FrozenLake,Indago,6,300,292,300
+FrozenLake,Indago,7,300,298,300
+FrozenLake,Indago,8,300,298,300
+FrozenLake,Indago,9,300,297,300
+FrozenLake,Indago,10,300,297,300
+FrozenLake,MDPFuzz,1,300,186,300
+FrozenLake,MDPFuzz,2,300,117,300
+FrozenLake,MDPFuzz,3,300,155,300
+FrozenLake,MDPFuzz,4,300,300,300
+FrozenLake,MDPFuzz,5,300,208,300
+FrozenLake,MDPFuzz,6,300,300,300
+FrozenLake,MDPFuzz,7,300,232,300
+FrozenLake,MDPFuzz,8,300,98,300
+FrozenLake,MDPFuzz,9,300,154,300
+FrozenLake,MDPFuzz,10,300,171,300
+FrozenLake,GMBT,1,300,253,300
+FrozenLake,GMBT,2,300,262,300
+FrozenLake,GMBT,3,300,255,300
+FrozenLake,GMBT,4,300,253,300
+FrozenLake,GMBT,5,300,248,300
+FrozenLake,GMBT,6,300,264,300
+FrozenLake,GMBT,7,300,271,300
+FrozenLake,GMBT,8,300,269,300
+FrozenLake,GMBT,9,300,255,300
+FrozenLake,GMBT,10,300,266,300
+FrozenLake,CureFuzz,1,300,239,300
+FrozenLake,CureFuzz,2,300,264,300
+FrozenLake,CureFuzz,3,300,249,300
+FrozenLake,CureFuzz,4,300,258,300
+FrozenLake,CureFuzz,5,300,238,300
+FrozenLake,CureFuzz,6,300,251,300
+FrozenLake,CureFuzz,7,300,253,300
+FrozenLake,CureFuzz,8,300,249,300
+FrozenLake,CureFuzz,9,300,249,300
+FrozenLake,CureFuzz,10,300,241,300
+Connect-4,QD-Testing,1,300,247,300
+Connect-4,QD-Testing,2,300,253,300
+Connect-4,QD-Testing,3,300,268,300
+Connect-4,QD-Testing,4,300,247,300
+Connect-4,QD-Testing,5,300,266,300
+Connect-4,QD-Testing,6,300,261,300
+Connect-4,QD-Testing,7,300,253,300
+Connect-4,QD-Testing,8,300,261,300
+Connect-4,QD-Testing,9,300,261,300
+Connect-4,QD-Testing,10,300,265,300
+Connect-4,Indago,1,300,269,300
+Connect-4,Indago,2,300,262,300
+Connect-4,Indago,3,300,258,300
+Connect-4,Indago,4,300,260,300
+Connect-4,Indago,5,300,263,300
+Connect-4,Indago,6,300,264,300
+Connect-4,Indago,7,300,259,300
+Connect-4,Indago,8,300,262,300
+Connect-4,Indago,9,300,257,300
+Connect-4,Indago,10,300,254,300
+Connect-4,MDPFuzz,1,300,262,300
+Connect-4,MDPFuzz,2,300,242,300
+Connect-4,MDPFuzz,3,300,283,300
+Connect-4,MDPFuzz,4,300,162,300
+Connect-4,MDPFuzz,5,300,194,300
+Connect-4,MDPFuzz,6,300,194,300
+Connect-4,MDPFuzz,7,300,184,300
+Connect-4,MDPFuzz,8,300,250,300
+Connect-4,MDPFuzz,9,300,180,300
+Connect-4,MDPFuzz,10,300,228,300
+Connect-4,GMBT,1,300,287,300
+Connect-4,GMBT,2,300,282,300
+Connect-4,GMBT,3,300,287,300
+Connect-4,GMBT,4,300,288,300
+Connect-4,GMBT,5,300,283,300
+Connect-4,GMBT,6,300,285,300
+Connect-4,GMBT,7,300,285,300
+Connect-4,GMBT,8,300,281,300
+Connect-4,GMBT,9,300,275,300
+Connect-4,GMBT,10,300,281,300
+Connect-4,CureFuzz,1,300,247,300
+Connect-4,CureFuzz,2,300,265,300
+Connect-4,CureFuzz,3,300,272,300
+Connect-4,CureFuzz,4,300,273,300
+Connect-4,CureFuzz,5,300,263,300
+Connect-4,CureFuzz,6,300,295,300
+Connect-4,CureFuzz,7,300,269,300
+Connect-4,CureFuzz,8,300,262,300
+Connect-4,CureFuzz,9,300,277,300
+Connect-4,CureFuzz,10,300,266,300
+Connect-4,STARLA,1,300,259,300
+Connect-4,STARLA,2,300,262,300
+Connect-4,STARLA,3,300,266,300
+Connect-4,STARLA,4,300,261,300
+Connect-4,STARLA,5,300,254,300
+Connect-4,STARLA,6,300,262,300
+Connect-4,STARLA,7,300,270,300
+Connect-4,STARLA,8,300,271,300
+Connect-4,STARLA,9,300,257,300
+Connect-4,STARLA,10,300,263,300
+LunarLander,QD-Testing,1,300,127,300
+LunarLander,QD-Testing,2,300,117,300
+LunarLander,QD-Testing,3,300,121,300
+LunarLander,QD-Testing,4,299,121,300
+LunarLander,QD-Testing,5,300,122,300
+LunarLander,QD-Testing,6,300,163,300
+LunarLander,QD-Testing,7,300,122,300
+LunarLander,QD-Testing,8,300,122,300
+LunarLander,QD-Testing,9,300,136,300
+LunarLander,QD-Testing,10,300,117,300
+LunarLander,MDPFuzz,1,300,47,300
+LunarLander,MDPFuzz,2,300,66,300
+LunarLander,MDPFuzz,3,300,44,300
+LunarLander,MDPFuzz,4,299,31,300
+LunarLander,MDPFuzz,5,300,38,300
+LunarLander,MDPFuzz,6,300,30,300
+LunarLander,MDPFuzz,7,300,95,300
+LunarLander,MDPFuzz,8,300,28,300
+LunarLander,MDPFuzz,9,300,49,300
+LunarLander,MDPFuzz,10,300,54,300
+LunarLander,GMBT,1,300,50,300
+LunarLander,GMBT,2,300,48,300
+LunarLander,GMBT,3,300,54,300
+LunarLander,GMBT,4,300,49,300
+LunarLander,GMBT,5,300,53,300
+LunarLander,GMBT,6,300,43,300
+LunarLander,GMBT,7,300,52,300
+LunarLander,GMBT,8,299,46,300
+LunarLander,GMBT,9,300,55,300
+LunarLander,GMBT,10,300,54,300
+LunarLander,CureFuzz,1,300,27,300
+LunarLander,CureFuzz,2,300,31,300
+LunarLander,CureFuzz,3,300,28,300
+LunarLander,CureFuzz,4,300,14,300
+LunarLander,CureFuzz,5,300,19,300
+LunarLander,CureFuzz,6,300,59,300
+LunarLander,CureFuzz,7,300,90,300
+LunarLander,CureFuzz,8,300,33,300
+LunarLander,CureFuzz,9,300,22,300
+LunarLander,CureFuzz,10,300,20,300
+LunarLander,MDPMorph,1,300,36,300
+LunarLander,MDPMorph,2,299,44,300
+LunarLander,MDPMorph,3,300,38,300
+LunarLander,MDPMorph,4,300,28,300
+LunarLander,MDPMorph,5,300,38,300
+LunarLander,MDPMorph,6,300,56,300
+LunarLander,MDPMorph,7,300,48,300
+LunarLander,MDPMorph,8,300,32,300
+LunarLander,MDPMorph,9,300,42,300
+LunarLander,MDPMorph,10,300,48,300
+CartPole (MCTS),QD-Testing,1,300,295,300
+CartPole (MCTS),MDPFuzz,1,300,278,300
+CartPole (MCTS),CureFuzz,1,300,156,300
+CartPole (MCTS),GMBT,1,300,272,300
+CartPole (MCTS),QD-Testing,2,300,276,300
+CartPole (MCTS),MDPFuzz,2,300,209,300
+CartPole (MCTS),CureFuzz,2,300,177,300
+CartPole (MCTS),GMBT,2,300,280,300
+CartPole (MCTS),QD-Testing,3,300,276,300
+CartPole (MCTS),MDPFuzz,3,300,218,300
+CartPole (MCTS),CureFuzz,3,300,140,300
+CartPole (MCTS),GMBT,3,300,275,300
+CartPole (MCTS),QD-Testing,4,300,281,300
+CartPole (MCTS),MDPFuzz,4,300,288,300
+CartPole (MCTS),CureFuzz,4,300,199,300
+CartPole (MCTS),GMBT,4,300,272,300
+CartPole (MCTS),QD-Testing,5,300,294,300
+CartPole (MCTS),MDPFuzz,5,300,254,300
+CartPole (MCTS),CureFuzz,5,300,169,300
+CartPole (MCTS),GMBT,5,300,279,300
+CartPole (MCTS),QD-Testing,6,300,281,300
+CartPole (MCTS),MDPFuzz,6,300,257,300
+CartPole (MCTS),CureFuzz,6,300,216,300
+CartPole (MCTS),GMBT,6,300,282,300
+CartPole (MCTS),QD-Testing,7,300,280,300
+CartPole (MCTS),MDPFuzz,7,300,228,300
+CartPole (MCTS),CureFuzz,7,300,254,300
+CartPole (MCTS),GMBT,7,300,275,300
+CartPole (MCTS),QD-Testing,8,300,295,300
+CartPole (MCTS),MDPFuzz,8,300,227,300
+CartPole (MCTS),CureFuzz,8,300,144,300
+CartPole (MCTS),GMBT,8,300,276,300
+CartPole (MCTS),QD-Testing,9,300,285,300
+CartPole (MCTS),MDPFuzz,9,300,254,300
+CartPole (MCTS),CureFuzz,9,300,187,300
+CartPole (MCTS),GMBT,9,300,278,300
+CartPole (MCTS),QD-Testing,10,300,279,300
+CartPole (MCTS),MDPFuzz,10,300,191,300
+CartPole (MCTS),CureFuzz,10,300,163,300
+CartPole (MCTS),GMBT,10,300,272,300
+CartPole (policy head),QD-Testing,1,300,221,300
+CartPole (policy head),MDPFuzz,1,300,217,300
+CartPole (policy head),CureFuzz,1,300,111,300
+CartPole (policy head),GMBT,1,300,250,300
+CartPole (policy head),QD-Testing,2,300,211,300
+CartPole (policy head),MDPFuzz,2,300,174,300
+CartPole (policy head),CureFuzz,2,300,123,300
+CartPole (policy head),GMBT,2,300,228,300
+CartPole (policy head),QD-Testing,3,300,201,300
+CartPole (policy head),MDPFuzz,3,300,285,300
+CartPole (policy head),CureFuzz,3,300,118,300
+CartPole (policy head),GMBT,3,300,251,300
+CartPole (policy head),CureFuzz,4,300,149,300
+CartPole (policy head),QD-Testing,4,300,219,300
+CartPole (policy head),MDPFuzz,4,300,126,300
+CartPole (policy head),GMBT,4,300,257,300
+CartPole (policy head),QD-Testing,5,300,256,300
+CartPole (policy head),MDPFuzz,5,300,286,300
+CartPole (policy head),CureFuzz,5,300,138,300
+CartPole (policy head),GMBT,5,300,228,300
+CartPole (policy head),QD-Testing,6,300,284,300
+CartPole (policy head),MDPFuzz,6,300,173,300
+CartPole (policy head),CureFuzz,6,300,85,300
+CartPole (policy head),GMBT,6,300,245,300
+CartPole (policy head),QD-Testing,7,300,258,300
+CartPole (policy head),MDPFuzz,7,300,221,300
+CartPole (policy head),CureFuzz,7,300,119,300
+CartPole (policy head),GMBT,7,300,237,300
+CartPole (policy head),QD-Testing,8,300,191,300
+CartPole (policy head),MDPFuzz,8,300,288,300
+CartPole (policy head),CureFuzz,8,300,152,300
+CartPole (policy head),GMBT,8,300,225,300
+CartPole (policy head),QD-Testing,9,300,224,300
+CartPole (policy head),MDPFuzz,9,300,181,300
+CartPole (policy head),CureFuzz,9,300,112,300
+CartPole (policy head),GMBT,9,300,232,300
+CartPole (policy head),QD-Testing,10,300,220,300
+CartPole (policy head),MDPFuzz,10,300,241,300
+CartPole (policy head),CureFuzz,10,300,99,300
+CartPole (policy head),GMBT,10,300,249,300
+Crafter,CureFuzz,5,300,208,300
+Crafter,MDPFuzz,2,300,228,300
+Crafter,NR-RL,9,300,211,300
+Crafter,GMBT,1,300,215,300
+Crafter,QD-Testing,8,300,243,300
+Crafter,NR-RL,4,300,205,300
+Crafter,MDPFuzz,4,300,219,300
+Crafter,MDPMorph,8,300,236,300
+Crafter,MDPFuzz,5,300,262,300
+Crafter,MDPFuzz,8,300,230,300
+Crafter,CureFuzz,10,300,221,300
+Crafter,MDPMorph,1,300,244,300
+Crafter,QD-Testing,4,300,240,300
+Crafter,MDPMorph,7,300,238,300
+Crafter,NR-RL,7,300,200,300
+Crafter,MDPFuzz,1,300,193,300
+Crafter,MDPMorph,9,300,216,300
+Crafter,MDPFuzz,3,300,228,300
+Crafter,GMBT,2,300,215,300
+Crafter,NR-RL,10,300,204,300
+Crafter,GMBT,4,300,217,300
+Crafter,NR-RL,1,300,218,300
+Crafter,QD-Testing,2,300,213,300
+Crafter,QD-Testing,10,300,221,300
+Crafter,CureFuzz,7,300,219,300
+Crafter,MDPMorph,3,300,214,300
+Crafter,GMBT,3,300,207,300
+Crafter,MDPMorph,4,300,228,300
+Crafter,GMBT,8,300,206,300
+Crafter,GMBT,7,300,212,300
+Crafter,NR-RL,6,300,213,300
+Crafter,QD-Testing,7,300,221,300
+Crafter,QD-Testing,1,300,202,300
+Crafter,MDPMorph,10,300,220,300
+Crafter,MDPMorph,5,300,220,300
+Crafter,CureFuzz,8,300,206,300
+Crafter,CureFuzz,3,300,212,300
+Crafter,NR-RL,5,300,208,300
+Crafter,QD-Testing,5,300,174,300
+Crafter,GMBT,6,300,212,300
+Crafter,GMBT,9,300,213,300
+Crafter,QD-Testing,9,300,189,300
+Crafter,QD-Testing,6,300,208,300
+Crafter,CureFuzz,1,300,244,300
+Crafter,MDPFuzz,7,300,240,300
+Crafter,NR-RL,8,300,227,300
+Crafter,CureFuzz,9,300,246,300
+Crafter,MDPMorph,6,300,228,300
+Crafter,MDPFuzz,10,300,226,300
+Crafter,CureFuzz,4,300,226,300
+Crafter,MDPFuzz,6,300,238,300
+Crafter,MDPFuzz,9,300,213,300
+Crafter,GMBT,5,300,216,300
+Crafter,GMBT,10,300,216,300
+Crafter,MDPMorph,2,300,232,300
+Crafter,NR-RL,3,300,229,300
+Crafter,NR-RL,2,300,232,300
+Crafter,CureFuzz,6,300,209,300
+Crafter,CureFuzz,2,300,234,300
+Crafter,QD-Testing,3,300,208,300
+Pendulum,CureFuzz,1,300,136,300
+Pendulum,CureFuzz,2,300,240,300
+Pendulum,CureFuzz,3,300,16,300
+Pendulum,CureFuzz,4,300,10,300
+Pendulum,CureFuzz,5,300,8,300
+Pendulum,CureFuzz,6,300,12,300
+Pendulum,CureFuzz,7,300,22,300
+Pendulum,CureFuzz,8,300,10,300
+Pendulum,CureFuzz,9,300,10,300
+Pendulum,CureFuzz,10,300,14,300
+Pendulum,FS,1,300,73,300
+Pendulum,FS,2,300,85,300
+Pendulum,FS,3,300,89,300
+Pendulum,FS,4,300,95,300
+Pendulum,FS,5,300,79,300
+Pendulum,FS,6,300,76,300
+Pendulum,FS,7,300,87,300
+Pendulum,FS,8,300,74,300
+Pendulum,FS,9,300,74,300
+Pendulum,FS,10,300,90,300
+Pendulum,GMBT,1,300,88,300
+Pendulum,GMBT,2,300,85,300
+Pendulum,GMBT,3,300,92,300
+Pendulum,GMBT,4,300,84,300
+Pendulum,GMBT,5,300,86,300
+Pendulum,GMBT,6,300,93,300
+Pendulum,GMBT,7,300,74,300
+Pendulum,GMBT,8,300,88,300
+Pendulum,GMBT,9,300,86,300
+Pendulum,GMBT,10,300,87,300
+Pendulum,Indago,1,300,292,300
+Pendulum,Indago,2,300,294,300
+Pendulum,Indago,3,300,287,300
+Pendulum,Indago,4,300,292,300
+Pendulum,Indago,5,300,283,300
+Pendulum,Indago,6,300,290,300
+Pendulum,Indago,7,300,289,300
+Pendulum,Indago,8,300,288,300
+Pendulum,Indago,9,300,291,300
+Pendulum,Indago,10,300,295,300
+Pendulum,MDPFuzz,1,300,249,300
+Pendulum,MDPFuzz,2,300,260,300
+Pendulum,MDPFuzz,3,300,14,300
+Pendulum,MDPFuzz,4,300,209,300
+Pendulum,MDPFuzz,5,300,209,300
+Pendulum,MDPFuzz,6,300,230,300
+Pendulum,MDPFuzz,7,300,248,300
+Pendulum,MDPFuzz,8,300,160,300
+Pendulum,MDPFuzz,9,300,4,300
+Pendulum,MDPFuzz,10,300,240,300
+Pendulum,MDPMorph,1,300,100,300
+Pendulum,MDPMorph,2,300,73,300
+Pendulum,MDPMorph,3,300,79,300
+Pendulum,MDPMorph,4,300,60,300
+Pendulum,MDPMorph,5,300,100,300
+Pendulum,MDPMorph,6,300,93,300
+Pendulum,MDPMorph,7,300,84,300
+Pendulum,MDPMorph,8,300,120,300
+Pendulum,MDPMorph,9,300,75,300
+Pendulum,MDPMorph,10,300,94,300
+Pendulum,QD-Testing,1,300,157,300
+Pendulum,QD-Testing,2,300,161,300
+Pendulum,QD-Testing,3,300,164,300
+Pendulum,QD-Testing,4,300,135,300
+Pendulum,QD-Testing,5,300,152,300
+Pendulum,QD-Testing,6,300,166,300
+Pendulum,QD-Testing,7,300,149,300
+Pendulum,QD-Testing,8,300,155,300
+Pendulum,QD-Testing,9,300,154,300
+Pendulum,QD-Testing,10,300,165,300

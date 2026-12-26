@@ -1,0 +1,10 @@
+item,value,status,limit
+summary_coverage,664,saved run summaries,Complete summaries do not imply complete episode/raw-array audit
+episode_detail_coverage,"{""available"":664,""expected"":664}",complete,Raw-array audit remains separate
+balanced_common_episode_detail,"{""available"":240,""expected"":240}",complete,All balanced common-cohort episode tables are available; primary summary outcomes are retained
+known_zero_policy_corrections,2,labelled sensitivity,Original summaries retained; no search history reconstructed
+saved_horizon_sensitivity,"[100,150,200,250]",available,No extrapolation to H540 or native 10000-step environment limit
+threshold_sensitivity,"[1,2,3]",complete_common_cohort_rows,Post-execution endpoint sensitivity from available complete episode rows; not a retuned search or a replacement primary oracle
+root_cause_validation,NA,unavailable,Observable symptoms are not causal diagnoses
+native_accuracy,NA,generally unavailable,S6 retains only recorded claim-specific AdaStop null references
+final_scientific_signoff,False,not_established_by_this_generator,"Source fidelity, raw traces, episode coverage and claim-level prerequisites remain separately reviewed"

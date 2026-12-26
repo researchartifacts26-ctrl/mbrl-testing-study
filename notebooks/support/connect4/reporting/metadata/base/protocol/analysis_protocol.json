@@ -1,0 +1,29 @@
+{
+  "schema": "connect4_retrospective_reporting_protocol_v1.0.0",
+  "date": "2026-11-20",
+  "configuration": "muzero_connect_four",
+  "scope": "Retrospective audit and reporting of the selected completed campaign export. This is not an experimental preregistration or an authorization to rerun methods.",
+  "evidence_policy": "Read exact pinned export and executed source. Preserve original values and all inconclusive outcomes. No policy calls, training, new games, new agents or mutable campaign operations.",
+  "primary_subject": "Recovered frozen network with declared repaired prospective evaluation controller; exact historical run identity is not fully authenticated.",
+  "common_cohort": "Complete tester procedures with valid allocated-cap completion and actual independently checked common-endpoint games. Equal nominal budget is not a denominator. Framework eligibility is based on endpoint/policy/role comparability, not result rank.",
+  "aggregation": "Unweighted tester-run means, SD and original pointwise bootstrap intervals when the recorded minimum-valid-unit rule is met. Native roles are summarized separately by policy origin, endpoint and effective condition.",
+  "unit_and_dependence": "Tester runs conditional on a fixed subject/shared assets. Episode rows are not independent repetitions. Repetition labels do not certify cross-framework or cross-condition pairing. Native population blocks are not extra common-cohort repetitions.",
+  "attrition": "Retain initialization-only STARLA inconclusive_data units. Complete-case means describe the surviving cohort and may be outcome-selected. No rerun, invented nonfailure, extended budget, synthetic label or negative native alarm is substituted.",
+  "statistics": "Recompute existing independent-label permutation, effect-size, bootstrap and Holm calculations in the original planned families. Retain unavailable members in correction-family size. Report all planned contrasts. Arithmetic verification does not prove exchangeability or method assumptions. Exploratory omnibus tests are not familywise adjusted.",
+  "corrections": [
+    {"item": "TTF endpoint eligibility", "decision": "Jobs with no eligible common endpoint are unavailable, not right-censored. Preserve original flags next to corrected status. True censoring requires an observed eligible no-event window and a known exposure boundary."},
+    {"item": "Runtime omnibus eligibility", "decision": "Preserve the saved p-value but withhold the runtime omnibus result if it violates the hardware-comparability gate. Do not replace it with a favorable subset or silently recalculate a new inferential design."},
+    {"item": "Native alarm-reference fields", "decision": "Reconcile saved cross-tabs as operational agreement only. Nonempty truth_reason alone does not establish independent truth. Missing alarms/truth remain unknown, never zero."},
+    {"item": "MDPMorph omission rationale", "decision": "Separate physical move reward from signed tested-player score. Unexecuted relations remain not implemented/validated here, not automatically universally inapplicable."}
+  ],
+  "matched_effect": "New observable failure means valid saved faulty verdict fails and valid saved clean counterpart does not. Inherited failures and unresolved pairs remain separate. Matching identity and opponent RNG authenticity require raw provenance beyond the provided verdict index.",
+  "time_and_cost": "Charged execution order and recorded marginal-testing clock are distinct. Parent active-session and exclusive components are not double-counted. Nested preparation/training/reference exclusions are subtracted once. Parallel work sums are not makespan. Hardware IDs do not establish equivalent load/concurrency.",
+  "sensitivity": "Recompute loss-only versus loss-plus-draw rules from saved full-game outcomes. Summarize the saved small held-out opponent panel separately. Prefix budgets are not oracle sensitivity; no thresholds are retuned and no games are generated.",
+  "diversity": "Overlapping observable failure labels and exact case identities, not root-cause counts. Symptom plots divide labels on verified failing games by all eligible common games within the displayed cohort.",
+  "APFD": "Unavailable without a validated fixed fault universe, test-fault mapping, ordering, costs and undetected-fault handling. Do not carry forward legacy values or derive APFD from cumulative failure incidence.",
+  "missingness": ["observed_zero", "unavailable", "not_applicable", "inconclusive", "invalid", "unverified", "pending", "requires_future_experimental_work"],
+  "figure_style": {"font": "DejaVu Sans", "weight": "regular", "base_points": 8, "dense_cell_points": 7, "dense_cell_reason": "Keep all 18 framework slots legible at the agreed width without clipping annotations.", "width_inches": 7.16, "x_rotation_degrees": 58, "white_background": true, "missing_color": "#EBEFF0", "palette": ["#F6FAF9", "#E0F0EB", "#B9DDD5", "#83BDB5", "#4C9396", "#286A7D"], "exports": ["PDF", "SVG", "PNG600dpi", "full_precision_CSV"], "is_journal_requirement_claim": false},
+  "reporting_identifiers": "User handoff T1-T5 and S1-S23 remain stable. Each is explicitly mapped to the different unified-contract IDs. File stems SF1-SF4 correspond to handoff S-F1-S-F4.",
+  "verification_levels": ["supplied_export_byte_identity", "saved_index_reconstruction", "saved_statistic_arithmetic", "selected_stored_action_replay", "static_implemented_source_audit", "original_raw_commit_bytes_pending", "original_and_imported_checkpoint_bytes_pending", "native_target_truth_unverified", "combined_manuscript_integration_pending"],
+  "AI_assistance": "AI-assisted source inspection, code generation, numerical audit and report drafting. Human authors must review fidelity, interpretation, authorship disclosures, licenses/privacy and final manuscript integration."
+}

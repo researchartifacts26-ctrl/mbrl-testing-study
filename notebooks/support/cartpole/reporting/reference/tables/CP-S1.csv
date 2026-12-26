@@ -1,0 +1,10 @@
+Item,CartPole setting
+Reporting ID / campaign,Cartpole_Muzero / muzero_cartpole_neural_reuse_v3
+Environment and inputs,"CartPole-v1; four physical-state values; two discrete actions; initial-state bounds [-0.05, 0.05] in each dimension; horizon 500."
+Checkpoint provenance,Saved checkpoint expected SHA-256: 809d2ecc76e1227c3047343105e642c7d4babf9d058e561cffcd9b7b701560cd. The binary checkpoint is not in this review ZIP and was not independently loaded here.
+Policy-head controller,"historical_head: initial policy-logit argmax without MCTS. It uses the same saved base subject, not a separately trained model-free baseline."
+MCTS controller,"declared_mcts25: 25 simulations; discount 0.99; PUCT base 19,652 and initial constant 1.25; temperature 0; evaluation root noise disabled. This is a declared profile, not recovered historical search metadata."
+Testing budget,Ten tester repetitions; main cap 500 charged physical executions; predeclared prefix 300; base seed 20261110. Native procedures have separate units and budgets.
+Conditions,"Clean, sham, dynamics action swap, reward sign, value sign, zero planning discount. Historical-head tester jobs use clean only; its inactive/sham checks occur in the independent validation panel."
+Run-level analysis,"Saved identities declare independent tester trials, conditional on one fixed subject. Matching repetition labels are not evidence of paired runs. Condition is included in the tester-seed construction."
+Recorded clean runtime profile,"CPU, one Torch thread, float32; Intel Xeon CPU 2.20 GHz / AVX512; recorded Torch 2.14.1+cu130, NumPy 2.4.6, SciPy 1.16.3. These are experimental metadata, not this reporting environment's versions."

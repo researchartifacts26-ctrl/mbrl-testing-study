@@ -1,0 +1,55 @@
+{
+  "status": "exact_recorded_subject_payload_not_available_in_retrieved_resources",
+  "source_of_cache_pins": "04_Crafter_Restore_Pinned_Runtime_v1.py; the older embedded source is not used",
+  "subject_model_id": "2ad25f8a211fb12d9bb63be5530dba862673a32357e54c523cb4e1b46f1a9ec1",
+  "subject_tensor_identity": "4bf33d518342aee3a43bd7c807afca67495990bc309ea2f25ca317c2025e3a65",
+  "artifact_id": "13b3672b4c1bb6b29451c666a0fef31b34b095eff2681b6586677fd4a38f3a7d",
+  "recorded_source_root": "/content/dreamerv3-pinned",
+  "recorded_original_archive": {
+    "name": "crafter_full_complete.zip",
+    "size_bytes": 35775519463,
+    "selected_checkpoint_member": "crafter_full/ckpt/20260214T194058F926616/agent.pkl",
+    "selected_checkpoint_bytes": 2043002432,
+    "selected_config_member": "crafter_full/config.yaml",
+    "selected_config_sha256": "2bc5b2422bda98a783c57a67873fe936fc189bb6ac8533dc8056841bbafaa040",
+    "completion_member": "crafter_full/ckpt/20260214T194058F926616/done"
+  },
+  "minimal_recorded_acting_cache": [
+    {
+      "path": "artifacts/inference_cache/13b3672b4c1bb6b29451c666a0fef31b34b095eff2681b6586677fd4a38f3a7d/acting.npz",
+      "size_bytes": 527524906,
+      "sha256": "707347a7bf0f05c7bb6e118351e51816ac494fd452cb6301d75afb8ae83bdeca"
+    },
+    {
+      "path": "artifacts/inference_cache/13b3672b4c1bb6b29451c666a0fef31b34b095eff2681b6586677fd4a38f3a7d/manifest.json",
+      "sha256": "a84a9995d32ce8ce1b81d7a0d29cdca58b125fbe13b597d365727a61d41568a2"
+    },
+    {
+      "path": "artifacts/inference_cache/13b3672b4c1bb6b29451c666a0fef31b34b095eff2681b6586677fd4a38f3a7d/source_config.yaml",
+      "size_bytes": 4385,
+      "sha256": "2bc5b2422bda98a783c57a67873fe936fc189bb6ac8533dc8056841bbafaa040"
+    },
+    {
+      "path": "metadata/inference_export.json",
+      "size_bytes": 1963,
+      "sha256": "fa0bea4b144bf0437726b3f32132c1890c31fd7abd1195720d944eeba44f6fac"
+    },
+    {
+      "path": "metadata/staged_manifest.json",
+      "size_bytes": 2493,
+      "sha256": "26b63e51956a8307f4494d1087c8907401691730ac5fcb24a1b0be738eaa5d19"
+    }
+  ],
+  "cache_original_study_directory": "dreamerv3_crafter_revision_v1",
+  "current_notebook_route": "Default authenticated acting cache through unchanged DreamerSubject.load and Campaign.execute; original archive launcher also selectable.",
+  "cache_api_scope": "The public adapter authenticates the original metadata and binds local paths on a copy, then calls the original class APIs and all live preflight gates. It does not invent a source inventory or expose native learning. Live verification awaits the exact missing payload.",
+  "public_zenodo": {
+    "record": "https://zenodo.org/records/18528220",
+    "file": "agent.pkl",
+    "size_bytes": 2043002431,
+    "recorded_md5": "5d39e8cd1525d4ff922c6de5e2eba671",
+    "same_checkpoint_bytes_established": false,
+    "same_tensor_identity_established": false
+  },
+  "no_substitute_created": true
+}

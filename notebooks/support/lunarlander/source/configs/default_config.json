@@ -1,0 +1,114 @@
+{
+  "study_id": "muzero_lunarlander_revision_v1",
+  "task": "muzero_lunarlander",
+  "protocol": "neural_reuse_v3",
+  "source_relative": "muzero/lunalander",
+  "original_agents_root": null,
+  "project_root": "/content/drive/MyDrive/mbrl-testing-revision",
+  "local_work_root": "/content/mbrl_testing_revision/muzero_lunarlander",
+  "mode": "preflight",
+  "frameworks": [
+    "AdaStop",
+    "F-Oracle",
+    "CUSUM-RL",
+    "DLBT",
+    "QD-Testing",
+    "STARLA",
+    "Indago",
+    "AlphaTest",
+    "NR-RL",
+    "SBF",
+    "MDPFuzz",
+    "pi-Fuzz",
+    "GMBT",
+    "CureFuzz",
+    "RLMutation",
+    "FS",
+    "MDPMorph",
+    "μPRL"
+  ],
+  "conditions": [
+    "clean",
+    "sham",
+    "dynamics_latent_scale",
+    "reward_sign",
+    "value_sign",
+    "planner_discount_zero"
+  ],
+  "tester_repetitions": 10,
+  "selected_repetitions": null,
+  "first_repetition": 1,
+  "stages": [
+    "preparation",
+    "testing",
+    "validation",
+    "review"
+  ],
+  "worker_id": "worker_0",
+  "worker_index": 0,
+  "worker_count": 1,
+  "base_seed": 20261112,
+  "episode_budget": 500,
+  "prefixes": [
+    300,
+    500
+  ],
+  "horizon": 1000,
+  "heartbeat_seconds": 30,
+  "device": "auto",
+  "cpu_threads": 1,
+  "profile_frozen": false,
+  "allow_native_learning": false,
+  "profile": {
+    "max_episodes": 2,
+    "max_policy_actions": 2000,
+    "max_learning_updates": 2,
+    "max_learning_episodes": 1,
+    "seed": 981726,
+    "disposable": true
+  },
+  "subject": {
+    "checkpoint_path": null,
+    "checkpoint_sha256": null,
+    "source_root": null,
+    "source_commit": null,
+    "provenance_path": null,
+    "effective_config": {},
+    "environment_manifest": {},
+    "subject_identity_mode": "historical_verified",
+    "trust_checkpoint_pickle": false
+  },
+  "oracle": {
+    "version": "lunar_terminal_v1",
+    "legacy_threshold": 50.0,
+    "legacy_reward_unit": "Game.step reward; scale verified at preflight",
+    "common_failure": "crash_or_out_of_bounds",
+    "horizon_is_failure": false,
+    "low_return_is_separate_diagnostic": true
+  },
+  "validation": {
+    "matched_clean_for_all_fault_episodes": true,
+    "seed_namespace": "paired_counterfactual",
+    "max_extra_executions_per_unit": 500
+  },
+  "native": {
+    "training_blocks": 10,
+    "first_block": 1,
+    "learning_scope": "continuation_window",
+    "episodes_per_job": 10,
+    "updates_per_job": 100,
+    "batch_size": 16,
+    "unroll_steps": 5,
+    "td_steps": 10,
+    "checkpoint_every_updates": 10,
+    "native_budget_requires_profile_review": true
+  },
+  "framework_settings": {},
+  "analysis": {
+    "bootstrap_resamples": 2000,
+    "alpha": 0.05,
+    "paired_comparisons": false,
+    "minimum_valid_runs": 2,
+    "require_ten_for_final": true
+  }
+}

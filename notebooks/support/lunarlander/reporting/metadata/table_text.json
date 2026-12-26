@@ -1,0 +1,134 @@
+{
+  "T1": [
+    {
+      "item": "Reporting identity",
+      "value": null,
+      "scope": "MuZero–LunarLander only"
+    },
+    {
+      "item": "Campaign",
+      "value": null,
+      "scope": "Frozen source identity retained; six-unit cap amendment separately recorded"
+    },
+    {
+      "item": "Subject",
+      "value": null,
+      "scope": "one reused checkpoint; reconstructed_declared"
+    },
+    {
+      "item": "Captured primary units",
+      "value": null,
+      "scope": "Prior checked export plus six exact returned extensions; no new830-unit live audit"
+    },
+    {
+      "item": "Head-complete units",
+      "value": null,
+      "scope": "Saved procedure completion, not native validity"
+    },
+    {
+      "item": "Primary-endpoint-complete units",
+      "value": null,
+      "scope": "Common and native endpoint scopes remain distinct"
+    },
+    {
+      "item": "Amendment",
+      "value": null,
+      "scope": "Original cap1200; authorized cap1201 only for six listed μPRL units; six prior unknown attempts remain charged"
+    }
+  ],
+  "S19": [
+    {
+      "item": "Independent native-target ground truth",
+      "status": "not_supplied",
+      "effect": "No generic native precision/recall/FPR is certified; construction controls are labelled separately"
+    },
+    {
+      "item": "Historical base training",
+      "status": "not_verified",
+      "effect": "Subject is reconstructed_declared; saved training-step counter is not a verified training history"
+    },
+    {
+      "item": "Checkpoint/model bytes",
+      "status": "not_opened_by_reporting",
+      "effect": "Metadata and routes can bind claims, but do not certify model file availability or binary replication"
+    },
+    {
+      "item": "APFD / APFD-time",
+      "status": "unsupported_input",
+      "effect": "No fixed fault catalogue and ordered test-fault matrix"
+    },
+    {
+      "item": "Causal architecture comparison",
+      "status": "out_of_scope",
+      "effect": "Agent, task and architecture vary together across the wider study"
+    },
+    {
+      "item": "Independent model-free comparison",
+      "status": "not_run",
+      "effect": "No new model-free experiment is added"
+    },
+    {
+      "item": "Full original reviewer/manuscript reconciliation",
+      "status": "reviewed_manuscript_and_current_editor_reviews_recovered",
+      "effect": "Current source documents support the separately supplied reviewer crosswalk; this is not a fresh full-text audit of all18 framework papers"
+    },
+    {
+      "item": "Combined root integration",
+      "status": "signature_compatible_additive_adapter_supplied",
+      "effect": "Observed shared Taxi contract checked; registry remains unchanged and explicit additive installation is supplied"
+    },
+    {
+      "item": "Full replication archive",
+      "status": "incomplete_model_and_environment_assets",
+      "effect": "A source/report archive plus Drive pointers is not the full experimental archive"
+    },
+    {
+      "item": "LaTeX compilation",
+      "status": "not_required_for_ReportLab_PDF",
+      "effect": "PDF tablebooks are generated directly; TeX fragments are exported but not claimed to have compiled"
+    },
+    {
+      "item": "Export-based amendment scope",
+      "status": "conditional_snapshot",
+      "effect": "Six final μPRL units and native cache binding resolution are integrated; omitted large native datasets and824 live heads were not reread"
+    }
+  ],
+  "S20": [
+    {
+      "item": "prior830-unit verification",
+      "status": "retained_from_captured_checked_export",
+      "value": null,
+      "scope": "Source report identity and input file hashes verified; not a new live source audit"
+    },
+    {
+      "item": "targeted continuation verification",
+      "status": "passed_bounded_raw_review",
+      "value": null,
+      "scope": "Exact old prefixes,360 new episodes,6new decisions and final states checked"
+    },
+    {
+      "item": "native cache binding resolution",
+      "status": "passed_with_scientific_limits",
+      "value": null,
+      "scope": "1424prior direct records plus6raw additions; derived populations use exact member multisets"
+    },
+    {
+      "item": "source_snapshot",
+      "status": "non_atomic_conditional",
+      "value": null,
+      "scope": "No global filesystem snapshot or fresh830-head equality claimed"
+    },
+    {
+      "item": "binary_model_replication",
+      "status": "not_certified",
+      "value": null,
+      "scope": "Returned runtime/asset receipts checked; full historical executable replication remains separate"
+    },
+    {
+      "item": "root_adapter",
+      "status": "additive_integration_hook_supplied_separately",
+      "value": null,
+      "scope": "Shared registry remains unchanged; installation requires the supplied additive adapter"
+    }
+  ]
+}

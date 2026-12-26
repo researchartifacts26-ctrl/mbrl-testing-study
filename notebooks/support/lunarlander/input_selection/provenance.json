@@ -1,0 +1,25 @@
+{
+  "source_archive": "LunarLander-20261221T012542Z-1-001.zip",
+  "source_archive_sha256": "13ed8220bfa80f211931e3ab0edf8727932ea201c10847c6404642f8d4e210e0",
+  "original_export_notebook": "RQ7_Account_3_Crafter_LunarLander_CartPole(1).ipynb",
+  "original_export_notebook_sha256": "e2befa209e67f5a341b02305aa287791e4e221b4abbbc9264abf48458f8bec42",
+  "expected_runs_source_sha256": "4bfaf20a18f5bf0d4d824973fbee94c40fd7de9219e9587ddba0996724bb1521",
+  "original_count_function_sha256": "f7b8941c2778ec72232800ee942de2b7d533d3fe4c127ad2ed48fb48f0ac6bc3",
+  "reference_document": "EMSE_Online_Resource_2_S85_verified.tex",
+  "reference_document_sha256": "3eb0761b8372cd4346f818f94c2c2dce377d87fc43230a070cfe653e78a17e65",
+  "reference_table": "tab:selection_lunar",
+  "source_hashes": {
+    "source/context.py": "adfb4cec529a76145f40f383bd3d4670d7d7b1e120ad17d5608392f0306a4b52",
+    "source/environment.py": "b14e7529e0b7d64ee018cc26a640a764d00b2451db055800c9f36119a4bd1ba0",
+    "source/io.py": "650ba13334ba1fa07fe1a9137b1190cfb783119dad26fa4b09a183986472f235",
+    "source/search_support.py": "34504314f342d96a3fc59406fa0d25e7d00f54226088f969c64c3458ca22c62d"
+  },
+  "data_hashes": {
+    "schema.json": "3acd1ad549f622c3284749aad1ac6a2c7d0dcbaaf1120c197514727f47cf0557",
+    "coverage.csv": "7d5a850368eb304e3051f6ddc3f964267e93de52b0286fdf6abee5b9bf6ba7ff",
+    "expected_runs.csv": "02816f21dc9d6d397903357ae91acb8f436a4d603a9ace23dc94beca75daf706"
+  },
+  "calculation_scope": "Exact recorded input-recipe identifiers; per-run counts and outcomes rechecked. Original export checked saved event-chain identities. This replay has no raw reset specifications or event-chain files.",
+  "reset_payloads_available": false,
+  "new_experiments": false
+}

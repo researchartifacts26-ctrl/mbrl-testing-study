@@ -1,0 +1,23 @@
+[
+  {
+    "notebook": "PETS_C_MSU_Block10_Guarded_Recovery_v1.ipynb",
+    "notebook_sha256": "e94c486874c6d4c3a5d48f2395d4dc820a22737a01ba2dd6501ff1f3584ac2ab",
+    "cell": 4,
+    "payload_sha256": "706a796d601135c8dc17d71a58dbd2bad3e1eb6f8fd6a255062ea620e03975e0",
+    "target": "recovery"
+  },
+  {
+    "notebook": "PETS_C_MSU_Handoff_Continuation_v1.ipynb",
+    "notebook_sha256": "59870527d473ab9c97b9506c3288d8e29e12f9741fcdc6e83c3c1024a3ba2378",
+    "cell": 4,
+    "payload_sha256": "2722ddb37eb2ae2505536451bf66efe05c013925e478811d24f07b608275d52e",
+    "target": "handoff"
+  },
+  {
+    "notebook": "PETS_C_Pinned_Runtime_Resume_v1.ipynb",
+    "notebook_sha256": "a1c88b47cade1724cea72db8d444930ec9eeac8b49ee4c217125c492ea537904",
+    "cell": 4,
+    "payload_sha256": "82d99577713b6bdef65374e7556807f335c18d19a3ee63d139dd60e10df61aa4",
+    "target": "runtime"
+  }
+]

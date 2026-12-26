@@ -1,0 +1,11 @@
+condition,relation,pair_status,relation_pass,threshold,threshold_basis,pair_records
+backup_player_sign,MR4,pass,True,1e-10,domain-specified same-state/full-random-tape repeatability; not state-only determinism,2500
+backup_player_sign,MR5,pass,True,1e-10,domain-specified same-state/full-random-tape repeatability; not state-only determinism,2500
+clean,MR4,pass,True,1e-10,domain-specified same-state/full-random-tape repeatability; not state-only determinism,2500
+clean,MR5,pass,True,1e-10,domain-specified same-state/full-random-tape repeatability; not state-only determinism,2500
+dynamics_action_shift,MR4,pass,True,1e-10,domain-specified same-state/full-random-tape repeatability; not state-only determinism,2500
+dynamics_action_shift,MR5,pass,True,1e-10,domain-specified same-state/full-random-tape repeatability; not state-only determinism,2500
+reward_sign,MR4,pass,True,1e-10,domain-specified same-state/full-random-tape repeatability; not state-only determinism,2500
+reward_sign,MR5,pass,True,1e-10,domain-specified same-state/full-random-tape repeatability; not state-only determinism,2500
+sham,MR4,pass,True,1e-10,domain-specified same-state/full-random-tape repeatability; not state-only determinism,2500
+sham,MR5,pass,True,1e-10,domain-specified same-state/full-random-tape repeatability; not state-only determinism,2500

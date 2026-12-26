@@ -1,0 +1,47 @@
+{
+  "original_receipt_sha256": "3eda0b59d0c27da58c6cfb3e38a6b2b8b31dc315ec853ac9a8b1ce940cebb1b7",
+  "path_normalization": "Absolute review paths use {repo}, {analysis_output} and {review_workspace}; numerical values and original input/output identities are unchanged.",
+  "receipt": {
+    "status": "exact_final_matched_results_reproduced",
+    "checks": [
+      {
+        "file": "per_run.csv",
+        "sha256": "88dc1d63a8a3fb0b2aa72564e33ce4cc5fc7a61419fbd787093ad3a1046dd185",
+        "equal": true
+      },
+      {
+        "file": "summary.csv",
+        "sha256": "e4a7adb1886a16e2f4c02f3aeef3ca2d071046308bde8bd8d2fef598e1eb229a",
+        "equal": true
+      },
+      {
+        "file": "RQ7_matched_new_failure_types_per_run.csv",
+        "sha256": "01a4ff7f85d57c36c260f5eb35a0e20c828f81db1c9f8373750635e802592736",
+        "equal": true
+      },
+      {
+        "file": "RQ7_matched_new_failure_types_summary.csv",
+        "sha256": "66cb3ed2a82c478a90806e33ba7f45f2069fd1a92f1645b100bbd91b3182ec06",
+        "equal": true
+      },
+      {
+        "file": "S8_3_matched_fault_results.md",
+        "sha256": "61f25d5f03d65dbf4df85e583d3ebf46621f58488b0a9cd84b13de883dc61a58",
+        "equal": true
+      },
+      {
+        "file": "S8_3_matched_fault_results.tex",
+        "sha256": "82f6acd4c7d57826bc40783535135d903752445de2ef8e118fcdc01370659b38",
+        "equal": true
+      }
+    ],
+    "inventory_and_reference_hashes_match": true,
+    "full_disposition_ledger_hash_matches": true,
+    "audit_status": "all_candidates_attempted_with_unresolved_matches",
+    "unresolved_candidates": 1647,
+    "groups_with_complete_rates": 15,
+    "note": "The QD-Testing dynamics-action-swap group retains unavailable rates and intervals. Other groups retain the original eligible-test denominators and whole-run bootstrap.",
+    "new_experiments": false,
+    "new_counterfactual_verification": false
+  }
+}

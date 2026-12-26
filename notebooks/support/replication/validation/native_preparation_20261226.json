@@ -1,0 +1,20 @@
+{
+  "review_date": "2026-12-26",
+  "scope": "File verification and staging only; no model loading or experimental execution.",
+  "helper_sha256": "aef229f6060b18bcd883b3ab2893416931b23d1102c4770a18a21c2b60fad72e",
+  "manifest_paths_verified": {
+    "Pendulum": 791,
+    "LunarLander": 16
+  },
+  "checked_behavior": [
+    "No writes without --apply",
+    "Original bytes and archived member bytes preserved",
+    "Identical existing files retained",
+    "All existing conflicts checked before writing",
+    "Every manifest row compared with its declared hash and size, including aliases",
+    "Original paths retained below the selected destination",
+    "Destination and source path boundaries checked"
+  ],
+  "open_material_findings": 0,
+  "experiments_executed": false
+}

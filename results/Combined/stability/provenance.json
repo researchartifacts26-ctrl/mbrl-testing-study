@@ -1,0 +1,13 @@
+{
+  "source_notebook": "RQ5_stability_heatmap.ipynb",
+  "source_notebook_sha256": "96b735ab4e03c1ff89983f5e6e13ba2eba831aa31940e35d28e2f6bb2d785c5c",
+  "native_source_archive": "RQ5_native_results.zip",
+  "native_source_archive_sha256": "d73f70117715a264b6f1f6c1def50b5ebfd279e39cddfd014c776f0479e195f8",
+  "conversion": "Common repetition rows were moved without numerical changes from the original publication notebook to CSV. Native repetition CSV files were retained byte-for-byte from the saved export.",
+  "input_sha256": {
+    "native_numeric_repetitions.csv": "a652ebc72b09b79bd27ac3c842c364842a9623ff7b49a6eaaa39c3f30fc72342",
+    "native_binary_repetitions.csv": "eead760cb88c8fe8927711af0ac563b83f012459f1def4c4d10c3ad6c60aa487",
+    "common_repetitions.csv": "7f8d4092ec98013fb53c8584cc3f280b6c0b3efe84bd09b27040a818682f923a"
+  },
+  "reference_scope": "Stored aggregate tables are comparison targets, not calculation inputs."
+}

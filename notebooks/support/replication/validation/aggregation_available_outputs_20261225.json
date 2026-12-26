@@ -1,0 +1,556 @@
+{
+  "review_date": "2026-12-25",
+  "review_timezone": "Asia/Riyadh",
+  "status": "changed_figure_route_verified_final_reproduction_incomplete",
+  "scope": "Narrow rerun of the changed manuscript-figure route on retained real saved CSVs. Configuration reporters and the full 21-route aggregation pipeline were not rerun.",
+  "command": [
+    "python",
+    "{repo}/notebooks/support/aggregation/manuscript_figures.py",
+    "--repo",
+    "{repo}",
+    "--output-dir",
+    "{validation_output}/figures"
+  ],
+  "used_configuration_outputs": "Retained per-run and case-level CSVs, including saved configuration reporting outputs where the figure adapter normally reads them. No new configuration reporter execution was performed.",
+  "pinned_analysis_environment_matches": true,
+  "actual_environment": {
+    "python": "3.12.16",
+    "packages": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scipy": "1.17.0",
+      "matplotlib": "3.10.8",
+      "reportlab": "4.4.10",
+      "Pillow": "13.0.0",
+      "pyparsing": "3.3.2",
+      "fonttools": "4.61.1",
+      "contourpy": "1.3.3",
+      "kiwisolver": "1.4.9",
+      "pypdf": "6.21.4"
+    }
+  },
+  "expected_environment": {
+    "python": "3.12.16",
+    "packages": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scipy": "1.17.0",
+      "matplotlib": "3.10.8",
+      "reportlab": "4.4.10",
+      "Pillow": "13.0.0",
+      "pyparsing": "3.3.2",
+      "fonttools": "4.61.1",
+      "contourpy": "1.3.3",
+      "kiwisolver": "1.4.9",
+      "pypdf": "6.21.4"
+    }
+  },
+  "changed_files": [
+    {
+      "path": "notebooks/N08_Aggregation.ipynb",
+      "before_sha256": "bea59a54c42fc19b8d94747e879aa124de4c881f84a012473e5c5012ac0c3d87",
+      "after_sha256": "c797e7388d1172d527bea1abed9205665ce8d246454876cfec2dbc85b8167aa9"
+    },
+    {
+      "path": "notebooks/support/aggregation/manuscript_figures.py",
+      "before_sha256": "ef166bee098ff8582be0aa723a905cf7381d424ce06bc76a5d80eeb7cfd7a5bd",
+      "after_sha256": "c324afeebbcb83cf8b9ac12501ffcf591859a538667e0c91c80a5be188045cb1"
+    },
+    {
+      "path": "notebooks/support/aggregation/pipeline.json",
+      "before_sha256": "f2873cc09821051c26b2539f6fd1decebad2e427b23e3a2c8044fa0befcb041d",
+      "after_sha256": "2942f56d665a860b9f54f28a26cdd0ec7d96577e17b3b67c783e9463501b7145"
+    },
+    {
+      "path": "notebooks/support/aggregation/rq_outputs.csv",
+      "before_sha256": "05ec5fbd77a8fa6a376ab01a30a74da3f2dc028ee81b85d54886c8deee8aa801",
+      "after_sha256": "a40991627fcf50d3f12082ed8cb48a125dc98d506ed5910f32c9105fe9b9c9f8"
+    },
+    {
+      "path": "notebooks/support/aggregation/run.py",
+      "before_sha256": "c1bca6b7231dc74da6a298ae56eaab51c42b35498cde1080700db812bb8d8ee5",
+      "after_sha256": "9149912c5b8ea0216dbe85834e6cb5486f94369627d4b486d85798afe9f25ae7"
+    },
+    {
+      "path": "notebooks/support/replication/final_analysis_limits.md",
+      "before_sha256": "7dff7d2a2ea62991f1c3ef9965d67b182920645db7f10d7ecca3e8fc7c112997",
+      "after_sha256": "49977a5f646c4b915b2a8cbe500347fe88e69c2386c404841b29afa011dbeecb"
+    }
+  ],
+  "figure_route_receipt": {
+    "status": "available_outputs_recomputed_final_intervals_pending",
+    "process_status": "complete",
+    "scientific_reproduction_status": "incomplete_final_interval_procedures",
+    "figures": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "withheld_figures": [
+      3
+    ],
+    "clean_group_means_recomputed": 42,
+    "original_confidence_intervals_recomputed": 26,
+    "unavailable_interval_pairs": 11,
+    "unavailable_interval_configurations": [
+      "Crafter",
+      "LunarLander"
+    ],
+    "recorded_interval_pairs_used_as_calculated_outputs": 0,
+    "budget_groups_recomputed": 83,
+    "positions_recomputed": 42,
+    "timing_runs_recomputed": 140,
+    "matched_rate_groups_recomputed": 118,
+    "recomputed_publication_values_match_within_display_precision": true,
+    "full_final_publication_reproduction": false,
+    "experiments_executed": false,
+    "interpretation": "Means, supported intervals, budget endpoints, timing summaries, positions and matched rates are calculated from saved observations. The eleven LunarLander and Crafter Figure 3 interval pairs remain unavailable because their final original procedure and seed are missing. The final Figure 3 files are withheld. Figures 4–7 retain their original layouts and calculations. No fresh trace replay is performed."
+  },
+  "figure03_status": {
+    "status": "withheld_missing_original_interval_procedure",
+    "mean_groups_recomputed": 42,
+    "original_interval_pairs_recomputed": 26,
+    "interval_pairs_unavailable": 11,
+    "unavailable_groups": [
+      {
+        "profile": "LunarLander",
+        "framework": "QD-Testing",
+        "interval_status": "unavailable_original_interval_procedure_not_retrieved"
+      },
+      {
+        "profile": "LunarLander",
+        "framework": "MDPFuzz",
+        "interval_status": "unavailable_original_interval_procedure_not_retrieved"
+      },
+      {
+        "profile": "LunarLander",
+        "framework": "GMBT",
+        "interval_status": "unavailable_original_interval_procedure_not_retrieved"
+      },
+      {
+        "profile": "LunarLander",
+        "framework": "CureFuzz",
+        "interval_status": "unavailable_original_interval_procedure_not_retrieved"
+      },
+      {
+        "profile": "LunarLander",
+        "framework": "MDPMorph",
+        "interval_status": "unavailable_original_interval_procedure_not_retrieved"
+      },
+      {
+        "profile": "Crafter",
+        "framework": "QD-Testing",
+        "interval_status": "unavailable_original_interval_procedure_not_retrieved"
+      },
+      {
+        "profile": "Crafter",
+        "framework": "NR-RL",
+        "interval_status": "unavailable_original_interval_procedure_not_retrieved"
+      },
+      {
+        "profile": "Crafter",
+        "framework": "MDPFuzz",
+        "interval_status": "unavailable_original_interval_procedure_not_retrieved"
+      },
+      {
+        "profile": "Crafter",
+        "framework": "GMBT",
+        "interval_status": "unavailable_original_interval_procedure_not_retrieved"
+      },
+      {
+        "profile": "Crafter",
+        "framework": "CureFuzz",
+        "interval_status": "unavailable_original_interval_procedure_not_retrieved"
+      },
+      {
+        "profile": "Crafter",
+        "framework": "MDPMorph",
+        "interval_status": "unavailable_original_interval_procedure_not_retrieved"
+      }
+    ],
+    "publication_interval_values_used_as_calculated_outputs": false,
+    "final_figure_generated": false
+  },
+  "pipeline_receipt_checks": {
+    "status": "available_outputs_recomputed_final_intervals_pending",
+    "recorded_interval_pairs_used_as_calculated_outputs": 0
+  },
+  "source_files_checked_before_and_after": 28,
+  "original_statistical_modules_verified_unchanged": [
+    {
+      "source": "notebooks/support/frozenlake/reporting/original_analysis.py",
+      "source_kind": "unchanged_original_reporting_function",
+      "sha256": "ef62ed260c7ce03d25dffca93eb4e1fa7113e39997d61e26ab9071716eeab495"
+    },
+    {
+      "source": "notebooks/support/connect4/reporting/source/saved_statistics.py",
+      "source_kind": "unchanged_original_reporting_function",
+      "sha256": "750a4f079cdb0a2606b5265e5279f1ac1343c0fc38fb25ada0902ff3d78cd9bc"
+    },
+    {
+      "source": "notebooks/support/cartpole/reporting/source/cartpole_adapter.py",
+      "source_kind": "unchanged_original_reporting_function",
+      "sha256": "bdb3f749d3cb0839b4431b9714bda84c6aaa0a98806911e7a7e928dc58b895ed"
+    },
+    {
+      "source": "notebooks/support/pendulum/reporting/source/code/close_statistics.py",
+      "source_kind": "unchanged_original_reporting_function",
+      "sha256": "866c795ca7d8506f95aebc34b46ff91030f9ca343b706833e055462e55c545b3"
+    }
+  ],
+  "source_hashes": [
+    {
+      "source": "results/Taxi/run_metrics.csv",
+      "source_kind": "saved_csv",
+      "sha256": "f8ea6a78329f3fe6b7a752dfa719fe142effcdd00c5c8995a0306daf578b894f"
+    },
+    {
+      "source": "results/FrozenLake/analysis/run_metrics.csv",
+      "source_kind": "saved_csv",
+      "sha256": "6e199b57839ebab9ef68968bf758012666a55dc0605597427653513cd94418a2"
+    },
+    {
+      "source": "notebooks/support/connect4/reporting/reference/tables/current_common_runs.csv",
+      "source_kind": "saved_csv",
+      "sha256": "e1b6cce1f8568e238a251b327990665510f012b01bf5c2d7cd9fd22477f5a59d"
+    },
+    {
+      "source": "notebooks/support/cartpole/reporting/reference/machine_readable/common/job_metrics.csv",
+      "source_kind": "saved_csv",
+      "sha256": "7ccd781601e8710c214642f2318c313fa4058f6c46d7faf71da875ded32b4fa2"
+    },
+    {
+      "source": "results/LunarLander/run_metrics.csv",
+      "source_kind": "saved_csv",
+      "sha256": "6c7f06293cee9e904eb1d01a78fd56d61b09f6e0150c9cd9cdddbb58096c3494"
+    },
+    {
+      "source": "notebooks/support/crafter/reporting/reference/tables/tables/common_by_run.csv",
+      "source_kind": "saved_csv",
+      "sha256": "1b6e1b26ce5292813b065a2bbb0775614c3218b8036a541a2330f1fb508447dc"
+    },
+    {
+      "source": "notebooks/support/pendulum/reporting/reference/full_precision/run_metrics.csv",
+      "source_kind": "saved_csv",
+      "sha256": "fcbd10b4fdb39f08cf186aaa36c6ad2ab29ca4fbe151bd43e66d027cfc0ededa"
+    },
+    {
+      "source": "results/Combined/manuscript_sources/figure03_reference.csv",
+      "source_kind": "saved_csv",
+      "sha256": "c6838998945c5a2095b66ae259bbdc9c1f5f043bdc0bdf7fe23a6eadd5efbbba"
+    },
+    {
+      "source": "notebooks/support/frozenlake/reporting/original_analysis.py",
+      "source_kind": "unchanged_original_reporting_function",
+      "sha256": "ef62ed260c7ce03d25dffca93eb4e1fa7113e39997d61e26ab9071716eeab495"
+    },
+    {
+      "source": "notebooks/support/connect4/reporting/source/saved_statistics.py",
+      "source_kind": "unchanged_original_reporting_function",
+      "sha256": "750a4f079cdb0a2606b5265e5279f1ac1343c0fc38fb25ada0902ff3d78cd9bc"
+    },
+    {
+      "source": "notebooks/support/cartpole/reporting/source/cartpole_adapter.py",
+      "source_kind": "unchanged_original_reporting_function",
+      "sha256": "bdb3f749d3cb0839b4431b9714bda84c6aaa0a98806911e7a7e928dc58b895ed"
+    },
+    {
+      "source": "notebooks/support/pendulum/reporting/source/code/close_statistics.py",
+      "source_kind": "unchanged_original_reporting_function",
+      "sha256": "866c795ca7d8506f95aebc34b46ff91030f9ca343b706833e055462e55c545b3"
+    },
+    {
+      "source": "results/Combined/manuscript_sources/budget_per_run.csv",
+      "source_kind": "saved_csv",
+      "sha256": "d53b9c3eeaaddf35e1402fd434a24925b02bc9752e985830e07131bef7557385"
+    },
+    {
+      "source": "results/Taxi/budget_prefixes.csv",
+      "source_kind": "saved_csv",
+      "sha256": "dbaf610db64d13b09579572d7a4266eed3dc1607af631f0396b9e64bee115b2b"
+    },
+    {
+      "source": "results/Combined/manuscript_sources/figure04_reference.csv",
+      "source_kind": "saved_csv",
+      "sha256": "181136816f8066996998933ecbe4795b128014e9497b37702a627a783f111abb"
+    },
+    {
+      "source": "results/Combined/manuscript_sources/figure05_reference.csv",
+      "source_kind": "saved_csv",
+      "sha256": "0b3c9fd9348828268c9ec03c5dcb5e2b08f1caee43fbc65cb26d557866d8a1ad"
+    },
+    {
+      "source": "results/Combined/manuscript_sources/figure06_cartpole_per_run_reference.csv",
+      "source_kind": "saved_csv",
+      "sha256": "5b47b4ecf7f5d3bb2631127db2151e2bcd469e6dda0080a3bb4d6ba60cd28e9a"
+    },
+    {
+      "source": "notebooks/support/crafter/reporting/reference/tables/tables/S14_cost_by_run.csv",
+      "source_kind": "saved_csv",
+      "sha256": "eea79209472fc929ce616fb7a09722834e2d48dceeea0cd76d5fd3d311b150c8"
+    },
+    {
+      "source": "results/Combined/manuscript_sources/figure06_crafter_per_run_reference.csv",
+      "source_kind": "saved_csv",
+      "sha256": "77f5e84c28830084ba6f832eb39d247ec94176bd00cb462f583832d706d739cb"
+    },
+    {
+      "source": "results/Taxi/drive_matched_run_summary.csv",
+      "source_kind": "saved_csv",
+      "sha256": "72d3067162d4482a860b8be7d94ff103ec05657c55004d55347e4de5fa97318d"
+    },
+    {
+      "source": "results/FrozenLake/analysis/matched_validation_summary.csv",
+      "source_kind": "saved_csv",
+      "sha256": "17a14f473003c5c0600765c334598d642b603487a80827ae0e597c045d1644a8"
+    },
+    {
+      "source": "results/Connect4/reporting/audit/matched_run_audit.csv",
+      "source_kind": "saved_csv",
+      "sha256": "b31cc05c923288e604f6c0bfab0471c37dc2a8bbb6b99e82068808a97b0539bc"
+    },
+    {
+      "source": "notebooks/support/connect4/reporting/reference/tables/STARLA_v2_matched_repetitions.csv",
+      "source_kind": "saved_csv",
+      "sha256": "312574e1a9251b25d6fbc37e812e1c92384ce0730c02f72d68defaecac376bd3"
+    },
+    {
+      "source": "results/LunarLander/matched_run_effects.csv",
+      "source_kind": "saved_csv",
+      "sha256": "a99ae1fe567cba9be08dcc39d2f15a97f755e67a0fb36897b8890477cd85a3cc"
+    },
+    {
+      "source": "results/Combined/manuscript_sources/figure07_cartpole_per_run.csv",
+      "source_kind": "saved_csv",
+      "sha256": "88dc1d63a8a3fb0b2aa72564e33ce4cc5fc7a61419fbd787093ad3a1046dd185"
+    },
+    {
+      "source": "notebooks/support/crafter/reporting/reference/tables/tables/S4_discovery_selected_pairs.csv",
+      "source_kind": "saved_csv",
+      "sha256": "91811d2db849448333fab8663176df9b8e0df76b06581f5a3cdb2d9a92adbfc7"
+    },
+    {
+      "source": "notebooks/support/pendulum/reporting/reference/full_precision/counterfactual_cases.csv",
+      "source_kind": "saved_csv",
+      "sha256": "754ef554fdc866fee640f66ec126773a4761956fe94c69661c26a12d6d7346d9"
+    },
+    {
+      "source": "results/Combined/manuscript_sources/figure07_reference.csv",
+      "source_kind": "saved_csv",
+      "sha256": "ba901deb575dffaf9f8ded2ba754f62cc394769ef934a529d9b635b7989a30be"
+    }
+  ],
+  "updated_figure_rq_index_paths_checked": [
+    "Manuscript/figures/Figure04_Discovery_Budgets.pdf",
+    "Manuscript/figures/Figure05_Framework_Positions.pdf",
+    "Manuscript/figures/Figure06_Computational_Cost.pdf",
+    "Manuscript/figures/Figure07_Fault_Exposure.pdf",
+    "Manuscript/figures/figure03_plot_data.csv",
+    "Manuscript/figures/figure03_run_inputs.csv",
+    "Manuscript/figures/figure03_status.json",
+    "Manuscript/figures/table06_cartpole_failures_per_minute.csv",
+    "Manuscript/figures/validation.json"
+  ],
+  "figure03_published_bounds_not_copied_to_calculated_columns": true,
+  "final_figure03_files_absent": true,
+  "supported_figure_files_present": true,
+  "static_preservation_checks": {
+    "status": "passed",
+    "scope": "Static preservation checks only; no experimental or statistical output was newly calculated.",
+    "changed_figure_adapter_functions": [
+      "failure_rates",
+      "reproduce"
+    ],
+    "unchanged_figure_module_functions_and_classes": 15,
+    "pipeline_jobs_preserved": 21,
+    "pipeline_commands_receipt_paths_and_order_unchanged": true,
+    "original_runtime_requirements_unchanged": true,
+    "notebook_changed_cells": [
+      0,
+      5,
+      8
+    ],
+    "notebook_execution_cells_unchanged": [
+      2,
+      4,
+      6
+    ],
+    "notebook_output_cell_change": "Display scientific reproduction status separately from process status.",
+    "result_files_in_overlay": 0
+  },
+  "synthetic_reference_leak_check": {
+    "status": "passed",
+    "scope": "Synthetic reference-leak and output-routing checks only; no experimental data or original statistical procedures were rerun.",
+    "fixture_mean_groups": 42,
+    "fixture_supported_interval_pairs": 26,
+    "fixture_unavailable_interval_pairs": 11,
+    "changed_reference_endpoints_do_not_change_calculated_outputs": true,
+    "unsupported_calculated_bounds_remain_nan": true,
+    "all_fixture_means_and_supported_intervals_unchanged": true,
+    "final_figure3_renderer_not_called": true,
+    "other_figure_routes_continue": true,
+    "new_figure_receipt_accepted": true,
+    "old_recorded_interval_receipt_rejected": true,
+    "rq_index_valid_without_final_figure3": true,
+    "scientific_status_visible_in_index": true
+  },
+  "output_files": [
+    {
+      "path": "Figure04_Discovery_Budgets.pdf",
+      "bytes": 36884,
+      "sha256": "17900515a935a627f077b0b7aaf40ca90ca1c2823902eae402709f5905aa2d46"
+    },
+    {
+      "path": "Figure04_Discovery_Budgets.png",
+      "bytes": 1297988,
+      "sha256": "868246451d02ea8afa9115ac09d966f2978ed9d6141cc560a3ca35e1fc79665b"
+    },
+    {
+      "path": "Figure04_Discovery_Budgets.svg",
+      "bytes": 224951,
+      "sha256": "c73da71268bea4921ed982763a7c5fe84ec8c47cb24eea7b4effd33fdfacb3c3"
+    },
+    {
+      "path": "Figure05_Framework_Positions.pdf",
+      "bytes": 30683,
+      "sha256": "c07d38eb22bb5ee9cf7ccbe0787166d998a4f75b85c362a74d26786f783478e0"
+    },
+    {
+      "path": "Figure05_Framework_Positions.png",
+      "bytes": 818370,
+      "sha256": "e00b1740f22f86377df69a0f576f6039024407f2f66fb62d8b12274f9581cf05"
+    },
+    {
+      "path": "Figure06_Computational_Cost.pdf",
+      "bytes": 26094,
+      "sha256": "8e9f4002f35881dffdc4c6b5c5e1577e2074d508634fce56559a0e7e18d09a9e"
+    },
+    {
+      "path": "Figure06_Computational_Cost.png",
+      "bytes": 466338,
+      "sha256": "7f8d8c7bff90f305386048562b24e8036ad904bc9120e099a2d68d2fe7e9c5df"
+    },
+    {
+      "path": "Figure07_Fault_Exposure.pdf",
+      "bytes": 24936,
+      "sha256": "f1d289c8aa7373dcdbe2c2a1832e9353d884a7facbc06dabacb2f6da05523add"
+    },
+    {
+      "path": "Figure07_Fault_Exposure.png",
+      "bytes": 1158311,
+      "sha256": "7977f678117afc339c315909dec169e7a5111617d3215032eae974292e587dae"
+    },
+    {
+      "path": "LIMITATIONS.md",
+      "bytes": 1188,
+      "sha256": "91dbbe02de4881b111bec4fa916f64a9420633c33ac0f61ec8e3a2c350ba1d44"
+    },
+    {
+      "path": "figure03_plot_data.csv",
+      "bytes": 9101,
+      "sha256": "f071a94a5d43c417830068ee08ff7a94e298c77d2f09088286ec9a86fa3f63e7"
+    },
+    {
+      "path": "figure03_run_inputs.csv",
+      "bytes": 15414,
+      "sha256": "5fd975b0f0a065665f79c30bdc9d5690008dca51b69e5b0d3b9023e9a4c83cbf"
+    },
+    {
+      "path": "figure03_status.json",
+      "bytes": 2001,
+      "sha256": "3d9785078dcd80a380848eecf406966d82ea8cf7030485c7cfd1119dba0d3f3b"
+    },
+    {
+      "path": "figure04_plot_data.csv",
+      "bytes": 4915,
+      "sha256": "4a73629248f1c0ab084dc5a53665349ce7f50ba9483a97cb933a06bba1fb282a"
+    },
+    {
+      "path": "figure04_run_inputs.csv",
+      "bytes": 64826,
+      "sha256": "11db66ad24f600dbcae623dbb10da58f96029d6fccb491a965a6d591b17fd652"
+    },
+    {
+      "path": "figure05_plot_data.csv",
+      "bytes": 2198,
+      "sha256": "c977a6066faf10e89f893553a321eeec079fa8b31ff23a27a5f7bbc7c348867e"
+    },
+    {
+      "path": "figure06_cartpole_run_inputs.csv",
+      "bytes": 5807,
+      "sha256": "5b47b4ecf7f5d3bb2631127db2151e2bcd469e6dda0080a3bb4d6ba60cd28e9a"
+    },
+    {
+      "path": "figure06_cartpole_summary.csv",
+      "bytes": 803,
+      "sha256": "a27be6d35c9d072e392794cb1cceb33e62149dede126fc4de51d4a9f4f4a5de1"
+    },
+    {
+      "path": "figure06_crafter_run_inputs.csv",
+      "bytes": 3982,
+      "sha256": "6ab14dd757c7e77d618f97fb4f406580ce1d09c563ae8403985ee224f0fc8dbf"
+    },
+    {
+      "path": "figure06_crafter_summary.csv",
+      "bytes": 656,
+      "sha256": "e91cb038aa566b84c21572a7de9da1219a111614599dcd080a60d993b60f8561"
+    },
+    {
+      "path": "figure07_plot_data.csv",
+      "bytes": 26790,
+      "sha256": "bc295f4d881e039748f067505972a3c0990e81fc7f0f8bab2a2317c88545ab84"
+    },
+    {
+      "path": "figure07_run_inputs.csv",
+      "bytes": 112337,
+      "sha256": "55b1e11b75212a352270e6339f6a8f37aaea4ca191a8956c7c17031b0575ffe8"
+    },
+    {
+      "path": "sources.csv",
+      "bytes": 4014,
+      "sha256": "fadf026bfdeeee060b2d982f52a32da94ba0e3dc88c3831d4add8e94ce95cd40"
+    },
+    {
+      "path": "table06_cartpole_failures_per_minute.csv",
+      "bytes": 633,
+      "sha256": "09b1517a374d7ba4f47009d39e754db9d505ddc6d95184bac4becfb363c53312"
+    },
+    {
+      "path": "validation.json",
+      "bytes": 1250,
+      "sha256": "9b1779e59ad5121120264656f84c342c8a617ac10d5955fa4446f10cb7750ad0"
+    }
+  ],
+  "full_21_route_pipeline_rerun": false,
+  "experiment_or_model_execution": false,
+  "original_statistical_functions_modified": false,
+  "saved_csv_inputs_modified": false,
+  "full_final_publication_reproduction": false,
+  "scientific_reproduction": {
+    "status": "incomplete_final_interval_procedures",
+    "full_final_publication_reproduction": false,
+    "missing_final_interval_tables": [
+      "R8",
+      "R11",
+      "R82",
+      "R83",
+      "R84",
+      "R87",
+      "R88",
+      "R105",
+      "R107",
+      "R108",
+      "R111",
+      "R112"
+    ],
+    "differing_final_interval_tables": [
+      "R102"
+    ],
+    "withheld_manuscript_figures": [
+      3
+    ],
+    "publication_reference_values_are_comparison_targets_only": true
+  },
+  "historical_receipts_preserved": true
+}

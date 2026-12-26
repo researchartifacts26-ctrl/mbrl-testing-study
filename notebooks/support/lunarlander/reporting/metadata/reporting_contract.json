@@ -1,0 +1,1378 @@
+{
+  "agent": "MuZero",
+  "empirical_results_embedded": false,
+  "evidence_anchors": {
+    "base_source_id": "88e8e479f53a4cc19ea9cc7d75390ffbba9e9a9027632ea5c825d4cab741aa37",
+    "campaign_id": "muzero_lunarlander_reconstructed_0825bd_v1",
+    "source": "Expected identity declarations checked by lunar_reporting.runner against the pinned targeted-review inputs, frozen configuration and selected current saved journals.",
+    "study_fingerprint": "0d08f21e541a70e8942633790ec92ee87bd4b046c513e68ccb12114d88f03358",
+    "verification_scope": "Requirements only. The runner's ANCHORS and run-specific verification receipts establish the selected input binding; these identity declarations do not certify live Drive contents, native validity or an atomic snapshot."
+  },
+  "figure_style": {
+    "annotation_policy": "Contrast-aware, normal-weight labels; never substitute missing values with zero",
+    "background": "white",
+    "base_font_points": 8,
+    "cell_grid": "white",
+    "companion_data": "Full precision, numerator, denominator, status, reason, source, aggregation and SHA256",
+    "font_family": "DejaVu Sans",
+    "font_weight": "normal",
+    "formats": [
+      "pdf",
+      "svg",
+      "png"
+    ],
+    "framework_display_order": [
+      "QD-Testing",
+      "MDPFuzz",
+      "CureFuzz",
+      "Indago",
+      "GMBT",
+      "STARLA",
+      "NR-RL",
+      "pi-Fuzz",
+      "SBF",
+      "MDPMorph",
+      "DLBT",
+      "AdaStop",
+      "CUSUM-RL",
+      "F-Oracle",
+      "AlphaTest",
+      "RLMutation",
+      "μPRL",
+      "FS"
+    ],
+    "group_separators": "Only after LunarLander cohort/implementation groups are verified; do not copy Taxi or Connect Four separators",
+    "height_policy": "Row-dependent; increase only where required for readable labels and legends",
+    "journal_requirement_claim": false,
+    "missing_color": "#EBEFF0",
+    "missingness_policy": "Show N/A or explained status codes; retain exact status and reason in companion CSVs",
+    "palette": [
+      "#F6FAF9",
+      "#E0F0EB",
+      "#B9DDD5",
+      "#83BDB5",
+      "#4C9396",
+      "#286A7D"
+    ],
+    "pdf_fonttype": 42,
+    "png_dpi": 600,
+    "ps_fonttype": 42,
+    "registry_mapping": "Verify exact campaign names and record any alias mapping before plotting",
+    "scale_policy": "Percentages may use 0–100; count scales require actual denominators; reject rather than clip out-of-scale values",
+    "spines": "hidden",
+    "svg_fonttype": "none",
+    "width_inches": 7.16,
+    "x_label_rotation_degrees": 58
+  },
+  "publication_inventory": {
+    "figures": [
+      {
+        "claim_limit": "Show all 18 slots with separate incompatible policy cohorts. No unsupported 18-way ranking.",
+        "empirical_values_embedded": false,
+        "id": "F1",
+        "placement": "main",
+        "required_evidence_categories": [
+          "raw_observations",
+          "identity",
+          "execution"
+        ],
+        "rqs": [
+          "RQ1",
+          "RQ3",
+          "RQ5"
+        ],
+        "title": "Common-task outcome overview",
+        "requirement_kind": "publication_slot_definition",
+        "evidence_gate": "Evaluate the listed evidence requirements and row-level eligibility at runtime. Preserve unresolved claim limits; reference-configuration values are never substituted.",
+        "output_definition": {
+          "formats": [
+            "pdf",
+            "svg",
+            "png"
+          ],
+          "runtime_paths": "Use the exact files and panel paths recorded in figures/figure_manifest.json.",
+          "full_data_policy": "Retain full-precision values, actual numerators/denominators, status, reason, source, aggregation and file checksums.",
+          "panel_policy": "Retain every eligible column in companion data; split wide grids into consecutive readable panels without value-based selection.",
+          "runtime_status": "figures/figure_manifest.json"
+        }
+      },
+      {
+        "claim_limit": "Show stage-specific numerators and denominators. Do not draw a nested funnel unless units are genuinely nested.",
+        "empirical_values_embedded": false,
+        "id": "F2",
+        "placement": "main",
+        "required_evidence_categories": [
+          "fault_probes",
+          "matched_controls"
+        ],
+        "rqs": [
+          "RQ7"
+        ],
+        "title": "Injected-fault observability",
+        "requirement_kind": "publication_slot_definition",
+        "evidence_gate": "Evaluate the listed evidence requirements and row-level eligibility at runtime. Preserve unresolved claim limits; reference-configuration values are never substituted.",
+        "output_definition": {
+          "formats": [
+            "pdf",
+            "svg",
+            "png"
+          ],
+          "runtime_paths": "Use the exact files and panel paths recorded in figures/figure_manifest.json.",
+          "full_data_policy": "Retain full-precision values, actual numerators/denominators, status, reason, source, aggregation and file checksums.",
+          "panel_policy": "Retain every eligible column in companion data; split wide grids into consecutive readable panels without value-based selection.",
+          "runtime_status": "figures/figure_manifest.json"
+        }
+      },
+      {
+        "claim_limit": "Matched newly failing episodes or eligible runs are not native detector recall.",
+        "empirical_values_embedded": false,
+        "id": "F3",
+        "placement": "main",
+        "required_evidence_categories": [
+          "matched_controls",
+          "raw_observations",
+          "execution"
+        ],
+        "rqs": [
+          "RQ7"
+        ],
+        "title": "Matched behavioral fault exposure",
+        "requirement_kind": "publication_slot_definition",
+        "evidence_gate": "Evaluate the listed evidence requirements and row-level eligibility at runtime. Preserve unresolved claim limits; reference-configuration values are never substituted.",
+        "output_definition": {
+          "formats": [
+            "pdf",
+            "svg",
+            "png"
+          ],
+          "runtime_paths": "Use the exact files and panel paths recorded in figures/figure_manifest.json.",
+          "full_data_policy": "Retain full-precision values, actual numerators/denominators, status, reason, source, aggregation and file checksums.",
+          "panel_policy": "Retain every eligible column in companion data; split wide grids into consecutive readable panels without value-based selection.",
+          "runtime_status": "figures/figure_manifest.json"
+        }
+      },
+      {
+        "claim_limit": "Use evidenced fault conditions and a documented display selection rule; retain all eligible conditions in CSVs.",
+        "empirical_values_embedded": false,
+        "id": "SF1",
+        "placement": "supplement",
+        "required_evidence_categories": [
+          "raw_observations",
+          "matched_controls",
+          "identity"
+        ],
+        "rqs": [
+          "RQ6",
+          "RQ7"
+        ],
+        "title": "Fault-condition failure-type panels",
+        "requirement_kind": "publication_slot_definition",
+        "evidence_gate": "Evaluate the listed evidence requirements and row-level eligibility at runtime. Preserve unresolved claim limits; reference-configuration values are never substituted.",
+        "output_definition": {
+          "formats": [
+            "pdf",
+            "svg",
+            "png"
+          ],
+          "runtime_paths": "Use the exact files and panel paths recorded in figures/figure_manifest.json.",
+          "full_data_policy": "Retain full-precision values, actual numerators/denominators, status, reason, source, aggregation and file checksums.",
+          "panel_policy": "Retain every eligible column in companion data; split wide grids into consecutive readable panels without value-based selection.",
+          "runtime_status": "figures/figure_manifest.json"
+        }
+      },
+      {
+        "claim_limit": "Distinguish events, justified censoring, interruptions and unavailable or inapplicable endpoints.",
+        "empirical_values_embedded": false,
+        "id": "SF2",
+        "placement": "supplement",
+        "required_evidence_categories": [
+          "raw_observations",
+          "execution",
+          "timing"
+        ],
+        "rqs": [
+          "RQ2"
+        ],
+        "title": "First-task-failure observation status",
+        "requirement_kind": "publication_slot_definition",
+        "evidence_gate": "Evaluate the listed evidence requirements and row-level eligibility at runtime. Preserve unresolved claim limits; reference-configuration values are never substituted.",
+        "output_definition": {
+          "formats": [
+            "pdf",
+            "svg",
+            "png"
+          ],
+          "runtime_paths": "Use the exact files and panel paths recorded in figures/figure_manifest.json.",
+          "full_data_policy": "Retain full-precision values, actual numerators/denominators, status, reason, source, aggregation and file checksums.",
+          "panel_policy": "Retain every eligible column in companion data; split wide grids into consecutive readable panels without value-based selection.",
+          "runtime_status": "figures/figure_manifest.json"
+        }
+      },
+      {
+        "claim_limit": "Show measured and missing timing coverage, not an unsupported speed ranking.",
+        "empirical_values_embedded": false,
+        "id": "SF3",
+        "placement": "supplement",
+        "required_evidence_categories": [
+          "timing",
+          "execution",
+          "recovery_lineage"
+        ],
+        "rqs": [
+          "RQ4"
+        ],
+        "title": "Cost and timing measurement coverage",
+        "requirement_kind": "publication_slot_definition",
+        "evidence_gate": "Evaluate the listed evidence requirements and row-level eligibility at runtime. Preserve unresolved claim limits; reference-configuration values are never substituted.",
+        "output_definition": {
+          "formats": [
+            "pdf",
+            "svg",
+            "png"
+          ],
+          "runtime_paths": "Use the exact files and panel paths recorded in figures/figure_manifest.json.",
+          "full_data_policy": "Retain full-precision values, actual numerators/denominators, status, reason, source, aggregation and file checksums.",
+          "panel_policy": "Retain every eligible column in companion data; split wide grids into consecutive readable panels without value-based selection.",
+          "runtime_status": "figures/figure_manifest.json"
+        }
+      },
+      {
+        "claim_limit": "Use verified baseline policy cohorts and LunarLander failure types; native training is a separate cohort when applicable.",
+        "empirical_values_embedded": false,
+        "id": "SF4",
+        "placement": "supplement",
+        "required_evidence_categories": [
+          "raw_observations",
+          "identity",
+          "execution"
+        ],
+        "rqs": [
+          "RQ1",
+          "RQ6"
+        ],
+        "title": "Baseline failure-type overview",
+        "requirement_kind": "publication_slot_definition",
+        "evidence_gate": "Evaluate the listed evidence requirements and row-level eligibility at runtime. Preserve unresolved claim limits; reference-configuration values are never substituted.",
+        "output_definition": {
+          "formats": [
+            "pdf",
+            "svg",
+            "png"
+          ],
+          "runtime_paths": "Use the exact files and panel paths recorded in figures/figure_manifest.json.",
+          "full_data_policy": "Retain full-precision values, actual numerators/denominators, status, reason, source, aggregation and file checksums.",
+          "panel_policy": "Retain every eligible column in companion data; split wide grids into consecutive readable panels without value-based selection.",
+          "runtime_status": "figures/figure_manifest.json"
+        }
+      }
+    ],
+    "tables": [
+      {
+        "claim_limit": "This is one configuration contribution, not verification of all seven configurations.",
+        "empirical_values_embedded": false,
+        "id": "T1",
+        "placement": "main",
+        "required_evidence_categories": [
+          "identity",
+          "execution",
+          "recovery_lineage"
+        ],
+        "rqs": [
+          "RQ3"
+        ],
+        "title": "Selected LunarLander subject and evidence coverage",
+        "requirement_kind": "publication_slot_definition",
+        "evidence_gate": "Evaluate the listed evidence requirements and row-level eligibility at runtime. Preserve unresolved claim limits; reference-configuration values are never substituted.",
+        "output_definition": {
+          "full_data": [
+            "tables/T1.csv",
+            "tables/T1.json"
+          ],
+          "display_fragment": "latex/T1.tex",
+          "runtime_status": "tables/table_manifest.json",
+          "display_policy": "PDF/LaTeX may explicitly abbreviate columns, rows or long text; complete full-precision CSV/JSON remain authoritative."
+        }
+      },
+      {
+        "claim_limit": "Read environment, agent, search, oracle, budget and seed settings from actual evidence; do not copy Taxi or Connect Four settings.",
+        "empirical_values_embedded": false,
+        "id": "T2",
+        "placement": "main",
+        "required_evidence_categories": [
+          "identity",
+          "implementation",
+          "model_artifacts"
+        ],
+        "rqs": [
+          "RQ1",
+          "RQ2",
+          "RQ3",
+          "RQ4",
+          "RQ5",
+          "RQ6",
+          "RQ7"
+        ],
+        "title": "LunarLander design and settings",
+        "requirement_kind": "publication_slot_definition",
+        "evidence_gate": "Evaluate the listed evidence requirements and row-level eligibility at runtime. Preserve unresolved claim limits; reference-configuration values are never substituted.",
+        "output_definition": {
+          "full_data": [
+            "tables/T2.csv",
+            "tables/T2.json"
+          ],
+          "display_fragment": "latex/T2.tex",
+          "runtime_status": "tables/table_manifest.json",
+          "display_policy": "PDF/LaTeX may explicitly abbreviate columns, rows or long text; complete full-precision CSV/JSON remain authoritative."
+        }
+      },
+      {
+        "claim_limit": "Keep all 18 framework slots visible. Execution completion does not establish native validity or common-endpoint comparability.",
+        "empirical_values_embedded": false,
+        "id": "T3",
+        "placement": "main",
+        "required_evidence_categories": [
+          "implementation",
+          "execution",
+          "native_outcomes",
+          "raw_observations"
+        ],
+        "rqs": [
+          "RQ1",
+          "RQ3",
+          "RQ5"
+        ],
+        "title": "Framework scope, native coverage and comparison eligibility",
+        "requirement_kind": "publication_slot_definition",
+        "evidence_gate": "Evaluate the listed evidence requirements and row-level eligibility at runtime. Preserve unresolved claim limits; reference-configuration values are never substituted.",
+        "output_definition": {
+          "full_data": [
+            "tables/T3.csv",
+            "tables/T3.json"
+          ],
+          "display_fragment": "latex/T3.tex",
+          "runtime_status": "tables/table_manifest.json",
+          "display_policy": "PDF/LaTeX may explicitly abbreviate columns, rows or long text; complete full-precision CSV/JSON remain authoritative."
+        }
+      },
+      {
+        "claim_limit": "Separate injection, exercise, local effect, policy/search effect and task effect with each probe's units and denominator.",
+        "empirical_values_embedded": false,
+        "id": "T4",
+        "placement": "main",
+        "required_evidence_categories": [
+          "fault_probes",
+          "matched_controls",
+          "implementation"
+        ],
+        "rqs": [
+          "RQ7"
+        ],
+        "title": "Injected-fault activation and observed effects",
+        "requirement_kind": "publication_slot_definition",
+        "evidence_gate": "Evaluate the listed evidence requirements and row-level eligibility at runtime. Preserve unresolved claim limits; reference-configuration values are never substituted.",
+        "output_definition": {
+          "full_data": [
+            "tables/T4.csv",
+            "tables/T4.json"
+          ],
+          "display_fragment": "latex/T4.tex",
+          "runtime_status": "tables/table_manifest.json",
+          "display_policy": "PDF/LaTeX may explicitly abbreviate columns, rows or long text; complete full-precision CSV/JSON remain authoritative."
+        }
+      },
+      {
+        "claim_limit": "Preserve endpoint, independent-unit, matching, missingness, time and claim-eligibility definitions.",
+        "empirical_values_embedded": false,
+        "id": "T5",
+        "placement": "main",
+        "required_evidence_categories": [
+          "identity",
+          "prior_analysis",
+          "raw_observations",
+          "native_outcomes"
+        ],
+        "rqs": [
+          "RQ1",
+          "RQ2",
+          "RQ3",
+          "RQ4",
+          "RQ5",
+          "RQ6",
+          "RQ7"
+        ],
+        "title": "Measurement and comparison rules",
+        "requirement_kind": "publication_slot_definition",
+        "evidence_gate": "Evaluate the listed evidence requirements and row-level eligibility at runtime. Preserve unresolved claim limits; reference-configuration values are never substituted.",
+        "output_definition": {
+          "full_data": [
+            "tables/T5.csv",
+            "tables/T5.json"
+          ],
+          "display_fragment": "latex/T5.tex",
+          "runtime_status": "tables/table_manifest.json",
+          "display_policy": "PDF/LaTeX may explicitly abbreviate columns, rows or long text; complete full-precision CSV/JSON remain authoritative."
+        }
+      },
+      {
+        "claim_limit": "Document evaluated variants, omissions and corrections; do not infer fidelity from framework names.",
+        "empirical_values_embedded": false,
+        "id": "S1",
+        "placement": "supplement",
+        "required_evidence_categories": [
+          "implementation",
+          "identity"
+        ],
+        "rqs": [
+          "RQ1",
+          "RQ2",
+          "RQ3",
+          "RQ4",
+          "RQ5",
+          "RQ6",
+          "RQ7"
+        ],
+        "title": "Configured framework mechanisms, settings and fidelity",
+        "requirement_kind": "publication_slot_definition",
+        "evidence_gate": "Evaluate the listed evidence requirements and row-level eligibility at runtime. Preserve unresolved claim limits; reference-configuration values are never substituted.",
+        "output_definition": {
+          "full_data": [
+            "tables/S1.csv",
+            "tables/S1.json"
+          ],
+          "display_fragment": "latex/S1.tex",
+          "runtime_status": "tables/table_manifest.json",
+          "display_policy": "PDF/LaTeX may explicitly abbreviate columns, rows or long text; complete full-precision CSV/JSON remain authoritative."
+        }
+      },
+      {
+        "claim_limit": "Separate planned, returned, committed, complete, partial, failed, unavailable and inconclusive units.",
+        "empirical_values_embedded": false,
+        "id": "S2",
+        "placement": "supplement",
+        "required_evidence_categories": [
+          "execution",
+          "raw_observations",
+          "native_outcomes"
+        ],
+        "rqs": [
+          "RQ1",
+          "RQ4",
+          "RQ5"
+        ],
+        "title": "Execution coverage and physical denominators",
+        "requirement_kind": "publication_slot_definition",
+        "evidence_gate": "Evaluate the listed evidence requirements and row-level eligibility at runtime. Preserve unresolved claim limits; reference-configuration values are never substituted.",
+        "output_definition": {
+          "full_data": [
+            "tables/S2.csv",
+            "tables/S2.json"
+          ],
+          "display_fragment": "latex/S2.tex",
+          "runtime_status": "tables/table_manifest.json",
+          "display_policy": "PDF/LaTeX may explicitly abbreviate columns, rows or long text; complete full-precision CSV/JSON remain authoritative."
+        }
+      },
+      {
+        "claim_limit": "Use the declared LunarLander endpoint and eligible denominators; keep incompatible policy cohorts separate.",
+        "empirical_values_embedded": false,
+        "id": "S3",
+        "placement": "supplement",
+        "required_evidence_categories": [
+          "raw_observations",
+          "identity",
+          "execution"
+        ],
+        "rqs": [
+          "RQ1",
+          "RQ3",
+          "RQ5"
+        ],
+        "title": "Common task outcomes across runs",
+        "requirement_kind": "publication_slot_definition",
+        "evidence_gate": "Evaluate the listed evidence requirements and row-level eligibility at runtime. Preserve unresolved claim limits; reference-configuration values are never substituted.",
+        "output_definition": {
+          "full_data": [
+            "tables/S3.csv",
+            "tables/S3.json"
+          ],
+          "display_fragment": "latex/S3.tex",
+          "runtime_status": "tables/table_manifest.json",
+          "display_policy": "PDF/LaTeX may explicitly abbreviate columns, rows or long text; complete full-precision CSV/JSON remain authoritative."
+        }
+      },
+      {
+        "claim_limit": "Matched newly failed episodes are behavioral exposure, not automatically native recall or verified defect detection.",
+        "empirical_values_embedded": false,
+        "id": "S4",
+        "placement": "supplement",
+        "required_evidence_categories": [
+          "matched_controls",
+          "fault_probes",
+          "raw_observations"
+        ],
+        "rqs": [
+          "RQ7"
+        ],
+        "title": "Matched behavioral fault exposure and inherited failures",
+        "requirement_kind": "publication_slot_definition",
+        "evidence_gate": "Evaluate the listed evidence requirements and row-level eligibility at runtime. Preserve unresolved claim limits; reference-configuration values are never substituted.",
+        "output_definition": {
+          "full_data": [
+            "tables/S4.csv",
+            "tables/S4.json"
+          ],
+          "display_fragment": "latex/S4.tex",
+          "runtime_status": "tables/table_manifest.json",
+          "display_policy": "PDF/LaTeX may explicitly abbreviate columns, rows or long text; complete full-precision CSV/JSON remain authoritative."
+        }
+      },
+      {
+        "claim_limit": "Preserve native targets, units, prerequisites, unavailable truth and shared training-asset identities.",
+        "empirical_values_embedded": false,
+        "id": "S5",
+        "placement": "supplement",
+        "required_evidence_categories": [
+          "native_outcomes",
+          "calibration",
+          "recovery_lineage"
+        ],
+        "rqs": [
+          "RQ1",
+          "RQ5",
+          "RQ7"
+        ],
+        "title": "Native decisions and reference coverage",
+        "requirement_kind": "publication_slot_definition",
+        "evidence_gate": "Evaluate the listed evidence requirements and row-level eligibility at runtime. Preserve unresolved claim limits; reference-configuration values are never substituted.",
+        "output_definition": {
+          "full_data": [
+            "tables/S5.csv",
+            "tables/S5.json"
+          ],
+          "display_fragment": "latex/S5.tex",
+          "runtime_status": "tables/table_manifest.json",
+          "display_policy": "PDF/LaTeX may explicitly abbreviate columns, rows or long text; complete full-precision CSV/JSON remain authoritative."
+        }
+      },
+      {
+        "claim_limit": "Compute accuracy only with aligned and independently supported truth. Do not pool unlike targets.",
+        "empirical_values_embedded": false,
+        "id": "S6",
+        "placement": "supplement",
+        "required_evidence_categories": [
+          "native_outcomes",
+          "calibration"
+        ],
+        "rqs": [
+          "RQ1",
+          "RQ7"
+        ],
+        "title": "Operational alarm-reference cross-tabulations",
+        "requirement_kind": "publication_slot_definition",
+        "evidence_gate": "Evaluate the listed evidence requirements and row-level eligibility at runtime. Preserve unresolved claim limits; reference-configuration values are never substituted.",
+        "output_definition": {
+          "full_data": [
+            "tables/S6.csv",
+            "tables/S6.json"
+          ],
+          "display_fragment": "latex/S6.tex",
+          "runtime_status": "tables/table_manifest.json",
+          "display_policy": "PDF/LaTeX may explicitly abbreviate columns, rows or long text; complete full-precision CSV/JSON remain authoritative."
+        }
+      },
+      {
+        "claim_limit": "A clean policy is not automatically a negative; injection alone is not a native-target positive.",
+        "empirical_values_embedded": false,
+        "id": "S7",
+        "placement": "supplement",
+        "required_evidence_categories": [
+          "native_outcomes",
+          "calibration",
+          "implementation"
+        ],
+        "rqs": [
+          "RQ1",
+          "RQ7"
+        ],
+        "title": "Native-reference claim definitions and rate eligibility",
+        "requirement_kind": "publication_slot_definition",
+        "evidence_gate": "Evaluate the listed evidence requirements and row-level eligibility at runtime. Preserve unresolved claim limits; reference-configuration values are never substituted.",
+        "output_definition": {
+          "full_data": [
+            "tables/S7.csv",
+            "tables/S7.json"
+          ],
+          "display_fragment": "latex/S7.tex",
+          "runtime_status": "tables/table_manifest.json",
+          "display_policy": "PDF/LaTeX may explicitly abbreviate columns, rows or long text; complete full-precision CSV/JSON remain authoritative."
+        }
+      },
+      {
+        "claim_limit": "Record the evaluated relations and omitted procedures. Verify the reported MR4/MR5 subset locally; do not add relations.",
+        "empirical_values_embedded": false,
+        "id": "S8",
+        "placement": "supplement",
+        "required_evidence_categories": [
+          "implementation",
+          "calibration",
+          "native_outcomes"
+        ],
+        "rqs": [
+          "RQ1",
+          "RQ7"
+        ],
+        "title": "MDPMorph relation selection and limits",
+        "requirement_kind": "publication_slot_definition",
+        "evidence_gate": "Evaluate the listed evidence requirements and row-level eligibility at runtime. Preserve unresolved claim limits; reference-configuration values are never substituted.",
+        "output_definition": {
+          "full_data": [
+            "tables/S8.csv",
+            "tables/S8.json"
+          ],
+          "display_fragment": "latex/S8.tex",
+          "runtime_status": "tables/table_manifest.json",
+          "display_policy": "PDF/LaTeX may explicitly abbreviate columns, rows or long text; complete full-precision CSV/JSON remain authoritative."
+        }
+      },
+      {
+        "claim_limit": "Reconstruct only from adequate saved inputs. Zero repeatability alarms do not establish task correctness.",
+        "empirical_values_embedded": false,
+        "id": "S9",
+        "placement": "supplement",
+        "required_evidence_categories": [
+          "native_outcomes",
+          "raw_observations",
+          "calibration"
+        ],
+        "rqs": [
+          "RQ1",
+          "RQ5"
+        ],
+        "title": "Recorded MDPMorph decision audit",
+        "requirement_kind": "publication_slot_definition",
+        "evidence_gate": "Evaluate the listed evidence requirements and row-level eligibility at runtime. Preserve unresolved claim limits; reference-configuration values are never substituted.",
+        "output_definition": {
+          "full_data": [
+            "tables/S9.csv",
+            "tables/S9.json"
+          ],
+          "display_fragment": "latex/S9.tex",
+          "runtime_status": "tables/table_manifest.json",
+          "display_policy": "PDF/LaTeX may explicitly abbreviate columns, rows or long text; complete full-precision CSV/JSON remain authoritative."
+        }
+      },
+      {
+        "claim_limit": "Audit the evaluated LunarLander implementation without repairing guidance or importing Taxi's finding.",
+        "empirical_values_embedded": false,
+        "id": "S10",
+        "placement": "supplement",
+        "required_evidence_categories": [
+          "implementation",
+          "raw_observations",
+          "prior_analysis"
+        ],
+        "rqs": [
+          "RQ1",
+          "RQ7"
+        ],
+        "title": "Retained GMBT variant and guidance evidence",
+        "requirement_kind": "publication_slot_definition",
+        "evidence_gate": "Evaluate the listed evidence requirements and row-level eligibility at runtime. Preserve unresolved claim limits; reference-configuration values are never substituted.",
+        "output_definition": {
+          "full_data": [
+            "tables/S10.csv",
+            "tables/S10.json"
+          ],
+          "display_fragment": "latex/S10.tex",
+          "runtime_status": "tables/table_manifest.json",
+          "display_policy": "PDF/LaTeX may explicitly abbreviate columns, rows or long text; complete full-precision CSV/JSON remain authoritative."
+        }
+      },
+      {
+        "claim_limit": "Preserve the planned contrast families and actual independent-unit support; document changes rather than silently replacing results.",
+        "empirical_values_embedded": false,
+        "id": "S11",
+        "placement": "supplement",
+        "required_evidence_categories": [
+          "prior_analysis",
+          "raw_observations",
+          "native_outcomes",
+          "matched_controls"
+        ],
+        "rqs": [
+          "RQ1",
+          "RQ2",
+          "RQ5",
+          "RQ7"
+        ],
+        "title": "Statistical reconciliation and verification scope",
+        "requirement_kind": "publication_slot_definition",
+        "evidence_gate": "Evaluate the listed evidence requirements and row-level eligibility at runtime. Preserve unresolved claim limits; reference-configuration values are never substituted.",
+        "output_definition": {
+          "full_data": [
+            "tables/S11.csv",
+            "tables/S11.json"
+          ],
+          "display_fragment": "latex/S11.tex",
+          "runtime_status": "tables/table_manifest.json",
+          "display_policy": "PDF/LaTeX may explicitly abbreviate columns, rows or long text; complete full-precision CSV/JSON remain authoritative."
+        }
+      },
+      {
+        "claim_limit": "Use only evidenced conditions and comparable arms; equal seed labels alone do not establish pairing.",
+        "empirical_values_embedded": false,
+        "id": "S12",
+        "placement": "supplement",
+        "required_evidence_categories": [
+          "identity",
+          "matched_controls",
+          "native_outcomes",
+          "prior_analysis"
+        ],
+        "rqs": [
+          "RQ1",
+          "RQ5",
+          "RQ7"
+        ],
+        "title": "Clean–fault inference coverage and native scope",
+        "requirement_kind": "publication_slot_definition",
+        "evidence_gate": "Evaluate the listed evidence requirements and row-level eligibility at runtime. Preserve unresolved claim limits; reference-configuration values are never substituted.",
+        "output_definition": {
+          "full_data": [
+            "tables/S12.csv",
+            "tables/S12.json"
+          ],
+          "display_fragment": "latex/S12.tex",
+          "runtime_status": "tables/table_manifest.json",
+          "display_policy": "PDF/LaTeX may explicitly abbreviate columns, rows or long text; complete full-precision CSV/JSON remain authoritative."
+        }
+      },
+      {
+        "claim_limit": "Separate observed events, justified censoring, interrupted follow-up and unavailable endpoints or clocks.",
+        "empirical_values_embedded": false,
+        "id": "S13",
+        "placement": "supplement",
+        "required_evidence_categories": [
+          "raw_observations",
+          "timing",
+          "execution"
+        ],
+        "rqs": [
+          "RQ2"
+        ],
+        "title": "First-task-failure events, clocks and censoring",
+        "requirement_kind": "publication_slot_definition",
+        "evidence_gate": "Evaluate the listed evidence requirements and row-level eligibility at runtime. Preserve unresolved claim limits; reference-configuration values are never substituted.",
+        "output_definition": {
+          "full_data": [
+            "tables/S13.csv",
+            "tables/S13.json"
+          ],
+          "display_fragment": "latex/S13.tex",
+          "runtime_status": "tables/table_manifest.json",
+          "display_policy": "PDF/LaTeX may explicitly abbreviate columns, rows or long text; complete full-precision CSV/JSON remain authoritative."
+        }
+      },
+      {
+        "claim_limit": "Keep timer scopes, hardware and parallelism explicit. Count shared training costs once, not per consumer repetition.",
+        "empirical_values_embedded": false,
+        "id": "S14",
+        "placement": "supplement",
+        "required_evidence_categories": [
+          "timing",
+          "execution",
+          "native_outcomes",
+          "recovery_lineage"
+        ],
+        "rqs": [
+          "RQ4"
+        ],
+        "title": "Recorded computational work and cost intervals",
+        "requirement_kind": "publication_slot_definition",
+        "evidence_gate": "Evaluate the listed evidence requirements and row-level eligibility at runtime. Preserve unresolved claim limits; reference-configuration values are never substituted.",
+        "output_definition": {
+          "full_data": [
+            "tables/S14.csv",
+            "tables/S14.json"
+          ],
+          "display_fragment": "latex/S14.tex",
+          "runtime_status": "tables/table_manifest.json",
+          "display_policy": "PDF/LaTeX may explicitly abbreviate columns, rows or long text; complete full-precision CSV/JSON remain authoritative."
+        }
+      },
+      {
+        "claim_limit": "Missing timings are unavailable, not zero. Lower bounds are not complete billed compute or makespan.",
+        "empirical_values_embedded": false,
+        "id": "S15",
+        "placement": "supplement",
+        "required_evidence_categories": [
+          "timing",
+          "execution",
+          "recovery_lineage"
+        ],
+        "rqs": [
+          "RQ4"
+        ],
+        "title": "Recorded cost gaps",
+        "requirement_kind": "publication_slot_definition",
+        "evidence_gate": "Evaluate the listed evidence requirements and row-level eligibility at runtime. Preserve unresolved claim limits; reference-configuration values are never substituted.",
+        "output_definition": {
+          "full_data": [
+            "tables/S15.csv",
+            "tables/S15.json"
+          ],
+          "display_fragment": "latex/S15.tex",
+          "runtime_status": "tables/table_manifest.json",
+          "display_policy": "PDF/LaTeX may explicitly abbreviate columns, rows or long text; complete full-precision CSV/JSON remain authoritative."
+        }
+      },
+      {
+        "claim_limit": "Use valid execution order and denominators. Prefix analysis is not oracle sensitivity.",
+        "empirical_values_embedded": false,
+        "id": "S16",
+        "placement": "supplement",
+        "required_evidence_categories": [
+          "raw_observations",
+          "execution",
+          "prior_analysis"
+        ],
+        "rqs": [
+          "RQ1",
+          "RQ2",
+          "RQ5"
+        ],
+        "title": "Saved budget-prefix observations",
+        "requirement_kind": "publication_slot_definition",
+        "evidence_gate": "Evaluate the listed evidence requirements and row-level eligibility at runtime. Preserve unresolved claim limits; reference-configuration values are never substituted.",
+        "output_definition": {
+          "full_data": [
+            "tables/S16.csv",
+            "tables/S16.json"
+          ],
+          "display_fragment": "latex/S16.tex",
+          "runtime_status": "tables/table_manifest.json",
+          "display_policy": "PDF/LaTeX may explicitly abbreviate columns, rows or long text; complete full-precision CSV/JSON remain authoritative."
+        }
+      },
+      {
+        "claim_limit": "Use the actual LunarLander taxonomy and label overlap; do not import Taxi illegal operations or Connect Four game symptoms.",
+        "empirical_values_embedded": false,
+        "id": "S17",
+        "placement": "supplement",
+        "required_evidence_categories": [
+          "raw_observations",
+          "implementation",
+          "identity"
+        ],
+        "rqs": [
+          "RQ6"
+        ],
+        "title": "Observable LunarLander failure types",
+        "requirement_kind": "publication_slot_definition",
+        "evidence_gate": "Evaluate the listed evidence requirements and row-level eligibility at runtime. Preserve unresolved claim limits; reference-configuration values are never substituted.",
+        "output_definition": {
+          "full_data": [
+            "tables/S17.csv",
+            "tables/S17.json"
+          ],
+          "display_fragment": "latex/S17.tex",
+          "runtime_status": "tables/table_manifest.json",
+          "display_policy": "PDF/LaTeX may explicitly abbreviate columns, rows or long text; complete full-precision CSV/JSON remain authoritative."
+        }
+      },
+      {
+        "claim_limit": "Preserve incomplete population, operator and procedure prerequisites. Do not invent a replacement native variant.",
+        "empirical_values_embedded": false,
+        "id": "S18",
+        "placement": "supplement",
+        "required_evidence_categories": [
+          "native_outcomes",
+          "calibration",
+          "execution",
+          "implementation"
+        ],
+        "rqs": [
+          "RQ1",
+          "RQ5"
+        ],
+        "title": "Recorded μPRL population outcomes and limits",
+        "requirement_kind": "publication_slot_definition",
+        "evidence_gate": "Evaluate the listed evidence requirements and row-level eligibility at runtime. Preserve unresolved claim limits; reference-configuration values are never substituted.",
+        "output_definition": {
+          "full_data": [
+            "tables/S18.csv",
+            "tables/S18.json"
+          ],
+          "display_fragment": "latex/S18.tex",
+          "runtime_status": "tables/table_manifest.json",
+          "display_policy": "PDF/LaTeX may explicitly abbreviate columns, rows or long text; complete full-precision CSV/JSON remain authoritative."
+        }
+      },
+      {
+        "claim_limit": "APFD/APFD-time require a fixed fault universe and test–fault mapping. Unsupported oracle variants remain gaps, not new experiments.",
+        "empirical_values_embedded": false,
+        "id": "S19",
+        "placement": "supplement",
+        "required_evidence_categories": [
+          "prior_analysis",
+          "raw_observations",
+          "identity",
+          "manuscript_review"
+        ],
+        "rqs": [
+          "RQ1",
+          "RQ2",
+          "RQ3",
+          "RQ4",
+          "RQ5",
+          "RQ6",
+          "RQ7"
+        ],
+        "title": "Unsupported or deferred metrics and sensitivity analyses",
+        "requirement_kind": "publication_slot_definition",
+        "evidence_gate": "Evaluate the listed evidence requirements and row-level eligibility at runtime. Preserve unresolved claim limits; reference-configuration values are never substituted.",
+        "output_definition": {
+          "full_data": [
+            "tables/S19.csv",
+            "tables/S19.json"
+          ],
+          "display_fragment": "latex/S19.tex",
+          "runtime_status": "tables/table_manifest.json",
+          "display_policy": "PDF/LaTeX may explicitly abbreviate columns, rows or long text; complete full-precision CSV/JSON remain authoritative."
+        }
+      },
+      {
+        "claim_limit": "Separate supplied diagnostic reconciliation, Drive byte checks, scientific validity and archive completeness.",
+        "empirical_values_embedded": false,
+        "id": "S20",
+        "placement": "supplement",
+        "required_evidence_categories": [
+          "identity",
+          "implementation",
+          "recovery_lineage",
+          "prior_analysis"
+        ],
+        "rqs": [
+          "RQ1",
+          "RQ2",
+          "RQ3",
+          "RQ4",
+          "RQ5",
+          "RQ6",
+          "RQ7"
+        ],
+        "title": "Provenance and verification scope",
+        "requirement_kind": "publication_slot_definition",
+        "evidence_gate": "Evaluate the listed evidence requirements and row-level eligibility at runtime. Preserve unresolved claim limits; reference-configuration values are never substituted.",
+        "output_definition": {
+          "full_data": [
+            "tables/S20.csv",
+            "tables/S20.json"
+          ],
+          "display_fragment": "latex/S20.tex",
+          "runtime_status": "tables/table_manifest.json",
+          "display_policy": "PDF/LaTeX may explicitly abbreviate columns, rows or long text; complete full-precision CSV/JSON remain authoritative."
+        }
+      },
+      {
+        "claim_limit": "Do not replace the recorded experimental environment with reporting dependencies or infer timing comparability from GPU names alone.",
+        "empirical_values_embedded": false,
+        "id": "S21",
+        "placement": "supplement",
+        "required_evidence_categories": [
+          "identity",
+          "timing",
+          "implementation"
+        ],
+        "rqs": [
+          "RQ4",
+          "RQ5"
+        ],
+        "title": "Recorded experimental and reporting environments",
+        "requirement_kind": "publication_slot_definition",
+        "evidence_gate": "Evaluate the listed evidence requirements and row-level eligibility at runtime. Preserve unresolved claim limits; reference-configuration values are never substituted.",
+        "output_definition": {
+          "full_data": [
+            "tables/S21.csv",
+            "tables/S21.json"
+          ],
+          "display_fragment": "latex/S21.tex",
+          "runtime_status": "tables/table_manifest.json",
+          "display_policy": "PDF/LaTeX may explicitly abbreviate columns, rows or long text; complete full-precision CSV/JSON remain authoritative."
+        }
+      },
+      {
+        "claim_limit": "Record generated, unavailable, inapplicable and deferred slots and their exact evidence dependencies.",
+        "empirical_values_embedded": false,
+        "id": "S22",
+        "placement": "supplement",
+        "required_evidence_categories": [
+          "prior_analysis",
+          "identity",
+          "reporting_references"
+        ],
+        "rqs": [
+          "RQ1",
+          "RQ2",
+          "RQ3",
+          "RQ4",
+          "RQ5",
+          "RQ6",
+          "RQ7"
+        ],
+        "title": "Machine-readable result-table inventory and schemas",
+        "requirement_kind": "publication_slot_definition",
+        "evidence_gate": "Evaluate the listed evidence requirements and row-level eligibility at runtime. Preserve unresolved claim limits; reference-configuration values are never substituted.",
+        "output_definition": {
+          "full_data": [
+            "tables/S22.csv",
+            "tables/S22.json"
+          ],
+          "display_fragment": "latex/S22.tex",
+          "runtime_status": "tables/table_manifest.json",
+          "display_policy": "PDF/LaTeX may explicitly abbreviate columns, rows or long text; complete full-precision CSV/JSON remain authoritative."
+        }
+      },
+      {
+        "claim_limit": "Use LunarLander settings. Distinguish base-agent training, native continuation blocks and tester repetitions; no opponent field is assumed.",
+        "empirical_values_embedded": false,
+        "id": "S23",
+        "placement": "supplement",
+        "required_evidence_categories": [
+          "identity",
+          "implementation",
+          "model_artifacts",
+          "native_outcomes"
+        ],
+        "rqs": [
+          "RQ3",
+          "RQ4",
+          "RQ5",
+          "RQ7"
+        ],
+        "title": "Subject training, inference/search and seed settings",
+        "requirement_kind": "publication_slot_definition",
+        "evidence_gate": "Evaluate the listed evidence requirements and row-level eligibility at runtime. Preserve unresolved claim limits; reference-configuration values are never substituted.",
+        "output_definition": {
+          "full_data": [
+            "tables/S23.csv",
+            "tables/S23.json"
+          ],
+          "display_fragment": "latex/S23.tex",
+          "runtime_status": "tables/table_manifest.json",
+          "display_policy": "PDF/LaTeX may explicitly abbreviate columns, rows or long text; complete full-precision CSV/JSON remain authoritative."
+        }
+      }
+    ],
+    "inventory_kind": "definitions_only",
+    "runtime_status_policy": "Generated table and figure manifests, row-level status/provenance and REPORT_STATUS.json determine actual availability and generation outcomes. The presence of a slot in this contract does not imply data exist or a result is valid.",
+    "missing_slot_policy": "A table without normalized rows has empty full-data exports and an explicit status/reason in its manifest and tablebook. An unspecified figure has a manifest-only unavailable slot; an all-gray chart requires an explicitly supplied all-unavailable specification. Never fabricate an all-zero chart."
+  },
+  "reference_sources": [
+    {
+      "filename": "02_Taxi_Tables_and_Figures_From_Drive.ipynb",
+      "purpose": "Notebook organization, code-only bootstrap, approved appearance and shared backend interface",
+      "recorded_inspection_path": "reference_inputs/02_Taxi_Tables_and_Figures_From_Drive.ipynb",
+      "sha256": "f1bb92f8bc8b942da8e5b20e3a837f290b026d6133fba8ccbe214220b13dc9c0",
+      "used_as_lunarlander_result_evidence": false
+    },
+    {
+      "filename": "02_Connect4_Tables_and_Figures_From_Drive_Revised.ipynb",
+      "purpose": "Notebook organization, explicit saved-input contracts and versioned output publication",
+      "recorded_inspection_path": "reference_inputs/02_Connect4_Tables_and_Figures_From_Drive_Revised.ipynb",
+      "sha256": "9c771fe6a74a3681c0253596fb53ce713dc18191a62805ebf4c871f518480743",
+      "used_as_lunarlander_result_evidence": false
+    },
+    {
+      "filename": "Connect4_RQ_Reporting_Package.zip",
+      "purpose": "Actual T1–T5/S1–S23 and seven-figure inventory, RQ organization and figure appearance only",
+      "recorded_inspection_path": "reference_inputs/Connect4_RQ_Reporting_Package.zip",
+      "sha256": "5f2cdfbb22580f4db91cd1cbf8e16c55e4da89be3c9c9643ad84b1f852401d50",
+      "used_as_lunarlander_result_evidence": false
+    },
+    {
+      "filename": "Reproduce_Study.ipynb",
+      "purpose": "Existing root calling convention and package-verification requirements",
+      "recorded_inspection_path": "reference_inputs/Reproduce_Study.ipynb",
+      "sha256": "085d84dcaa004147399b046d26de8282b438781e958ff54c1a51cfc6791564ef",
+      "used_as_lunarlander_result_evidence": false
+    },
+    {
+      "filename": "MBRL_Configuration_Handoff_Connect4(1).md",
+      "purpose": "Cross-configuration reporting boundaries and working publication inventory",
+      "recorded_inspection_path": "reference_inputs/MBRL_Configuration_Handoff_Connect4(1).md",
+      "sha256": "0c618360ba9e0fb483205293c581d5a5738d2702de7cf976f28ff645ca4d11f0",
+      "used_as_lunarlander_result_evidence": false
+    }
+  ],
+  "registry_id": "muzero_lunarlander",
+  "reporting_id": "MuZero_Lunar Lander",
+  "research_questions": [
+    {
+      "boundary": "Report common-task failures separately from framework-native alarms. An alarm is not automatically a correctly detected fault.",
+      "id": "RQ1",
+      "question": "How effective are existing RL testing frameworks at exposing observable failures in MBRL agents?",
+      "title": "Failure exposure"
+    },
+    {
+      "boundary": "Measure discovery as testing progresses. Keep first task failure, first native alarm and independently supported detection distinct.",
+      "id": "RQ2",
+      "question": "How efficiently do the frameworks expose failures in terms of executed test cases and, where comparable, elapsed time?",
+      "title": "Failure-discovery efficiency"
+    },
+    {
+      "boundary": "This contribution covers the tested MuZero–LunarLander configuration only. Defer combined comparisons and do not attribute differences solely to the algorithm.",
+      "id": "RQ3",
+      "question": "How do framework effectiveness and efficiency vary across the selected MBRL agent–task configurations?",
+      "title": "Variation across configurations"
+    },
+    {
+      "boundary": "Separate recorded setup, generation, execution and analysis costs. Do not add overlapping timers or treat missing time as zero.",
+      "id": "RQ4",
+      "question": "What are the computational costs of applying existing RL testing frameworks to MBRL agents?",
+      "title": "Computational cost"
+    },
+    {
+      "boundary": "Establish the independent unit and shared-asset dependence before computing uncertainty or inferential tests.",
+      "id": "RQ5",
+      "question": "How stable are the testing results across repeated trials?",
+      "title": "Stability"
+    },
+    {
+      "boundary": "Count evidenced observable failure types, not distinct underlying defects.",
+      "id": "RQ6",
+      "question": "Which types of observable failures do the frameworks expose, and how does failure diversity vary across frameworks?",
+      "title": "Failure diversity"
+    },
+    {
+      "boundary": "Verify fault activation and component-level effects before interpreting absence of an alarm or behavioral failure.",
+      "id": "RQ7",
+      "question": "To what extent do the frameworks expose the observable consequences of selected injected MBRL-specific faults?",
+      "title": "MBRL-specific faults"
+    }
+  ],
+  "root_integration": {
+    "canonical_registry_id": "muzero_lunarlander",
+    "user_reporting_id": "Muzero_Lunarlander",
+    "implemented_standalone_adapter": "lunar_reporting.adapter.run",
+    "adapter_entry_point": "run(root, configuration=\"muzero_lunarlander\", output=None, drive_project=None, recheck_statistics=False, rebuild_raw_reporting=False)",
+    "explicit_input_configuration": "<root>/configurations/muzero_lunarlander/reporting_adapter.json",
+    "explicit_path_policy": "Use explicit source_root, targeted_root and the applicable analysis_cache_parent or verified_analysis_root. Do not guess an audit folder or derive LunarLander paths from Taxi drive_project semantics.",
+    "raw_mode": "When rebuild_raw_reporting=True, call the current saved-event runner, resume only its verified matching caches and rebuild after all planned compact products and final binding checks are complete. A paused or blocked pass raises AnalysisIncomplete without fabricating a final report.",
+    "compact_mode": "When rebuild_raw_reporting=False, verify the selected compact analysis identity, reporting-code release, every planned product/receipt and primary-head binding, final binding receipt and captured metadata before rebuilding. This mode does not reread raw event bytes or claim a fresh live-head snapshot.",
+    "statistical_recheck": "Reporting recalculates the statistics. recheck_statistics=True additionally repeats the calculation and requires exact agreement with emitted statistical JSON; this is same-implementation consistency checking, not independent methodological validation.",
+    "output_contract": "Return output, reports and manifest fields; verify every generated publication file against its full checksum/size inventory. Preserve every root-preview figure panel and retain the original normalized figure manifest separately.",
+    "observed_existing_root_entry_point": "shared.reproduce.run(root, configuration=\"dynaq_taxi\", output=None, drive_project=None, recheck_statistics=False, rebuild_raw_reporting=False)",
+    "observed_dispatch_restriction": "The inspected existing dispatcher accepts the enabled taxi_saved_evidence adapter only; its LunarLander registry entry is disabled.",
+    "observed_verifier_restriction": "The inspected assemble_taxi_replication.verify_package requires taxi_portable_reporting_inventory_v1 and fixed Taxi input/output paths.",
+    "existing_root_mutation_policy": "Do not automatically edit the original Taxi dispatcher, registry, root notebook, archived outputs, frozen inventory or checksum files.",
+    "integration_boundary": "A working standalone compatible entry point is not a verified combined-root integration. The original full frozen package must be available for a separately reviewed integration.",
+    "required_integration_work": [
+      "Verify the untouched existing root package and retain its baseline identities.",
+      "Include the LunarLander adapter and explicit input contract in pre-import inventory verification.",
+      "Add a reviewed canonical dispatcher/registry branch while preserving the existing Taxi branch.",
+      "Extend assembly and verification with actual LunarLander input/output requirements rather than treating Taxi-specific paths as generic.",
+      "Regenerate a new release inventory/checksums for intentional changes and verify Taxi regression, LunarLander raw/compact reproduction, input immutability and previews against the real combined package."
+    ],
+    "verification_claim_policy": "Keep combined-root reproduction unclaimed until the actual integrated package and its verification receipts establish it. Output hashing, adapter signature compatibility and this definitions file do not satisfy that requirement."
+  },
+  "schema": "muzero_lunarlander_reporting_contract_v2",
+  "scope_rules": {
+    "agent_or_generator_training": false,
+    "campaign_execution": false,
+    "cross_configuration_results_and_discussion": "deferred",
+    "gmbt_repair": false,
+    "mdpmorph_procedure_addition": false,
+    "missing_unavailable_inapplicable_inconclusive_invalid_and_zero_distinct": true,
+    "model_free_comparison": false,
+    "native_alarms_separate_from_common_task_failures": true,
+    "other_configuration_results_imported": false,
+    "policy_or_reference_execution": false,
+    "scientific_status_separate_from_execution_status": true,
+    "shared_native_assets_counted_as_independent_retraining": false,
+    "source_overwrite": false
+  },
+  "stage": "current_saved_event_verification_and_configuration_scoped_reporting",
+  "task": "LunarLander",
+  "contract_kind": "definitions_only_not_runtime_evidence",
+  "definition_scope": "Approved reporting requirements, inventory, appearance and implementation interfaces. This document contains no observed outcomes, empirical denominators, execution counts or live verification results. Expected campaign identities and reporting slots are definitions, not evidence that a run completed or a scientific claim is valid.",
+  "evidence_requirements": [
+    {
+      "id": "identity",
+      "missing_action": "Preserve the exact unavailable, invalid, inconclusive, inapplicable or unresolved status and reason in generated records; do not invent inputs, impute zero, repair the tested implementation or execute experiments.",
+      "required_evidence": "Pinned frozen manifest, expected-unit registry and workload definition; subject/model identity; recorded conditions, seeds, horizons and budgets; exact campaign and source fingerprints.",
+      "title": "Campaign, configuration, environment, subject and oracle identities",
+      "requirement_kind": "evidence_requirement_not_a_runtime_status"
+    },
+    {
+      "id": "execution",
+      "missing_action": "Preserve the exact unavailable, invalid, inconclusive, inapplicable or unresolved status and reason in generated records; do not invent inputs, impute zero, repair the tested implementation or execute experiments.",
+      "required_evidence": "Pinned current primary and required validation heads, committed event references, physical-attempt ledgers and interrupted attempts; separate planned, present, analysis-verified, procedure-complete and scientifically eligible units.",
+      "title": "Planned and committed execution coverage",
+      "requirement_kind": "evidence_requirement_not_a_runtime_status"
+    },
+    {
+      "id": "raw_observations",
+      "missing_action": "Preserve the exact unavailable, invalid, inconclusive, inapplicable or unresolved status and reason in generated records; do not invent inputs, impute zero, repair the tested implementation or execute experiments.",
+      "required_evidence": "Checksum-verified current committed event/episode records, exact source references, task-outcome fields, taxonomy, physical/logical ordering and cohort eligibility; do not use historical-head or stale-report values as substitutes.",
+      "title": "Ordered saved task observations",
+      "requirement_kind": "evidence_requirement_not_a_runtime_status"
+    },
+    {
+      "id": "matched_controls",
+      "missing_action": "Preserve the exact unavailable, invalid, inconclusive, inapplicable or unresolved status and reason in generated records; do not invent inputs, impute zero, repair the tested implementation or execute experiments.",
+      "required_evidence": "Input/randomness/subject matching identities, actual clean and fault observations, classification and unresolved pairs",
+      "title": "Matched clean–fault comparisons",
+      "requirement_kind": "evidence_requirement_not_a_runtime_status"
+    },
+    {
+      "id": "native_outcomes",
+      "missing_action": "Preserve the exact unavailable, invalid, inconclusive, inapplicable or unresolved status and reason in generated records; do not invent inputs, impute zero, repair the tested implementation or execute experiments.",
+      "required_evidence": "Saved decision inputs and summary-to-event bindings; unique training/population/policy identities; native prerequisites, validity and conclusive/inconclusive status; retain actual skipped or unsupported procedures.",
+      "title": "Native procedures and decision evidence",
+      "requirement_kind": "evidence_requirement_not_a_runtime_status"
+    },
+    {
+      "id": "calibration",
+      "missing_action": "Preserve the exact unavailable, invalid, inconclusive, inapplicable or unresolved status and reason in generated records; do not invent inputs, impute zero, repair the tested implementation or execute experiments.",
+      "required_evidence": "Reference definitions, calibration/test separation, target validity/independence and truth eligibility",
+      "title": "Calibration and reference coverage",
+      "requirement_kind": "evidence_requirement_not_a_runtime_status"
+    },
+    {
+      "id": "fault_probes",
+      "missing_action": "Preserve the exact unavailable, invalid, inconclusive, inapplicable or unresolved status and reason in generated records; do not invent inputs, impute zero, repair the tested implementation or execute experiments.",
+      "required_evidence": "Injection definitions, executed code-path probes, local model/planner effects and policy/task effects with units",
+      "title": "Fault activation and component effects",
+      "requirement_kind": "evidence_requirement_not_a_runtime_status"
+    },
+    {
+      "id": "timing",
+      "missing_action": "Preserve the exact unavailable, invalid, inconclusive, inapplicable or unresolved status and reason in generated records; do not invent inputs, impute zero, repair the tested implementation or execute experiments.",
+      "required_evidence": "Invocation/attempt timers, first-event clocks, hardware/software/concurrency metadata, missing intervals and shared costs",
+      "title": "Timing scopes, work counters and runtime records",
+      "requirement_kind": "evidence_requirement_not_a_runtime_status"
+    },
+    {
+      "id": "implementation",
+      "missing_action": "Preserve the exact unavailable, invalid, inconclusive, inapplicable or unresolved status and reason in generated records; do not invent inputs, impute zero, repair the tested implementation or execute experiments.",
+      "required_evidence": "Exact source/config snapshots, source fingerprints, dependency records, vendor identifiers, corrections and available primary-source evidence",
+      "title": "Executed code and recorded implementation lineage",
+      "requirement_kind": "evidence_requirement_not_a_runtime_status"
+    },
+    {
+      "id": "prior_analysis",
+      "missing_action": "Preserve the exact unavailable, invalid, inconclusive, inapplicable or unresolved status and reason in generated records; do not invent inputs, impute zero, repair the tested implementation or execute experiments.",
+      "required_evidence": "Saved-report input bindings and freshness, frozen comparison settings, independent-unit definitions and hypothesis families. Current numerical tables must be reconstructed from verified current products, not copied from stale or partial reports.",
+      "title": "Existing revised analysis and comparison definitions",
+      "requirement_kind": "evidence_requirement_not_a_runtime_status"
+    },
+    {
+      "id": "recovery_lineage",
+      "missing_action": "Preserve the exact unavailable, invalid, inconclusive, inapplicable or unresolved status and reason in generated records; do not invent inputs, impute zero, repair the tested implementation or execute experiments.",
+      "required_evidence": "Both recovery folders, route, asset receipts, original/recovered hash identities, consumer audits and final continuation/shared-cost records",
+      "title": "Preserved F-Oracle recovery and continuation lineage",
+      "requirement_kind": "evidence_requirement_not_a_runtime_status"
+    },
+    {
+      "id": "model_artifacts",
+      "missing_action": "Preserve the exact unavailable, invalid, inconclusive, inapplicable or unresolved status and reason in generated records; do not invent inputs, impute zero, repair the tested implementation or execute experiments.",
+      "required_evidence": "Recorded checkpoint/model references, expected hashes, training identities and metadata receipts. The reporting pipeline does not load model binaries; metadata checks must not be described as binary verification or complete experimental-archive preservation.",
+      "title": "Checkpoint and native-asset preservation coverage",
+      "requirement_kind": "evidence_requirement_not_a_runtime_status"
+    },
+    {
+      "id": "manuscript_review",
+      "missing_action": "Preserve the exact unavailable, invalid, inconclusive, inapplicable or unresolved status and reason in generated records; do not invent inputs, impute zero, repair the tested implementation or execute experiments.",
+      "required_evidence": "Actual manuscript/source, original reviewer comments and response draft when supplied. Secondary issue ledgers support only a labelled provisional checklist, not verified coverage of unseen documents.",
+      "title": "Actual reviewed manuscript and reviewer comments",
+      "requirement_kind": "evidence_requirement_not_a_runtime_status"
+    },
+    {
+      "id": "reporting_references",
+      "missing_action": "Preserve the exact unavailable, invalid, inconclusive, inapplicable or unresolved status and reason in generated records; do not invent inputs, impute zero, repair the tested implementation or execute experiments.",
+      "required_evidence": "Approved Taxi/Connect Four structural/style definitions and the inspected root calling convention; use reference configurations for presentation and interface requirements only, never as LunarLander outcome data.",
+      "title": "Approved structure, appearance and root contract",
+      "requirement_kind": "evidence_requirement_not_a_runtime_status"
+    }
+  ],
+  "evidence_availability_policy": "Do not infer current missingness or success from this contract. Resolve the configured evidence and record actual checks in run-specific receipts and generated row-level provenance. A completed read or a successful export does not certify native-reference validity, full Drive coverage, model-byte integrity, a complete experimental archive, manuscript-review completion or combined-root reproduction.",
+  "runtime_verification_policy": {
+    "definitions_are_not_status_results": true,
+    "expected_units_source": "Read and validate the pinned frozen expected_units.json; do not embed achieved execution counts in this contract.",
+    "current_source_policy": "Use current committed heads and their exact checksummed references. Reject binding differences without previous-head fallback or source repair.",
+    "incomplete_analysis_policy": "Preserve verified owned cache chunks and return a paused or blocked receipt. Do not label a partial read as a completed publication analysis.",
+    "scientific_eligibility_policy": "Completing analysis of all selected saved units is distinct from their native validity, common-endpoint comparability and independent-reference support. Invalid or unavailable outcomes remain reportable as scoped status records.",
+    "missing_metric_policy": "Unsupported analyses retain explicit unavailable/inapplicable/deferred records and reasons; they are not numerical zeros or manufactured experiments.",
+    "status_sources": [
+      {
+        "scope": "analysis identity and overall operation",
+        "relative_to": "analysis root",
+        "paths": [
+          "OWNER.json",
+          "RUN_RESULT.json",
+          "PROGRESS.json"
+        ]
+      },
+      {
+        "scope": "per-file current source and captured-input binding",
+        "relative_to": "analysis root",
+        "paths": [
+          "FINAL_SOURCE_BINDING_CHECKS.json",
+          "PARTIAL_FINAL_SOURCE_BINDING_CHECKS.json"
+        ],
+        "limit": "A partial receipt certifies no completed report; final per-file checks do not constitute an atomic filesystem snapshot."
+      },
+      {
+        "scope": "verified compact units, metrics and event provenance",
+        "relative_to": "analysis root",
+        "paths": [
+          "unit_products/<unit_id>.json.gz",
+          "unit_products/<unit_id>.receipt.json"
+        ]
+      },
+      {
+        "scope": "native claim, reference, statistical and asset-metadata assessment",
+        "relative_to": "publication root",
+        "paths": [
+          "numerical/native_claim_assessment.json",
+          "numerical/native_statistical_verification.json",
+          "numerical/native_asset_cost_review.json"
+        ],
+        "limit": "Use claim-specific eligibility and exact unique-asset identities; successful parsing or decision return does not establish scientific validity."
+      },
+      {
+        "scope": "reported calculations, table/figure generation and claim limits",
+        "relative_to": "publication root",
+        "paths": [
+          "numerical/statistical_analysis.json",
+          "REPORT_STATUS.json",
+          "render_manifest.json",
+          "tables/table_manifest.json",
+          "figures/figure_manifest.json"
+        ]
+      },
+      {
+        "scope": "standalone root-adapter input/output verification when that entry point is used",
+        "relative_to": "adapter output root",
+        "paths": [
+          "input_verification.json",
+          "OUTPUT_CHECKSUM_VERIFICATION.json",
+          "publication/reproduction_manifest.json"
+        ],
+        "limit": "This does not certify the untouched Taxi dispatcher, frozen root inventory or a combined multi-configuration package."
+      }
+    ]
+  },
+  "pipeline_contract": {
+    "runner": "lunar_reporting.runner.run: verify pinned current saved evidence, retain exact event and ledger provenance, and resume only matching owned compact products. No campaign module or model is executed.",
+    "analysis": "lunar_reporting.report.build_report_from_products: derive scoped numerical data, statistics, native assessments and publication-slot records from verified products and captured metadata.",
+    "renderer": "lunar_reporting.render.render_report: render supplied normalized records; do not invent observations or infer scientific validity from file creation.",
+    "adapter": "lunar_reporting.adapter.run: root-signature-compatible standalone saved-evidence reproduction with explicit paths and output checksum verification; it does not silently enable the existing root registry.",
+    "code_only_distribution": "Distribute reporting code and definitions without empirical datasets or checkpoint binaries. Runtime evidence is read from the explicitly configured existing source folders.",
+    "output_ownership": "Write separate, owned/versioned reporting or cache directories. Never overwrite source evidence, source code, original archives or sibling configuration trees.",
+    "cache_identity": "Bind resumable products to the reporting code, settings and pinned evidence identities; reject incompatible caches rather than silently reusing them."
+  },
+  "reference_source_policy": "Reference identities and recorded inspection paths describe structural/interface provenance, not required runtime directories or LunarLander numerical evidence. Do not execute the reference bootstraps or infer current root-package verification from their inspection.",
+  "source_reporting_id": "Muzero_Lunarlander"
+}

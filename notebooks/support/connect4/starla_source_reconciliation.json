@@ -1,0 +1,193 @@
+{
+  "manifest": "source_extract/connect4_s85/evidence/starla_campaign_manifest.json",
+  "manifest_sha256": "393b1660cb69bb9db305a9489d766f3f82effbaaa3c1675d4257e09bb58d8d69",
+  "campaign_id": "188b5faf370b5872cebb3459ca98eb12475224b015f0ec191e1b627ba0a691f5",
+  "source_map_sha256_recorded": "0f551d452ac4dc0ef50718191c27e1ae1a214b0f4c02fc8b5af1e05829e07221",
+  "source_map_sha256_computed": "0f551d452ac4dc0ef50718191c27e1ae1a214b0f4c02fc8b5af1e05829e07221",
+  "recovered_source_root": "source_extract/connect4_corrections/04/package",
+  "files": [
+    {
+      "path": "muzero_study/__init__.py",
+      "expected_sha256": "5255b88128f087f2c2e15e344ee99655ef6e6c6851edc76858d49190c8a89077",
+      "actual_sha256": "5255b88128f087f2c2e15e344ee99655ef6e6c6851edc76858d49190c8a89077",
+      "match": true
+    },
+    {
+      "path": "muzero_study/__main__.py",
+      "expected_sha256": "0e1c4e3ad4d0aafe4fe3c9ee7d75efd67ba6c5347af114fdb1030334fd34cf4b",
+      "actual_sha256": "0e1c4e3ad4d0aafe4fe3c9ee7d75efd67ba6c5347af114fdb1030334fd34cf4b",
+      "match": true
+    },
+    {
+      "path": "muzero_study/analysis.py",
+      "expected_sha256": "472e4c2442f30c002ed208c1b0bf817e9223c2b8b9e503222c2cdcbaae474646",
+      "actual_sha256": "472e4c2442f30c002ed208c1b0bf817e9223c2b8b9e503222c2cdcbaae474646",
+      "match": true
+    },
+    {
+      "path": "muzero_study/campaign.py",
+      "expected_sha256": "6a0e7fe2b480941655001cf7b199d3eda4430f3a9c940dc9f7ebcda2e30e6053",
+      "actual_sha256": "6a0e7fe2b480941655001cf7b199d3eda4430f3a9c940dc9f7ebcda2e30e6053",
+      "match": true
+    },
+    {
+      "path": "muzero_study/mdpmorph_checks.py",
+      "expected_sha256": "b7c8c1b8f25329de1a7d49b4c1c471a2bc9e047f584f637f5d17e32935f6c7e3",
+      "actual_sha256": "b7c8c1b8f25329de1a7d49b4c1c471a2bc9e047f584f637f5d17e32935f6c7e3",
+      "match": true
+    },
+    {
+      "path": "muzero_study/native_assets.py",
+      "expected_sha256": "83d3ea5a0d07b429d376c694fb1c9cc42888a41e2a2947edb2d7236956cbf29d",
+      "actual_sha256": "83d3ea5a0d07b429d376c694fb1c9cc42888a41e2a2947edb2d7236956cbf29d",
+      "match": true
+    },
+    {
+      "path": "muzero_study/native_methods.py",
+      "expected_sha256": "f551621027c715758e1b5f0a1f5ea90ee40831a0c1d426229ac3c2d3ee2c1f90",
+      "actual_sha256": "f551621027c715758e1b5f0a1f5ea90ee40831a0c1d426229ac3c2d3ee2c1f90",
+      "match": true
+    },
+    {
+      "path": "muzero_study/protocol.py",
+      "expected_sha256": "1fc7b10a8791d9f75dc40b2a94c5b7f164573c8eb844315777c95dba53e8a481",
+      "actual_sha256": "1fc7b10a8791d9f75dc40b2a94c5b7f164573c8eb844315777c95dba53e8a481",
+      "match": true
+    },
+    {
+      "path": "muzero_study/readiness.py",
+      "expected_sha256": "58800bde888c7ab214d62bff7cc599065e9cc3433293710ba14ca953da717522",
+      "actual_sha256": "58800bde888c7ab214d62bff7cc599065e9cc3433293710ba14ca953da717522",
+      "match": true
+    },
+    {
+      "path": "muzero_study/repair_cusum.py",
+      "expected_sha256": "b4edee4a57fe4eff2ce837c009ab848dd4c7fc3192089b9cdc90f9ecd3925d35",
+      "actual_sha256": "b4edee4a57fe4eff2ce837c009ab848dd4c7fc3192089b9cdc90f9ecd3925d35",
+      "match": true
+    },
+    {
+      "path": "muzero_study/repair_muprl.py",
+      "expected_sha256": "73001714c310106b9621ab8eb8d07ee45e3b6840a373e4a06abab6aef6280d46",
+      "actual_sha256": "73001714c310106b9621ab8eb8d07ee45e3b6840a373e4a06abab6aef6280d46",
+      "match": true
+    },
+    {
+      "path": "muzero_study/repair_parallel_cusum.py",
+      "expected_sha256": "f82d538326a6b837b27af9be591a86761ca079db84fa6b440d0a38ecde5a8ee7",
+      "actual_sha256": "f82d538326a6b837b27af9be591a86761ca079db84fa6b440d0a38ecde5a8ee7",
+      "match": true
+    },
+    {
+      "path": "muzero_study/repair_parallel_selector_v2.py",
+      "expected_sha256": "5a7b1a70913a1cccec2de253b2331c4a55811145c44c307a8ad4f8acffded142",
+      "actual_sha256": "5a7b1a70913a1cccec2de253b2331c4a55811145c44c307a8ad4f8acffded142",
+      "match": true
+    },
+    {
+      "path": "muzero_study/repair_parallel_workers.py",
+      "expected_sha256": "208d9830a9aa7fe87b5f3d6701a67d029d5c091d697ba4cbdf321894b672e8ba",
+      "actual_sha256": "208d9830a9aa7fe87b5f3d6701a67d029d5c091d697ba4cbdf321894b672e8ba",
+      "match": true
+    },
+    {
+      "path": "muzero_study/repair_reuse_v2.py",
+      "expected_sha256": "2f230e1c10709442751d7960cddc0d99737c7d78c27b4975abf252476a5233da",
+      "actual_sha256": "2f230e1c10709442751d7960cddc0d99737c7d78c27b4975abf252476a5233da",
+      "match": true
+    },
+    {
+      "path": "muzero_study/repair_runner_v2.py",
+      "expected_sha256": "992813e73dd152733b999a53bbba840544aba8087f326934392494da23e861a8",
+      "actual_sha256": "992813e73dd152733b999a53bbba840544aba8087f326934392494da23e861a8",
+      "match": true
+    },
+    {
+      "path": "muzero_study/repair_selector_v2.py",
+      "expected_sha256": "35370d3556b45981416a4629f9eb15bf278fbb31f03d59ff6ae5e6ff1c025c5c",
+      "actual_sha256": "35370d3556b45981416a4629f9eb15bf278fbb31f03d59ff6ae5e6ff1c025c5c",
+      "match": true
+    },
+    {
+      "path": "muzero_study/repair_starla.py",
+      "expected_sha256": "358165dd9b7df5823b4eb1f2158c33f845eb46cf567685d22d6064889ad243f1",
+      "actual_sha256": "358165dd9b7df5823b4eb1f2158c33f845eb46cf567685d22d6064889ad243f1",
+      "match": true
+    },
+    {
+      "path": "muzero_study/repair_workflow.py",
+      "expected_sha256": "fcd4449c40947c53901fd9806aed490763876c355349c82c0c05078358e17159",
+      "actual_sha256": "fcd4449c40947c53901fd9806aed490763876c355349c82c0c05078358e17159",
+      "match": true
+    },
+    {
+      "path": "muzero_study/search_methods.py",
+      "expected_sha256": "ffadc7c04fa08d4b94082e0443cd824d63b0ef134e264a8155da0554e9944fdd",
+      "actual_sha256": "ffadc7c04fa08d4b94082e0443cd824d63b0ef134e264a8155da0554e9944fdd",
+      "match": true
+    },
+    {
+      "path": "muzero_study/statistics.py",
+      "expected_sha256": "9b3f87572d13a89ff550b3e82da9356566a0c17a0e4384ca24f11e1d16cdf336",
+      "actual_sha256": "9b3f87572d13a89ff550b3e82da9356566a0c17a0e4384ca24f11e1d16cdf336",
+      "match": true
+    },
+    {
+      "path": "muzero_study/storage.py",
+      "expected_sha256": "d705ce0ac1c2a575ac37ab9ee6d4db3a089848aaaad9781d1f3857e3a1e13fc1",
+      "actual_sha256": "d705ce0ac1c2a575ac37ab9ee6d4db3a089848aaaad9781d1f3857e3a1e13fc1",
+      "match": true
+    },
+    {
+      "path": "muzero_study/subject.py",
+      "expected_sha256": "fc2d4404a31026c2b7f1cd2f77d13e712e1738c3149d2e5f75a6b8199dd5d6b1",
+      "actual_sha256": "fc2d4404a31026c2b7f1cd2f77d13e712e1738c3149d2e5f75a6b8199dd5d6b1",
+      "match": true
+    },
+    {
+      "path": "muzero_study/tester_models.py",
+      "expected_sha256": "071514c40fd3fa0b5ad93524c8b8b40a21b08ce39831c25f988a8f1628029d70",
+      "actual_sha256": "071514c40fd3fa0b5ad93524c8b8b40a21b08ce39831c25f988a8f1628029d70",
+      "match": true
+    },
+    {
+      "path": "muzero_study/training.py",
+      "expected_sha256": "956f718b6395790fa8a180127a61bc763dfe67d2018326055ed8ee6a440f6bb8",
+      "actual_sha256": "956f718b6395790fa8a180127a61bc763dfe67d2018326055ed8ee6a440f6bb8",
+      "match": true
+    },
+    {
+      "path": "muzero_study/validation.py",
+      "expected_sha256": "ad5bc1767604ec7ffda233f39cf4b378375c08a2134e204f8688b63d6cbec0e3",
+      "actual_sha256": "ad5bc1767604ec7ffda233f39cf4b378375c08a2134e204f8688b63d6cbec0e3",
+      "match": true
+    },
+    {
+      "path": "muzero_study/vendor/MUZERO_GENERAL_SOURCE.json",
+      "expected_sha256": "e13679c903b0a0d64ba3959266b54ce5ab52d1c2b6b827d6a14d522eb4b948cf",
+      "actual_sha256": "e13679c903b0a0d64ba3959266b54ce5ab52d1c2b6b827d6a14d522eb4b948cf",
+      "match": true
+    },
+    {
+      "path": "muzero_study/vendor/__init__.py",
+      "expected_sha256": "f9e269b53f4ce8722c3622904f6456576cf9c1382ac7b5eb601101792f2e9697",
+      "actual_sha256": "f9e269b53f4ce8722c3622904f6456576cf9c1382ac7b5eb601101792f2e9697",
+      "match": true
+    },
+    {
+      "path": "muzero_study/vendor/muzero_general_models.py",
+      "expected_sha256": "649188948d72b9b0a83016cc3048992cfd614482a53f0737619e0bfbaed2d0d4",
+      "actual_sha256": "649188948d72b9b0a83016cc3048992cfd614482a53f0737619e0bfbaed2d0d4",
+      "match": true
+    },
+    {
+      "path": "muzero_study/vendor/muzero_general_self_play_reference.py",
+      "expected_sha256": "7b8779c94cba140ebcbc9101f1ad45ae9249842f0d540e43153c42abd6750c3b",
+      "actual_sha256": "7b8779c94cba140ebcbc9101f1ad45ae9249842f0d540e43153c42abd6750c3b",
+      "match": true
+    }
+  ],
+  "all_files_match": true,
+  "previously_absent_amendment_files_recovered": 11,
+  "raw_clean_trajectories_revalidated": false
+}

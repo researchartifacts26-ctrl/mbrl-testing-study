@@ -1,0 +1,76 @@
+{
+  "format": "lunarlander_typed_csv_objects_v1",
+  "encoding": "Nonempty cells contain JSON values. Empty cells mean an absent key; null, false and zero remain distinct.",
+  "objects": {
+    "native_summary_review": {
+      "path": "native_summary_review.csv",
+      "kind": "dict",
+      "rows": 1,
+      "sha256": "1167a274bad79ef4188cf18d5954bb4e0e49e13a1efff9305f0308789f36ce01",
+      "canonical_sha256": "cbb7a50a4cc8fc79ee1e396bed6df2f9d2752a705b90137422b5edf65cb75e1f"
+    },
+    "native_statistical_verification": {
+      "path": "native_statistical_verification.csv",
+      "kind": "records",
+      "rows": 24,
+      "sha256": "28face662ebdc49ff581e455249f8c32cd7dc70ea1317e52bff2b87fe66d5f75",
+      "canonical_sha256": "155dd7aa92c4b340a9e04758b35c26dc7ee493448a22a8afb842c009dcbcdce9"
+    },
+    "saved_report_freshness": {
+      "path": "saved_report_freshness.csv",
+      "kind": "records",
+      "rows": 2,
+      "sha256": "ae34ccfae3c2dc2c9fedab7b91fca0f6b2468789e100ff9a5d120857fcbdc0a4",
+      "canonical_sha256": "d5f1bbca53db4d656aeeb41df2d5c66fb7c0e743d4a5bcbdc6fc4b134927edfd"
+    },
+    "native_asset_metadata": {
+      "path": "native_asset_metadata.csv",
+      "kind": "records",
+      "rows": 327,
+      "sha256": "6d8bc8b6859440bedae866c1b32fa75797acbdc068569cf284db8e58231defd5",
+      "canonical_sha256": "f3c42aa446da334502951208147afcc7bc158fbd9bff29ff037403027e998c58"
+    },
+    "native_training_pair_files": {
+      "path": "native_training_pair_files.csv",
+      "kind": "records",
+      "rows": 22,
+      "sha256": "bc0372a7a76cc247f57c81c19881807efc4e887c7dd07fcabfad49d4406df069",
+      "canonical_sha256": "bbb19710824cda6ccad607017aab007463d2664242269cd55dc764bb72fb7aa3"
+    },
+    "muprl_amendment": {
+      "path": "muprl_amendment.csv",
+      "kind": "dict",
+      "rows": 1,
+      "sha256": "31d870bc1213afaf43c58dd6687f57b083b0f39a53e8afdf4a0a9fd53963759b",
+      "canonical_sha256": "521bc0bb031972edca6ddd2ea969024f41b9a24e7f1b711fe7250f65ee4f74df"
+    },
+    "muprl_runtime_receipt": {
+      "path": "muprl_runtime_receipt.csv",
+      "kind": "dict",
+      "rows": 1,
+      "sha256": "418b400946c44c8e39e57e7b86a5e53df36b0370917609c5eb9789c01463a8c3",
+      "canonical_sha256": "5f6b25294dfe397f5908bd1611c4fc1f8e640302c342f1f98dc6c11ef373547c"
+    },
+    "muprl_execution_receipt": {
+      "path": "muprl_execution_receipt.csv",
+      "kind": "dict",
+      "rows": 1,
+      "sha256": "eb07b8768f8dbf3c8dd95a40faf939a292ae2b18d6a97fe289edb9c2dc501c9f",
+      "canonical_sha256": "dc431801b852ef1de2098c225bc06ba3bda90f37fdfc185874f45b92ee404240"
+    },
+    "muprl_continuation_run_result": {
+      "path": "muprl_continuation_run_result.csv",
+      "kind": "dict",
+      "rows": 1,
+      "sha256": "9bb422a33f313fa9347511b2a7e0634e2e8db15b58eee6baceae3c8bdeb4bcf6",
+      "canonical_sha256": "9d9083e06c37c3ebbfe4443b5d230d0e91ffb850a24b14aed443d0ad9c514c1d"
+    },
+    "muprl_final_pair_files": {
+      "path": "muprl_final_pair_files.csv",
+      "kind": "records",
+      "rows": 6,
+      "sha256": "05b68dd6ba02a933b6d2a2065e1a4dd0de1c65230f4d39806a731823f0fc2b8f",
+      "canonical_sha256": "fc1f32a536d510912889904eab069134d2d742aa56afeb93df5513e814a3d518"
+    }
+  }
+}

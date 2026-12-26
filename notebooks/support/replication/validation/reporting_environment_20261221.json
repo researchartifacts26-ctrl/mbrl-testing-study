@@ -1,0 +1,59 @@
+{
+  "status": "reporting_profile_verified",
+  "runtime": {
+    "python": "3.12.16",
+    "packages": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scipy": "1.17.0",
+      "matplotlib": "3.10.8",
+      "reportlab": "4.4.10",
+      "Pillow": "13.0.0",
+      "pyparsing": "3.3.2",
+      "fonttools": "4.61.1",
+      "contourpy": "1.3.3",
+      "kiwisolver": "1.4.9",
+      "pypdf": "6.21.4"
+    }
+  },
+  "execution_environment": {
+    "python": "3.12.16",
+    "torch_installed": false,
+    "gym_installed": false,
+    "gymnasium_installed": false,
+    "jax_installed": false,
+    "agent_directory_present": false,
+    "pip_check": "No broken requirements found.",
+    "installed_packages": {
+      "charset-normalizer": "3.5.3",
+      "contourpy": "1.3.3",
+      "cycler": "0.12.1",
+      "fonttools": "4.61.1",
+      "kiwisolver": "1.4.9",
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "packaging": "26.4",
+      "pandas": "2.2.3",
+      "pillow": "13.0.0",
+      "pip": "26.3",
+      "pyparsing": "3.3.2",
+      "pypdf": "6.21.4",
+      "python-dateutil": "4.0.0",
+      "pytz": "2026.6",
+      "reportlab": "4.4.10",
+      "scipy": "1.17.0",
+      "tzdata": "2026.6"
+    }
+  },
+  "requirements_sha256": "6d243ed51714c31c4b0b2b50ac94beb3b7fa7f8710e6bd910a811ab0da2fe470",
+  "pdf_dependency_check": {
+    "cause": "FontTools 4.69.1 changes embedded PDF font name-table serialization.",
+    "verified_version": "4.61.1",
+    "isolated_version_change_restored_pdf_files": 6,
+    "isolated_version_change_preserved_png_files": 6,
+    "scientific_csvs_figure_data_and_definitions_already_matched": true,
+    "comparison_predicates_changed": false,
+    "scientific_source_changes_required": false,
+    "diagnostic_receipt_sha256": "5612ce2b9203e26b72f6fca1df1e724205ba26ca4d10c9ac189aae633021afe9"
+  }
+}

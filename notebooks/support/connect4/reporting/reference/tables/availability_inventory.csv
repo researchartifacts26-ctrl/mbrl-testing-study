@@ -1,0 +1,43 @@
+artifact,metric,reason_category,code,count,unit,frameworks,description,source
+F1,common_failure_fraction,available,,30,cells,"[""QD-Testing"", ""MDPFuzz"", ""CureFuzz"", ""Indago"", ""GMBT"", ""STARLA""]",,tables/S3.csv
+S3,common_failure_fraction,available,,30,cells,"[""QD-Testing"", ""MDPFuzz"", ""CureFuzz"", ""Indago"", ""GMBT"", ""STARLA""]",,tables/S3.csv
+S3,confidence_interval,available,,30,cells,"[""QD-Testing"", ""MDPFuzz"", ""CureFuzz"", ""Indago"", ""GMBT"", ""STARLA""]",,tables/S3.csv
+F1,common_failure_fraction,outside_common_assay,OUT,40,cells,"[""NR-RL"", ""pi-Fuzz"", ""SBF"", ""MDPMorph"", ""DLBT"", ""AdaStop"", ""CUSUM-RL"", ""F-Oracle"", ""AlphaTest"", ""RLMutation"", ""μPRL"", ""FS""]",,tables/S3.csv
+S3,common_failure_fraction,outside_common_assay,OUT,40,cells,"[""NR-RL"", ""pi-Fuzz"", ""SBF"", ""MDPMorph"", ""DLBT"", ""AdaStop"", ""CUSUM-RL"", ""F-Oracle"", ""AlphaTest"", ""RLMutation"", ""μPRL"", ""FS""]",,tables/S3.csv
+S3,confidence_interval,outside_common_assay,OUT,40,cells,"[""NR-RL"", ""pi-Fuzz"", ""SBF"", ""MDPMorph"", ""DLBT"", ""AdaStop"", ""CUSUM-RL"", ""F-Oracle"", ""AlphaTest"", ""RLMutation"", ""μPRL"", ""FS""]",,tables/S3.csv
+F1,common_failure_fraction,no_allocated_or_recorded_jobs,NE,20,cells,"[""CUSUM-RL"", ""F-Oracle"", ""AlphaTest"", ""RLMutation"", ""μPRL""]",,tables/S3.csv
+S3,common_failure_fraction,no_allocated_or_recorded_jobs,NE,20,cells,"[""CUSUM-RL"", ""F-Oracle"", ""AlphaTest"", ""RLMutation"", ""μPRL""]",,tables/S3.csv
+S3,confidence_interval,no_allocated_or_recorded_jobs,NE,20,cells,"[""CUSUM-RL"", ""F-Oracle"", ""AlphaTest"", ""RLMutation"", ""μPRL""]",,tables/S3.csv
+F3,matched_run_exposure,available,,18,cells,"[""QD-Testing"", ""MDPFuzz"", ""CureFuzz"", ""Indago"", ""GMBT"", ""STARLA""]",,tables/S4.csv
+S4,matched_run_exposure,available,,18,cells,"[""QD-Testing"", ""MDPFuzz"", ""CureFuzz"", ""Indago"", ""GMBT"", ""STARLA""]",,tables/S4.csv
+F3,matched_run_exposure,outside_common_assay,OUT,21,cells,"[""NR-RL"", ""pi-Fuzz"", ""SBF"", ""MDPMorph"", ""DLBT"", ""AdaStop"", ""FS""]",,tables/S4.csv
+S4,matched_run_exposure,outside_common_assay,OUT,21,cells,"[""NR-RL"", ""pi-Fuzz"", ""SBF"", ""MDPMorph"", ""DLBT"", ""AdaStop"", ""FS""]",,tables/S4.csv
+F3,matched_run_exposure,no_allocated_or_recorded_jobs,NE,15,cells,"[""CUSUM-RL"", ""F-Oracle"", ""AlphaTest"", ""RLMutation"", ""μPRL""]",,tables/S4.csv
+S4,matched_run_exposure,no_allocated_or_recorded_jobs,NE,15,cells,"[""CUSUM-RL"", ""F-Oracle"", ""AlphaTest"", ""RLMutation"", ""μPRL""]",,tables/S4.csv
+S17,failure_symptom_fraction,available,,120,cells,"[""QD-Testing"", ""MDPFuzz"", ""CureFuzz"", ""Indago"", ""GMBT"", ""STARLA""]",,tables/S17.csv
+SF4,failure_symptom_fraction,available,,24,cells,"[""QD-Testing"", ""MDPFuzz"", ""CureFuzz"", ""Indago"", ""GMBT"", ""STARLA""]",,tables/S17.csv
+S17,failure_symptom_fraction,observed_zero,,30,cells,"[""QD-Testing"", ""MDPFuzz"", ""CureFuzz"", ""Indago"", ""GMBT"", ""STARLA""]",,tables/S17.csv
+S17,failure_symptom_fraction,outside_common_assay,OUT,200,cells,"[""NR-RL"", ""pi-Fuzz"", ""SBF"", ""MDPMorph"", ""DLBT"", ""AdaStop"", ""CUSUM-RL"", ""F-Oracle"", ""AlphaTest"", ""RLMutation"", ""μPRL"", ""FS""]",,tables/S17.csv
+SF4,failure_symptom_fraction,outside_common_assay,OUT,48,cells,"[""NR-RL"", ""pi-Fuzz"", ""SBF"", ""MDPMorph"", ""DLBT"", ""AdaStop"", ""CUSUM-RL"", ""F-Oracle"", ""AlphaTest"", ""RLMutation"", ""μPRL"", ""FS""]",,tables/S17.csv
+S17,failure_symptom_fraction,no_allocated_or_recorded_jobs,NE,100,cells,"[""CUSUM-RL"", ""F-Oracle"", ""AlphaTest"", ""RLMutation"", ""μPRL""]",,tables/S17.csv
+SF1,failure_symptom_fraction,available,,72,cells,"[""QD-Testing"", ""MDPFuzz"", ""CureFuzz"", ""Indago"", ""GMBT"", ""STARLA""]",,tables/S17.csv
+SF1,failure_symptom_fraction,outside_common_assay,OUT,84,cells,"[""NR-RL"", ""pi-Fuzz"", ""SBF"", ""MDPMorph"", ""DLBT"", ""AdaStop"", ""FS""]",,tables/S17.csv
+SF1,failure_symptom_fraction,no_allocated_or_recorded_jobs,NE,60,cells,"[""CUSUM-RL"", ""F-Oracle"", ""AlphaTest"", ""RLMutation"", ""μPRL""]",,tables/S17.csv
+S16,prefix_failure_fraction,outside_common_assay,OUT,80,cells,"[""NR-RL"", ""pi-Fuzz"", ""SBF"", ""MDPMorph"", ""DLBT"", ""AdaStop"", ""CUSUM-RL"", ""F-Oracle"", ""AlphaTest"", ""RLMutation"", ""μPRL"", ""FS""]",,tables/S16.csv
+S16,prefix_failure_fraction,available,,55,cells,"[""QD-Testing"", ""MDPFuzz"", ""CureFuzz"", ""Indago"", ""GMBT"", ""STARLA""]",,tables/S16.csv
+S16,prefix_failure_fraction,executed_prefix_not_reached,NE,5,cells,"[""MDPFuzz""]",,tables/S16.csv
+SF3,complete_timer_coverage,available,,21,cells,"[""QD-Testing"", ""MDPFuzz"", ""CureFuzz"", ""Indago"", ""GMBT"", ""NR-RL"", ""pi-Fuzz"", ""SBF"", ""MDPMorph"", ""DLBT"", ""AdaStop"", ""CUSUM-RL"", ""F-Oracle"", ""AlphaTest"", ""RLMutation"", ""μPRL"", ""FS""]",,tables/S14_timing_coverage.csv
+S14_timing_coverage,complete_timer_coverage,available,,21,cells,"[""QD-Testing"", ""MDPFuzz"", ""CureFuzz"", ""Indago"", ""GMBT"", ""NR-RL"", ""pi-Fuzz"", ""SBF"", ""MDPMorph"", ""DLBT"", ""AdaStop"", ""CUSUM-RL"", ""F-Oracle"", ""AlphaTest"", ""RLMutation"", ""μPRL"", ""FS""]",,tables/S14_timing_coverage.csv
+SF3,complete_timer_coverage,no_recorded_auxiliary_jobs,NE,14,cells,"[""QD-Testing"", ""MDPFuzz"", ""CureFuzz"", ""GMBT"", ""STARLA"", ""NR-RL"", ""pi-Fuzz"", ""SBF"", ""MDPMorph"", ""DLBT"", ""AdaStop"", ""CUSUM-RL"", ""AlphaTest"", ""FS""]",,tables/S14_timing_coverage.csv
+S14_timing_coverage,complete_timer_coverage,no_recorded_auxiliary_jobs,NE,14,cells,"[""QD-Testing"", ""MDPFuzz"", ""CureFuzz"", ""GMBT"", ""STARLA"", ""NR-RL"", ""pi-Fuzz"", ""SBF"", ""MDPMorph"", ""DLBT"", ""AdaStop"", ""CUSUM-RL"", ""AlphaTest"", ""FS""]",,tables/S14_timing_coverage.csv
+SF3,complete_timer_coverage,full_timer_coverage_not_certified,UD,1,cells,"[""STARLA""]",,tables/S14_timing_coverage.csv
+S14_timing_coverage,complete_timer_coverage,full_timer_coverage_not_certified,UD,1,cells,"[""STARLA""]",,tables/S14_timing_coverage.csv
+S13,common_event_status,event_observed,,300,jobs,"[""QD-Testing"", ""MDPFuzz"", ""CureFuzz"", ""Indago"", ""GMBT"", ""STARLA"", ""NR-RL"", ""pi-Fuzz"", ""SBF"", ""MDPMorph"", ""DLBT"", ""AdaStop"", ""CUSUM-RL"", ""F-Oracle"", ""AlphaTest"", ""RLMutation"", ""μPRL"", ""FS""]",,tables/S13.csv
+S13,common_event_status,right_censored,,0,jobs,"[""QD-Testing"", ""MDPFuzz"", ""CureFuzz"", ""Indago"", ""GMBT"", ""STARLA"", ""NR-RL"", ""pi-Fuzz"", ""SBF"", ""MDPMorph"", ""DLBT"", ""AdaStop"", ""CUSUM-RL"", ""F-Oracle"", ""AlphaTest"", ""RLMutation"", ""μPRL"", ""FS""]",,tables/S13.csv
+S13,common_event_status,no_eligible_common_event_endpoint,OUT,364,jobs,"[""QD-Testing"", ""MDPFuzz"", ""CureFuzz"", ""Indago"", ""GMBT"", ""STARLA"", ""NR-RL"", ""pi-Fuzz"", ""SBF"", ""MDPMorph"", ""DLBT"", ""AdaStop"", ""CUSUM-RL"", ""F-Oracle"", ""AlphaTest"", ""RLMutation"", ""μPRL"", ""FS""]",,tables/S13.csv
+S13,elapsed_clock_on_observed_event,elapsed_event_clock_available,,298,jobs,"[""QD-Testing"", ""MDPFuzz"", ""CureFuzz"", ""Indago"", ""GMBT"", ""STARLA"", ""NR-RL"", ""pi-Fuzz"", ""SBF"", ""MDPMorph"", ""DLBT"", ""AdaStop"", ""CUSUM-RL"", ""F-Oracle"", ""AlphaTest"", ""RLMutation"", ""μPRL"", ""FS""]",,tables/S13.csv
+S13,elapsed_clock_on_observed_event,elapsed_event_clock_unavailable,UD,2,jobs,"[""QD-Testing"", ""MDPFuzz"", ""CureFuzz"", ""Indago"", ""GMBT"", ""STARLA"", ""NR-RL"", ""pi-Fuzz"", ""SBF"", ""MDPMorph"", ""DLBT"", ""AdaStop"", ""CUSUM-RL"", ""F-Oracle"", ""AlphaTest"", ""RLMutation"", ""μPRL"", ""FS""]",,tables/S13.csv
+S7,independently_validated_native_accuracy,native_reference_accuracy_unavailable,UD,17,cells,"[""QD-Testing"", ""MDPFuzz"", ""CureFuzz"", ""Indago"", ""GMBT"", ""STARLA"", ""NR-RL"", ""pi-Fuzz"", ""SBF"", ""MDPMorph"", ""DLBT"", ""CUSUM-RL"", ""F-Oracle"", ""AlphaTest"", ""RLMutation"", ""μPRL"", ""FS""]",,tables/S7.csv
+S7,independently_validated_native_accuracy,native_reference_validation_unverified,UD,1,cells,"[""AdaStop""]",,tables/S7.csv
+Native_CUSUM,dataset_decision_availability,inconclusive_fit_prerequisites,INC,20,datasets,"[""CUSUM-RL""]",,protocol/reporting_amendments.json:native_closure.cusum
+Native_muPRL,generator_adequacy,downstream_generator_not_measured,UD,1,configured pipelines,"[""μPRL""]",,protocol/reporting_amendments.json:muprl

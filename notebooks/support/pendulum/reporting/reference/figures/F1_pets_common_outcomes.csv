@@ -1,0 +1,91 @@
+row,column,value,numerator,denominator,status,reason,missing_code,missing_reason_category,interval95_percent,preserved_source_interval,sd_percent,tester_runs
+clean,QD-Testing,55.44,2772,5000,DESCRIPTIVE_COMMON,Unweighted mean run FR; pooled numerator/denominator are bookkeeping only; full-cohort hardware-mixture CI withheld; descriptive only,,available,,"[0.5356,0.5698]",2.919360660601334,10
+clean,MDPFuzz,65.49470941883767,3270,4992,DESCRIPTIVE_COMMON,Unweighted mean run FR; pooled numerator/denominator are bookkeeping only; full-cohort hardware-mixture CI withheld; descriptive only,,available,,"[0.42792218436873747,0.8446908316633268]",35.56009390456296,10
+clean,CureFuzz,15.24,762,5000,DESCRIPTIVE_COMMON,Unweighted mean run FR; pooled numerator/denominator are bookkeeping only; full-cohort hardware-mixture CI withheld; descriptive only,,available,,"[0.0258,0.32222999999999985]",27.877956245830582,10
+clean,Indago,96.53999999999999,4827,5000,DESCRIPTIVE_COMMON,Unweighted mean run FR; pooled numerator/denominator are bookkeeping only; full-cohort hardware-mixture CI withheld; descriptive only,,available,,"[0.9597999999999999,0.9704]",0.9045563676312404,10
+clean,GMBT,28.64,1432,5000,DESCRIPTIVE_COMMON,Unweighted mean run FR; pooled numerator/denominator are bookkeeping only; full-cohort hardware-mixture CI withheld; descriptive only,,available,,"[0.27079500000000006,0.30179999999999996]",2.7191501940455183,10
+clean,STARLA,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+clean,NR-RL,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+clean,pi-Fuzz,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+clean,SBF,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+clean,MDPMorph,28.060000000000002,1403,5000,DESCRIPTIVE_COMMON,Unweighted mean run FR; pooled numerator/denominator are bookkeeping only; full-cohort hardware-mixture CI withheld; descriptive only,,available,,"[0.25019500000000006,0.31420000000000003]",5.393864827540432,10
+clean,DLBT,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+clean,AdaStop,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+clean,CUSUM-RL,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+clean,F-Oracle,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+clean,AlphaTest,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+clean,RLMutation,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+clean,μPRL,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+clean,FS,27.62,1381,5000,DESCRIPTIVE_COMMON,Unweighted mean run FR; pooled numerator/denominator are bookkeeping only; full-cohort hardware-mixture CI withheld; descriptive only,,available,,"[0.26539999999999997,0.2862]",1.7874873736927785,10
+sham,QD-Testing,58.42,2921,5000,DESCRIPTIVE_COMMON,Unweighted mean run FR; pooled numerator/denominator are bookkeeping only; full-cohort hardware-mixture CI withheld; descriptive only,,available,,"[0.5575950000000001,0.6102000000000001]",4.527888887525595,10
+sham,MDPFuzz,54.90981963927856,2740,4990,DESCRIPTIVE_COMMON,Unweighted mean run FR; pooled numerator/denominator are bookkeeping only; full-cohort hardware-mixture CI withheld; descriptive only,,available,,"[0.3314328657314629,0.7615581162324647]",37.290587289032516,10
+sham,CureFuzz,31.94,1597,5000,DESCRIPTIVE_COMMON,Unweighted mean run FR; pooled numerator/denominator are bookkeeping only; full-cohort hardware-mixture CI withheld; descriptive only,,available,,"[0.10619,0.5642]",42.4105909204555,10
+sham,Indago,96.3,4815,5000,DESCRIPTIVE_COMMON,Unweighted mean run FR; pooled numerator/denominator are bookkeeping only; full-cohort hardware-mixture CI withheld; descriptive only,,available,,"[0.9568,0.97]",1.1362707032706219,10
+sham,GMBT,29.359999999999996,1468,5000,DESCRIPTIVE_COMMON,Unweighted mean run FR; pooled numerator/denominator are bookkeeping only; full-cohort hardware-mixture CI withheld; descriptive only,,available,,"[0.27559999999999996,0.3128]",3.0678258678672674,10
+sham,STARLA,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+sham,NR-RL,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+sham,pi-Fuzz,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+sham,SBF,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+sham,MDPMorph,27.04,1352,5000,DESCRIPTIVE_COMMON,Unweighted mean run FR; pooled numerator/denominator are bookkeeping only; full-cohort hardware-mixture CI withheld; descriptive only,,available,,"[0.24380000000000002,0.29900499999999997]",4.70630782390329,10
+sham,DLBT,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+sham,AdaStop,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+sham,CUSUM-RL,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+sham,F-Oracle,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+sham,AlphaTest,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+sham,RLMutation,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+sham,μPRL,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+sham,FS,26.180000000000003,1309,5000,DESCRIPTIVE_COMMON,Unweighted mean run FR; pooled numerator/denominator are bookkeeping only; full-cohort hardware-mixture CI withheld; descriptive only,,available,,"[0.2512,0.273205]",1.7649677365637904,10
+cem_low_elites,QD-Testing,100.0,5000,5000,DESCRIPTIVE_COMMON; INTERVAL_UNAVAILABLE_DEGENERATE,Unweighted mean run FR; pooled numerator/denominator are bookkeeping only; full-cohort hardware-mixture CI withheld; descriptive only,,available,,"[1.0,1.0]",0.0,10
+cem_low_elites,MDPFuzz,100.0,4996,4996,DESCRIPTIVE_COMMON; INTERVAL_UNAVAILABLE_DEGENERATE,Unweighted mean run FR; pooled numerator/denominator are bookkeeping only; full-cohort hardware-mixture CI withheld; descriptive only,,available,,"[1.0,1.0]",0.0,10
+cem_low_elites,CureFuzz,100.0,5000,5000,DESCRIPTIVE_COMMON; INTERVAL_UNAVAILABLE_DEGENERATE,Unweighted mean run FR; pooled numerator/denominator are bookkeeping only; full-cohort hardware-mixture CI withheld; descriptive only,,available,,"[1.0,1.0]",0.0,10
+cem_low_elites,Indago,100.0,5000,5000,DESCRIPTIVE_COMMON; INTERVAL_UNAVAILABLE_DEGENERATE,Unweighted mean run FR; pooled numerator/denominator are bookkeeping only; full-cohort hardware-mixture CI withheld; descriptive only,,available,,"[1.0,1.0]",0.0,10
+cem_low_elites,GMBT,100.0,5000,5000,DESCRIPTIVE_COMMON; INTERVAL_UNAVAILABLE_DEGENERATE,Unweighted mean run FR; pooled numerator/denominator are bookkeeping only; full-cohort hardware-mixture CI withheld; descriptive only,,available,,"[1.0,1.0]",0.0,10
+cem_low_elites,STARLA,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+cem_low_elites,NR-RL,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+cem_low_elites,pi-Fuzz,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+cem_low_elites,SBF,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+cem_low_elites,MDPMorph,100.0,5000,5000,DESCRIPTIVE_COMMON; INTERVAL_UNAVAILABLE_DEGENERATE,Unweighted mean run FR; pooled numerator/denominator are bookkeeping only; full-cohort hardware-mixture CI withheld; descriptive only,,available,,"[1.0,1.0]",0.0,10
+cem_low_elites,DLBT,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+cem_low_elites,AdaStop,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+cem_low_elites,CUSUM-RL,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+cem_low_elites,F-Oracle,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+cem_low_elites,AlphaTest,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+cem_low_elites,RLMutation,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+cem_low_elites,μPRL,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+cem_low_elites,FS,100.0,5000,5000,DESCRIPTIVE_COMMON; INTERVAL_UNAVAILABLE_DEGENERATE,Unweighted mean run FR; pooled numerator/denominator are bookkeeping only; full-cohort hardware-mixture CI withheld; descriptive only,,available,,"[1.0,1.0]",0.0,10
+dyn_delta_0p9,QD-Testing,56.68,2834,5000,DESCRIPTIVE_COMMON,Unweighted mean run FR; pooled numerator/denominator are bookkeeping only; full-cohort hardware-mixture CI withheld; descriptive only,,available,,"[0.5472,0.5868]",3.336265377134537,10
+dyn_delta_0p9,MDPFuzz,54.45486973947896,2719,4992,DESCRIPTIVE_COMMON,Unweighted mean run FR; pooled numerator/denominator are bookkeeping only; full-cohort hardware-mixture CI withheld; descriptive only,,available,,"[0.3306316733466934,0.7509615230460922]",36.53689056798494,10
+dyn_delta_0p9,CureFuzz,45.12,2256,5000,DESCRIPTIVE_COMMON,Unweighted mean run FR; pooled numerator/denominator are bookkeeping only; full-cohort hardware-mixture CI withheld; descriptive only,,available,,"[0.198595,0.7254]",45.92440164734503,10
+dyn_delta_0p9,Indago,80.47999999999999,4024,5000,DESCRIPTIVE_COMMON,Unweighted mean run FR; pooled numerator/denominator are bookkeeping only; full-cohort hardware-mixture CI withheld; descriptive only,,available,,"[0.7904,0.8182]",2.3855118248851026,10
+dyn_delta_0p9,GMBT,25.28,1264,5000,DESCRIPTIVE_COMMON,Unweighted mean run FR; pooled numerator/denominator are bookkeeping only; full-cohort hardware-mixture CI withheld; descriptive only,,available,,"[0.236995,0.26880000000000004]",2.653634823742291,10
+dyn_delta_0p9,STARLA,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+dyn_delta_0p9,NR-RL,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+dyn_delta_0p9,pi-Fuzz,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+dyn_delta_0p9,SBF,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+dyn_delta_0p9,MDPMorph,24.92,1246,5000,DESCRIPTIVE_COMMON,Unweighted mean run FR; pooled numerator/denominator are bookkeeping only; full-cohort hardware-mixture CI withheld; descriptive only,,available,,"[0.23420000000000002,0.26620499999999997]",2.814565291084536,10
+dyn_delta_0p9,DLBT,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+dyn_delta_0p9,AdaStop,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+dyn_delta_0p9,CUSUM-RL,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+dyn_delta_0p9,F-Oracle,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+dyn_delta_0p9,AlphaTest,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+dyn_delta_0p9,RLMutation,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+dyn_delta_0p9,μPRL,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+dyn_delta_0p9,FS,25.28,1264,5000,DESCRIPTIVE_COMMON,Unweighted mean run FR; pooled numerator/denominator are bookkeeping only; full-cohort hardware-mixture CI withheld; descriptive only,,available,,"[0.2428,0.26339999999999997]",1.7516975893242654,10
+member_lock_0,QD-Testing,55.16,2758,5000,DESCRIPTIVE_COMMON,Unweighted mean run FR; pooled numerator/denominator are bookkeeping only; full-cohort hardware-mixture CI withheld; descriptive only,,available,,"[0.5334000000000001,0.5673999999999999]",2.885673424196006,10
+member_lock_0,MDPFuzz,74.23466933867735,3706,4992,DESCRIPTIVE_COMMON,Unweighted mean run FR; pooled numerator/denominator are bookkeeping only; full-cohort hardware-mixture CI withheld; descriptive only,,available,,"[0.575186372745491,0.8685596693386772]",25.004267283994576,10
+member_lock_0,CureFuzz,47.92,2396,5000,DESCRIPTIVE_COMMON,Unweighted mean run FR; pooled numerator/denominator are bookkeeping only; full-cohort hardware-mixture CI withheld; descriptive only,,available,,"[0.2088,0.7492]",47.31240852038712,10
+member_lock_0,Indago,100.0,5000,5000,DESCRIPTIVE_COMMON; INTERVAL_UNAVAILABLE_DEGENERATE,Unweighted mean run FR; pooled numerator/denominator are bookkeeping only; full-cohort hardware-mixture CI withheld; descriptive only,,available,,"[1.0,1.0]",0.0,10
+member_lock_0,GMBT,28.64,1432,5000,DESCRIPTIVE_COMMON,Unweighted mean run FR; pooled numerator/denominator are bookkeeping only; full-cohort hardware-mixture CI withheld; descriptive only,,available,,"[0.2676,0.3052]",3.189984325980302,10
+member_lock_0,STARLA,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+member_lock_0,NR-RL,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+member_lock_0,pi-Fuzz,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+member_lock_0,SBF,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+member_lock_0,MDPMorph,29.18,1459,5000,DESCRIPTIVE_COMMON,Unweighted mean run FR; pooled numerator/denominator are bookkeeping only; full-cohort hardware-mixture CI withheld; descriptive only,,available,,"[0.26480000000000004,0.323405]",4.835470791740735,10
+member_lock_0,DLBT,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+member_lock_0,AdaStop,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+member_lock_0,CUSUM-RL,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+member_lock_0,F-Oracle,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+member_lock_0,AlphaTest,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+member_lock_0,RLMutation,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+member_lock_0,μPRL,,,,UNAVAILABLE,Outside whole-evaluation common comparison,OUT,UNAVAILABLE,,,,
+member_lock_0,FS,26.32,1316,5000,DESCRIPTIVE_COMMON,Unweighted mean run FR; pooled numerator/denominator are bookkeeping only; full-cohort hardware-mixture CI withheld; descriptive only,,available,,"[0.2496,0.278005]",2.521375286095533,10

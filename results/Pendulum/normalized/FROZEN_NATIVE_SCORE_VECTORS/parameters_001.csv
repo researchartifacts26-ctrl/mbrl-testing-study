@@ -1,0 +1,2 @@
+alpha,effect_threshold,evaluation_episodes,minimum_source_power,training_blocks
+0.05,0.5,20,0.8,10

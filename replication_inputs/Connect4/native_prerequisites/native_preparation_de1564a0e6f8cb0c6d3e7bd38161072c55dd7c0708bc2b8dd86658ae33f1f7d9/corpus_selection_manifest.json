@@ -1,0 +1,2612 @@
+{
+  "curated_corpus": {
+    "path": "/content/drive/MyDrive/mbrl-testing-revision/muzero_connect4/muzero_connect4_recovered64_20250723_182826_v1/native_prerequisites/native_preparation_de1564a0e6f8cb0c6d3e7bd38161072c55dd7c0708bc2b8dd86658ae33f1f7d9/indago_reference_corpus.jsonl",
+    "sha256": "95f5a44826ffa5a00d2bbcc7220ad932d9de48d825752aa15ec3273868493093"
+  },
+  "labels_modified": false,
+  "plan_id": "native_preparation_de1564a0e6f8cb0c6d3e7bd38161072c55dd7c0708bc2b8dd86658ae33f1f7d9",
+  "raw_corpus": {
+    "path": "/content/drive/MyDrive/mbrl-testing-revision/artifacts/muzero_connect4/native_learning/training_461460ce647e583339dc16df4925f2f01cf5c81694a526eeb0239a1ab5b8edea/training_episode_corpus.jsonl",
+    "sha256": "eb533d96ddc1cc629b3044892d61cf7a16e031b7612ab4049374e04f5c1f5fd4"
+  },
+  "raw_manifest": {
+    "path": "/content/drive/MyDrive/mbrl-testing-revision/artifacts/muzero_connect4/native_learning/training_461460ce647e583339dc16df4925f2f01cf5c81694a526eeb0239a1ab5b8edea/training_episode_corpus.manifest.json",
+    "sha256": "0bcadd4b3f5ea4c3b48eebc5772992a624bde24a5ce74dff41b2ea9c5dbfb978"
+  },
+  "rows": [
+    {
+      "episode_id": "training_episode_8ba093e1de3f42bae5f7b4c7c2b55cf251d4a28cac5f224f30441ac2d9680ec2",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 0,
+      "source_row_sha256": "0b0f188cd4e05e1ad4212988f7d2f1e0b8e40e973a135078eab38d27b57a3ea0",
+      "trace_sha256": "1f372b61da8c44946184cb3b5b48f6c1b474b76a7ca5e885dc4541a955f798cd"
+    },
+    {
+      "episode_id": "training_episode_9eabd05883c594fc2781cc091385d1fa65cc6cdb8ba3bfa94f979f299aff4727",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 1,
+      "source_row_sha256": "a2545b4a12454a568a8d56d112771560a380a26815c768ebc82f9c6be81bf29a",
+      "trace_sha256": "466aa194209635364e116f6d829384ddf1450fc04b4d20c08cb4f6701ccf2cdb"
+    },
+    {
+      "episode_id": "training_episode_21aa69e8dd388c334911f52e32a74c53d6bf73959538a70c638ddd3a152d8b6f",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 2,
+      "source_row_sha256": "e10d8f15458220d8997737081e400d70e1edfaef3084d01cffa490e8a6539fb0",
+      "trace_sha256": "442a5a3d0842957421d1e232bbfd6b4e099e6652f67328085f851f867f7293b8"
+    },
+    {
+      "episode_id": "training_episode_fac164476f053738966983aa2a9d407d49fb165fba3eeac9142de802a2dd241a",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 3,
+      "source_row_sha256": "619ae1a5075a58e56f03e652fd3c64d1b049e8a0da4fcdb4285283ea0d45315e",
+      "trace_sha256": "1fc7879942e89167ef8047a5ed0738846af402d058b6aa5421905ab90800d0b1"
+    },
+    {
+      "episode_id": "training_episode_5782cedb78016b09b63d628a090f4e4b89152081378621765e334af646547f24",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 4,
+      "source_row_sha256": "ebd4cb1df8788c65db092e65650b93f2e987f18c8bd972f3e34c9defd3ba8dec",
+      "trace_sha256": "4a278761573b9da4b282bc45b437a7bc02d182a1fb7ffa444c49c2904237e809"
+    },
+    {
+      "episode_id": "training_episode_f553fb662d3530dcf06f29d3dde3a0ceafffec7a908cce5638facac207dde182",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 5,
+      "source_row_sha256": "6fbb66d7eb2e65f9dc9d925f097e2aaec8db0a351d0930a03c2de2f6465c64ae",
+      "trace_sha256": "c2f5ee60120f56bc22240ed04330f1d72efe7c3e2edd58bee569c16e2184de72"
+    },
+    {
+      "episode_id": "training_episode_2b35b9f165f7596c6df21f7883f6dce0d744d888d955845742e8654d87dbba59",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 6,
+      "source_row_sha256": "d578bbe345bc4481dea5975af8c310bcfdc31558f40b4d7fa5e78c13624e1cf9",
+      "trace_sha256": "452166702890263b61562cab738bb7a185dc97c9a7ec03237f142110635c9c0c"
+    },
+    {
+      "episode_id": "training_episode_b863b5d8db4dd5ee0676c84f883408dcb3a612ff6d89b546a3227aed49a0be96",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 7,
+      "source_row_sha256": "2c5461912d255ac42bd559aa3f927816a4d4489372d317481cebaad8b2a80665",
+      "trace_sha256": "e4023028b7a73f932f67359b4c49cda8393f90526a40364b6109862e52c5081c"
+    },
+    {
+      "episode_id": "training_episode_611ab797b4b4e2ae8e5863a07534f98fc351df35bbe48c554e23a4a5c6503969",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 8,
+      "source_row_sha256": "ccba996b7a20036ff6b291c0ab63f490ea2be894bc5e0d81d9ee4b4d13562cc9",
+      "trace_sha256": "3c2aaece60dff0832b9396698f3f28cac3bdeb0fd176fd379028cf8f4b94597a"
+    },
+    {
+      "episode_id": "training_episode_1ff23325063a3d1a5cbdc1087fcf014f77fb6f067b1a4511f8d15bf508dc8de5",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 9,
+      "source_row_sha256": "94a10ae5446dac6a4262dadb5ec4aa510fe4dc6fefc5ab61630553e097942be8",
+      "trace_sha256": "50848c257f81b0b6692ed8bf5605de0207df6d2d074f06cfcd6c0422ccb25ea1"
+    },
+    {
+      "episode_id": "training_episode_5fc5f569a4469252e2aafb41d1dbbbbb96c79c3645f004b7582d75e1fdf3e5a4",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 10,
+      "source_row_sha256": "38beba3e08c0c12f4ff37aa47c70146d208770c940cbcc6145178f6d1753f4aa",
+      "trace_sha256": "0caa904781450d8749f7b574769cf4457f233f2c436a914f840852fd33cdaead"
+    },
+    {
+      "episode_id": "training_episode_72a9e927d101b2c5be627f71ebdad5be695ce4ef77b48913fdce09f3e677a3d0",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 11,
+      "source_row_sha256": "f7f89fdb1c29c3d63a33f9ae3ac91e1b698a47c821c4dbc6f3d693b07713afeb",
+      "trace_sha256": "9f1aad46c527349f7e6fbeef35319ce0f7dde8e0a8d563b7de630d415550f61f"
+    },
+    {
+      "episode_id": "training_episode_efd5d1c6da80b7d7b3cfdac18bd7411ae6a0bade04c99f6f614f149c444e453e",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 12,
+      "source_row_sha256": "00b3a061f3736df77d447405b3b1b086ea6f6c3436ab1d2fbd066312ff21c227",
+      "trace_sha256": "3cc087558df1c1c58ef20f1e1b3b7e532518180211647f298f228540ba3372b1"
+    },
+    {
+      "episode_id": "training_episode_82e5daa3af6f532b3826b7e914806941836319c11fddaf3eef253ede79284993",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 13,
+      "source_row_sha256": "084629bfde133da002f85eb64d2a9fa47855cdabd41f3b9f9c99be39c816705f",
+      "trace_sha256": "2b25b9dca959bda7c4966e86add5a29a78312d8e098b0993f23a405ae76e07df"
+    },
+    {
+      "episode_id": "training_episode_591d0467c1f21fbd34993ba1457f2d7bff7f531ddb1c854d3619bef33c8fea3f",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 14,
+      "source_row_sha256": "2afc5ff0e5544dbdadbff33f67aed788824b415d2437998300624c418acc79d7",
+      "trace_sha256": "784704e5c4cb406c338890dabd6bf04d5df46ca0ffeeb78c2c69764dd1f4544d"
+    },
+    {
+      "episode_id": "training_episode_4c9f64d79ebef0a3f1fd477c118d267e5cb7eba1dea5180febbd1ab72b41f15f",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 15,
+      "source_row_sha256": "73cfe8e995afe81f786daaaef172d305d38b0dc544bc3803f245eead3d90c4b8",
+      "trace_sha256": "a6fdc54f3d0ccf09567bae824939230e2e44f4eda9bfd36700efbbe009e5805a"
+    },
+    {
+      "episode_id": "training_episode_554ce2303f11e8820255d6c554bcc9969300d70e1f873bfcaad2333a8570aed9",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 16,
+      "source_row_sha256": "c31460eb355b3f97a575011fa018720d095b57bc0ff28d686a0650c7a4b99e0c",
+      "trace_sha256": "aafe498d3e792c7368a5c48248fa8d88ecc3451feefcd62bd3285ba72c0c0fc6"
+    },
+    {
+      "episode_id": "training_episode_d542adbfa9f459c9fd721c8993947f10392c0df01ab228bcad90cc6fa38ee0b5",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 17,
+      "source_row_sha256": "e1cb58788596a27a46c45a1f04063021f7f76bf8b0b5a82043036786067c9b8c",
+      "trace_sha256": "7af7e99006f22189d766d4fef13dfbcfe588ffb6a30ce64078e3ff1d9db71379"
+    },
+    {
+      "episode_id": "training_episode_e1bb040df1f190f5b462d1211da2574758a343bddb39bc769bddfd5c8fb71436",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 18,
+      "source_row_sha256": "f1798d7f343cff390aac9fbb9b00cdf63aa9f383063bf465536979afc623baa6",
+      "trace_sha256": "4eff0b6ef0b3b2dd498a823006f6565f592dbc328d0a3d963b296488cd745c32"
+    },
+    {
+      "episode_id": "training_episode_b73634432509fbf2ddf22b6b0fcc90cb511dc62385055c5f7eb284ba1ef89a38",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 19,
+      "source_row_sha256": "c1a52ab5c2ed638302e97a2812a08174ea6c6f9ca778b9bbf10e781eea594f7d",
+      "trace_sha256": "0f01f0d6d49b84eab8c25abb2860c320bd2e1b7dc698f870c01ebf39a8bffa7e"
+    },
+    {
+      "episode_id": "training_episode_877366614bb2a1e42b2bfec44c6d51ddbddc64b16d9b1b622cbf2a0f0a9135e9",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 20,
+      "source_row_sha256": "8dd450bc087d616f3deb7cc8ab82aa3770682348abf1e33172cc95cfe959e2ac",
+      "trace_sha256": "ccb36b437e8210e7fb54a45b7a071166b03236b0085ee9f7d5eca264f278937d"
+    },
+    {
+      "episode_id": "training_episode_ff3f61b23149a7974f85ec801b0389e9a0529871c924b15df439da4a90d90e11",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 21,
+      "source_row_sha256": "1bc425261824efd4a7e89356a6214d041f33c5d3df0a4118353b622b85ba0ca4",
+      "trace_sha256": "9c9caa2cbf4ee7bb52b94869a50424de700e7b879d47bb181eab63daa4a02a9f"
+    },
+    {
+      "episode_id": "training_episode_012ed43f5187f8ec988d04159e7636b3c9fd666e202a6b8b17b8a8215f9038ff",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 22,
+      "source_row_sha256": "eda4739a84cafafec2fd1f1c85d945cf31cdc292070a172480dbec30975128dc",
+      "trace_sha256": "d96707535766d5ac1e2c04580440de48af314a74b9667f825a97a0edd3054ca1"
+    },
+    {
+      "episode_id": "training_episode_c7c58b5dba8fc45442d93b0bff85d5418e54746075540ebdb26bc1cff04ae0a7",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 23,
+      "source_row_sha256": "96f230272c1f76085b68fdb1cf583f5e49719ca8574c344983d72fe3a7c826ff",
+      "trace_sha256": "0737602bd49ec1aa2254889d9fd3636e68a8449e78f962eb681885914e0eabc7"
+    },
+    {
+      "episode_id": "training_episode_de686772412ffd87b4ba0ce090dd0610d9414089ac3a44d42667e87d79adfdec",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 24,
+      "source_row_sha256": "a14554dbffc685bc389710a3d8bd7aa2625f0056511f71a05b8992e128016bc8",
+      "trace_sha256": "cfc9e7727d0e6aa18497abab13a1621d0933c05984181254e0719376fcb8698e"
+    },
+    {
+      "episode_id": "training_episode_73fb3c0f48fdd9fa9b8b51d163b14eaee14f6d687880b410c8b36f1e0c4ebb36",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 25,
+      "source_row_sha256": "445b2573e505ae314d31c9de4843e4bc683a3072aeda5fc1a603dd0a54132292",
+      "trace_sha256": "456f9d30910d320e671cf82ef8bf2404d1045ac78b7a51036af55c6ef9e8ef49"
+    },
+    {
+      "episode_id": "training_episode_e4bd1e88178ca98c69fcf615781fec3b7da3889107c543cf8d6740657f4770ad",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 26,
+      "source_row_sha256": "aab8cef909478b27e781c5e5198718d166f11a987cbe1f93c5dad2fdda3cecb0",
+      "trace_sha256": "e124c18b5f4c512cee78f7b1f99ee0252780bd4ad2b287dc1c8dc75db1b2715e"
+    },
+    {
+      "episode_id": "training_episode_924f8c6d46a8b0cef369e9149526c35f30d570b2dd0423798a5456409702ffdf",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 27,
+      "source_row_sha256": "afa30dcf26883a5e94d3da747ec11fc0f4aeeaa8cc0abb2ce50d18fcc3cc016b",
+      "trace_sha256": "3979e53fb1f76279d9bc7af3cec0c0be64aadaab8ed65203acf13bf3fe8f4882"
+    },
+    {
+      "episode_id": "training_episode_4746378eebdcc75ae45b79e70dcaee6bf0561965be75f1fccca5f650a7ff8de3",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 28,
+      "source_row_sha256": "2323204ba48e464a36e1294bcd532c1658ad21c80feaab2c0cd2486045de039c",
+      "trace_sha256": "115134580eb8a333283083414a352a4c79c1b8d90a318feb5d907fb9b1ce4256"
+    },
+    {
+      "episode_id": "training_episode_18088f063521ab9328f02cf0db11b032082ad0b81dd8cd0971820b92dd689229",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 29,
+      "source_row_sha256": "e2f4b4721b435e4bdd0ab2b0b25e7c8f1061c2b48278f1a1ed916b7052a506dd",
+      "trace_sha256": "ee6e171707a16b4b1728c3f5aa47d3d6f9e75f90266897217ef9e746111f16f9"
+    },
+    {
+      "episode_id": "training_episode_e48ecfaeb5fd7ecd367c6ae9ac0464ead0d69bba48ef543e66b980a2f0c40721",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 30,
+      "source_row_sha256": "43ac74b7774c6fb37f75e9791ecfb979b2e7afee5ac7a53dcf03811377db3d9e",
+      "trace_sha256": "c527e1b7180539a83a83f4d1c95eee07cba0ae9da4e7a464aaed37062363568a"
+    },
+    {
+      "episode_id": "training_episode_fa33fba0ce18bf01e9b2bf86ccab19f7abc368d782cbbc709fa7b71b0e49052c",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 31,
+      "source_row_sha256": "3ed30e53c747f9120afec56f6f54edc7295503c202ff1f24749a503b931c1246",
+      "trace_sha256": "a472c23f2f4623ac08be53b98d0d96317f6200f3980b502cc696b893f668c2dc"
+    },
+    {
+      "episode_id": "training_episode_b3e25ada8d22e5b233befbece3cb28f01307374eeacfcca179e45cfc5c247596",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 32,
+      "source_row_sha256": "fb5dbe02cc3157d3dbeb27efcb11357e0f9bd0ed27fbbf901660ceaca5f63ea0",
+      "trace_sha256": "30cd72e226ab51ab118bcc458b8e6f135f7130792b728d5246c447a90baa60f4"
+    },
+    {
+      "episode_id": "training_episode_7bcae1d2c3660b1c769c192f197fd6ef3406780581db8ecca0a5003bf04508ed",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 33,
+      "source_row_sha256": "ca96a4061deabe2a2ed0fdb57644cc7700ba621a6efba4639d60d72d06932db4",
+      "trace_sha256": "3abc794db28d3de7ce7d955b336f878b53b821f6a4dac240621f87026b24f0bf"
+    },
+    {
+      "episode_id": "training_episode_3b44e4966614248915566f7fff50caf25e313bb11a5b7f5124a82bd3bf585574",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 34,
+      "source_row_sha256": "94ec8241859c7cc3f5f1bc8227ed9580ea167b60bbdfa30e63d768ca4f77e29d",
+      "trace_sha256": "911a15cb6af490c0156ea2e958ef2f09d890e6ec1a4a6f37bf736e02ad95d798"
+    },
+    {
+      "episode_id": "training_episode_b7bb779f6d8b89ea3ceb00f0db4659f2f7242f0960ab11f4c428869422fc4fc8",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 35,
+      "source_row_sha256": "1e1c2e6fd6b1b7841e87519ba6127b9fc7a81354d913d9756613c1029b64329d",
+      "trace_sha256": "9c8298ebd682ab9777b6cfd976ec3b4309c00386e1302881631177ab83416915"
+    },
+    {
+      "episode_id": "training_episode_3f96a7ca882a9315068cf21f4d9d3b4404494d12924353cfa9093a3e8ec8fcb8",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 36,
+      "source_row_sha256": "0a4468af06a8be523afa4ff7e9afb645db1dd959ac18fe6afd98c098565cf254",
+      "trace_sha256": "a8e5efa84a8f1785d1be38e04479b2f50f8e06507d26058ebb92d97fcebde2de"
+    },
+    {
+      "episode_id": "training_episode_b15384078a5ddd51aeb8c9e7e25e4f0c673245bc675504b4451c9ee3033aa047",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 37,
+      "source_row_sha256": "3ec7939bf34dfd44df0471efb07b45b4b6987935c3c6914679d1ec549848e48e",
+      "trace_sha256": "8bcb8458012ea0278c8c030837d6d2552c46b40469e025830e6821d0bd6ced32"
+    },
+    {
+      "episode_id": "training_episode_5ad085ba7264ad167d1b3d892a718258fb8936751ee0a839afe313b4fb154e64",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 38,
+      "source_row_sha256": "6611849392b873c26991ed2dfaaa5c8bf9ae8bea9de13fd62f2b479d8d55c419",
+      "trace_sha256": "283be7c1f5a6b8c768b65a6161a8b2a337be6b4eae327b9d67fded7e55d23b7b"
+    },
+    {
+      "episode_id": "training_episode_1f34c9a45e6be4e00c8511907ac93b07e0a8d238f226aad06bdf70d789bf6cac",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 39,
+      "source_row_sha256": "ef7d11aad509fc46ede3214793f9ca5e2c7b0e9516fab96e0fb5bc2479b5c152",
+      "trace_sha256": "c7bbd0636bb6e4b3321e9d69a9edc804279b2626086d7f45a8c2e24dc431a776"
+    },
+    {
+      "episode_id": "training_episode_29b4d0a70633939630cba3032b08752f4dfacad712ca1295043c55ffb4e82cb4",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 40,
+      "source_row_sha256": "58d38e10f3b5e8aad1152d6b3fcccd92273ad106058efbe0457febaae6194477",
+      "trace_sha256": "c0b392f12eab990f95fe885d75a7118f0b2342c162611482d3ea53003079bde1"
+    },
+    {
+      "episode_id": "training_episode_9df57826aa3d21bf2172934093ba5e0377f590e0adb13c87341042a2c7ea6039",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 41,
+      "source_row_sha256": "7031ef5dc2d6e1bba521ada049f82cc3a1e83c4b05f2c24fa54074560cbadf01",
+      "trace_sha256": "31cb8b549e77336581d1a6d79a8270dde70c79d74d9f143f300499efc6e54f15"
+    },
+    {
+      "episode_id": "training_episode_f9395e8e545c5775b9b952e42ef057588f1b7abe680a9450ca68ede2541f9765",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 42,
+      "source_row_sha256": "ba7542d2365974070a0d4e76fc8dc5f32ca4d031a1f851c93a10e2ccf0d7e989",
+      "trace_sha256": "3b278fb8d38d6ecdeab57fe73698e0f850cf20646eed544eafbbf835902e01d9"
+    },
+    {
+      "episode_id": "training_episode_348b9654af4ada53739ebc637cecf13c347a57d7b958521006681b6ca6d3b2b2",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 43,
+      "source_row_sha256": "618e58381f52b36e6f0b348ca14f1e0b071d41c3cf65a08a6fd1a59d631d5727",
+      "trace_sha256": "3c7e1bbb7342e30bfa548204a2686159d9d967fde7ae9098b134ae6c86f8ba14"
+    },
+    {
+      "episode_id": "training_episode_651e7968d757d800f6daf54c1a7d3264ba3b61edea44d007c384c82273327a80",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 44,
+      "source_row_sha256": "2266550920dc4b39cfc9605da02a3bce6a8ad7698b5d8278af58cc95f6789ca8",
+      "trace_sha256": "76258aed6b19244d2762280df7a7211931031bd11824ac8e46b5bbfd86c37c8f"
+    },
+    {
+      "episode_id": "training_episode_b8a620a6bcf63db77e01e3910cfec0ab946c53502c86678b0d39cd1626be2dfc",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 45,
+      "source_row_sha256": "99f83302735213ebb0bbbf197ed064260a120d4efadcd2e34b89e69ef602d648",
+      "trace_sha256": "a8d17f7ceda7a0a7647da3e86f306e2613612bfb624ae3c5dd5208a30fa8bce5"
+    },
+    {
+      "episode_id": "training_episode_0c3f83415f801a6ddb05cec8b9f1e400f695e9d2f4500dc38146f0638a5afdfc",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 46,
+      "source_row_sha256": "a817228fb364b12bae4a5b7fa91bd907024dc98871aaf59773af4c34c705320b",
+      "trace_sha256": "6994165eef0eff21f6367508e350fb9d69431836b91d9f2734b50acddd2f433d"
+    },
+    {
+      "episode_id": "training_episode_78c272eb2a5217c1470e74bf55ef330aa2a201b41f6c47ab1085519d26ea7470",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 47,
+      "source_row_sha256": "fd758479be977b93611e9a4a13e3f885a69c6c14132886e26fdcc5b0cbc3198b",
+      "trace_sha256": "0f89f141e8d169498bda432ebe722298220af8ce498aaddfb892634c5fb99a8a"
+    },
+    {
+      "episode_id": "training_episode_f774414970b6725e61bf6e64a6e2fcb3958bd4f6ec28501bfe07267be745b185",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 48,
+      "source_row_sha256": "456eeb9afbb5097a85f0bd0ed9a64b7579447be0975b5881c77f78071e25e1ad",
+      "trace_sha256": "ce2b26ab5ba7cae723ce4af90f4551e6f376f328be4c49ae0db102014d54f9ef"
+    },
+    {
+      "episode_id": "training_episode_8d91846bf4874452ca00ac8ec1f9ddd86f73f645dbcb4344d5b942e59a098ed8",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 49,
+      "source_row_sha256": "7980abe18e5ed55c898a14289f62c93cd3c84ef897a1ba3fae3416d7eecaa805",
+      "trace_sha256": "0b18c9861b134637b022b79469b7afedd754423f8728fda588b641c2f743d699"
+    },
+    {
+      "episode_id": "training_episode_ce84a3d4b87ee6143569d49daa6807b3ad5192d14d7a9891087382dc496f538e",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 50,
+      "source_row_sha256": "0cb2c83860c7c416176e9f992d2a67af1aa30483a0fb1efd9053a2c09b5cb750",
+      "trace_sha256": "915062d1a5471f8ae5c2067ddf925f7b265830c5dd0ca9a1f72ece35bf5d2064"
+    },
+    {
+      "episode_id": "training_episode_a65d0b91caca604de331a72b1a5bf07d55a98df7a6ecaa88dd2065fb7fbf076c",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 51,
+      "source_row_sha256": "50a0896b6b7fcdf61f320b663fb049adc2e459a4aaf6a041c22b7a70dc0341a6",
+      "trace_sha256": "899455a79d3c84a6f183efa48c009776c2e7fbcecbd6a64c8b894b66a4d8ae55"
+    },
+    {
+      "episode_id": "training_episode_dc499c1776c85c87f85da22935b8799c049f5896c88eb6721bff58f2ff17bcdc",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 52,
+      "source_row_sha256": "84a27622949b12ae70f83084ce2e744e59446040febdf1de450324af347115a8",
+      "trace_sha256": "863db5e55183211f7c56034ec247e92199ec5b4f684f775a99b5f99bf4dd8288"
+    },
+    {
+      "episode_id": "training_episode_d6c9ab32319124709123dbd5e9b127bee4dc5825a9fdd356034f6b55b3af419a",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 53,
+      "source_row_sha256": "392fb15763d7c1754d198e10ad4003f764be40aac60fc2cb927054af2762b527",
+      "trace_sha256": "f03d3d534be62157fb19df12fa0d7708a75ca42cf35e7d9f9b13d904d8d596a0"
+    },
+    {
+      "episode_id": "training_episode_109abd8c576ff8b0edd829f2c8e4b2d630d35794b35f01ff3b606f98e6763bd5",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 54,
+      "source_row_sha256": "b71caa6db19e164cd84675c16ebeb468ffa7cf121edae49e2da92728df4b2323",
+      "trace_sha256": "ac5a08e81a53a81a4acb398e18400ad6f84c06d318ba9b5cd898d7b13a04b9e2"
+    },
+    {
+      "episode_id": "training_episode_bd7fa1e24af82a9e53e9440281b9b371b8da6c3fb3f67470ac534213c5e5ded6",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 55,
+      "source_row_sha256": "5ffb922d7a22e69b7fe230643f5d3b56ecdcc2cc4eb10972c7c0df8e2e183d77",
+      "trace_sha256": "0523f5d170db872c1dd89799f1f7a38af5a0b1d8c0ffac827df847730ac9f200"
+    },
+    {
+      "episode_id": "training_episode_6a6ac90042b7c499b7922597587f450aeb1053cc6d625af2f735420532128ace",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 56,
+      "source_row_sha256": "c8229993193f65f291c4ff7b250ec65d0b11a82771d491589279d9c076a13d57",
+      "trace_sha256": "1a4bd2145b248adf0a16d3f50001ffbb89f426952248c9a5a737cf8c4bfa333f"
+    },
+    {
+      "episode_id": "training_episode_07ec853eecefed49920bacc6919d062303904dffdf833245d593c39c13c50f2e",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 57,
+      "source_row_sha256": "9556dc8c1f4ec2864f3d871279b39649b574c5e19fa6d2e42617a3c2a492cec7",
+      "trace_sha256": "152184dcbe04686d0931e139c65b56c68df48a9d9f6fffe39e2209a849f99345"
+    },
+    {
+      "episode_id": "training_episode_d2f22d1d9c23bbfcf0209d02d387e74e8b6f0ff38cfb6ed59f2551842adc58e8",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 58,
+      "source_row_sha256": "72e3a49d19db877a003d749c36b1882a86c39e71d9d22875b8cb78b059e8a60a",
+      "trace_sha256": "6f68e2c1fb0d598f947641bbc11d1396b05c860c15270d626235868f267ebd55"
+    },
+    {
+      "episode_id": "training_episode_7264155a8503191849ce0e4532129c372aa56ecedd4bd6a78582577d22e945a5",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 59,
+      "source_row_sha256": "6e2bcf9c96ce2bc71da9a2adfe5ced165400e49b523dd0bba2958ec00f34f074",
+      "trace_sha256": "e3c27d78eff574928091151caef92d395c14923d6e01e055b8e1c288e6c7e23b"
+    },
+    {
+      "episode_id": "training_episode_ccf38a43374d62a6bf50db071cb9219751074ab5446d7ddd293d6a586afad2e3",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 60,
+      "source_row_sha256": "d067ea2a59001aa13a2a3fb28d5eb859ba207b3dc40758defdb9b4b29b146808",
+      "trace_sha256": "a8107b80a08ce2076b51bf1c8455d0f9a35e4ea21576a1cbdfa2c49cb9867d02"
+    },
+    {
+      "episode_id": "training_episode_8c05fd93a0938d6b73d2402740f34508ff3a5da897966d2a0eded2a273dd5ba4",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 61,
+      "source_row_sha256": "40f1da142399314c2481fc6f69d6281ae1035b0da9c9bcf6520a88972b77f474",
+      "trace_sha256": "98315ceb78814c161d50f866895db382c8c142424cdabf4611d6cbfcc5f09445"
+    },
+    {
+      "episode_id": "training_episode_84b4fc540bd9380bb77acb500724f0eb4ec1109848ccfb4e005bef69a5468a9c",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 62,
+      "source_row_sha256": "db24cdb3088d1dbecc52f59d736a2cc50a20d4f1bd26ec172bd8af4ff5cc1a37",
+      "trace_sha256": "3db7507b84552f224d79dd6fe5899ea3cf9b47040f47d1e6e10f45d5042f166f"
+    },
+    {
+      "episode_id": "training_episode_68a42a5954f2fb01931194bff611ed6354276857cc77653edc110d3da0a20685",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 63,
+      "source_row_sha256": "fbfc892495b39da32331ad5aa2007547610510bb72604281b9369ecc578cf550",
+      "trace_sha256": "cc392587054f36128521180367b8c1291c8fa85ed1a15f49ae1619ad6b42a862"
+    },
+    {
+      "episode_id": "training_episode_df0fe69010a0d4e5685e2858b50eef1fda0aff5b6b9adfc7798865f06ae127b7",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 64,
+      "source_row_sha256": "554cc7eabd6f4819566e14383d5b180be9603aabe8ca6d2a3c997e169d6a58b0",
+      "trace_sha256": "8ca3da14365f6c95fefca7c603fb173fc8f350a86c96ea9ccc4b50dc51592048"
+    },
+    {
+      "episode_id": "training_episode_c3f42443f6e23d57e419e8c5a8052ae7d97712329d3786e8c73a487c99119d55",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 65,
+      "source_row_sha256": "af220ca3d62f169e938a37f4d5dc996368a451af0cfa51a48cdc9d0bfafbbc36",
+      "trace_sha256": "a9c72ad26f41c2818ab7466a8c397f2e70fcbad86d247df0bdc89c5b86b5d22d"
+    },
+    {
+      "episode_id": "training_episode_88bdea3433c1f3c5d211fcb2ac75c1b7d2661c18ce84dab145b31bd21d05f456",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 66,
+      "source_row_sha256": "55fce768c638f54d2b36bce9de5648719b325ecad6131efb4b30ee66cf306970",
+      "trace_sha256": "92b3842aa0d066dd56489c5bed19202fb8bea44a33a716ea0c3e9309f386e16c"
+    },
+    {
+      "episode_id": "training_episode_448f87d44ea314d254e9b53b41ba78af3ae6b7b68bf343a309366412bac36bd9",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 67,
+      "source_row_sha256": "918cddd82f703994462a36bfc7513bbe13b1bdc9be7b1e373dc7831ec4b3ff5a",
+      "trace_sha256": "c8bbae0210fa67c1c8fdbb73a2c548aa9526efe590eb35713d43752b9ffc8028"
+    },
+    {
+      "episode_id": "training_episode_c424ac14abf9b674a78bdfbb4bf205f236d531137970c72dea24fca4fc3fea2a",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 68,
+      "source_row_sha256": "4ef886e277c96a94ceb8e855bc4870350515530982d40d51057006800b761f37",
+      "trace_sha256": "c7c83b52e1d80d4173c12a4dabd5d9c2d8697bd073d74717ce98bd84c19e55e0"
+    },
+    {
+      "episode_id": "training_episode_b1151d27c09ea6ccc6e3ccd0ff7955010bda448b8f2d7b6aaafcb961d13a4cde",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 69,
+      "source_row_sha256": "0fc7225ec9c887b268e67b5100132a2ffd1e6e655bbf1dc8c999d5991c9a7b91",
+      "trace_sha256": "596722ad1c8492a9b7fdd9d34c2164e137931b50afb56658ca14cbbd5c11398c"
+    },
+    {
+      "episode_id": "training_episode_7877d53f578671ef985b12ad39a8e47da9ae9be20552ac2758e0ae8cc7eb6bb2",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 70,
+      "source_row_sha256": "6fdf268dbbdb4f9f60c7509e868ca0ba64efb2bd2092d7e3aca138dcc1f12204",
+      "trace_sha256": "74e24e863eee62e3847e9d954a10d6d963c773393b40a86ae5ca20cf91ea98dc"
+    },
+    {
+      "episode_id": "training_episode_0d19a210c2398cce2a818da7064b0960f93feccd572ad2816e3611a82e75d9db",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 71,
+      "source_row_sha256": "8189a14001f9fc600429588ee0b6596ae1f42ad4663dec51994d3fdbcb352570",
+      "trace_sha256": "dc13a4a54334b063b87a9c45f5bd06fe3ffbb84902f8cc0e6f980b0b1b7750b4"
+    },
+    {
+      "episode_id": "training_episode_840f668cdf5481742f44e1aa44bcf81fee8e0f64c7976b84d3add1988d989666",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 72,
+      "source_row_sha256": "199845f60413471d5fcb631732c69b854fedf8e151cebf3aa8e1ac827d093880",
+      "trace_sha256": "921db5f929fc9b642fe06e99b096994d7e12fe2863b7db7c4897792fb2543f49"
+    },
+    {
+      "episode_id": "training_episode_bcdec32518a98c2c217abf9e645951291db9989b44569ab486388ace7f151440",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 73,
+      "source_row_sha256": "47d649ad1dd0b57bb72e377fc193955aee2afa995b50ba25f02610150f2da4b7",
+      "trace_sha256": "59635ae5aeb54bcc7551d49dc9131edf00e84cb894ab6e5fbe622a869cede6ec"
+    },
+    {
+      "episode_id": "training_episode_e47a75978eb3382669790bbaad97fa3b60488c45d024244dfc650f84168987d7",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 74,
+      "source_row_sha256": "4392ad6400fda19f9fb229590b9869fea5053af5c61993741835cfc7b1c3bf9d",
+      "trace_sha256": "ac6843c69329c8fed5ce20eeac507ffd5d28883c1f7bba60f1f35fd64e144795"
+    },
+    {
+      "episode_id": "training_episode_6d92cd5b9100404224f5c7f719ba41641dfc8f1dc0057205de87355d97438730",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 75,
+      "source_row_sha256": "c3696c438701442d04c93c573c86f3f96e8f3832e9d9e437af6f6ba403fc71e0",
+      "trace_sha256": "f132560f51320fffeed3b68bef4b326c3a404f6997184bf511029ef19d6a25ec"
+    },
+    {
+      "episode_id": "training_episode_278229f18e5f446abf58bdd17db672248cae5cd86bc3a361c09c832054a41e5b",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 76,
+      "source_row_sha256": "67afc5b699ec1f464a19cbeeab0aeb663c9f3ff374f368deeb8351a7fad04d07",
+      "trace_sha256": "d90f205cf78132c36d6d401b7b50205dce906d2cce0be620757faa8fba327367"
+    },
+    {
+      "episode_id": "training_episode_b260e5a83da905aa0dd8f226c510f6cfba8fedf94067a12693e6a5ef77337343",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 77,
+      "source_row_sha256": "4299a1be7f67ce348d507a30c2e0f177c2c739a16d6a62ee4a95eddb8057830f",
+      "trace_sha256": "d44e65fd9634ff7fc1b741e591beb9598b2cad98c2820b8b6c95ac628185b8c5"
+    },
+    {
+      "episode_id": "training_episode_3c337468e1d6ff6bb74b699056824b5909cb0e2c9123e3a123fad5f0e6e91085",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 78,
+      "source_row_sha256": "ed2f07f9af07d3e87971f46004c393b680c7e1aca739ae3ba9a32d42b0303809",
+      "trace_sha256": "4c3842bb5ee0db219a94a9ba9c899fe78f29c8ecd0fedc121011b8543a5821eb"
+    },
+    {
+      "episode_id": "training_episode_dcd8bc5b4b798fc05ff9d3496527efa796c531b6910a7622837d8dd14819bb33",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 79,
+      "source_row_sha256": "67db85c7297566e5664412cdb9ee9535e8fbca54b7457001e174ca084fc0a84d",
+      "trace_sha256": "5c650bb7b4aa6507cf133c5da247919795dbe924fd7b12ba4da76265ac14588d"
+    },
+    {
+      "episode_id": "training_episode_b66069d5ffceb1e04511431875e0eb36203fd826b2f0d3fe19e700f65a4c84b2",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 80,
+      "source_row_sha256": "d7e1113a588ecd9d1ce4dc5220c21a5ea3d2dc1d10ff799e9d02a6199f7141d7",
+      "trace_sha256": "c3b3c05a82ca1ce1c44a720b3018a22ce60fea5de6cd6461e4459db8c581dead"
+    },
+    {
+      "episode_id": "training_episode_e43b8b96d601db8fe7d190a6e8ffc0fefaf4494fc82a4bc00ff730a2999ac90e",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 81,
+      "source_row_sha256": "e6a3be1c92ed4493cf36a6e81ba415ba8113c5acd2378286526859499bc02e43",
+      "trace_sha256": "39a34f0fefc653654a65dc320b1a18af47cda4a6d4890393565cf0f4e5669b56"
+    },
+    {
+      "episode_id": "training_episode_1bb9572915da93582ff4aaf6c1211e8908a365fa86ce612dbe79c16a45323e2a",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 82,
+      "source_row_sha256": "5bbf0735c2c204df6ba9a3757e8d61bc3ccb3716bd106956db57d87692ece3ae",
+      "trace_sha256": "0c13ed03b90caf42ed4c21f5e90922e5482a76c253ea38a65e6ace4bc0d9130f"
+    },
+    {
+      "episode_id": "training_episode_fc0f2e81b55548529eefe98e611f676a9b1fa22179d7669b3d422748c49243f9",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 83,
+      "source_row_sha256": "c372ecf468e856abc8529aebaf4fc63d3e4f7b461989ed546547b7a76f98700b",
+      "trace_sha256": "e1afa45b5222078f11bfbb84fa53ff2e6735cbab3ca062faaf055276c798e44c"
+    },
+    {
+      "episode_id": "training_episode_b48c095c328d5a46edbf80e1d7cb388279ff004645dc9da71220d10ea641b6b5",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 84,
+      "source_row_sha256": "275b490483080db75aa79c2aaed16099ce0d3131c37ac11cce03ff4e930070b1",
+      "trace_sha256": "12b30940637e6dba652a3df025dffdbd467cae90606dfa1110bb271d44150e44"
+    },
+    {
+      "episode_id": "training_episode_8f3df038d981f2d7c742c9a91465935ecf47255fe47846ace844f161e76f3d59",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 85,
+      "source_row_sha256": "d8c86e4e180ed1b3a2c46bf1d63332e51ff433eaa5b67889f660bdfaecb893d2",
+      "trace_sha256": "a2ae103301839ab3f9834b085c6c53a5b188805b3b8f630b98e10eab00a89b2e"
+    },
+    {
+      "episode_id": "training_episode_cb374a92c8fd15c7a06ca48d61cb907756b2f39d1730dec32df92b105e960fb2",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 86,
+      "source_row_sha256": "98f2e967273d6c4b950311f7786d44bdb6bce12587650e5c82dc04b2d17dcbbb",
+      "trace_sha256": "fdd134ad43f6cc7dedbe4e73cfe4aab111dbe5db4610abfd34632151ac6f5fe5"
+    },
+    {
+      "episode_id": "training_episode_3ee3ed230b052881a1c534c8591f84e56075abe2d491a468105ff6cd8980cb4d",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 87,
+      "source_row_sha256": "4258136ab0baead5f0cec050adedfb1d42a8056cc8774e694fc954030a6eac50",
+      "trace_sha256": "3df52e81f6de442e578e7d6708f7557edfc3a3b7ad9a8fc71e5166754d2b4319"
+    },
+    {
+      "episode_id": "training_episode_3758311f8306457d98b9d5e002cd477748f963396ee482372a4527b6ec5ff58d",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 88,
+      "source_row_sha256": "19252a1e24db47ec92a89d1047022b0e3b0e51b58a484e4c4c30a5bb78b7fc55",
+      "trace_sha256": "12904dbb47d76e6b3411e68dacab88e3fef4c7b89e19bcd60064382b90d25016"
+    },
+    {
+      "episode_id": "training_episode_a418af6b00641ff79b564695c4e15f0bbf586e45de0a58b6f83172dc9727c768",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 89,
+      "source_row_sha256": "3acf50caad256bc288f1d38980970abf0128ba8aa375f58e2b80308ad510e6cb",
+      "trace_sha256": "e98fc32ccdf600cface5fb6eb1d0ca74d58da2307934070923ac5e6110560f47"
+    },
+    {
+      "episode_id": "training_episode_d98b834a74627038d16a72191d1a92e02ec9ca16e7c03a56800c1e7f566c2dc7",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 90,
+      "source_row_sha256": "2081295dc6c5290968bb7277269f3a00194d7bf5df5bb07fc5c373132627cd44",
+      "trace_sha256": "0ab8f8f7d4eb4b7933d8efe3647a9659e49c2d8e4ff510616ff122ea70d840ef"
+    },
+    {
+      "episode_id": "training_episode_fc7e019ecbe2508574d568b60b1804c5b812c17d76cae383ade32ffb3b7c2a94",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 91,
+      "source_row_sha256": "9fb9cb17d0fe13312a3eef1c07c31b005c0b72ca1a98b50844dbcf649534fb03",
+      "trace_sha256": "7a2bc525be8f19a3dab8ed2f4ade5f0380de9f84136b4bcc5f537ea16ebefeaa"
+    },
+    {
+      "episode_id": "training_episode_9ea286eff85c3119bdae2d4762bca79f8d1e74ffbe70ce840f7b622bd9c5d7c1",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 92,
+      "source_row_sha256": "d90b7103b59f2cbb0a2fa0ea774c639e394bca7a3499a9327f34e06938c12302",
+      "trace_sha256": "8517a11620dea646e92f709ca1f053d36c529b312d9d94db1a32eff62c482cda"
+    },
+    {
+      "episode_id": "training_episode_00c8174b798cb9ea04e095566a74c6004c26a05f8c1dc7c6d85035a00d0615a1",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 93,
+      "source_row_sha256": "26dbca6dc30b801a85f24a5448aff7cd9e0f6c46debf4eeb4443e14875881efb",
+      "trace_sha256": "064cc572520857f8582fb31a75ab3f9e3a4a8a010f48081f13f8ec51a46d3ca1"
+    },
+    {
+      "episode_id": "training_episode_29209cafe4b478973e73784e7cffe8ed52307ffdfefac9cca2b9a994ad3bab87",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 94,
+      "source_row_sha256": "71436b1483c88ff77bd1d17cfb1b01f70074a80e97ad3c8624c6e7e0e66800f8",
+      "trace_sha256": "817a72194041e67da1381495b808555dd3ab970359e52db9175ec5d9b85f5323"
+    },
+    {
+      "episode_id": "training_episode_ed1b1f437be0d3e1b270d76899f3d86ad279bbc60adc2b91ae2e3a89d0251e61",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 95,
+      "source_row_sha256": "7eebd1d57221fc5a48da56a768f1bfab3564577e4eadf5a30651094793d5cc4d",
+      "trace_sha256": "c001184c21b0b3c555c20284f3721e7aa4b31cfab661528c4af13df72b36dd7e"
+    },
+    {
+      "episode_id": "training_episode_4dfc0b8a5ee289baeb9ac59fc025ae13ad45f5b2029640bc923fd0614f3bc09e",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 96,
+      "source_row_sha256": "70014f737113d02ef9eee9bcce0000c6c914eed640e826704ee3cb3b5650613e",
+      "trace_sha256": "781886e9b34e108a59071fbdaf1c82431f6581919eac3dcaf2563587be63de82"
+    },
+    {
+      "episode_id": "training_episode_7a17c3546947b53989657a3f07325bafbd1131240fc5a5f7504ad7b63fe617a7",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 97,
+      "source_row_sha256": "2f8b2c797fcc8a5b648d84cbb2facb60b8c6eb6e80ef8a88ea7080b20d9e3168",
+      "trace_sha256": "395ad4dbfcb19a32bd98cce6713b96def4b9bad4145e7bfd029f1e2af2f39c91"
+    },
+    {
+      "episode_id": "training_episode_a524da309a5dbbe437bbff9b41702c977883f746269e5b0815d8871f21eee6b7",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 98,
+      "source_row_sha256": "06d87807657b11f422f135645b10a331afa547409fbce5049a4f2ddd70dc5a6f",
+      "trace_sha256": "5a4cd8d244fe85026a97cc7d1386c58d61877bfc36736845eceef6a05452007e"
+    },
+    {
+      "episode_id": "training_episode_3f3846413c0dd7ae9afa3176a8e4fb392818564bcc13613d7b6544d3bd542df5",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 99,
+      "source_row_sha256": "3e8e68c61161289d471342247f571b14ffebd9bd52c4ef6a8872d595461add96",
+      "trace_sha256": "a1e52c9fcac6269de4d18f4aee371abafffd4ebdcdded2b440289a4c3bc3083d"
+    },
+    {
+      "episode_id": "training_episode_0961384793315e496673618a6a79bb218d27491dc2976049d96d5eb9218d306e",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 100,
+      "source_row_sha256": "0c18663aa6aabec17132850e2e676f0105bf2667fdaf9fab034702d2c81e2922",
+      "trace_sha256": "b4993fa3276aef860a489b753fc5fda6f2d9b8c9aec288ec0709fc0fbb0788a7"
+    },
+    {
+      "episode_id": "training_episode_e01de69f95a8b49889889c7814e3647baf32d219965bae74ccf2f0e806541dcd",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 101,
+      "source_row_sha256": "f2661a0bdac50c441c0837ce167f2197557c9b5506443df3193672cd0fb06f1b",
+      "trace_sha256": "ba427fdcf7e4e7a3f760ee7dbeb13e47377c3fe61b41b6d4337d41c884a8ad7f"
+    },
+    {
+      "episode_id": "training_episode_6def0839e10e9099776b43c2b581f64527368e5d4caf770d094800378f796802",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 102,
+      "source_row_sha256": "51ed8379feb8c75c12dc9a767b902477fbafde27e48a6c3b9caa3941c6a0f30d",
+      "trace_sha256": "8830247390454fa769904d1ddcb823f30b2cbc4f0e10d39a3e89fe9015c82326"
+    },
+    {
+      "episode_id": "training_episode_8cbd34c2ac7d99046f175bda0607be8e465562aacfbc31490a1a83148ee68308",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 103,
+      "source_row_sha256": "d61fcf1c2009219636b9e56722ad9f5e72e9475f0e386a03957c7580b714b3b1",
+      "trace_sha256": "b61d3ffc5e91c84467145c50bea73098999ac63c807ff180cd265f293fda21e8"
+    },
+    {
+      "episode_id": "training_episode_edf0b5d0fa6ab289adf0ddbe3928399f58951e798698054baf8f164673eed119",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 104,
+      "source_row_sha256": "5b184c07f640cf81fb3526811833d63468cc9b12fe256344d26beb4a2cc77e2c",
+      "trace_sha256": "94094bff5c6562e33a03b9c81b850b93c7594436299933da0e9f6b5709161987"
+    },
+    {
+      "episode_id": "training_episode_feb9f5dcfd56b414c63e13596ff14d81212f6da386d6e1c7b62fb845e5fd8147",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 105,
+      "source_row_sha256": "6cf651e9aa1ae3badad8ac170c484ab310b023cff8c45343544f7ae495155552",
+      "trace_sha256": "92bb9f5587672773988a46227b0fc9ca2b9490e02ec168a2a5cef11f5ba3ba01"
+    },
+    {
+      "episode_id": "training_episode_7fdc630abaffaa6644a8928f26ff981aae1f7cfa3cf3b07d2e01e5426e503d89",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 106,
+      "source_row_sha256": "4df75c2ec70af6e052da054640ee49ebba5bc38375efacbfe2838788c2c4559a",
+      "trace_sha256": "4333d99132d1c6684733f1313347ed3d904fa69ac3e4ba792efc6a6a103e7c70"
+    },
+    {
+      "episode_id": "training_episode_ef49525e38e55650ffb2434d19b431277dac60694cc36671f06ebab661227b8f",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 107,
+      "source_row_sha256": "8f04957e7b24ab1fcb1cd24c046e2ae589afc91ffa98dd1821bdfa6d456335de",
+      "trace_sha256": "703af285f66515d64e6b9920b6722a8129fb75c930afd2160fff7a5d943f5d40"
+    },
+    {
+      "episode_id": "training_episode_34e844abbf4f8ba747db4aa9973d8fd8bf39caa31a6080eda842826699c3f0ea",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 108,
+      "source_row_sha256": "e661abd8bd317ce924ecefea810871fe67e2eef21c54edc670d0b0d336a866c3",
+      "trace_sha256": "4a63c5cc95868e026c0c220fdc842c4e6e494e30da84ed4fcdbc385ba3dbd05e"
+    },
+    {
+      "episode_id": "training_episode_3042ccf88f3913dc37d074287181f4affa9f432219ab8bb8f56332266c14ef10",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 109,
+      "source_row_sha256": "46ae6c10dec185045cb055b57edd8ecd3a5ea7806c8fbbfa12101432129c5d92",
+      "trace_sha256": "ca6d0e79a8acf8230862abe117a2a74a2b19e80e86a69eb8f210544e3c0bcc65"
+    },
+    {
+      "episode_id": "training_episode_735a90a6564f520c4a0e2ac1d7145b215f0ebf4ca6d0623435a2146401767f7c",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 110,
+      "source_row_sha256": "0f773ce89b51f8e1fdd04ecefbfa15d17489880a42715c8d3a2e92739e3906fb",
+      "trace_sha256": "823a9be4bfb9275f45c93954d5326b49d9c24b3778cedb26a6d318bf57c07a5f"
+    },
+    {
+      "episode_id": "training_episode_463c5822c2f602bd33f8d6da6a4c4741a4b19c83c726a5b5425bc39ba191339c",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 111,
+      "source_row_sha256": "fb18af8ba10f074764d429a3d59d9d8a6d81a278ece33bb9b7bd4cac35f81c3d",
+      "trace_sha256": "856ef7c8a4141c59a97e0df935ed45f3fdb407da7da493a587fadb2ee743a607"
+    },
+    {
+      "episode_id": "training_episode_4b48a92ad13724a08365448112b32c13d9d7ccfec168bd4a7e91990d1aeedae9",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 112,
+      "source_row_sha256": "8ecf702c6f126e748c5e2e03dda062cb7b27e58f01cdf355b1efb9f28bf7f4d7",
+      "trace_sha256": "77fff00ef333f63fa060a29c59f0e5f11d5d81c932f9c6906fd4fdbda3f52d47"
+    },
+    {
+      "episode_id": "training_episode_f2efc2d205d8009afcddc6255e6f0fd26be5d0fda71dcd44cdfcfc111f286a39",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 113,
+      "source_row_sha256": "9e26733d1f47ee160a67ee1e08c0ded2001ba6f7c0f5029f068215d38266bfb4",
+      "trace_sha256": "16473d0d04e0e30f1e3b924db53f83e7257d4446e46b97ea32933ef101c4e3c1"
+    },
+    {
+      "episode_id": "training_episode_f4c278819edc4a0f68c9ede03b6f13b0e8896aff1f39b0db0dba49c846504fa6",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 114,
+      "source_row_sha256": "b16f70f9c735c80662b5acdc8002be1ae81a116b62c2254f692104a3f0a67f2a",
+      "trace_sha256": "d03e4047fef104e8df8788171fd06aaf9c8940ccc03cab02cd4f95ecc70cc44f"
+    },
+    {
+      "episode_id": "training_episode_35f0131fe00eee59b27408572777a596578032dc6fbe9ea8ecea4fb2f865f55e",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 115,
+      "source_row_sha256": "c016134c5543246af83dfd1f4845b74b80a21fb242a7be07e3d19bbba289139b",
+      "trace_sha256": "673ea98a2e8cf04a9a2f8e8d52466dbdc3aef86901af357711179db4e38d821e"
+    },
+    {
+      "episode_id": "training_episode_fbb0fa0654059b106bda2aa4e0d9d70e2a7fa4359bfc64279fec755170420dd0",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 116,
+      "source_row_sha256": "7b04f85470801262acb7a4e22e40d3ecd41ae13e721f4df727766a5b0d5534f1",
+      "trace_sha256": "800e340b252580493db22ea759a92c926913c6a84cb994cb0596a0d783ce3de4"
+    },
+    {
+      "episode_id": "training_episode_26b9328b23d0bacd94fd4cbb9cc5a28a92e464f24b5beddd5cf9968a91c5e4a4",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 117,
+      "source_row_sha256": "0267b50625df87d9f6745443d0c2d25c5feb7060a6cc2a82fe881e3d01fc2b7c",
+      "trace_sha256": "ef4f3188b3fd20cbd84d545f7f70afadbbaac79ea710b18b3ee8e8aaef680b16"
+    },
+    {
+      "episode_id": "training_episode_27d9963444765e1d3e966986ec55b41709b77b71e888d27a9adaad7c13749663",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 118,
+      "source_row_sha256": "4c766af0118e94e0e55a5b195ba79d8620fbf60887dd3f84a5a5115c975d954a",
+      "trace_sha256": "a5ff0b9936dc152380fc8d30669d9e8ceb7e3698516aa14ef2a2e0f7bf90d18b"
+    },
+    {
+      "episode_id": "training_episode_de0e6c7d972096f491ba9490d3404df27ce26aea8e897b5e1cee6d5497c56aed",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 119,
+      "source_row_sha256": "16a0c133f14769a346a6df273574d461774a06a50dfe00b704e16809f083c62a",
+      "trace_sha256": "b9cfc049ac6524f6ac87ab6b6f2467a8846bb5aeca275e94b770d75581b0d79d"
+    },
+    {
+      "episode_id": "training_episode_2cc325a223064fbd5450192ebaf3bb841f1d1ab55b1f85189d85a96a4a281c41",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 120,
+      "source_row_sha256": "7493bdaab8d73a1660f9aa2694dbbb9b6d3c9985cacf011978fb657885c1b68a",
+      "trace_sha256": "97052a9793a9c0c683287a4b1c5b9aa0af96620231bb36181371b23cfa0dcef7"
+    },
+    {
+      "episode_id": "training_episode_e4ee308c4f1d77b1e160b63ecd2eeb338160456e5230e1c374d4f93f95b0e4de",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 121,
+      "source_row_sha256": "d189b168324be25f7b6b8411e90a83c96657e67b427ff9a5bb548415dee5e5b3",
+      "trace_sha256": "b88d9d5ebbdb182353dda2984a1ca4b83f9fff456ecac7bdc17652ead53312df"
+    },
+    {
+      "episode_id": "training_episode_9cf821341921891b9d71e210017f5b7c628b7e2c8bd552096c2b645ce530b2cf",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 122,
+      "source_row_sha256": "004bd73f1114baf51c3aba483d976e814ff882db202e4b16a4d71822d41c8ff2",
+      "trace_sha256": "8f6f1cdfe8d8cf1f77d88526b091257375d5f0b4d7b198feb9ae8cdec794ee51"
+    },
+    {
+      "episode_id": "training_episode_7d44fad6d180ede2082513b0e04058a810a17f0c7e7f89947f4e54bc69149fb6",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 123,
+      "source_row_sha256": "c18a464351f2c611297b61657dbdc14b12614b1bc838572e9cf4c0a53eadc7e0",
+      "trace_sha256": "7473329ab5ab8209279f1171536330a7de67f2576a3e2ffef94433353d9fac9a"
+    },
+    {
+      "episode_id": "training_episode_58c9aecb49526517e8737e59049b78ca9d134d5327b79fa3d832b27fb691b427",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 124,
+      "source_row_sha256": "1875b7115387687bc3b8fc52dcd7c0d747c2b5fe39120a16b88481ced2123f5e",
+      "trace_sha256": "848488050a8870b6050a4e0d91b1c38e0fe59dc3394800ae0dc727d63e1fe390"
+    },
+    {
+      "episode_id": "training_episode_e0852cadc51cfa380badefe0245fd8305f4db14b35109e00ebea59dc2fb416a0",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 125,
+      "source_row_sha256": "e112d5f3f4ca6b2d0c92277f689bcea4e03b05e6ecfc7e63a8a06485c55ce9a9",
+      "trace_sha256": "553cc06714c9ba18c992c2877978685b0ff393657765991f61d3a209a967d980"
+    },
+    {
+      "episode_id": "training_episode_22aca0deed79d4f6a4bd20f1a4aa5e6847cea33de996d606f0f9cc1ae5aff627",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 126,
+      "source_row_sha256": "3e53f5555e1fd350d4b759758de393ac9364c54033e24aa34327af1263f4bcdc",
+      "trace_sha256": "55665e841feea5359854e4c5e645945bc35039b2baaba2f11adc36970cca27fa"
+    },
+    {
+      "episode_id": "training_episode_6b94cf69dbb7c970ca5a529411071bd9630006258f2cc0400def6c46ce593ace",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 127,
+      "source_row_sha256": "806d442c1e34ddfd6a96e144bd0ca7517bc45117822374d984ec8c1837e24690",
+      "trace_sha256": "2ee83cd9fc8aa6acb8833ee0006f3b8cad1c6deb4f9ad77c57b6ba01115b0a2e"
+    },
+    {
+      "episode_id": "training_episode_817da7e2133b52c9fc005837f3ffeb8c5fede4faae8cc4f295608915cf7155a7",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 128,
+      "source_row_sha256": "d926e3b47a924c09c611f4245120c51f2f6080f0dc0fc644d9aa77fc8e4d85ea",
+      "trace_sha256": "6e44fdfb4696c9b92c10fd84fc4b3a62af95bbd08fd2d9b3e4ae4cc4afd1df8c"
+    },
+    {
+      "episode_id": "training_episode_971aa3e58f7f062642dd28ef2f818a5eeb5239b2a49362435ba38e564a3f42e9",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 129,
+      "source_row_sha256": "91abcdf04ee120d71f80c53a8b2fd3ad2fd0176ef60ad0b36b159df399281301",
+      "trace_sha256": "3c3825b50aa75b965cd329a1165812307dd1a12cc69b16741582452499234a2f"
+    },
+    {
+      "episode_id": "training_episode_4ec7d5de52632d50f6f584459c562d178d6d048fd9befc80fd6872e64e4d79c9",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 130,
+      "source_row_sha256": "78754186a20f1581486450a6dc11aea7cc6d763fdce6cf7d1435add68b7bfd4a",
+      "trace_sha256": "9738b7267720d20bd170513c1388e34e8026255480a82506ff046b5c41e2b912"
+    },
+    {
+      "episode_id": "training_episode_26806b02d1d89528e0dad61f2025399f62c99f48bb140586bce711ed3339ecf6",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 131,
+      "source_row_sha256": "d1e8067a58f3b0fdd7ce7ab32f37f617d23785dda360e9e52d20c28a7a0c4d0f",
+      "trace_sha256": "b652d2d6d2cfca5a22477b75666ee91edad7d4f3879fb3ecaa954f09af98aa2b"
+    },
+    {
+      "episode_id": "training_episode_cb51348d6e42a9f807fc2c3456ccee9227fac6b5f8f5cdc1797b078a6f4e53f1",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 132,
+      "source_row_sha256": "180712bc88b99a49f3b01d6078ba3b9fb95dd767d53ae4f4c28ed00341985865",
+      "trace_sha256": "1307440dc1c159ee978fe9287c36a6acb3f8c2736109b5a4fd5fbb0143bbbb2a"
+    },
+    {
+      "episode_id": "training_episode_b7516404955028403055240ed37614c22a92345ff3cf00987d1102fa5d75797a",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 133,
+      "source_row_sha256": "a430ff15b6c324e0447cb8ffcce46479af6a251c2b6e4ba751d5633fbfd22e88",
+      "trace_sha256": "9d167b4ca6a8327d3a81d1c2376f1b3313ea68b7bd43b857c9d44e0757e18a6c"
+    },
+    {
+      "episode_id": "training_episode_7a9f1d6f19f03e213c2f285a295de80f82f04a6a2c9571b6e712b5060b997fae",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 134,
+      "source_row_sha256": "39001cd4807abef42817c090b72f9cad6c5e8939ced7f9fc18860a0bb20671ea",
+      "trace_sha256": "72b2804e5af6cfdeb145cd8857c0b9c578cb2cabf5a6589b248dbacb8ab99ca5"
+    },
+    {
+      "episode_id": "training_episode_4ea7029c586ca3fb2620320d5e18c42753dfee1dfdb3c71f9a92c606fdf90fd9",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 135,
+      "source_row_sha256": "121743ab9a35085832d046f9e022b69c3c42e3ec755fb859d349e627e92851d2",
+      "trace_sha256": "00b26e8805d1e3f552c6125ec6f70bef7c6ee77922690ac8de061abfd6182d3f"
+    },
+    {
+      "episode_id": "training_episode_8277d2c4cfa126db0daa7749d5129bbf8ab4c1c6c3b2242cb4b20f539691e287",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 136,
+      "source_row_sha256": "b2b0e576399775b8eebb5fba6e41820f47e3009bac7d5f74cb25e6fd3ea8b90b",
+      "trace_sha256": "70f9034f92fef15d30e294d92eb3f0ddd86fdd1458ac42c07e07c1078b00501c"
+    },
+    {
+      "episode_id": "training_episode_9789e523d712a70402b7cad22d6a5c167d1092e8ca608b42ce086062e2d456fc",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 137,
+      "source_row_sha256": "2efff5305a546fd1ad192afde7838b91f19b0f3de9f723f0c1ab94873e5ff787",
+      "trace_sha256": "2aa8b6f36b51ef0b837a835fcf4ef8e4e394962f784716cacffc27e63a9618f0"
+    },
+    {
+      "episode_id": "training_episode_60dd0fab48f37216faefaebf03067e9101c356c99fed98e4050fe041aef3d6ad",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 138,
+      "source_row_sha256": "e1e8c89208ef19a92efa56418c8a0b3469e57713bf195fceeff2f7aa0bee6076",
+      "trace_sha256": "88c59755f38f98029cc429561913dc61066aa72f2a58a1beda48a7680ab5f7e5"
+    },
+    {
+      "episode_id": "training_episode_24df14a0ee5d73252c8074c93594f83ca44670409985cdda4de26fef525a2afe",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 139,
+      "source_row_sha256": "f4f68f0378fc08b575a34dc32f33cc1accfd515b6f593d4cc80a394c98adfe45",
+      "trace_sha256": "ef5ee7345861a34d2f3bcacc96a2aa25dd91211c96c544eb2f3786b17491e6a2"
+    },
+    {
+      "episode_id": "training_episode_d7633558b6aabba553ef0420e2af883d843d843453f4ee2c5a53dd5c5e98c874",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 140,
+      "source_row_sha256": "6de67475487e0e9df5da078217c329104d2acc1de6299e966a261204aca98a28",
+      "trace_sha256": "e3b78e252af23d2d69c921604eb14aca2ddfb507b0cf7125677141f6e10d3359"
+    },
+    {
+      "episode_id": "training_episode_dabf37eafa5d0d17a4ca23c906d3d471411fda1c5676a7559c3f7e980060b260",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 141,
+      "source_row_sha256": "92d4de5c47c1dad3790505234b43fe9ec901fc8b75cb84da67022072a85d7395",
+      "trace_sha256": "ad9f5ef4013b4911076263fb1fef812a923ad4639c2fbe31852ab86243dfe9b3"
+    },
+    {
+      "episode_id": "training_episode_7a240b27889621efe439eed27ea996e8d7e84ced77172d550a71a76a79f1e6aa",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 142,
+      "source_row_sha256": "2bb1da6c8ac79183f46850804ccc5a3afb5ce2d0a421d306a813e9e859d68edf",
+      "trace_sha256": "31ed664f7a4de24080c53bb664e530930e7cf635bb77cd10840ee6edb431fad3"
+    },
+    {
+      "episode_id": "training_episode_a5fde7d49f5a993faa5168f3e1a07501cfb25a83f8a63770a4e345d11304b34a",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 143,
+      "source_row_sha256": "f5627cd0201fc7124de981bb6c9b005ade67f5f0164cf3368309ce41e522bcf8",
+      "trace_sha256": "317caca17f0b5c66cb597016d4951ee0f1c81a943ac2ea1a69e4ddbf621e3de7"
+    },
+    {
+      "episode_id": "training_episode_74af06263e979dbaba45c22bd52eea2996e070857a376de1ed2a2f85009002cb",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 144,
+      "source_row_sha256": "f7e7fc6f222beaba13416d98d856b81b6a9e23846c33d4cfeaab1cb257faf9be",
+      "trace_sha256": "51dd1bce3576f12919be2248bd06188029849dcb6c63aac149509ab9e1000c61"
+    },
+    {
+      "episode_id": "training_episode_64f3c5afd1fa1b99c5bd24621dc4ac795f05a6b85af96d1f32b8cdce648e9d12",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 145,
+      "source_row_sha256": "08c56ed67dd34e20b43cdbc496dbe63b6e23904c06fd3249dd33bdc5dad37fdf",
+      "trace_sha256": "36cab320a8c7f4d28e57ef964c65993ede5fcfbe1f21ae685320e2a44fc2f18a"
+    },
+    {
+      "episode_id": "training_episode_e98ae38335202b57e7906f0ad67644da2534f9f60dd9ecbe50091d375999acd1",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 146,
+      "source_row_sha256": "f253bb6f81156bc7c9ddeaa6eb91ba5646641c5241e2a5b149c2c83647db032d",
+      "trace_sha256": "0d39d54e818b7b0b3373c419874d740b94959bab2e76aec328514039dcef0dde"
+    },
+    {
+      "episode_id": "training_episode_535f3baef5450c9ad8ff1a0b31e1de0378ed2f31e3314e466002e732178df284",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 147,
+      "source_row_sha256": "7312d9814ced00b53359d733263fb68720cff96410e1ac8e58850a392a3ce599",
+      "trace_sha256": "41684a5f526260ef26258d9871520eaad0388cd70afcf5ac061c860be4cc94dc"
+    },
+    {
+      "episode_id": "training_episode_d4f4a9fc5ae968692f062ee483708ff6b3b5575f426e5bf06132e6fbbc8f773b",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 148,
+      "source_row_sha256": "ab5fa3908d78f3d3aad5b706f2027ceced9d5354b6346e3f16ea6748e184a1a6",
+      "trace_sha256": "37c03290c7ded5a22310474930ae3cc8b8b49414eacfaee92e8064304decd9ae"
+    },
+    {
+      "episode_id": "training_episode_1dee650da1820258611e5bf3d9b534036840e5ee0481cbe0600f7617925d8fc3",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 149,
+      "source_row_sha256": "08002930568a1aa415cff8d9b1ea2b858082fc2b4f315cea4d5c0a652025466f",
+      "trace_sha256": "e2cd25e671c1776b2fcc8986e67161980e5bc97464fecfe857cec6bb618566d2"
+    },
+    {
+      "episode_id": "training_episode_169a3110b08f0bfdff80b9652df081220eafe3e0dbc4d0067f056e0115fcb360",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 150,
+      "source_row_sha256": "6e65a8dfb487406250584c9e37815aa218c92041c8c6c34abacbecbb5169ea95",
+      "trace_sha256": "9c0c2c980e1548de4edfc86d7c06f5ae35df0fd8739e030bb7f0e54d721791b7"
+    },
+    {
+      "episode_id": "training_episode_cc6a02d2dcb6d5b8e8347c5b3e53d762c336a03037d8767fc2da487e204a11b4",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 151,
+      "source_row_sha256": "3543228edabfb640dcbdf95e023eff01e12de5be3f5f185d7d284866f7189dc4",
+      "trace_sha256": "9d64c2b808d513674f8437a0d5c276ab785a8619845cd84a7732044c11319167"
+    },
+    {
+      "episode_id": "training_episode_dde897a52e0d0fbcf420fde21ab2e63a1111c5f9854c28347a6e86f682b104f8",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 152,
+      "source_row_sha256": "48d8eb7dd6cf0a387665421537f52d1703671a94ea6c8b888bac4956be756f44",
+      "trace_sha256": "c646c4b7e3fb2fbde7b6f993d99ff4e416ae5285a638de856c6fe7d02d811cb1"
+    },
+    {
+      "episode_id": "training_episode_dc55c36018a70fa0a1664544c67f30856d7ac57de7c3193f11fd6b124e0105eb",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 153,
+      "source_row_sha256": "916900185d26fad9a657b8b8e8e97c3b8c5b9932b7e09d64cc5c49c98665a9a0",
+      "trace_sha256": "6db9b1c5022a91ab7db769700651377587e0527cd78b0086d8e23396859e42c7"
+    },
+    {
+      "episode_id": "training_episode_11bcbb865552bd13a1971f1167a8c7f2a12ea114c383a51320e9ac341e397232",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 154,
+      "source_row_sha256": "118b23feb8b0e3a729c84ecb2d9f6243888ad51bfce689b96860c85ec983b379",
+      "trace_sha256": "51c02ee652ace1aef47eacb2deed3337b9c77e5f823f56d6174081ebed2f151a"
+    },
+    {
+      "episode_id": "training_episode_0c7af1db119b29f3f9f0c8b3adbcb1bba45d1e2c36c75fa6161c6026f0f0912c",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 155,
+      "source_row_sha256": "e8801c0366d3645176e4042fa22a1aaf7381b02ef51b570d7ecc206a839b2b8d",
+      "trace_sha256": "1ab6fcf1324132910b1154c24e431f76ac89bfc9aaea0b74c7b5d43514a1feb5"
+    },
+    {
+      "episode_id": "training_episode_7f3f2ec09fdf90139628242708e1f4502c4c768be8f8acc15dc635b687258c05",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 156,
+      "source_row_sha256": "d30f5e202f746c07ca9afcdeb82f04dcc9eae74cb647870ef239254c348064a2",
+      "trace_sha256": "2edc443c167f7b20efcc592169a85a84f2d53dbd17e8144df391becc6d4e62ba"
+    },
+    {
+      "episode_id": "training_episode_ec1e79e8026abf37f17ef2299d93a7491edf6769cfe3a54e8d5b3cfc92146ca5",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 157,
+      "source_row_sha256": "33078a64b76f9b221d145b1ab4cea8fe6aad5eb49ffcddbfb58a7d561a82c0b7",
+      "trace_sha256": "d34b893e66f51ec9942f20618f50ca49edaa9d0d0b7250faaa5763d5a21fe5cf"
+    },
+    {
+      "episode_id": "training_episode_0c4052edd41304f50a048c81055250af118f5009e463d0aa6099e4f6ba4c508b",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 158,
+      "source_row_sha256": "727a67f64ae2f4349df985c0a59295fa31e780acd499a4d0b7c98aef0d7a08da",
+      "trace_sha256": "92cac97b688eb516fed87766679393120461858bd1e19fbe2ca9bdb9a968fbf5"
+    },
+    {
+      "episode_id": "training_episode_8c31b225952bdfeba2eb7835f2e1fc309063272b2c252af1a20cba0456f82823",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 159,
+      "source_row_sha256": "351ae2324ec28ea69d35352d583dcb077817f05917cb24d64fd86de6f01c4c6b",
+      "trace_sha256": "35a64e55ced4aa7e86723ae063db6b952c0cca32f4f1953707b4e03323ab57b0"
+    },
+    {
+      "episode_id": "training_episode_22566f3b778488e35e596d70442d2afba3b047483d6b16d542a6336780522e0d",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 160,
+      "source_row_sha256": "c472cc87e7352b40153e991c2de39e9a701e052aaac895aaa016193f75455941",
+      "trace_sha256": "fb6be875768bca42aaf301464297a67dbd9e7140173ad3044634d55bf60369c5"
+    },
+    {
+      "episode_id": "training_episode_6d961147bc1de74809cd76ade84fd624f5d1e825423372163cb785cd63e641c7",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 161,
+      "source_row_sha256": "1032e359b671dc5e1885397d7213e92973f4e2b2688089536d8097c1626ba07d",
+      "trace_sha256": "e93aa068db4a67400063d8e7bc86a8cdaf1493d2673e16f7987fb8c3d154a688"
+    },
+    {
+      "episode_id": "training_episode_783a990085d56d2bca202363a0bb43baa48e40e38935a1395762a9a5f1c0a09b",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 162,
+      "source_row_sha256": "e184c7e80d0323ae0b8ec15c2e6593a0ed0d6080fc398796eca66817b47788af",
+      "trace_sha256": "6b3691d790c363184e79d22be02f034a48bbf418096f8c924ef9f354c9120d88"
+    },
+    {
+      "episode_id": "training_episode_90610ab189433f7dab7964ea78b6a2f5bda8fe36e81f8a4be4baadaddef7afd9",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 163,
+      "source_row_sha256": "995511e18b4f722fc78b3a33460f4979a1402ef10cbc5da982e315baaa679a58",
+      "trace_sha256": "01042f04b942394a81d2caaf3eb923f2c2bb52bcf85f2ebfed33f93969fcc9ea"
+    },
+    {
+      "episode_id": "training_episode_fc2f1b0584fe14d0cb36959daf28c53b502a2cee2073d7e03178ee2c0a5ed466",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 164,
+      "source_row_sha256": "05910434f960d6f342e760ecaaa1d781bec62ad953741cc9b6c1a1541fb31ef8",
+      "trace_sha256": "d004013ed01fbbee2816f772d06401c8a13c56a9dcbe170bc20038796fe1a5d0"
+    },
+    {
+      "episode_id": "training_episode_3824bf4e058dc847765dcbdd2eeaeb2bcb3cbca6e0e785da5edc1297a22a5801",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 165,
+      "source_row_sha256": "042a3cd008dd8d9d552afb56c1be69533171c50e97afb9a57f6f36f3c8527de2",
+      "trace_sha256": "05b1c14f83cdeaa486824d0d86327d8ba841bae461f946f8ec66c777975bd0ec"
+    },
+    {
+      "episode_id": "training_episode_360a38a99e8b0d1f3c603adb4641e5a4654a8b3aaa872e2988eb751646e4125b",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 166,
+      "source_row_sha256": "6c501182acd0a818b6e074f778646179ae9b8f47d60d9477548a5e1726b51d55",
+      "trace_sha256": "49f876ec85da6d30f50e0e2cffdd94923bec0a2b0952dc80b9cdb64c1bc3efc0"
+    },
+    {
+      "episode_id": "training_episode_eda03d9a024692966e5204c9081f02d9bc4575d2041e306021f630d7c312cdd2",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 167,
+      "source_row_sha256": "e70fc4614ebf9d4eee560ff834bab48d2301b9845eb9929732fee7a859e7728d",
+      "trace_sha256": "3f7d21b27b5c29ef16b143fea1a0f356f19e4731cd37b84cde50888c557a6bb3"
+    },
+    {
+      "episode_id": "training_episode_efff8fc7fb07add9400dd5de9b97a1c7db8b38856be195e5125283aa502a971d",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 168,
+      "source_row_sha256": "430fff8e9540f93248dd406f51c9340de0e0b9e4debd74c78d5009eccb73a3b9",
+      "trace_sha256": "ddd4965d4ce84440137fe371e7a5d67836d1f1df3860c18d9617b52519c5c455"
+    },
+    {
+      "episode_id": "training_episode_29147231bd23d7bcac8c41b5d5187bce260a8de2ffa213e604aea4d76e641c56",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 169,
+      "source_row_sha256": "e27f4e364575f2327b19365080c56d5c00c9310d4862845b7f28d3771c5bfdbd",
+      "trace_sha256": "5b450f2296503c3bbf99304b9235abca7423d067b03be214b00373649da5d4a8"
+    },
+    {
+      "episode_id": "training_episode_33def90dd0fe2a6f9dd53f1f7a73aa7e273f7e9535f3516aaebaad36cbd0506c",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 170,
+      "source_row_sha256": "cf93d0756ee903efc1ab82e60c6bbef19b40cc1e1a42d9a69009e5030e8011c2",
+      "trace_sha256": "ea49c9b2ee4385976c9163e1b384e22dca29a74918e6f488305a9ef02497d578"
+    },
+    {
+      "episode_id": "training_episode_2026695fe84fce32300d2f9d9ccbc8017fddab96dae8a72d6b0d39972c7d1c98",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 171,
+      "source_row_sha256": "c16a5851fe79576bf97c1e9cb8af1e591626eb3c7afdbd12b8366212b67451da",
+      "trace_sha256": "9ea7289ce97c5486665589a0975fbc986054f9b298a7cd8e587b5fcf1dad8ba5"
+    },
+    {
+      "episode_id": "training_episode_15a884b58aa0bac167e46b880bfe523c4969429c6448be704071f77235f3d0e2",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 172,
+      "source_row_sha256": "223a82a029e3c8ecb1e46c5429b8aa4f712892f3f879efb9a0482d6cdb35e286",
+      "trace_sha256": "4cfb694a307a3b9f0bcdeeaf6a5b51ccf5bc25d122af238489ae92d5c4e21f2c"
+    },
+    {
+      "episode_id": "training_episode_7a2c72a782928e6c057bf95d32cf100ba7df3d04a29ed1ef40c56824bcab06ab",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 173,
+      "source_row_sha256": "d65e72d0ae55b99e68b49ff0e934274ff70d59b10fb7ebb88990d3e1461470fb",
+      "trace_sha256": "a4eb5930b6ba724d911486f4492ea956257fd0d1867aadfe9b695318e1e779ed"
+    },
+    {
+      "episode_id": "training_episode_760a8f506c82d0fcec52f7d4111808dd3fcde488294ba7286c9e6581bb97c561",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 174,
+      "source_row_sha256": "6345e71e27a2608a3b2bd53ebe6076cfbbe277af9962053950affbfeb4faffb9",
+      "trace_sha256": "456c1fd3f50c06ca4f46e35d1f8e8997988869a220fc0cee52990dd99ff5a757"
+    },
+    {
+      "episode_id": "training_episode_eb4cfaad11636961783a4a10639379b7d7c76d10370760cf29344eac6c98cc17",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 175,
+      "source_row_sha256": "4f3b11a875bfdd87a0b84f52cce9a24b8a7b2f10a5f2e52dbd957495e3a7e8f9",
+      "trace_sha256": "580d39e8878f10f20fc74c50e01728a4f38347c5103b7ff19a05d25f515a6fb0"
+    },
+    {
+      "episode_id": "training_episode_a220fb9f488faa52a4f7ea2f914630e254e3485d8ce73091d9cc6c815be9cb4f",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 176,
+      "source_row_sha256": "357f30969de2e86d967816eee67e53bb8bcef997bbdedc0650f21b8197a7448b",
+      "trace_sha256": "bc3211faae0843fd2079b9ae91153d4be3e059c13bad18c9df64182a535f4393"
+    },
+    {
+      "episode_id": "training_episode_33f1a8470da6f1619518f4ce92749d3e34f8abd0b8a15dff7f3542fb0d78d3dc",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 177,
+      "source_row_sha256": "20d688bf19b3ebf6565e1981aed2c43622ef2becacaf55d86dbc2dc1f93e6525",
+      "trace_sha256": "ffa31e4078ff7d0943c16a0104aad364e34dcc40287f9fc1db4ea07c91c87919"
+    },
+    {
+      "episode_id": "training_episode_87c64c0baf854b0b9ecd35e82d88ed1d3642d4110bf907228adec5137b80863e",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 178,
+      "source_row_sha256": "d0b7d9de35dbeaa809ddd8db76668fd1714794a755ee210b8943bf3a6786e664",
+      "trace_sha256": "2c3422602920dbedaf646b70c773a21ab089ec16c494d69393f34d1c3af00a1f"
+    },
+    {
+      "episode_id": "training_episode_141809edcaa65f4ac1f968bb88d9aaa5b5353fc32694edde0cbc692c349e76e2",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 179,
+      "source_row_sha256": "3799011216aaa14772393651c32f9ffee1023bed2cc71ad9fe538d63a843d67b",
+      "trace_sha256": "f62a2a12300f2e5a712d442808daed8f1134cde51de67290ca8ff247627ad825"
+    },
+    {
+      "episode_id": "training_episode_759dfdd2899640affbd7ca6dd301d8ada2cf951a7dad59e3b5bcd35088ece5fb",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 180,
+      "source_row_sha256": "1609d343a22a66e541c8a1fb5bab3948d6cfcfce80a518b341cca03261f03416",
+      "trace_sha256": "257692c360a4ad66d0c582c9cbd9b959da2a18259b50844bebc360fdc668db73"
+    },
+    {
+      "episode_id": "training_episode_fea27be07e8af8e9ec2880665ceadd73dde41b1e67a52e06a8cb326f2c1a01a3",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 181,
+      "source_row_sha256": "df3fc69346baaaea92a8c0f8227991036d36a98b3ffee47c0fffa7a5471bb827",
+      "trace_sha256": "b58de8363d8405889c35a516d20728a7f7a7307e8279a89b1f0925598fa4753b"
+    },
+    {
+      "episode_id": "training_episode_8a374c029d02e717392dd170aeff0a6f2e127061cb791a842d5da4d884304aa3",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 182,
+      "source_row_sha256": "b05afdd69a6ec89c475f5d0145f34847f3c24c94b7fed5fca54bdf9dc0f8e04b",
+      "trace_sha256": "fd8aaf2a0b768243e5878ce40014d13d46417cc652a9d460cc435235df02349e"
+    },
+    {
+      "episode_id": "training_episode_eb19c56c85c6480fdd3bc833c8ed21e5d3e1eec13d906eab7c1fcf40ec4c688c",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 183,
+      "source_row_sha256": "f0aa24f0c9d3d02c724bea8fffd837a11c98a507793cb7f6cc2ecdcb720d02ba",
+      "trace_sha256": "d6781abad195e2248e5c79abfa69a4b3189fa3447f9b9894cd82655327f0a340"
+    },
+    {
+      "episode_id": "training_episode_012806e3b01e1471be3adb4d225eb86ad8b013aad9af98e5a4ee8b151fb59f82",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 184,
+      "source_row_sha256": "146139d478f9eb5ce89f1ad42bb839be37f250c1550294e8a7f24139df5f0ca0",
+      "trace_sha256": "f4ec457619c08986c3bf16676ef54ee249341065d60e22383b5007c7584ba43f"
+    },
+    {
+      "episode_id": "training_episode_4cef7e64264b1b3c9a6ee2f39f442dc6ed94ac3c5cc332211c6c15d05d9a92cf",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 185,
+      "source_row_sha256": "9a0aa6cb16c9e61db218b7228f579b948d04b766128689b053c7b9dc72d15cf7",
+      "trace_sha256": "84edbe92b9430c48637da5a809c1e629f794e6266196911b6214940a43d03e32"
+    },
+    {
+      "episode_id": "training_episode_c68aea0c93c95689d70ca984dfe917c2bae83ab4320d3bc976294130e32c210a",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 186,
+      "source_row_sha256": "305a32ae66a914fb5a8f013f75ec287ca58d54bca617c34f84ea19bdfcb37d1c",
+      "trace_sha256": "93392038874e77b874094d6e5d2d67f637c451bce936952c8f3185a69a1caf34"
+    },
+    {
+      "episode_id": "training_episode_bcf16cbd6c8755e671efca2b907cf60843b0e0051eda593fd9cd9cc838367227",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 187,
+      "source_row_sha256": "7c0af69790b70999328731bd8a7a1fc9025f5be90ac21acc0c42a475b4aad0b1",
+      "trace_sha256": "157e6c8720009b91bfe779efa86961ef73f83b4d0230e9fb683ee5377bc5684f"
+    },
+    {
+      "episode_id": "training_episode_2227a15faacdd85becde033378d4ef5ef193d9bc21862068c786daf293d81d16",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 188,
+      "source_row_sha256": "c65ba35066739dd693724cb6a7e67ebcbac522ca732cc761701a3e19fc3bc1d9",
+      "trace_sha256": "b1d2f178c9e481169f9b5cb8e671267a0ef58cd6803008e30021ec844c1d1169"
+    },
+    {
+      "episode_id": "training_episode_5b5bbca6ef2cef9367838a77d83c3b526f266f24646d3b86a27e5924400e7d93",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 189,
+      "source_row_sha256": "b2e0c7247d890eb8f0d0aeada069e0f60115aec92d3aa00e91fa5461d7b8542c",
+      "trace_sha256": "c9805353c3fbb35b460aa9af1712f3fc8750124bed565443b7899bd0dd796cbe"
+    },
+    {
+      "episode_id": "training_episode_37a58fdd664b59ee64aa048d885b06fd90ca73da94a300ea6dd787125a210724",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 190,
+      "source_row_sha256": "cc44dce6932d3684b592cfcc766b36a8eb66b11c7ac870f6383405e174535f04",
+      "trace_sha256": "f35655f6aba1ca6ffe2343c6dfeb8183d798817bf599320949ab44ed76b26166"
+    },
+    {
+      "episode_id": "training_episode_a916ff6cf3d2d01bacbb51977bad8e32358e7cbf5c3d8a4609ac9920c4058888",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 191,
+      "source_row_sha256": "f3ad12a4e31ed55667ec55cb18c94638f3239ff2b31b9e88663cb6c72e023d34",
+      "trace_sha256": "94218785c8b7bbfa11f781c28d011f30e21364e87c1e1e2ad125c111d4377325"
+    },
+    {
+      "episode_id": "training_episode_95b7a5de615cc7ff2f22d7387f2a48d3d96190a0b62b08ac72a7049fb878e57b",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 192,
+      "source_row_sha256": "1da0b60c8c643d49c15a5fa5190713e36509074706eb81489089ea4e8e7aba25",
+      "trace_sha256": "2c22f525687dbc49b5e169cfa1b08b19530cdaa18d13ced4c9c7cabc5a9bd315"
+    },
+    {
+      "episode_id": "training_episode_f779126bcb5f401602b1ebcd9b7a8cbc00b66e99ff6c7f8afcb94f044d139cb4",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 193,
+      "source_row_sha256": "d34a161c3652ff9c7dfa5bd17a9c03e7dc13633cbef1bc9b44fd3a7d1c05c838",
+      "trace_sha256": "557aca28f852d9033e281c9940a158a5ac8a8a7e7f000609ed611b8e54633344"
+    },
+    {
+      "episode_id": "training_episode_7b8fec8c3af7744adba46b33cf25d7cc43640903e4f32189cdc8db88c4e55f11",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 194,
+      "source_row_sha256": "24dd002be3a3a79899eb2590cb343e1b1e06fade67266835e59724d207c001c4",
+      "trace_sha256": "f1bdf0b0088aaa5caa927e7163dbddf4e2c8ad5b351e76723492af7636888a02"
+    },
+    {
+      "episode_id": "training_episode_e8180bb17c72fab9ef5f1f66695aee1af323fbd8b01410513d6e61780694063f",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 195,
+      "source_row_sha256": "0745d9ef67c92c25a661f9e45f2e2af98e16e758cc2e041f593eea155f083846",
+      "trace_sha256": "7f96ca0c16c73cc36ded7dafb34d0fbaed1d989074786403f53180e84c6cf801"
+    },
+    {
+      "episode_id": "training_episode_d83087e779b9270b5696f49d29bfaaa681d5d7974804ea9f16ff0527f5507231",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 196,
+      "source_row_sha256": "60a7830c532394c39f56451b498c8bd0d900b460842a454181d0ff5fcfdbec46",
+      "trace_sha256": "5ddcc4c5edb88110560b1f9fba267c83619790930c1a6fac8fefa2c329b23b3a"
+    },
+    {
+      "episode_id": "training_episode_79aabafdbdc98385a4c795584b6091e2c74d37a28d76d316c6480bf46920707a",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 197,
+      "source_row_sha256": "23773b31caec1ec5dc2d385ff64c00467b07c43c0790401a647a6bb15f2425bf",
+      "trace_sha256": "3497f3c09348307ed06327dd31fdebdb0cb8a8b50ec74a3f3f9f28283ab9507f"
+    },
+    {
+      "episode_id": "training_episode_f5caf36b89102e04d333671a5c53c3e082cd6622854168be6625fe67527b5f0b",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 198,
+      "source_row_sha256": "59d9340e8f8eee912fb8909cb20f5b13fda9608e43e9f45874c2daed33addfef",
+      "trace_sha256": "e86bda62a6561c5c5dc5b0a0d6569a563e3810c28c0a30f10a13898196902912"
+    },
+    {
+      "episode_id": "training_episode_52f5b33502533d9db68c42dcb18cf84d87c8f12c0570afda1a9cfc2d5d221ddf",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 199,
+      "source_row_sha256": "f52b956cfb44b35be26f60e1d2593e85597f59ab9c4a800f884ff7675d10d07a",
+      "trace_sha256": "b414c1ccc6ba7b9fe9401e827d290b9df1713ce7d757a48afe8e71a71017dc6d"
+    },
+    {
+      "episode_id": "training_episode_48aac823edf6e23388f9d07e861e3a05caa7199c74e5aec0e51b1be919e5ae4f",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 200,
+      "source_row_sha256": "f84f54f7ccfbe72f2417480a178585ff5e46dde3bca80826a6dc22fad62d6057",
+      "trace_sha256": "39cd2675164403d017d605005dabfb62ef6bb0487bd567696485685cf520e5d0"
+    },
+    {
+      "episode_id": "training_episode_c30ba3b41259994f2db8f2962e6ffca941fba6c86777c68a31ce18d1a3faa270",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 201,
+      "source_row_sha256": "e1acea3270d02aa1d99676ac6131749a37a25e2a71122c31f2c806358739029c",
+      "trace_sha256": "d488b68adf0d80ceee88b2feb8a85622ac6e928ed800ea8821836015a2c29500"
+    },
+    {
+      "episode_id": "training_episode_1cb801e023dd9e00055551cfe6794cae96cf8affe1338de50faae4c9e94b949c",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 202,
+      "source_row_sha256": "dced62ca26382a9d9300e3a4080479baaff01a62ff279a6dcd035422429b6c05",
+      "trace_sha256": "7a46577e374e17307d23172a406f1e631ac33fc2836d7b03766beb07f11c88a8"
+    },
+    {
+      "episode_id": "training_episode_c246c751c6d447fad70903aad2b4bd9ff05afe397ded8ecf1b2e52ea2dd0bdac",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 203,
+      "source_row_sha256": "ed5b4958034a02143f41172288cff6ca64c67ab7423571e6df33b902fba1ab6a",
+      "trace_sha256": "d830fab7dbb93aa49c3c4bab4803b36f940a973cd3ee4a85734598e7f467362c"
+    },
+    {
+      "episode_id": "training_episode_e0d8598f0ea6a61e893ef7b1e71acf2b224c48f125218b0639aef6e1e1d4dcf7",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 204,
+      "source_row_sha256": "e2ee83d8224696b9c552d1dd1ab8c79e98d48006563fdedc06f13e4883254f4a",
+      "trace_sha256": "ba672e2f5fc628a94604da537e57ae006f7b5536a8331d0711a1581f4ca175d1"
+    },
+    {
+      "episode_id": "training_episode_2c1aae6e6e98fae338f6f4003235c5c53f20f91eebe964a3426eb27bd8446fad",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 205,
+      "source_row_sha256": "eefaa005eed9df89aa8f6157b3e09e9eff80d86747bac3a5a839222a1b823ad1",
+      "trace_sha256": "55e5fa93348a3d64cb1ed0b847f065e59793a407b877642abb6688d23fc477dc"
+    },
+    {
+      "episode_id": "training_episode_1405f2db56fad86994797166395bb688261e7464018a0607347ad98779b2e10a",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 206,
+      "source_row_sha256": "2ac75663361aae5bd7914fca695f6990a64fd4779ce110bd265c5b0ae738b949",
+      "trace_sha256": "314bfa99005c503a2d900fcea8878dd2b259c819bbf816e884a654e8c8525e7f"
+    },
+    {
+      "episode_id": "training_episode_3249b08d74949a96b441c7257ad0a2e649e032036c7efb01c0238577d095551a",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 207,
+      "source_row_sha256": "62b9d106512ea1f85277612131c3b22b34191a95be2895ffc2292f7bb9034395",
+      "trace_sha256": "4b5caa90d7e916a9569091c97c4861befb389a149f1ef4cf15c0913a78e51103"
+    },
+    {
+      "episode_id": "training_episode_d9be80ee6f27867a636dc7cc1c8da45bfdae2b4d89110d1e947b5e5417d97417",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 208,
+      "source_row_sha256": "ee69f8f44093f1a8ac72388b93495dd76976d88e4ab26d249187c8127a3b1da7",
+      "trace_sha256": "fb98f5fb5241988d2e5a724aae0191cd4a06183ea7091d428238b55a5ce00f89"
+    },
+    {
+      "episode_id": "training_episode_2f40ab5db0a08cf5a541cceaf0ab93aa30e842a7944d1d17ba0a2eaec8c39ab5",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 209,
+      "source_row_sha256": "0c44ca6083e7e34c3693be96f37ecf318c50ab5247374e44af80a71fd2c054a0",
+      "trace_sha256": "01adf10619e7dd3891eb8ba1a7925c15c3a95616daf2b2a4b93e2f411a523a82"
+    },
+    {
+      "episode_id": "training_episode_445ddf1c45a8a703d3b62e3a602400e3f7b5ae07cc8a6907f0e5afb055cf85a7",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 210,
+      "source_row_sha256": "c5137cc80c2b681e8413bad76e0aa0ebb0a82f8d382deed630f2379b40bc5bcf",
+      "trace_sha256": "ef12cee005d2facf835da1fa432f0af77238206058c72f3115ea026bec618b2e"
+    },
+    {
+      "episode_id": "training_episode_8e566ae6032586efcef91be332a28fee1f2a99a9307b4b230708c0f845159c97",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 211,
+      "source_row_sha256": "380bcce53fdbdd6a66eb0151b99cdef2c2ea7165662596aabe1e387b31df6bc4",
+      "trace_sha256": "371156aaf24a3442cbff49115463c3ab5284134ee03b98d0a0de35bfa862ea1a"
+    },
+    {
+      "episode_id": "training_episode_077587bdf9d2889ee866ac69ad75ea1a0cfe409a1ecc70e4b68d60bdfd51e2e9",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 212,
+      "source_row_sha256": "332eee67451c4254408e818afa2953646d2b5b8ebf875de0c8bcf201cc718557",
+      "trace_sha256": "6c2d08cbe2e24f4f2fd1ffabd5ef7a2cf036708ac7d5e53c72230ca4528ed383"
+    },
+    {
+      "episode_id": "training_episode_9258e5864e02020f96616194baf0b63cc8d16173309b8986d2dd522c50680b46",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 213,
+      "source_row_sha256": "85e0afd42e516d243f1c1a7efdf366913d0b17890c5998c85944158dd29fe264",
+      "trace_sha256": "8197dbd3e9fdd22e9ed257ea14a0cbf69de054a624905aee520de3306a0be0a5"
+    },
+    {
+      "episode_id": "training_episode_10c04dd7cf477f8bf89d0760eaf15c36704962360cbf9ba59de237a64577626d",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 214,
+      "source_row_sha256": "62cf95b80e65c49b62aed800d9a6276bdbff1241fdeaf34c31602e74e57c36d9",
+      "trace_sha256": "2b67c3c7b552fa620ce9098b87d9ff8251a9d18050c7ffac21af894fa38669fc"
+    },
+    {
+      "episode_id": "training_episode_6fb0875a1361d208e426626ef4f472853d8170fa3d03190246a143ec319e5900",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 215,
+      "source_row_sha256": "16cdd8e064227f7bb9acff2bf69f66ab091939ccaac42fc79233c46d5552dc53",
+      "trace_sha256": "3bb0205d129ce815a147515098378e48f020bff5583053a5d0cbcaf08380becd"
+    },
+    {
+      "episode_id": "training_episode_1c3e4906347b232e53289096e508b0da743e37af0c2161407dea2e52c1bdd55e",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 216,
+      "source_row_sha256": "051a3aefa70105713fb1e4a637014dd182b5f91271ebee176e517191783f89c1",
+      "trace_sha256": "7e19a707dbdcf46151478a16d08506aa1d650900d2bae638068cae7e9ec81118"
+    },
+    {
+      "episode_id": "training_episode_0b3153130f9cef8be3486a452d3d0b48dd90ae531ca017fd7644b3f89d7d1c08",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 217,
+      "source_row_sha256": "facb55d7807032f5706b71f098e7232de662c96298a4f7e423dddc8304e59d68",
+      "trace_sha256": "b1c55c9c98010ff82c5c30549021a279f540ac526ffc9746a5c54d4d54ec99a9"
+    },
+    {
+      "episode_id": "training_episode_6a0ee3613afa18e600becdc8ba90ec98534d84c51f8a9df8513e4683cb57018a",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 218,
+      "source_row_sha256": "cbdf9fedd296967e2fab3f4f6226f78d7bd25d5fc34ed101864c65587a10fbb2",
+      "trace_sha256": "f5a3e374a406a8bbfe4df0c8498a9ba16e3694970f26f3d8d8bb0c436ac155ac"
+    },
+    {
+      "episode_id": "training_episode_7d7614dd58adf96c29bdbe8a9efbce110b74ad1aea3bbef4def5d99df024942e",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 219,
+      "source_row_sha256": "46f14b0d5eca6c74fd66afd4c8314912bab6090c4dd4eaee2160fbe56971fd4e",
+      "trace_sha256": "d664fc7a8410b9f7c0a82305a7153916f84f62f51e1bb641e6fba6bd2f86a72e"
+    },
+    {
+      "episode_id": "training_episode_5e7589810d4f7c8e8d4792b1e3bacd2e93b32a1cb2d558c09c4062627b0c6cd3",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 220,
+      "source_row_sha256": "c9e81486107816f2ede4194aaac8167fc31cc1da56b52c46d22273c7e762d35b",
+      "trace_sha256": "ac546b95a4453a88494b63968803da4e636f69597d574594d7e309e15ee20cff"
+    },
+    {
+      "episode_id": "training_episode_25a9641a87339aa896c67f3fc422c4fee52e22e7cfb739a501d380276f6d1a7f",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 221,
+      "source_row_sha256": "6840a8def53354593e5ae826df8d41625e8eaf2b5a018868cda78edfa081253b",
+      "trace_sha256": "cb4e91446e911389863406601ee6ad21dd56ce045ac06abac519549fec1832e6"
+    },
+    {
+      "episode_id": "training_episode_c2f12f47ffc91aa5c6930d6167a4150167b82fdbd172d0e3587bde1f10041e5c",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 222,
+      "source_row_sha256": "0e766dc956910601b1644324e64aa2258cdd17aa2a9eaf3b4d1f37e671545b22",
+      "trace_sha256": "9c67aefded0d6b8bd7dcdb9b51e330d9998008274675e242fb7f7e50ae575934"
+    },
+    {
+      "episode_id": "training_episode_fd230dd2beda1511c8599e6b595328ac6b7efa42ca915937f4b80c86239d1085",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 223,
+      "source_row_sha256": "6f9536c191d5fd505bf5d661d0c47501e96f85ed45b94b07c6fb78a8ac192266",
+      "trace_sha256": "a2a0d5d0aeeb90c68876a6c8ce822be8fe96da79a9f9883d162b397c53343806"
+    },
+    {
+      "episode_id": "training_episode_6c365679c9a42300da4248cbefbd847e83344a055e7fd35149f1b2e71a47d2cb",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 224,
+      "source_row_sha256": "35a2914229a90be6fe323a0cbe3b8052c9f20df41ab7defb36f7859e37c9cd27",
+      "trace_sha256": "9b22216ed2e803c4bb74bd8d58b41211ae4e0e20bcba74362d7dcde8276ddfc6"
+    },
+    {
+      "episode_id": "training_episode_90f1ab38da4066c0e14eec23b88cbb400aa7530ff0c02a25f1f5e182eda62618",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 225,
+      "source_row_sha256": "5e982e8a9095b56fb99eac42b75acb4bca88bb94bf066077eba2b11c7a57cf52",
+      "trace_sha256": "fa704e3ccab4640295fa4b5d8c7b317e77075dfd32f74260c5cd936641853a12"
+    },
+    {
+      "episode_id": "training_episode_6bf5268699d1072e6bf619bf57fe79e4fe1e3862da3954371c63ba1cf9ef0637",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 226,
+      "source_row_sha256": "c9aa32d33875017fa016e9faaa1c04bc3214e684f27fe203341415e34ec395ab",
+      "trace_sha256": "01f00fdb90c8530e043923e6e74711b9b6c1d23c40f98d8ea5bdc38b4f2d1836"
+    },
+    {
+      "episode_id": "training_episode_06ea9e7e02d7c8b4aa15e2721efbc3c7b875c3bf3d54a51c2f7690b00b4b0344",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 227,
+      "source_row_sha256": "8219a404c7bbfa837357b53c6cb13bca93cb2046f4b08cc8f4742be11c50fefa",
+      "trace_sha256": "fce282ed30d213f8b2de7da19542efb12aade469d7959e26e751b303d35106c2"
+    },
+    {
+      "episode_id": "training_episode_458daeabfb6dea2ceefeb5df41e0672ee095f7cf4edaebb05af5372ff9367cc7",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 228,
+      "source_row_sha256": "9ef4cffcc3c637776d1f8cd2c14c36221d5f73ea003c1a2abc7c82ac211568a0",
+      "trace_sha256": "b1c6826849fe5df9420787e95ed937ecc8e29df86d5a4015a00bc7872c87807d"
+    },
+    {
+      "episode_id": "training_episode_4f6951134c509e64bc809b2a0ecf33f1b4a0aa861ead7d347d84a9a24b190376",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 229,
+      "source_row_sha256": "7fb3f8e9213ed97c627ee8b293746e3e24d4cb405e903ace8b662346c9cf9d97",
+      "trace_sha256": "0fa0398f3093ff1411c82f73b31e9f1eac23716b767dc37b6c89100457692065"
+    },
+    {
+      "episode_id": "training_episode_00556e711bc034124fc2bcfb77e1ba0ab5204806962097473a05ab2da58fe48f",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 230,
+      "source_row_sha256": "6d71ce38f7539c033e22d0d04bdb89eafbd5c7c7a6f144a3f44e1e855c8632ac",
+      "trace_sha256": "e4353152cb0753f9d39c70550d9dfc3c08b59f7a4c7f1bbedd8b0183492016e2"
+    },
+    {
+      "episode_id": "training_episode_73f4dd0a9c370f466ceb1f1d45afa9209aee4bfa319b2fcec1eb18ba611faeb9",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 231,
+      "source_row_sha256": "479f099af4174deec475c692941459230253eb89a5034c7b6f4826225510bcad",
+      "trace_sha256": "c5c13479213471aaa988424d19ad01d519de8da7f49c392d23edf55c5a02ec04"
+    },
+    {
+      "episode_id": "training_episode_ff26a4f0d58d09e11b9626e9282b51a6ec80f916dbc089419ae9690169383555",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 232,
+      "source_row_sha256": "ca0c0cd9b86033ee60f0cd6c1a74b29756fa817e427ac4b5b6fe3b693165ea30",
+      "trace_sha256": "08f223e2a7e98099cc983e2f25e13c2cee016a7a7da1b3e1be68474343d17dba"
+    },
+    {
+      "episode_id": "training_episode_ed859c48ccb59969f2ddf58337172f8e266d69adad57c4713390d59c885cec7f",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 233,
+      "source_row_sha256": "8709d31769e11f1b1eb3ee99b4dbe0727b3cb50e4dbc39df8b9da9b798263135",
+      "trace_sha256": "da6c907f9d3e338020ddb216a5924677a036c526264cc34068a7c46c8c9559c0"
+    },
+    {
+      "episode_id": "training_episode_090d5733dbded882ecc52404abfeff34d67738e686bc43554bcebb056cbcf497",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 234,
+      "source_row_sha256": "3132c4d9a3a18393b85ddf5dbe53a6327190f2b6792d25c835be9b916b762af0",
+      "trace_sha256": "cdcae98a2d4ee9a0d0cb346f6ad693d6a574005fa58a079a5cf413ebe49e71f6"
+    },
+    {
+      "episode_id": "training_episode_4bf46b4538a7644dff305b0c17977fe5160c0b623a280796b406e7958794700b",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 235,
+      "source_row_sha256": "6e5a23d909fe828723210053c1bb65fdc6a8a2ce54e317868c5c899dc6b9e540",
+      "trace_sha256": "42fb40a40a57d7a7e6cce663bffe2dd52f271c90cbc81ac2ef0f6519d129f590"
+    },
+    {
+      "episode_id": "training_episode_0f069bfe0276f2db424fd7673a018328af12a7df041ce78080b874c44891a8b8",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 236,
+      "source_row_sha256": "f2bf8e1748be45d213bf21bf8ecb1d9021856cd11c929bb70ba08b004862a937",
+      "trace_sha256": "7ca7b63fb5c5b5ec05edf3b5567c76de50ebc1aa73f66f5a82b257086155ac83"
+    },
+    {
+      "episode_id": "training_episode_fb1b9ff299922d3ce8fefff5d765ef80615ed4c22ce68273e026e445dc1ed040",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 237,
+      "source_row_sha256": "db145c13f01f071280283c7034f9d0bcfac6fbfc8c260d0104a61212bfd7a5ab",
+      "trace_sha256": "5e4032b031c1efa36cfc5ac9ea661345857fe2549cbb94e8e8c02516454d2188"
+    },
+    {
+      "episode_id": "training_episode_95ab051836d67c88202ee9cd8a0dee26c4d00e198727a4ec8371f12cab3c1c3d",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 238,
+      "source_row_sha256": "76b2f7075783fd5170f37cbc3304da9190b2217f5fb94777522de04604292b65",
+      "trace_sha256": "d8c40e93772d8ee0a777abf1e2971600c64b14ce5308291b91995fea6e8576a7"
+    },
+    {
+      "episode_id": "training_episode_3588a724862405fc379a538ca1754b73514eab0f53adcc49321e1e75aeffd379",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 239,
+      "source_row_sha256": "bd059d07ff8e862b945f8a358aa6b9dfa44d8e578f8f6340674ee883222ea37f",
+      "trace_sha256": "abfb46783024d504b1f4c4c2be1ed147ebd2638fd5779083fc17cdbc3165cf6c"
+    },
+    {
+      "episode_id": "training_episode_f16f547d13cd0935788b41d54831fb0c67271b5ed12f9bae507968080ed933db",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 240,
+      "source_row_sha256": "f5d55dcee65d3475616017c4500b56b8421d0ae066b09352cc6874c3ff884db0",
+      "trace_sha256": "000728abfa1d79b2a42fe5a2b07dc6ebe4c03500356ab7a05938e0f02716a882"
+    },
+    {
+      "episode_id": "training_episode_b31352b4882e5609f2bfbc127433e10a3ff96a5bbbc94915a07198405b5c4c10",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 241,
+      "source_row_sha256": "c837fba7d733f0622dd029bc29f4702dac78febdb6fcd29e9ee2423e25b0dd5c",
+      "trace_sha256": "534c899b27876b73e15c49ce916386810571cc0b072b82087e12e7a9366cdb37"
+    },
+    {
+      "episode_id": "training_episode_ba851a6e18ce9b0b95284ae0b694b45078a7bdde659c7b082496ac9b50f8efd6",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 242,
+      "source_row_sha256": "a62d1af929c04131ff8ff8479dc8bed0403c2712849d934ebd357f12457da05a",
+      "trace_sha256": "1023d12555c012e9b5740184bc6c7dae98db844aaad2944b9ea223f5ff5f0078"
+    },
+    {
+      "episode_id": "training_episode_d366bd59a84edf0cbbcdb509c1b35a2b7fcfa39f8fb184fddd11d976a4c6a62d",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 243,
+      "source_row_sha256": "9fc225c194c4fa91f395ba0481873ef314e8694a478258cfcbf060cc2c1d875b",
+      "trace_sha256": "4026f449893657f706076cb02d3493d50e149d7cf7d215be6014f5fb2f0b3771"
+    },
+    {
+      "episode_id": "training_episode_3a36c1ef521ca0c2702c54d659ce4d45a1bcb92093b6cf0d71e70a44fbe645bd",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 244,
+      "source_row_sha256": "4008d8f7bb859d93e0cb94ba16ddf9fa92fab2000117bfa54856756ee1292737",
+      "trace_sha256": "27e59e2821da65c1ea25d934bb53fc5468cdd302e7d0f1ffd5af993760241725"
+    },
+    {
+      "episode_id": "training_episode_e0bf18e8eb099ce5557c9dd10123607be8bf3ce7852b7fc6c0cc73cba823d3a3",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 245,
+      "source_row_sha256": "e4249bf5f11aef4afe5f55fe9782078446f7f5955bc8aeacbd2c941ecb4f5d3d",
+      "trace_sha256": "4ef08eda5b93991f3329fa29dcff376b1cd92050c05db8ba06bdf18c3692fee9"
+    },
+    {
+      "episode_id": "training_episode_592bc991810c8e83a88bfe820eb39e80f968eb0a7b1c9a986f0553cc1105fbb9",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 246,
+      "source_row_sha256": "460e429571d95c54e37d5b842bcdccf8c5109be9983ea109c37444c13fb0d257",
+      "trace_sha256": "cc48b5a3969fad804de75876b45b4ff02aa027cea3a8e59fe94499f8c69022df"
+    },
+    {
+      "episode_id": "training_episode_55496634a5e2e77ab11a5a6f6816a19f49d40095c2229c8fbf8e4207aba46b6e",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 247,
+      "source_row_sha256": "6fa71768f3de9d4987678c1927471a74533c3d084eac6bab4cdb5bc3d8023254",
+      "trace_sha256": "bd6bc95c08b0a5fc505f7588aaa15717fe418fdd554e276384d97776f37d4647"
+    },
+    {
+      "episode_id": "training_episode_9886fe5c2fd3fea23c51a9e4f26f988548932457efe80e85e7035cbcadb37e7b",
+      "learner_player": 1,
+      "opening_player": 1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 248,
+      "source_row_sha256": "26ec43a37a2306b508e696a576357b8d84fc07afae6f452cbb7b942af116eeea",
+      "trace_sha256": "7ac0c168a8da511af7e5a8888f61e5e2369403b348b805db6be9204ef8e6574a"
+    },
+    {
+      "episode_id": "training_episode_a684c50502a53e93e9564fb3251815957d9ca51374d7ad6b0656d16119b2e72b",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 249,
+      "source_row_sha256": "f0ac853bf4aeb5e90d23603d267184641ca63572aaa81fe971ea3d7cd9c3f373",
+      "trace_sha256": "211182bb3f78becfb3e770a4101a13ac82a3efd5232a1ae37a8faf0eec3f93bd"
+    },
+    {
+      "episode_id": "training_episode_7a52cc43b20df2d0bc48c67232175d7062f44e943b7594a50ec4284371d88609",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 250,
+      "source_row_sha256": "1351ab14dff1e45101e3f0e1e37f85bc00c1211afd98f88b75d6082d19f9794f",
+      "trace_sha256": "85d3987bfcaf0311b1bb27d7a5c84f7e86e08b41d5ea66b6f21bf1904eefe7bb"
+    },
+    {
+      "episode_id": "training_episode_8567c5eaa460e0a179f03e7daa83293ade9a72a41b4cb0d99f846794456ab9dc",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 251,
+      "source_row_sha256": "cff084bcd1425c864668fbbbca15a630f421b9ed6ebdd6c7bd5f1eea1e7b4e9f",
+      "trace_sha256": "07db86574bece4b091f8beef399da06210d12f9e1ce45f380bc9b6b447c89545"
+    },
+    {
+      "episode_id": "training_episode_10d776819a7388b7c59b5f7966afac9c2243f2c6363e28b5d9ec1839d57b56ad",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 252,
+      "source_row_sha256": "5fb0763959ee11bfaf08f1d0caba71e72932ae3ce233a86ac517baef99a5fd47",
+      "trace_sha256": "a7073ee7f5ff1f670b56118a8dd46a1a957826a9871742873047329903876663"
+    },
+    {
+      "episode_id": "training_episode_abf73bc03bf63a7acb86ca7ce1db5803eb2e36a0fe4dca494ba4b59fbb9634c9",
+      "learner_player": -1,
+      "opening_player": 1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 253,
+      "source_row_sha256": "deaff98b77d1d2c772378dbba075dbf52afb0d40560a66ca6cf3f6b2d1d5fd75",
+      "trace_sha256": "d7a5ae088ed9888e8ded5207db3d02aaf5bbf85ca104d39bba2b4286754e019c"
+    },
+    {
+      "episode_id": "training_episode_39e06a30fda37648501ff496f0a89d42ab9da969e3dcc6dfa2f4799e171dde0e",
+      "learner_player": 1,
+      "opening_player": -1,
+      "reason": "learner_is_opposite_opening_player",
+      "retained": false,
+      "source_record": 254,
+      "source_row_sha256": "2df784ea382b6720809a71addd7e83f8bbd8de383e9836cfb18866dd53538edc",
+      "trace_sha256": "33af1b08e1b4766832f9b555bea164e81ea8354110bb2579c45905d8b936637e"
+    },
+    {
+      "episode_id": "training_episode_cab78a030239edc430ec682fde6e05277430a9a666290fe2f4283bead0015bbe",
+      "learner_player": -1,
+      "opening_player": -1,
+      "reason": "learner_is_tested_opening_player",
+      "retained": true,
+      "source_record": 255,
+      "source_row_sha256": "a8842b5a3daa75a96084d673b8cef37d0f29f0817e2e3471ea0df6b137c744e1",
+      "trace_sha256": "fc8b28a861f5f5960541f2cb593c8f4c1a551fe87af8c1c870743b2c34acca6e"
+    }
+  ],
+  "schema": "curated_native_reference_corpus.v1",
+  "selected_before_learning": true,
+  "selection_rule": "learner_player == player_to_move_at_setup_prefix",
+  "source_subject_id": "subject_1085f2e350fe1b75cbf5ac4de6bf6516f91056b8bc04cbea2acc7d051a88a4ee",
+  "summary": {
+    "excluded_role_records": 133,
+    "labels_modified": false,
+    "late": {
+      "distinct_configurations": 49,
+      "failure_labels": 51,
+      "nonfailure_labels": 11,
+      "records": 62
+    },
+    "late_fraction": 0.5,
+    "learner_aligned": {
+      "distinct_configurations": 77,
+      "failure_labels": 102,
+      "nonfailure_labels": 21,
+      "records": 123
+    },
+    "native_condition_matched_guidance": false,
+    "raw": {
+      "distinct_configurations": 117,
+      "failure_labels": 222,
+      "nonfailure_labels": 34,
+      "records": 256
+    },
+    "raw_records_preserved": true,
+    "ready": true,
+    "reason": "adequate_schema_and_label_support_for_declared_transfer",
+    "reference_surrogate_transfer": true,
+    "training_corpus_relation": "continuation_reference_transfer"
+  },
+  "training_instance_id": "training_461460ce647e583339dc16df4925f2f01cf5c81694a526eeb0239a1ab5b8edea"
+}

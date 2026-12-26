@@ -1,0 +1,541 @@
+{
+  "format": "saved_analysis_pipeline_v1",
+  "runtime": {
+    "python": "3.12.16",
+    "packages": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scipy": "1.17.0",
+      "matplotlib": "3.10.8",
+      "reportlab": "4.4.10",
+      "Pillow": "13.0.0",
+      "pyparsing": "3.3.2",
+      "fonttools": "4.61.1",
+      "contourpy": "1.3.3",
+      "kiwisolver": "1.4.9",
+      "pypdf": "6.21.4"
+    }
+  },
+  "document_target_scope": "Author-provided final manuscript Figures 3\u20137 and final Online Resources 1 and 2; source and calculation limits are recorded in each route receipt.",
+  "jobs": [
+    {
+      "name": "taxi_publication",
+      "configuration": "Taxi",
+      "route": "publication",
+      "command": [
+        "{python}",
+        "{repo}/notebooks/support/taxi/reporting/report_adapter.py",
+        "--data-dir",
+        "{repo}/results/Taxi",
+        "--source-dir",
+        "{repo}/notebooks/support/taxi/source",
+        "--statistics-dir",
+        "{repo}/notebooks/support/taxi/reporting/saved_statistics",
+        "--aggregation-path",
+        "{repo}/notebooks/support/taxi/analysis/recalculate.py",
+        "--output-dir",
+        "{output}/Taxi/publication"
+      ],
+      "receipt": "Taxi/publication/validation.json",
+      "scope": "Original run/native summaries, statistical procedures, saved reporting measurements, tables and figures.",
+      "receipt_check": {
+        "accepted_status": [
+          "generated_not_target_compared"
+        ]
+      }
+    },
+    {
+      "name": "taxi_target_comparison",
+      "configuration": "Taxi",
+      "route": "publication",
+      "command": [
+        "{python}",
+        "{repo}/notebooks/support/taxi/reporting/compare_targets.py",
+        "--output-dir",
+        "{output}/Taxi/publication",
+        "--validation-path",
+        "{output}/Taxi/publication/target_comparison.json"
+      ],
+      "receipt": "Taxi/publication/target_comparison.json",
+      "scope": "Exact saved Taxi numerical, definition and rendered-figure targets.",
+      "receipt_check": {
+        "accepted_status": [
+          "match"
+        ]
+      }
+    },
+    {
+      "name": "taxi_input_selection",
+      "configuration": "Taxi",
+      "route": "input_selection",
+      "command": [
+        "{python}",
+        "{repo}/notebooks/support/taxi/analysis/s85_csv.py",
+        "--data",
+        "{repo}/results/Taxi/s85_inputs",
+        "--source",
+        "{repo}/notebooks/support/taxi/analysis/taxi_s85_analysis.py",
+        "--output",
+        "{output}/Taxi/input_selection"
+      ],
+      "receipt": "Taxi/input_selection/csv_reproduction.json",
+      "scope": "Saved input selection and matched-decision evidence, with original missing raw-reference limitations.",
+      "receipt_check": {
+        "accepted_status": [
+          "completed",
+          "completed_with_exclusions"
+        ]
+      }
+    },
+    {
+      "name": "taxi_native_truth",
+      "configuration": "Taxi",
+      "route": "native_truth_audit",
+      "command": [
+        "{python}",
+        "{repo}/notebooks/support/taxi/native_truth_audit/recalculate.py",
+        "--data",
+        "{repo}/results/Taxi/native_truth_audit",
+        "--output",
+        "{output}/Taxi/native_truth_audit"
+      ],
+      "receipt": "Taxi/native_truth_audit/audit_receipt.json",
+      "scope": "AdaStop native reference classifications from saved exhaustive census returns, with the original default-reset return comparison. No policy or trajectory replay.",
+      "receipt_check": {
+        "accepted_status": [
+          "passed"
+        ],
+        "equal_fields": [
+          [
+            "comparison_count",
+            "truth_bits_matching_saved_records"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "frozenlake_publication",
+      "configuration": "FrozenLake",
+      "route": "publication",
+      "command": [
+        "{python}",
+        "{repo}/notebooks/support/frozenlake/reporting/csv_adapter.py",
+        "--data-dir",
+        "{repo}/results/FrozenLake",
+        "--output-dir",
+        "{output}/FrozenLake/publication"
+      ],
+      "receipt": "FrozenLake/publication/validation.json",
+      "scope": "Original reporting, native outcomes and overlap calculations; R82 intervals use the original helper with final protocol arguments.",
+      "receipt_check": {
+        "accepted_status": [
+          "matched_saved_csv_recalculations"
+        ],
+        "zero_fields": [
+          "R82_unavailable_supported_interval_pairs"
+        ]
+      }
+    },
+    {
+      "name": "connect4_publication",
+      "configuration": "Connect4",
+      "route": "publication",
+      "command": [
+        "{python}",
+        "{repo}/notebooks/support/connect4/reporting/adapter.py",
+        "--data-dir",
+        "{repo}/results/Connect4",
+        "--counterfactual-dir",
+        "{repo}/results/Connect4/s85/recorded_counterfactuals",
+        "--output-dir",
+        "{output}/Connect4/publication",
+        "--reference-dir",
+        "{repo}/notebooks/support/connect4/reporting/reference"
+      ],
+      "receipt": "Connect4/publication/validation.json",
+      "scope": "Original reporting and native amendments, plus the explicitly documented five-framework R107 intervals. STARLA final interval additions remain unresolved.",
+      "receipt_check": {
+        "accepted_status": [
+          "matched_saved_reporting_outputs"
+        ],
+        "zero_fields": [
+          "final_interval_additions.unavailable_supported_interval_pairs"
+        ]
+      }
+    },
+    {
+      "name": "connect4_input_selection",
+      "configuration": "Connect4",
+      "route": "input_selection",
+      "command": [
+        "{python}",
+        "{repo}/notebooks/support/connect4/s85/reproduce.py",
+        "--data",
+        "{repo}/results/Connect4/s85",
+        "--support",
+        "{repo}/notebooks/support/connect4/s85",
+        "--output",
+        "{output}/Connect4/input_selection"
+      ],
+      "receipt": "Connect4/input_selection/csv_reproduction_validation.json",
+      "scope": "Original saved input-selection and matched-outcome calculations.",
+      "receipt_check": {
+        "accepted_status": [
+          "match"
+        ]
+      }
+    },
+    {
+      "name": "connect4_starla_inputs",
+      "configuration": "Connect4",
+      "route": "starla_verified",
+      "command": [
+        "{python}",
+        "{repo}/notebooks/support/connect4/s85/verify_starla.py",
+        "--data",
+        "{repo}/results/Connect4/s85",
+        "--support",
+        "{repo}/notebooks/support/connect4/s85",
+        "--reference",
+        "{output}/Connect4/input_selection",
+        "--output",
+        "{output}/Connect4/starla_verified"
+      ],
+      "receipt": "Connect4/starla_verified/validation.json",
+      "scope": "Later saved STARLA payload identity verification; native alarms remain separate.",
+      "receipt_check": {
+        "accepted_status": [
+          "verified"
+        ]
+      }
+    },
+    {
+      "name": "cartpole_publication",
+      "configuration": "Cartpole",
+      "route": "publication",
+      "command": [
+        "{python}",
+        "{repo}/notebooks/support/cartpole/reporting/adapter.py",
+        "--data-dir",
+        "{repo}/results/Cartpole",
+        "--output-dir",
+        "{output}/Cartpole/publication",
+        "--reference-dir",
+        "{repo}/notebooks/support/cartpole/reporting/reference",
+        "--final-review-dir",
+        "{repo}/notebooks/support/cartpole/reporting/reference/final_review"
+      ],
+      "receipt": "Cartpole/publication/validation.json",
+      "scope": "Original common/native/fixed-panel analyses and current physical-input overlap.",
+      "receipt_check": {
+        "accepted_status": [
+          "matched_saved_outputs"
+        ]
+      }
+    },
+    {
+      "name": "cartpole_matched_audit",
+      "configuration": "Cartpole",
+      "route": "matched_audit",
+      "command": [
+        "{python}",
+        "{repo}/notebooks/support/cartpole/matched_audit/reproduce.py",
+        "--data",
+        "{repo}/results/Cartpole/matched_audit",
+        "--output",
+        "{output}/Cartpole/matched_audit"
+      ],
+      "receipt": "Cartpole/matched_audit/replication_validation.json",
+      "scope": "Final saved matched-case results; original denominators and bootstrap. QD-Testing dynamics-action-swap remains unresolved.",
+      "receipt_check": {
+        "accepted_status": [
+          "exact_final_matched_results_reproduced"
+        ]
+      }
+    },
+    {
+      "name": "lunarlander_publication",
+      "configuration": "LunarLander",
+      "route": "publication",
+      "command": [
+        "{python}",
+        "{repo}/notebooks/support/lunarlander/reporting/adapter.py",
+        "--data-dir",
+        "{repo}/results/LunarLander",
+        "--output-dir",
+        "{output}/LunarLander/publication",
+        "--reference-dir",
+        "{repo}/notebooks/support/lunarlander/reporting/reference"
+      ],
+      "receipt": "LunarLander/publication/validation.json",
+      "scope": "Original current reporting reductions, including qualified native grouped measurements.",
+      "receipt_check": {
+        "accepted_status": [
+          "matched_saved_outputs"
+        ]
+      }
+    },
+    {
+      "name": "lunarlander_input_selection",
+      "configuration": "LunarLander",
+      "route": "input_selection",
+      "command": [
+        "{python}",
+        "{repo}/notebooks/support/lunarlander/input_selection/reproduce.py",
+        "--data-dir",
+        "{repo}/results/LunarLander/input_selection",
+        "--run-metrics",
+        "{repo}/results/LunarLander/run_metrics.csv",
+        "--output-dir",
+        "{output}/LunarLander/input_selection"
+      ],
+      "receipt": "LunarLander/input_selection/validation.json",
+      "scope": "Recorded input-ID overlaps and crosscheck against saved run measurements; full reset payloads remain unavailable.",
+      "receipt_check": {
+        "accepted_status": [
+          "recorded_input_id_overlap_reproduced"
+        ]
+      }
+    },
+    {
+      "name": "crafter_publication",
+      "configuration": "Crafter",
+      "route": "publication",
+      "command": [
+        "{python}",
+        "{repo}/notebooks/support/crafter/reporting/adapter.py",
+        "--data-dir",
+        "{repo}/results/Crafter",
+        "--output-dir",
+        "{output}/Crafter/publication",
+        "--reference-dir",
+        "{repo}/notebooks/support/crafter/reporting/reference"
+      ],
+      "receipt": "Crafter/publication/validation.json",
+      "scope": "Original H250 balanced common, native, replay and recorded-cost procedures.",
+      "receipt_check": {
+        "accepted_status": [
+          "matched_saved_outputs"
+        ]
+      }
+    },
+    {
+      "name": "crafter_input_selection",
+      "configuration": "Crafter",
+      "route": "input_selection",
+      "command": [
+        "{python}",
+        "{repo}/notebooks/support/crafter/input_selection/reproduce.py",
+        "--data-dir",
+        "{repo}/results/Crafter/input_selection",
+        "--output-dir",
+        "{output}/Crafter/input_selection"
+      ],
+      "receipt": "Crafter/input_selection/validation.json",
+      "scope": "Recorded input-ID overlap with retained world/agent seeds and prefix lengths; full action payload limits retained.",
+      "receipt_check": {
+        "accepted_status": [
+          "recorded_input_id_overlap_reproduced"
+        ]
+      }
+    },
+    {
+      "name": "pendulum_publication",
+      "configuration": "Pendulum",
+      "route": "publication",
+      "command": [
+        "{python}",
+        "{repo}/notebooks/support/pendulum/reporting/adapter.py",
+        "--data-dir",
+        "{repo}/results/Pendulum",
+        "--output-dir",
+        "{output}/Pendulum/publication",
+        "--reference-dir",
+        "{repo}/notebooks/support/pendulum/reporting/reference"
+      ],
+      "receipt": "Pendulum/publication/validation.json",
+      "scope": "Original saved v2 procedures, physical prefixes and source/runtime inference; original projection limits retained.",
+      "receipt_check": {
+        "accepted_status": [
+          "matched_saved_outputs"
+        ]
+      }
+    },
+    {
+      "name": "pendulum_input_selection",
+      "configuration": "Pendulum",
+      "route": "input_selection",
+      "command": [
+        "{python}",
+        "{repo}/notebooks/support/pendulum/input_selection/reproduce.py",
+        "--data-dir",
+        "{repo}/results/Pendulum/input_selection",
+        "--output-dir",
+        "{output}/Pendulum/input_selection"
+      ],
+      "receipt": "Pendulum/input_selection/validation.json",
+      "scope": "Actual saved start identities and physical-state overlap using the main ordered-event CSVs.",
+      "receipt_check": {
+        "accepted_status": [
+          "recorded_input_id_overlap_reproduced"
+        ]
+      }
+    },
+    {
+      "name": "pendulum_native_addendum",
+      "configuration": "Pendulum",
+      "route": "native_addendum",
+      "command": [
+        "{python}",
+        "{repo}/notebooks/support/pendulum/native_addendum/reproduce.py",
+        "--data",
+        "{repo}/results/Pendulum/native_addendum",
+        "--main-data",
+        "{repo}/results/Pendulum",
+        "--reporting-support",
+        "{repo}/notebooks/support/pendulum/reporting",
+        "--output",
+        "{output}/Pendulum/native_addendum"
+      ],
+      "receipt": "Pendulum/native_addendum/validation.json",
+      "scope": "Separate recovered source-recorded native vectors; historical v2 publication targets remain unchanged.",
+      "receipt_check": {
+        "zero_fields": [
+          "summary.tests_with_mismatch",
+          "summary.field_mismatches"
+        ],
+        "equal_fields": [
+          [
+            "summary.tests_matching_saved",
+            "summary.native_kill_matches"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "combined_variation",
+      "configuration": "Combined",
+      "route": "combined",
+      "command": [
+        "{python}",
+        "{repo}/notebooks/support/aggregation/combined.py",
+        "--analysis-dir",
+        "{output}",
+        "--output-dir",
+        "{output}/combined"
+      ],
+      "receipt": "combined/validation.json",
+      "scope": "Final Online Resource 2 Table R55 from six configuration analyses; descriptive, without pooled inference.",
+      "receipt_check": {
+        "accepted_status": [
+          "final_supplement_variation_table_reproduced"
+        ]
+      }
+    },
+    {
+      "name": "final_stability",
+      "configuration": "Combined",
+      "route": "stability",
+      "command": [
+        "{python}",
+        "{repo}/notebooks/support/aggregation/stability.py",
+        "--repo",
+        "{repo}",
+        "--output-dir",
+        "{output}/Combined/stability"
+      ],
+      "receipt": "Combined/stability/validation.json",
+      "scope": "Final common and native repetition summaries; original sample SD and resolved-outcome denominators.",
+      "receipt_check": {
+        "accepted_status": [
+          "matched_final_saved_repetition_summaries"
+        ]
+      }
+    },
+    {
+      "name": "manuscript_figures",
+      "configuration": "Manuscript",
+      "route": "figures",
+      "command": [
+        "{python}",
+        "{repo}/notebooks/support/aggregation/manuscript_figures.py",
+        "--repo",
+        "{repo}",
+        "--analysis-dir",
+        "{output}",
+        "--output-dir",
+        "{output}/Manuscript/figures"
+      ],
+      "receipt": "Manuscript/figures/validation.json",
+      "scope": "Figures 3\u20137 from saved observations using unchanged original functions and published interval settings. Remaining supplementary interval differences are separate.",
+      "receipt_check": {
+        "accepted_status": [
+          "manuscript_figures_recomputed_with_final_table_limits"
+        ],
+        "zero_fields": [
+          "recorded_interval_pairs_used_as_calculated_outputs",
+          "unavailable_interval_pairs"
+        ]
+      }
+    },
+    {
+      "name": "manuscript_tables",
+      "configuration": "Manuscript",
+      "route": "tables",
+      "command": [
+        "{python}",
+        "{repo}/notebooks/support/aggregation/manuscript_tables.py",
+        "--repo",
+        "{repo}",
+        "--analysis-dir",
+        "{output}",
+        "--output-dir",
+        "{output}/Manuscript/tables"
+      ],
+      "receipt": "Manuscript/tables/validation.json",
+      "scope": "Selected final manuscript Tables 3\u20135 and 8\u201311; Table 6 is generated by the figure route and Table 7 by the stability route. Original statistics, cohorts and denominators are retained.",
+      "receipt_check": {
+        "accepted_status": [
+          "matched_final_manuscript_tables_with_source_qualifications"
+        ],
+        "zero_fields": [
+          "mismatched_or_unavailable_cells"
+        ]
+      }
+    }
+  ],
+  "final_alignment_limits": [
+    "Final Online Resource 1 supplies interval methods, seeds and resample counts. R8, R11, R82 and the documented five-framework R107 scope are recalculated with unchanged original helpers. Remaining final caller scopes are R83, R84, R87, R88, R105, R107 STARLA, R108, R111, R112.",
+    "R102 retains 17 non-clean CartPole interval cells that differ under the unchanged original group-seeded calculation. Means and denominators agree.",
+    "Figures 3\u20137 are generated from saved CSV observations. Figure 3 recalculates 42 means and 37 interval pairs. Publication endpoints are comparison targets and are not inserted into calculated outputs."
+  ],
+  "scientific_reproduction": {
+    "status": "incomplete_final_interval_procedures",
+    "full_final_publication_reproduction": false,
+    "missing_final_interval_tables": [
+      "R83",
+      "R84",
+      "R87",
+      "R88",
+      "R105",
+      "R107",
+      "R108",
+      "R111",
+      "R112"
+    ],
+    "differing_final_interval_tables": [
+      "R102"
+    ],
+    "withheld_manuscript_figures": [],
+    "publication_reference_values_are_comparison_targets_only": true,
+    "protocol_recalculated_interval_tables": [
+      "R8",
+      "R11",
+      "R82"
+    ],
+    "published_interval_seed_settings_available": true,
+    "protocol_recalculated_interval_subscopes": {
+      "R107": "15 non-STARLA pairs under the explicit five-framework setting; all three STARLA interval additions remain unresolved."
+    }
+  }
+}

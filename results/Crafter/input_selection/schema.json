@@ -1,0 +1,18 @@
+{
+  "format": "ordered_csv_shards_v1",
+  "files": [
+    {
+      "path": "test_inputs_001.csv",
+      "rows": 102240,
+      "sha256": "a66317bf72e848c33fca95d5a82b7fc373743ceb14ce4063470a9b81b21e5604"
+    },
+    {
+      "path": "test_inputs_002.csv",
+      "rows": 17756,
+      "sha256": "fc17566916bcfc61ff248235799a1ca1eb62294303dc9f8a5ae0daf30f9650c8"
+    }
+  ],
+  "rows": 119996,
+  "original_csv_sha256": "64e58a37a07f808d299cc55cefc975d0e43ac18f9da263dcf73758e3e817ddc2",
+  "original_gzip_sha256": "f865bf6b7272f99b0e4fb4aced00e394826c6ef3b51d8a64de240bebfdec8db0"
+}

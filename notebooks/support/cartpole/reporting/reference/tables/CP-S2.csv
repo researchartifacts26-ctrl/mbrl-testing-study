@@ -1,0 +1,6 @@
+Condition,Target / change,Scope
+Dynamics swap,Swap action 0 and 1 at the recurrent-model input.,MBRL-specific; inactive without recurrent search.
+Reward sign,Reverse the categorical reward support.,MBRL-specific learned-reward diagnostic; inactive in the policy-head action path.
+Value sign,Reverse the categorical value support.,Generic value-head diagnostic; not labelled MBRL-specific in the source.
+Zero discount,Replace the planning discount by zero.,MBRL-specific planning diagnostic; inactive without search.
+Sham,Instrumentation/control without the corrupting change.,Control; does not establish a negative reference for every native claim.

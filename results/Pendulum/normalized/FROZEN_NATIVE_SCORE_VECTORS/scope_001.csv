@@ -1,0 +1,2 @@
+complete_first_order_refits,held_boundary_search_refits,held_first_order_origin_refits,native_kills_are_not_common_task_failures,original_tests_remain_source_convention,reason,score_unit
+80,28,10,true,true,"""Origin vectors reuse imported baseline blocks; complete per-block original/mutant baseline vectors were not supplied. Aggregate saved means/z/effects cannot identify those vectors. No imputation.""","""Mean of20 saved episodes for each independently trained block; 10 matched original/mutant training blocks, not200 independent training observations."""

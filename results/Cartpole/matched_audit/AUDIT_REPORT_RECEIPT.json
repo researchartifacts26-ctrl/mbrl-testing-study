@@ -1,0 +1,84 @@
+{
+  "reporting_id": "Cartpole_Muzero",
+  "campaign_id": "muzero_cartpole_neural_reuse_v3",
+  "audit_blocked": false,
+  "descriptive_only_pending_integrity_review": false,
+  "rates_withheld_reason": null,
+  "status": "all_candidates_attempted_with_unresolved_matches",
+  "run_count": 160,
+  "group_count": 16,
+  "planned_repetitions_per_group": 10,
+  "totals": {
+    "eligible_injected_tests": 75800,
+    "observed_injected_failures": 58595,
+    "attempted_matches": 58595,
+    "verified_matched_executions": 56948,
+    "verified_inherited_failures": 54522,
+    "verified_new_failures": 2426,
+    "attempted_unresolved_matches": 1647,
+    "not_yet_attempted_matches": 0,
+    "unresolved_or_unavailable_matches": 1647
+  },
+  "groups_with_complete_rates": 15,
+  "bootstrap": {
+    "draws": 10000,
+    "base_seed": 20261221,
+    "method": "whole-run percentile bootstrap; equal run weights; linear quantiles",
+    "constant_samples": "mean reported; CI unavailable",
+    "partial_groups": "rate and CI withheld; no complete-case selection",
+    "blocked_audit": "all percentages and intervals withheld; counts descriptive only"
+  },
+  "scope": "Saved failing-candidate clean confirmations, not all-tests paired outcomes or matched sham triples",
+  "matched_new_failure_type_audit": {
+    "per_run_rows": 640,
+    "summary_rows": 64,
+    "physical_labels": [
+      "cart_left_boundary",
+      "cart_right_boundary",
+      "pole_fall_left",
+      "pole_fall_right"
+    ],
+    "verified_new_cases_with_label_evidence": 2426,
+    "verified_new_cases_missing_or_invalid_label_evidence": 0,
+    "type_groups_with_complete_rates": 60,
+    "multilabel_not_mutually_exclusive": true,
+    "clean_label_analysis_repeated": false,
+    "new_research_hypotheses_or_tests": false
+  },
+  "unverified_as_detections_or_non_detections": false,
+  "new_experimental_executions": false,
+  "input_overlap_recomputed": false,
+  "reporting_python": "3.13.18",
+  "files": [
+    {
+      "path": "per_run.csv",
+      "bytes": 27147,
+      "sha256": "88dc1d63a8a3fb0b2aa72564e33ce4cc5fc7a61419fbd787093ad3a1046dd185"
+    },
+    {
+      "path": "summary.csv",
+      "bytes": 4725,
+      "sha256": "e4a7adb1886a16e2f4c02f3aeef3ca2d071046308bde8bd8d2fef598e1eb229a"
+    },
+    {
+      "path": "RQ7_matched_new_failure_types_per_run.csv",
+      "bytes": 148161,
+      "sha256": "01a4ff7f85d57c36c260f5eb35a0e20c828f81db1c9f8373750635e802592736"
+    },
+    {
+      "path": "RQ7_matched_new_failure_types_summary.csv",
+      "bytes": 21289,
+      "sha256": "66cb3ed2a82c478a90806e33ba7f45f2069fd1a92f1645b100bbd91b3182ec06"
+    },
+    {
+      "path": "S8_3_matched_fault_results.md",
+      "bytes": 5701,
+      "sha256": "61f25d5f03d65dbf4df85e583d3ebf46621f58488b0a9cd84b13de883dc61a58"
+    },
+    {
+      "path": "S8_3_matched_fault_results.tex",
+      "bytes": 2869,
+      "sha256": "82f6acd4c7d57826bc40783535135d903752445de2ef8e118fcdc01370659b38"
+    }
+  ]
+}

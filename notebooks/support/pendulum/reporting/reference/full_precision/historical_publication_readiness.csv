@@ -1,0 +1,6 @@
+﻿bound_store_count,candidate_runs,completed_output,item,requires_new_experiments,status,terminal_population_outcomes
+,,All eighteen canonical frameworks have an explicit common/native/scoped endpoint decision; absence is explicit.,all_framework_endpoint_mapping,False,COMPUTED_FOR_OBSERVED_SNAPSHOT,
+993,,"Original source manifest, complete-horizon <= -300 oracle and fault definitions are supplied. C keeps its distinct execution identity.",primary_oracle_and_fault_definitions,False,SOURCE_HASH_BOUND_FOR_ORIGINAL_A_B,
+,350,"Eligible whole-evaluation run identities are separated from mixed-arm, subset-only and native populations.",common_run_comparison_scope,False,COMPUTED_SCOPED_CANDIDATES,
+,,Terminal native population outcomes and calibration values are reported without changing historical pending or process-error stores.,native_population_resolution,False,SAVED_OUTCOMES_EXTRACTED,2
+,,Computable evidence is separated from design-dependent unavailable metrics; investigator acceptance and external validity are not automated.,scientific_publication_authorization,,AUTHOR_REVIEW_REQUIRED,

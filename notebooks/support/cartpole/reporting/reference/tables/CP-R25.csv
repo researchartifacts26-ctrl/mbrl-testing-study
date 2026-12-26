@@ -1,0 +1,6 @@
+Consumer set,Unique assets,Prefix-derived assets,Invocation segments,Observed seconds (lower bound)
+AlphaTest,36,0,36,"41,191.7"
+F-Oracle,10,0,15,"13,358.1"
+RLMutation,60,0,357,"82,149.0"
+RLMutation;μPRL,10,0,219,"16,040.4"
+μPRL,60,20,929,"41,213.9"

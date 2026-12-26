@@ -1,0 +1,75 @@
+framework,controller,condition,jobs,planned_caps,charged_executions,valid_common_episodes,comparable_runs,complete_native_search_runs,native_units,status_counts,unavailable_reason
+AdaStop,declared_mcts25,clean,10,[500],5000,0,0,0,"[""fixed_checkpoint_score_comparison""]","{""complete"": 10}",blocked or native unit not compatible with reset-policy episodes
+AdaStop,declared_mcts25,dynamics_action_swap,10,[500],3880,0,0,0,"[""fixed_checkpoint_score_comparison""]","{""complete"": 10}",blocked or native unit not compatible with reset-policy episodes
+AdaStop,declared_mcts25,planner_discount_zero,10,[500],1640,0,0,0,"[""fixed_checkpoint_score_comparison""]","{""complete"": 10}",blocked or native unit not compatible with reset-policy episodes
+AdaStop,declared_mcts25,reward_sign,10,[500],1400,0,0,0,"[""fixed_checkpoint_score_comparison""]","{""complete"": 10}",blocked or native unit not compatible with reset-policy episodes
+AdaStop,declared_mcts25,sham,10,[500],4720,0,0,0,"[""fixed_checkpoint_score_comparison""]","{""complete"": 10}",blocked or native unit not compatible with reset-policy episodes
+AdaStop,declared_mcts25,value_sign,10,[500],200,0,0,0,"[""fixed_checkpoint_score_comparison""]","{""complete"": 10}",blocked or native unit not compatible with reset-policy episodes
+AdaStop,historical_head,clean,10,[500],5000,0,0,0,"[""fixed_checkpoint_score_comparison""]","{""complete"": 10}",blocked or native unit not compatible with reset-policy episodes
+CureFuzz,declared_mcts25,clean,10,[500],5000,5000,10,10,"[""initial_state_policy_episode""]","{""complete"": 10}",
+CureFuzz,declared_mcts25,dynamics_action_swap,10,[500],5000,5000,10,10,"[""initial_state_policy_episode""]","{""complete"": 10}",
+CureFuzz,declared_mcts25,planner_discount_zero,10,[500],5000,5000,10,10,"[""initial_state_policy_episode""]","{""complete"": 10}",
+CureFuzz,declared_mcts25,reward_sign,10,[500],5000,5000,10,10,"[""initial_state_policy_episode""]","{""complete"": 10}",
+CureFuzz,declared_mcts25,sham,10,[500],5000,5000,10,10,"[""initial_state_policy_episode""]","{""complete"": 10}",
+CureFuzz,declared_mcts25,value_sign,10,[500],800,800,10,0,"[""initial_state_policy_episode""]","{""inconclusive"": 10}",
+CureFuzz,historical_head,clean,10,[500],5000,5000,10,10,"[""initial_state_policy_episode""]","{""complete"": 10}",
+DLBT,declared_mcts25,clean,10,[500],5000,0,0,0,"[""conditional_safety_pairs""]","{""inconclusive"": 10}",blocked or native unit not compatible with reset-policy episodes
+DLBT,declared_mcts25,dynamics_action_swap,10,[500],4574,0,0,0,"[""conditional_safety_pairs""]","{""inconclusive"": 10}",blocked or native unit not compatible with reset-policy episodes
+DLBT,declared_mcts25,planner_discount_zero,10,[500],5000,0,0,0,"[""conditional_safety_pairs""]","{""inconclusive"": 10}",blocked or native unit not compatible with reset-policy episodes
+DLBT,declared_mcts25,reward_sign,10,[500],5000,0,0,0,"[""conditional_safety_pairs""]","{""inconclusive"": 10}",blocked or native unit not compatible with reset-policy episodes
+DLBT,declared_mcts25,sham,10,[500],5000,0,0,0,"[""conditional_safety_pairs""]","{""inconclusive"": 10}",blocked or native unit not compatible with reset-policy episodes
+DLBT,declared_mcts25,value_sign,10,[500],5000,0,0,0,"[""conditional_safety_pairs""]","{""inconclusive"": 10}",blocked or native unit not compatible with reset-policy episodes
+DLBT,historical_head,clean,10,[500],5000,0,0,0,"[""conditional_safety_pairs""]","{""inconclusive"": 10}",blocked or native unit not compatible with reset-policy episodes
+FS,declared_mcts25,clean,10,[500],5000,0,0,0,"[""formal_property_cases""]","{""complete"": 10}",blocked or native unit not compatible with reset-policy episodes
+FS,declared_mcts25,sham,10,[500],5000,0,0,0,"[""formal_property_cases""]","{""complete"": 10}",blocked or native unit not compatible with reset-policy episodes
+FS,historical_head,clean,10,[500],5000,0,0,0,"[""formal_property_cases""]","{""complete"": 10}",blocked or native unit not compatible with reset-policy episodes
+GMBT,declared_mcts25,clean,10,[500],5000,5000,10,10,"[""initial_state_policy_episode""]","{""complete"": 10}",
+GMBT,declared_mcts25,dynamics_action_swap,10,[500],5000,5000,10,10,"[""initial_state_policy_episode""]","{""complete"": 10}",
+GMBT,declared_mcts25,planner_discount_zero,10,[500],5000,5000,10,10,"[""initial_state_policy_episode""]","{""complete"": 10}",
+GMBT,declared_mcts25,reward_sign,10,[500],5000,5000,10,10,"[""initial_state_policy_episode""]","{""complete"": 10}",
+GMBT,declared_mcts25,sham,10,[500],5000,5000,10,10,"[""initial_state_policy_episode""]","{""complete"": 10}",
+GMBT,declared_mcts25,value_sign,10,[500],5000,5000,10,10,"[""initial_state_policy_episode""]","{""complete"": 10}",
+GMBT,historical_head,clean,10,[500],5000,5000,10,10,"[""initial_state_policy_episode""]","{""complete"": 10}",
+Indago,declared_mcts25,clean,10,[500],0,0,0,0,"[""initial_state_policy_episode""]","{""blocked_missing_artifact"": 10}",blocked or native unit not compatible with reset-policy episodes
+Indago,declared_mcts25,sham,10,[500],0,0,0,0,"[""initial_state_policy_episode""]","{""blocked_missing_artifact"": 10}",blocked or native unit not compatible with reset-policy episodes
+Indago,historical_head,clean,10,[500],0,0,0,0,"[""initial_state_policy_episode""]","{""blocked_missing_artifact"": 10}",blocked or native unit not compatible with reset-policy episodes
+MDPFuzz,declared_mcts25,clean,10,[500],5000,5000,10,10,"[""initial_state_policy_episode""]","{""complete"": 10}",
+MDPFuzz,declared_mcts25,dynamics_action_swap,10,[500],5000,5000,10,10,"[""initial_state_policy_episode""]","{""complete"": 10}",
+MDPFuzz,declared_mcts25,planner_discount_zero,10,[500],5000,5000,10,10,"[""initial_state_policy_episode""]","{""complete"": 10}",
+MDPFuzz,declared_mcts25,reward_sign,10,[500],5000,5000,10,10,"[""initial_state_policy_episode""]","{""complete"": 10}",
+MDPFuzz,declared_mcts25,sham,10,[500],5000,5000,10,10,"[""initial_state_policy_episode""]","{""complete"": 10}",
+MDPFuzz,declared_mcts25,value_sign,10,[500],5000,5000,10,10,"[""initial_state_policy_episode""]","{""complete"": 10}",
+MDPFuzz,historical_head,clean,10,[500],5000,5000,10,10,"[""initial_state_policy_episode""]","{""complete"": 10}",
+MDPMorph,declared_mcts25,clean,10,[500],5000,0,0,0,"[""metamorphic_pairs""]","{""complete"": 10}",blocked or native unit not compatible with reset-policy episodes
+MDPMorph,declared_mcts25,sham,10,[500],5000,0,0,0,"[""metamorphic_pairs""]","{""complete"": 10}",blocked or native unit not compatible with reset-policy episodes
+MDPMorph,historical_head,clean,10,[500],5000,0,0,0,"[""metamorphic_pairs""]","{""complete"": 10}",blocked or native unit not compatible with reset-policy episodes
+NR-RL,declared_mcts25,clean,10,[500],4380,0,0,0,"[""sensor_action_robustness_profiles""]","{""exhausted_native_pool"": 10}",blocked or native unit not compatible with reset-policy episodes
+NR-RL,declared_mcts25,sham,10,[500],4380,0,0,0,"[""sensor_action_robustness_profiles""]","{""exhausted_native_pool"": 10}",blocked or native unit not compatible with reset-policy episodes
+NR-RL,historical_head,clean,10,[500],4380,0,0,0,"[""sensor_action_robustness_profiles""]","{""exhausted_native_pool"": 10}",blocked or native unit not compatible with reset-policy episodes
+QD-Testing,declared_mcts25,clean,10,[500],5000,5000,10,10,"[""initial_state_policy_episode""]","{""complete"": 10}",
+QD-Testing,declared_mcts25,dynamics_action_swap,10,[500],5000,5000,10,10,"[""initial_state_policy_episode""]","{""complete"": 10}",
+QD-Testing,declared_mcts25,planner_discount_zero,10,[500],5000,5000,10,10,"[""initial_state_policy_episode""]","{""complete"": 10}",
+QD-Testing,declared_mcts25,reward_sign,10,[500],5000,5000,10,10,"[""initial_state_policy_episode""]","{""complete"": 10}",
+QD-Testing,declared_mcts25,sham,10,[500],5000,5000,10,10,"[""initial_state_policy_episode""]","{""complete"": 10}",
+QD-Testing,declared_mcts25,value_sign,10,[500],5000,5000,10,10,"[""initial_state_policy_episode""]","{""complete"": 10}",
+QD-Testing,historical_head,clean,10,[500],5000,5000,10,10,"[""initial_state_policy_episode""]","{""complete"": 10}",
+SBF,declared_mcts25,clean,10,[500],3214,0,0,0,"[""setup_and_policy_suffix""]","{""complete_declared_search_budget"": 10}",blocked or native unit not compatible with reset-policy episodes
+SBF,declared_mcts25,dynamics_action_swap,10,[500],3300,0,0,0,"[""setup_and_policy_suffix""]","{""complete_declared_search_budget"": 10}",blocked or native unit not compatible with reset-policy episodes
+SBF,declared_mcts25,planner_discount_zero,10,[500],3160,0,0,0,"[""setup_and_policy_suffix""]","{""complete_declared_search_budget"": 10}",blocked or native unit not compatible with reset-policy episodes
+SBF,declared_mcts25,reward_sign,10,[500],3214,0,0,0,"[""setup_and_policy_suffix""]","{""complete_declared_search_budget"": 10}",blocked or native unit not compatible with reset-policy episodes
+SBF,declared_mcts25,sham,10,[500],3178,0,0,0,"[""setup_and_policy_suffix""]","{""complete_declared_search_budget"": 10}",blocked or native unit not compatible with reset-policy episodes
+SBF,declared_mcts25,value_sign,10,[500],3200,0,0,0,"[""setup_and_policy_suffix""]","{""complete_declared_search_budget"": 10}",blocked or native unit not compatible with reset-policy episodes
+SBF,historical_head,clean,10,[500],3224,0,0,0,"[""setup_and_policy_suffix""]","{""complete_declared_search_budget"": 10}",blocked or native unit not compatible with reset-policy episodes
+STARLA,declared_mcts25,clean,10,[500],5000,0,0,0,"[""trajectory_sensor_mutations""]","{""complete"": 10}",blocked or native unit not compatible with reset-policy episodes
+STARLA,declared_mcts25,dynamics_action_swap,10,[500],5000,0,0,0,"[""trajectory_sensor_mutations""]","{""complete"": 10}",blocked or native unit not compatible with reset-policy episodes
+STARLA,declared_mcts25,planner_discount_zero,10,[500],4990,0,0,0,"[""trajectory_sensor_mutations""]","{""complete"": 8, ""exhausted_native_pool"": 2}",blocked or native unit not compatible with reset-policy episodes
+STARLA,declared_mcts25,reward_sign,10,[500],5000,0,0,0,"[""trajectory_sensor_mutations""]","{""complete"": 10}",blocked or native unit not compatible with reset-policy episodes
+STARLA,declared_mcts25,sham,10,[500],4080,0,0,0,"[""trajectory_sensor_mutations""]","{""complete"": 8, ""inconclusive"": 2}",blocked or native unit not compatible with reset-policy episodes
+STARLA,declared_mcts25,value_sign,10,[500],860,0,0,0,"[""trajectory_sensor_mutations""]","{""complete"": 1, ""inconclusive"": 9}",blocked or native unit not compatible with reset-policy episodes
+pi-Fuzz,declared_mcts25,clean,10,[500],2066,0,0,0,"[""reflection_relaxation_cases""]","{""exhausted_native_pool"": 10}",blocked or native unit not compatible with reset-policy episodes
+pi-Fuzz,declared_mcts25,dynamics_action_swap,10,[500],2000,0,0,0,"[""reflection_relaxation_cases""]","{""exhausted_native_pool"": 10}",blocked or native unit not compatible with reset-policy episodes
+pi-Fuzz,declared_mcts25,planner_discount_zero,10,[500],2058,0,0,0,"[""reflection_relaxation_cases""]","{""exhausted_native_pool"": 10}",blocked or native unit not compatible with reset-policy episodes
+pi-Fuzz,declared_mcts25,reward_sign,10,[500],2063,0,0,0,"[""reflection_relaxation_cases""]","{""exhausted_native_pool"": 10}",blocked or native unit not compatible with reset-policy episodes
+pi-Fuzz,declared_mcts25,sham,10,[500],2077,0,0,0,"[""reflection_relaxation_cases""]","{""exhausted_native_pool"": 10}",blocked or native unit not compatible with reset-policy episodes
+pi-Fuzz,declared_mcts25,value_sign,10,[500],1897,0,0,0,"[""reflection_relaxation_cases""]","{""exhausted_native_pool"": 10}",blocked or native unit not compatible with reset-policy episodes
+pi-Fuzz,historical_head,clean,10,[500],2116,0,0,0,"[""reflection_relaxation_cases""]","{""exhausted_native_pool"": 10}",blocked or native unit not compatible with reset-policy episodes

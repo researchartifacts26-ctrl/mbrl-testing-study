@@ -1,0 +1,27 @@
+{
+  "totals": {
+    "main": {
+      "observed_seconds": 484296.6736456709,
+      "marginal_observed_seconds": 442817.7704846537,
+      "segments": 34761
+    },
+    "auxiliary": {
+      "observed_seconds": 32264.305029967967,
+      "marginal_observed_seconds": 12.072082355964085,
+      "segments": 164
+    }
+  },
+  "exclusive_partitions_checked": 34925,
+  "saved_accounting": {
+    "scope": "selected committed testing sessions plus indexed preparation/validation followups",
+    "main_session_seconds_observed": 484296.673645671,
+    "auxiliary_session_seconds_observed": 32264.30502996798,
+    "combined_session_seconds_observed": 516560.97867563897,
+    "marginal_testing_seconds_observed": 442817.7704846538,
+    "measurement_gaps": 6,
+    "complete_wall_time": null,
+    "scope_notes": "Active session time, not calendar makespan. Shared panels and controller restore are separate explicit rows. Historical training and unobserved crash tails remain unknown."
+  },
+  "calendar_makespan": null,
+  "reason": "Parallel/session overlap, missing crash tails, historical training and reporting costs are not a complete end-to-end experiment timer."
+}

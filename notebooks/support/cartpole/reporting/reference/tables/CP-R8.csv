@@ -1,0 +1,8 @@
+Profile,Condition,Final goals,Detected difference,Inconclusive
+MCTS,Clean,40,0,40
+MCTS,Dynamics swap,40,1,39
+MCTS,Zero discount,40,0,40
+MCTS,Reward sign,40,0,40
+MCTS,Sham,40,0,40
+MCTS,Value sign*,40,10,30
+Head,Clean,40,0,40

@@ -1,0 +1,13 @@
+item,status,reason
+"""Common oracle rule sensitivity""","""completed""","""Loss-only and loss-plus-draw variants recomputed on saved eligible outcomes; retrospective descriptive check, no new games."""
+"""Opponent sensitivity""","""completed""","""Supplied held-out clean-controller random/tactical panel summarized; not a framework ranking or broad opponent generalization."""
+"""APFD and APFD-time""","""unavailable""","""No validated common fixed-fault test-by-fault matrix/order/cost/undetected handling. Legacy values cannot be carried into this revised campaign."""
+"""Common TTF for native-only roles""","""not_applicable""","""No games in the declared common cohort; native endpoints need their own clocks."""
+"""STARLA single-class initializations""","""inconclusive""","""Retained both-class prerequisite failures; no rerun, budget extension, synthetic label or negative alarm substitution."""
+"""Mixed-hardware omnibus efficiency inference""","""invalid""","""The saved omnibus path lacked the hardware-compatibility restriction used by its pairwise path."""
+"""Full raw provenance / checkpoint bytes""","""unverified""","""Need original manifests, immutable chunks, component weights and dependent assets from Drive."""
+"""Broader native-alarm accuracy""","""unavailable""","""No independent target-aligned ground-truth set covering every native unit."""
+"""Combined seven-subject synthesis""","""pending""","""Other subject evidence is not processed in this contribution."""
+"""Controlled model-free RL versus MBRL""","""requires_future_experimental_work""","""Not present; task-confounded comparisons or literature context do not replace a controlled experiment."""
+"""Historical action-exact reproduction""","""unverified""","""Historical checkout/complete training lineage/opponent remain unresolved; repaired evaluation is prospective."""
+"""Additional MDPMorph relations / GMBT repair""","""not_performed""","""No experimental change authorized; retain evaluated variants and document limits."""

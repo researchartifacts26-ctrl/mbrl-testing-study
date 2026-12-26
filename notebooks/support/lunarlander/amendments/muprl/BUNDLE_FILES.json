@@ -1,0 +1,122 @@
+{
+  "baseline_inputs.json": {
+    "bytes": 44073,
+    "sha256": "7009c99da9a3ad4ae50316ceb3837b8b77df875460cf41a90dc0fff53cd05aa9"
+  },
+  "lunar_muprl_launch.py": {
+    "bytes": 29513,
+    "sha256": "2d5525e6f8502df647184a3f4dc39e75a78be4fa8ec4b583fcae2fbace89c9ea"
+  },
+  "lunar_muprl_runtime.py": {
+    "bytes": 26514,
+    "sha256": "45601e55fb63dd8103f9d6c5dbbaaf3d292e76c572a7409bc2b19a3f1c200566"
+  },
+  "lunar_muprl_worker.py": {
+    "bytes": 43108,
+    "sha256": "80432c48332291dec259f33d7d9d1fca914709865e4205a360a92eeec6c70ca1"
+  },
+  "muprl_resume_guard.py": {
+    "bytes": 26331,
+    "sha256": "dc5078e033287effa5991354c014a11a537e0dc61a0abd8ae81e0695a4a1cf29"
+  },
+  "runtime_adapter/accelerated_runtime.py": {
+    "bytes": 31179,
+    "sha256": "143a8ffe4b112758c602be8bd8c1b9df12379753713f18f19fafc679e065dc4f"
+  },
+  "scientific_source/src/lunar_revision/__init__.py": {
+    "bytes": 139,
+    "sha256": "0dd366b38cd4afdb2754fdd45a3200d1162db8bcf2b31bf97109ccd462acc95c"
+  },
+  "scientific_source/src/lunar_revision/analysis.py": {
+    "bytes": 52607,
+    "sha256": "b976e2507cbad26abc984f4ea20e1e990183b1990758ede34ae2500cbec59013"
+  },
+  "scientific_source/src/lunar_revision/campaign.py": {
+    "bytes": 47969,
+    "sha256": "1a368c0c3c52583c7151ba65840904f720ad2f1f3cfcfa822dd72f763fccfd95"
+  },
+  "scientific_source/src/lunar_revision/config.py": {
+    "bytes": 7197,
+    "sha256": "7dc4552a8d71291789d16bdd0486c6644b1baf7836f4ca86fe0ee6f7cea71eca"
+  },
+  "scientific_source/src/lunar_revision/context.py": {
+    "bytes": 16064,
+    "sha256": "adfb4cec529a76145f40f383bd3d4670d7d7b1e120ad17d5608392f0306a4b52"
+  },
+  "scientific_source/src/lunar_revision/environment.py": {
+    "bytes": 17975,
+    "sha256": "b14e7529e0b7d64ee018cc26a640a764d00b2451db055800c9f36119a4bd1ba0"
+  },
+  "scientific_source/src/lunar_revision/io.py": {
+    "bytes": 4016,
+    "sha256": "650ba13334ba1fa07fe1a9137b1190cfb783119dad26fa4b09a183986472f235"
+  },
+  "scientific_source/src/lunar_revision/native_frameworks.py": {
+    "bytes": 53013,
+    "sha256": "e935c244f17a27fcb9114ddaee0009bc8236985d209608794a0b0efc031f2b8e"
+  },
+  "scientific_source/src/lunar_revision/native_learning.py": {
+    "bytes": 45212,
+    "sha256": "397bb974cbc267b51ce332aa8b2f34d9d0335a92bed996866b8ce10db2a898ca"
+  },
+  "scientific_source/src/lunar_revision/native_statistics.py": {
+    "bytes": 23797,
+    "sha256": "3d8ea26c8ee893c74f430e18f2a0abb903fd4a4dfc1d6470df759b4564728823"
+  },
+  "scientific_source/src/lunar_revision/persistence.py": {
+    "bytes": 10714,
+    "sha256": "191f903a09cafa21b7af4cfe1be419697784c791186ecbef554f26af57503af9"
+  },
+  "scientific_source/src/lunar_revision/progress.py": {
+    "bytes": 4957,
+    "sha256": "43cd82ebfa6719c4c2b9f40611f46c4bc8718980c5facb5ae9673d98f9da0d42"
+  },
+  "scientific_source/src/lunar_revision/provenance.py": {
+    "bytes": 13132,
+    "sha256": "bd47a86b6d8d1e5e18d2114449c6481a5283ac827b56cb5abf3284874af1017a"
+  },
+  "scientific_source/src/lunar_revision/search_frameworks.py": {
+    "bytes": 85328,
+    "sha256": "88941906124adb989f3d7a60220c302e3555838d3716a6c2b8354778698f6daa"
+  },
+  "scientific_source/src/lunar_revision/search_support.py": {
+    "bytes": 31756,
+    "sha256": "34504314f342d96a3fc59406fa0d25e7d00f54226088f969c64c3458ca22c62d"
+  },
+  "scientific_source/src/lunar_revision/subject.py": {
+    "bytes": 61006,
+    "sha256": "39d5b22dd7d9061788d697a9a3267778255f2d8e9127e9d9d8a4edb073c043f5"
+  },
+  "scientific_source/src/lunar_revision/visual_style.py": {
+    "bytes": 1557,
+    "sha256": "9db9f8aadba1c94475e486280f974c221285f37ae94b09dd301fe147b7a338d0"
+  },
+  "scientific_source/vendor/muzero_general_0825bd/LICENSE": {
+    "bytes": 1069,
+    "sha256": "eb36d617632c1e0fc8baf147c7ea942c5a3dc63bee95ea8aecafa328f1711e69"
+  },
+  "scientific_source/vendor/muzero_general_0825bd/SOURCE_MANIFEST.json": {
+    "bytes": 759,
+    "sha256": "489b4a9b47149d2f0b3e1f926159119b48931df05d6da71e068f8ff000773c9d"
+  },
+  "scientific_source/vendor/muzero_general_0825bd/games/__init__.py": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "scientific_source/vendor/muzero_general_0825bd/games/abstract_game.py": {
+    "bytes": 2732,
+    "sha256": "b33830eacf6b6e91646e6b72d9ba79abc2daaf58f61e18fae849ef7e380456bd"
+  },
+  "scientific_source/vendor/muzero_general_0825bd/games/lunarlander.py": {
+    "bytes": 25665,
+    "sha256": "5ce3a640afef27922a969ead1254807595a1765abd1034b973fa76ad0896807c"
+  },
+  "scientific_source/vendor/muzero_general_0825bd/models.py": {
+    "bytes": 22899,
+    "sha256": "649188948d72b9b0a83016cc3048992cfd614482a53f0737619e0bfbaed2d0d4"
+  },
+  "scientific_source/vendor/muzero_general_0825bd/self_play.py": {
+    "bytes": 21137,
+    "sha256": "7b8779c94cba140ebcbc9101f1ad45ae9249842f0d540e43153c42abd6750c3b"
+  }
+}

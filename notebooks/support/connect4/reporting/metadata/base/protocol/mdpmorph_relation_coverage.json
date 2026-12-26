@@ -1,0 +1,146 @@
+[
+  {
+    "relation": "MR1.1",
+    "native_relation_brief": "small noise: initial action",
+    "implemented": false,
+    "evaluated": false,
+    "eligible_pair_records": 0,
+    "threshold": null,
+    "threshold_basis": "not_applicable_to_unexecuted_relation",
+    "audit_classification": "omitted_not_implemented_or_validated",
+    "interpretation": "Not implemented/validated on the declared reachable categorical-board input interface. The source's continuous-perturbation domain argument is not a universal inapplicability proof or evidence of preregistration. An observation-channel alternative would be a different unevaluated assay.",
+    "source_refs": [
+      "search_methods.py:1300-1363",
+      "subject.py:694-738"
+    ],
+    "primary_url": "https://valerio-terragni.github.io/assets/pdf/li-issre-2025.pdf"
+  },
+  {
+    "relation": "MR1.2",
+    "native_relation_brief": "small translation: initial action",
+    "implemented": false,
+    "evaluated": false,
+    "eligible_pair_records": 0,
+    "threshold": null,
+    "threshold_basis": "not_applicable_to_unexecuted_relation",
+    "audit_classification": "omitted_not_implemented_or_validated",
+    "interpretation": "Not implemented/validated on the declared reachable categorical-board input interface. The source's continuous-perturbation domain argument is not a universal inapplicability proof or evidence of preregistration. An observation-channel alternative would be a different unevaluated assay.",
+    "source_refs": [
+      "search_methods.py:1300-1363",
+      "subject.py:694-738"
+    ],
+    "primary_url": "https://valerio-terragni.github.io/assets/pdf/li-issre-2025.pdf"
+  },
+  {
+    "relation": "MR1.3",
+    "native_relation_brief": "small scaling: initial action",
+    "implemented": false,
+    "evaluated": false,
+    "eligible_pair_records": 0,
+    "threshold": null,
+    "threshold_basis": "not_applicable_to_unexecuted_relation",
+    "audit_classification": "omitted_not_implemented_or_validated",
+    "interpretation": "Not implemented/validated on the declared reachable categorical-board input interface. The source's continuous-perturbation domain argument is not a universal inapplicability proof or evidence of preregistration. An observation-channel alternative would be a different unevaluated assay.",
+    "source_refs": [
+      "search_methods.py:1300-1363",
+      "subject.py:694-738"
+    ],
+    "primary_url": "https://valerio-terragni.github.io/assets/pdf/li-issre-2025.pdf"
+  },
+  {
+    "relation": "MR2",
+    "native_relation_brief": "longer-horizon cumulative reward growth",
+    "implemented": false,
+    "evaluated": false,
+    "eligible_pair_records": 0,
+    "threshold": null,
+    "threshold_basis": "not_applicable_to_unexecuted_relation",
+    "audit_classification": "omitted_not_implemented_or_validated",
+    "interpretation": "Not implemented/validated. Recorded signed-reward rationale conflates episode score with physical move rewards; sparse terminal-only rewards do not establish strict cumulative growth for arbitrary longer prefixes.",
+    "source_refs": [
+      "search_methods.py:1300-1363",
+      "subject.py:694-738"
+    ],
+    "primary_url": "https://valerio-terragni.github.io/assets/pdf/li-issre-2025.pdf"
+  },
+  {
+    "relation": "MR3.1",
+    "native_relation_brief": "small noise: tail states",
+    "implemented": false,
+    "evaluated": false,
+    "eligible_pair_records": 0,
+    "threshold": null,
+    "threshold_basis": "not_applicable_to_unexecuted_relation",
+    "audit_classification": "omitted_not_implemented_or_validated",
+    "interpretation": "Not implemented/validated on the declared reachable categorical-board input interface. The source's continuous-perturbation domain argument is not a universal inapplicability proof or evidence of preregistration. An observation-channel alternative would be a different unevaluated assay.",
+    "source_refs": [
+      "search_methods.py:1300-1363",
+      "subject.py:694-738"
+    ],
+    "primary_url": "https://valerio-terragni.github.io/assets/pdf/li-issre-2025.pdf"
+  },
+  {
+    "relation": "MR3.2",
+    "native_relation_brief": "small translation: tail states",
+    "implemented": false,
+    "evaluated": false,
+    "eligible_pair_records": 0,
+    "threshold": null,
+    "threshold_basis": "not_applicable_to_unexecuted_relation",
+    "audit_classification": "omitted_not_implemented_or_validated",
+    "interpretation": "Not implemented/validated on the declared reachable categorical-board input interface. The source's continuous-perturbation domain argument is not a universal inapplicability proof or evidence of preregistration. An observation-channel alternative would be a different unevaluated assay.",
+    "source_refs": [
+      "search_methods.py:1300-1363",
+      "subject.py:694-738"
+    ],
+    "primary_url": "https://valerio-terragni.github.io/assets/pdf/li-issre-2025.pdf"
+  },
+  {
+    "relation": "MR3.3",
+    "native_relation_brief": "small scaling: tail states",
+    "implemented": false,
+    "evaluated": false,
+    "eligible_pair_records": 0,
+    "threshold": null,
+    "threshold_basis": "not_applicable_to_unexecuted_relation",
+    "audit_classification": "omitted_not_implemented_or_validated",
+    "interpretation": "Not implemented/validated on the declared reachable categorical-board input interface. The source's continuous-perturbation domain argument is not a universal inapplicability proof or evidence of preregistration. An observation-channel alternative would be a different unevaluated assay.",
+    "source_refs": [
+      "search_methods.py:1300-1363",
+      "subject.py:694-738"
+    ],
+    "primary_url": "https://valerio-terragni.github.io/assets/pdf/li-issre-2025.pdf"
+  },
+  {
+    "relation": "MR4",
+    "native_relation_brief": "same-start state sequence",
+    "implemented": true,
+    "evaluated": true,
+    "eligible_pair_records": 12500,
+    "threshold": 1e-10,
+    "threshold_basis": "domain_specified_coupled_repeatability",
+    "audit_classification": "implemented_subset",
+    "interpretation": "Implemented same-board, same-seed paired execution. Coupled controller/opponent randomness limits detection to inconsistency; deterministic defects may pass.",
+    "source_refs": [
+      "search_methods.py:1300-1363",
+      "subject.py:694-738"
+    ],
+    "primary_url": "https://valerio-terragni.github.io/assets/pdf/li-issre-2025.pdf"
+  },
+  {
+    "relation": "MR5",
+    "native_relation_brief": "same-start reward sequence",
+    "implemented": true,
+    "evaluated": true,
+    "eligible_pair_records": 12500,
+    "threshold": 1e-10,
+    "threshold_basis": "domain_specified_coupled_repeatability",
+    "audit_classification": "implemented_subset",
+    "interpretation": "Implemented same-board, same-seed paired execution. Coupled controller/opponent randomness limits detection to inconsistency; deterministic defects may pass.",
+    "source_refs": [
+      "search_methods.py:1300-1363",
+      "subject.py:694-738"
+    ],
+    "primary_url": "https://valerio-terragni.github.io/assets/pdf/li-issre-2025.pdf"
+  }
+]

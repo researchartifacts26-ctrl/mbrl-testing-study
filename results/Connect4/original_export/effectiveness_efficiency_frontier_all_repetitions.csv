@@ -1,0 +1,26 @@
+framework,condition,mean_wall_seconds,mean_distinct_failing_cases,independent_runs,pareto_efficient,framework_label,framework_variant,training_corpus_relation,corpus_lineage,corpus_role_contract,native_historical_training_corpus,continuation_reference_transfer,acting_fault_surrogate_transfer,acting_fault_transfer_permitted,variant_metadata_source
+CureFuzz,backup_player_sign,346.6586150353898,325.3,10,False,,,,,,,,,,
+GMBT,backup_player_sign,401.60870719701126,169.0,10,False,,,,,,,,,,
+Indago,backup_player_sign,4930.992518326608,324.1,10,False,Indago (continuation + acting-fault transfer),HC_saliency_continuation_and_acting_fault_reference_transfer,continuation_reference_transfer,"{""consumer_subject_id"":""subject_1085f2e350fe1b75cbf5ac4de6bf6516f91056b8bc04cbea2acc7d051a88a4ee"",""initialization_subject_id"":""subject_1085f2e350fe1b75cbf5ac4de6bf6516f91056b8bc04cbea2acc7d051a88a4ee"",""learned_subject_id"":""subject_124e27cec53a9090b5d08fec4dc320dea6791e1c7076dfc62c1c22256e196f07"",""training_instance_id"":""training_461460ce647e583339dc16df4925f2f01cf5c81694a526eeb0239a1ab5b8edea""}",learner_is_setup_side_to_move,False,True,True,True,frozen_scientific_configuration
+MDPFuzz,backup_player_sign,333.62230449010605,123.6,10,False,,,,,,,,,,
+QD-Testing,backup_player_sign,331.6343044705791,355.6,10,True,,,,,,,,,,
+STARLA,backup_player_sign,211.7606817924985,353.8,10,True,,,,,,,,,,
+CureFuzz,clean,381.4126614799992,299.3,10,False,,,,,,,,,,
+GMBT,clean,450.62164060880025,169.1,10,False,,,,,,,,,,
+Indago,clean,4883.3038176147,314.4,10,False,Indago (continuation-corpus transfer),HC_saliency_continuation_reference_transfer,continuation_reference_transfer,"{""consumer_subject_id"":""subject_1085f2e350fe1b75cbf5ac4de6bf6516f91056b8bc04cbea2acc7d051a88a4ee"",""initialization_subject_id"":""subject_1085f2e350fe1b75cbf5ac4de6bf6516f91056b8bc04cbea2acc7d051a88a4ee"",""learned_subject_id"":""subject_124e27cec53a9090b5d08fec4dc320dea6791e1c7076dfc62c1c22256e196f07"",""training_instance_id"":""training_461460ce647e583339dc16df4925f2f01cf5c81694a526eeb0239a1ab5b8edea""}",learner_is_setup_side_to_move,False,True,False,True,frozen_scientific_configuration
+MDPFuzz,clean,280.95026763109945,112.4,10,True,,,,,,,,,,
+QD-Testing,clean,329.42945673489993,351.6,10,True,,,,,,,,,,
+CureFuzz,dynamics_action_shift,352.23343445651483,317.1,10,False,,,,,,,,,,
+GMBT,dynamics_action_shift,557.167091305372,178.5,10,False,,,,,,,,,,
+Indago,dynamics_action_shift,5019.135354667496,348.4,10,False,Indago (continuation + acting-fault transfer),HC_saliency_continuation_and_acting_fault_reference_transfer,continuation_reference_transfer,"{""consumer_subject_id"":""subject_1085f2e350fe1b75cbf5ac4de6bf6516f91056b8bc04cbea2acc7d051a88a4ee"",""initialization_subject_id"":""subject_1085f2e350fe1b75cbf5ac4de6bf6516f91056b8bc04cbea2acc7d051a88a4ee"",""learned_subject_id"":""subject_124e27cec53a9090b5d08fec4dc320dea6791e1c7076dfc62c1c22256e196f07"",""training_instance_id"":""training_461460ce647e583339dc16df4925f2f01cf5c81694a526eeb0239a1ab5b8edea""}",learner_is_setup_side_to_move,False,True,True,True,frozen_scientific_configuration
+MDPFuzz,dynamics_action_shift,337.7381323644042,78.1,10,False,,,,,,,,,,
+QD-Testing,dynamics_action_shift,336.2461648480288,386.3,10,True,,,,,,,,,,
+CureFuzz,reward_sign,349.10260791423786,309.5,10,False,,,,,,,,,,
+GMBT,reward_sign,498.5529551710773,179.1,10,False,,,,,,,,,,
+MDPFuzz,reward_sign,349.527514204205,148.0,10,False,,,,,,,,,,
+QD-Testing,reward_sign,335.4969769662599,389.6,10,True,,,,,,,,,,
+CureFuzz,sham,370.5935172259997,303.7,10,False,,,,,,,,,,
+GMBT,sham,454.4742365962993,174.3,10,False,,,,,,,,,,
+MDPFuzz,sham,311.0589700338007,86.8,10,False,,,,,,,,,,
+QD-Testing,sham,345.84833386339943,349.1,10,False,,,,,,,,,,
+STARLA,sham,235.72777797869804,360.5,10,True,,,,,,,,,,

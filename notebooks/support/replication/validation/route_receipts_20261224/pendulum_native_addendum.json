@@ -1,0 +1,111 @@
+{
+  "original_receipt_sha256": "50ecf59264e26ed6f492767153ec4907ce3d5fa65794e0c06a40131aaf2e0d0d",
+  "path_normalization": "Absolute review paths use {repo}, {analysis_output} and {review_workspace}; numerical values and original input/output identities are unchanged.",
+  "receipt": {
+    "format": "pendulum_native_origin_refit_validation_v1",
+    "scope": "Separate score-source refit addendum; the original v2 80-refit/38-held presentation remains historical bundle scope.",
+    "experiments_started": false,
+    "raw_trajectories_replayed": false,
+    "original_native_decisions_replaced": false,
+    "common_FR_family_expanded": false,
+    "score_unit": "Mean of 20 saved episode returns per retained trained block; ten blocks per group.",
+    "original_refit_source_sha256": "19266c3eea74ca3cfc00e80dbd80b03b7985a6fe35b30bb24283f84e12286a96",
+    "summary": {
+      "recovered_foreign_blocks": 9,
+      "foreign_episode_scores": 1980,
+      "final_block_episode_scores": 220,
+      "first_order_origin_refits": 10,
+      "boundary_search_refits": 28,
+      "tests_matching_saved": 38,
+      "tests_with_mismatch": 0,
+      "field_mismatches": 0,
+      "native_kill_matches": 38
+    },
+    "foreign_source_checks": [
+      {
+        "training_block": 1,
+        "source_member_sha256": "4e8576bf7766d7123f3bc9a493d8f9dc3ea25dabcb6c0fdd0e0f3682bbf49071",
+        "block_evidence_sha256": "2043eee32a2cfab28a6a663ab5821d0fcb10ec5ec81d3e2af3310e80029fb3f2",
+        "lineage_sha256": "2b3b91aded9651be7e195e25701880a5e150475f97c2b0f471937a347e06b785",
+        "episode_rows": 220
+      },
+      {
+        "training_block": 2,
+        "source_member_sha256": "87fa197603080d71646891d9128dc2b92eb9df5d99ad49f5f71ffe0492ccee0e",
+        "block_evidence_sha256": "3149f5f798cbd059b5c9a68a3703b0ef308b39bfc13d05e6cdae1cd511c2c390",
+        "lineage_sha256": "f69a8cfb9fe9b2f3c302383f424cd70f1c31893c454e9fca66865bb31aa5e215",
+        "episode_rows": 220
+      },
+      {
+        "training_block": 3,
+        "source_member_sha256": "ba8b4e34c2cc3fe74897e92f256645a53989eb07051bf6f69cd21bc95bcef35d",
+        "block_evidence_sha256": "d8b90c570d5b2ffd41de11657ee9d77475cdfce048e96067a5283986f55f0512",
+        "lineage_sha256": "7f5a7e6482e3935deae93a81fb06958b764bae924609a0d0279f1602195017f3",
+        "episode_rows": 220
+      },
+      {
+        "training_block": 4,
+        "source_member_sha256": "6b286529a56abe8a3b55785b01b76037867ffe638bc36fbddf60aea61edcf0f6",
+        "block_evidence_sha256": "a5012e1d0224413bcff2eff6e5d14a944855426882494289f7e52352a1feeb21",
+        "lineage_sha256": "1499fee8118f08521fb1ba6a0ef42a127d66d2e094de52d278add1d903c09572",
+        "episode_rows": 220
+      },
+      {
+        "training_block": 5,
+        "source_member_sha256": "de75b050cff2a68dd795bbe00d8931593c5d9049bdbe5d3bc629974cb8e2fe4a",
+        "block_evidence_sha256": "7229851cebbb3686f98b9783792ceb9f01527b5e0d4c89d2f97bffa9bd470252",
+        "lineage_sha256": "9952b02ca2bde2836d255b6c2f1d3318698349447af272413a786df1e4f83f07",
+        "episode_rows": 220
+      },
+      {
+        "training_block": 6,
+        "source_member_sha256": "01192e5480d5e4d13e43b9b94699ba3e82fec9ddb3587846059dd6ce547731f6",
+        "block_evidence_sha256": "9ea8cda28d331026ce853ce2df844ace23aad4faa88a9ddb1aea3265123db6bb",
+        "lineage_sha256": "b7ac945dbce4b95e7e543442aba34d1d282efcd1fd2ef2e2d4a0f3559a724c6f",
+        "episode_rows": 220
+      },
+      {
+        "training_block": 7,
+        "source_member_sha256": "35a810699c171f81413e3a775e38519bf5b7acac9791d504ac76aeab5b0a7f87",
+        "block_evidence_sha256": "a10cf57793cb7d4bf82dfc4b27dbbe61b006a710d82592e1461dfd22797ebc05",
+        "lineage_sha256": "83593e0bf24cac4dc0b193ba4f5a1b9688d49c2aba2ceebfa7fef42ef0ec42dc",
+        "episode_rows": 220
+      },
+      {
+        "training_block": 8,
+        "source_member_sha256": "70af8ba5980bfa7ece9ce94b46255e287a67412dbfc52e123842dee08fefe040",
+        "block_evidence_sha256": "cd3c5dad7ffcd6bd22996c2809d5fe1153ac6584cee33616c59aad0ef0c46841",
+        "lineage_sha256": "6a10982100699397cff8f39fc19bd61b4af1fb5c529e8229dbc73e8d811b098c",
+        "episode_rows": 220
+      },
+      {
+        "training_block": 9,
+        "source_member_sha256": "d38df52e7d1ec2bc9eec83c834677fff549cac83023b15c2affd2d30a6789f69",
+        "block_evidence_sha256": "1ab613fd141987cf82727a97f86198ef48021b7cb0dceb41b1c0e836f5c97a4e",
+        "lineage_sha256": "46adebc916652a6ab58903050d0c7a4fa8c0713c2c09b44965f0ae9fd3d3edaf",
+        "episode_rows": 220
+      }
+    ],
+    "final_block_store_digest": "af8274360e1cae5e7f91cf7bb1490318ffa9905ae0774fa08a350246d37325c9",
+    "final_block_canonical_records_sha256": "6140498d7f6437c69d8c07fa503c99b35be6b8e458dcbd551cd12054158a5898",
+    "identity_checks": {
+      "all_origin_and_nonorigin_model_ids_match": true,
+      "predecessor_and_final_evaluation_policies_equal": true,
+      "predecessor_controller_id": "a687a8262b09ff9d5f05f498c35c8f4fd13ac45983f4edae2c11eb3e3bc79012",
+      "final_controller_id": "13a419f6417b37b4abd49ee49c3a73a8c39e5ce6f4ce30aca88fedede3c5968a",
+      "distinct_wrapper_ids_reproduced_from_original_identity_formulas": true
+    },
+    "mismatches": [],
+    "runtime": {
+      "python": "3.12.16",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0"
+    },
+    "limitations": [
+      "Imported block returns are retained source-recorded scalar vectors, bound to the final population lineage. Their raw trajectories and native binaries are not reloaded here.",
+      "The original Gaussian GLM independent-group convention is retained despite matched training seeds; the paired exact sign-flip value remains a separate diagnostic.",
+      "A computed normal-tail p-value of zero is numerical underflow, not an exact zero probability.",
+      "The addendum does not validate GLM assumptions, select new outcomes, create independent trained agents, or change the 342 common-FR comparison family."
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "tests_run": 158,
+  "failures": [],
+  "errors": [],
+  "skips": [
+    {
+      "test": "setUpClass (tests.test_backend_contract.DTypeVerificationContractTests)",
+      "reason": "BF16 contracts require the declared JAX/ml_dtypes dependencies."
+    }
+  ],
+  "successful": true,
+  "elapsed_seconds": 15.23992669099971,
+  "development_fixture_only": true,
+  "real_agent_weights_loaded": false,
+  "real_environment_resets": 0
+}

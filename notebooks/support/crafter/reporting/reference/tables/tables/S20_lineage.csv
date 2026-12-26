@@ -1,0 +1,15 @@
+identity_type,value,source_ref
+reporting_id,dreamer_V3_Crafter,metadata/study_manifest.json; production summaries; release_manifest.json
+study_id,dreamerv3_crafter_revision_v2_h250,metadata/study_manifest.json; production summaries; release_manifest.json
+subject_id,dreamerv3_crafter,metadata/study_manifest.json; production summaries; release_manifest.json
+model_id,2ad25f8a211fb12d9bb63be5530dba862673a32357e54c523cb4e1b46f1a9ec1,metadata/study_manifest.json; production summaries; release_manifest.json
+scientific_config_id,95c89666f54701baba65ca01aed215e1a75d672db007008201c414e560c9a7cd,metadata/study_manifest.json; production summaries; release_manifest.json
+study_manifest_id,f9c20d9722075752f5c80ae40777316174d8a80f3834c56fd913bb89a3dd1791,metadata/study_manifest.json; production summaries; release_manifest.json
+package_id,3a462fce46c94ff29367ad19d4bdeee781f232af1ca54328d30ba7f4ebf8753f,metadata/study_manifest.json; production summaries; release_manifest.json
+input_0,"{""input_index"":0,""kind"":""directory"",""member_count"":4490,""name"":""study_snapshot"",""sha256"":null}",study_snapshot
+source_package_authentication,"{""listed_files"":74,""matching_files"":74}",evaluated source release_manifest.json
+manifest_file_sha256,1f7f3e71d8c1500e6ec32fbb3eb48fb593427cb1a37ca3264a4480bc2bb6b166,metadata/study_manifest.json
+generator_sha256,f13876952fad5d6f992bbdeb4cf8c72d33373250a9070522eff62ebd34ba617f,build_crafter_tables.py
+legacy_pooling,False,reporting contract
+known_exclusion_policy,Original endpoint and separately labelled sensitivity; two explicit case IDs,known_exclusion_sensitivity.csv
+overlapping_input_files,0,Identical duplicates verified; unequal overlays rejected

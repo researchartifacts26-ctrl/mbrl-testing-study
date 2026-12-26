@@ -1,0 +1,740 @@
+{
+  "original_receipt_sha256": "a9e4852d87a79f184d31bfbed45c71d1c9796a999644e937a407e0ed6d9946ec",
+  "path_normalization": "Absolute review paths use {repo}, {analysis_output} and {review_workspace}; numerical values and original input/output identities are unchanged.",
+  "receipt": {
+    "status": "matched_saved_outputs",
+    "scientific_field_mismatches": 0,
+    "comparisons": [
+      {
+        "file": "tables/tables/S10_gmbt_variant.csv",
+        "rows": 4,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/S11_protocol_unpaired_contrasts.csv",
+        "rows": 30,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/S12_inference_scope.csv",
+        "rows": 18,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/S13_first_failure.csv",
+        "rows": 664,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/S14_cost_by_framework_condition.csv",
+        "rows": 57,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/S14_cost_by_run.csv",
+        "rows": 664,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/S14_cost_totals.csv",
+        "rows": 3,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/S15_timing_gaps.csv",
+        "rows": 664,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/S16_physical_prefixes.csv",
+        "rows": 480,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/S17_observed_types_by_run.csv",
+        "rows": 8763,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/S17_observed_types_summary.csv",
+        "rows": 978,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/S18_muprl_population.csv",
+        "rows": 1,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/S19_achievement_threshold_sensitivity.csv",
+        "rows": 720,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/S19_closure.csv",
+        "rows": 9,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/S19_horizon_outcomes_by_run.csv",
+        "rows": 960,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/S19_horizon_sensitivity.csv",
+        "rows": 96,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/S1_mechanisms_settings.csv",
+        "rows": 18,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/S20_lineage.csv",
+        "rows": 14,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/S21_environments.csv",
+        "rows": 3,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/S22_export_inventory.csv",
+        "rows": 43,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/S23_subject_seed_contract.csv",
+        "rows": 20,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/S2_run_coverage.csv",
+        "rows": 664,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/S3_common_outcomes.csv",
+        "rows": 57,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/S4_discovery_selected_pairs.csv",
+        "rows": 2702,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/S4_discovery_selected_summary.csv",
+        "rows": 36,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/S5_dlbt_native_by_run.csv",
+        "rows": 40,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/S5_native_decisions.csv",
+        "rows": 80,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/S6_native_reference_crosstabs.csv",
+        "rows": 80,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/S7_native_claim_scope.csv",
+        "rows": 80,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/S8_mdpmorph_relations.csv",
+        "rows": 2,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/S9_mdpmorph_repeatability.csv",
+        "rows": 4,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/T1_configurations.csv",
+        "rows": 7,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/T2_design.csv",
+        "rows": 12,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/T3_framework_scope.csv",
+        "rows": 18,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/T4_component_pairs.csv",
+        "rows": 36,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/T4_component_validation.csv",
+        "rows": 3,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/T5_measurement_rules.csv",
+        "rows": 12,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/common_by_run.csv",
+        "rows": 240,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/input_evidence_file_hashes.csv",
+        "rows": 2130,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/known_exclusion_sensitivity.csv",
+        "rows": 2,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/observed_nondeath_common_failure_rows.csv",
+        "rows": 7,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/observed_zero_policy_eligible_rows.csv",
+        "rows": 2,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/row_validation_checks.csv",
+        "rows": 664,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "tables/tables/source_package_file_checks.csv",
+        "rows": 74,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "statistics/S24_retrospective_pairwise.csv",
+        "rows": 660,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "statistics/S25_retrospective_omnibus.csv",
+        "rows": 12,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "statistics/cohort_check.csv",
+        "rows": 24,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "statistics/endpoint_detail_checks.csv",
+        "rows": 240,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "statistics/endpoint_group_summary.csv",
+        "rows": 72,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "statistics/endpoint_run_values.csv",
+        "rows": 240,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "statistics/statistical_contrast_rechecks.csv",
+        "rows": 30,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "statistics/unavailable_exploratory_correlations.csv",
+        "rows": 44,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "statistics/unavailable_timing_omnibus.csv",
+        "rows": 4,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "statistics/unavailable_timing_pairwise.csv",
+        "rows": 220,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "episode_audit/S27_full_row_activation.csv",
+        "rows": 57,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "episode_audit/achievement_threshold_sensitivity_by_run.csv",
+        "rows": 720,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "episode_audit/achievement_threshold_summary.csv",
+        "rows": 72,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "episode_audit/activation_by_stage_framework_condition_role.csv",
+        "rows": 72,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "episode_audit/activation_exceptions.csv",
+        "rows": 0,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "episode_audit/activation_run_checks.csv",
+        "rows": 664,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "episode_audit/all_zero_policy_common_rows.csv",
+        "rows": 2,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "episode_audit/budget_prefix_sensitivity_by_run.csv",
+        "rows": 480,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "episode_audit/common_cohort_240_endpoints.csv",
+        "rows": 240,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "episode_audit/duplicate_episode_ids_across_runs.csv",
+        "rows": 0,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "episode_audit/horizon_reconstruction.csv",
+        "rows": 1000,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "episode_audit/ineffective_injected_rows.csv",
+        "rows": 154,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "episode_audit/known_exclusion_rows.csv",
+        "rows": 2,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "episode_audit/nondeath_common_failures.csv",
+        "rows": 7,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "episode_audit/physical_prefix_summary.csv",
+        "rows": 48,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "episode_audit/row_inconsistencies.csv",
+        "rows": 0,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "episode_audit/run_checks.csv",
+        "rows": 664,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "episode_audit/summary_mismatches.csv",
+        "rows": 0,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "resource_audit/S26_resource_windows.csv",
+        "rows": 12,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "resource_audit/resource_between_window_gaps.csv",
+        "rows": 11,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "resource_audit/resource_cpu_counter_decreases.csv",
+        "rows": 32,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "resource_audit/resource_file_checks.csv",
+        "rows": 12,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "resource_audit/resource_gpu_observation_summary.csv",
+        "rows": 2,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "resource_audit/resource_hardware_metadata.csv",
+        "rows": 2,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "resource_audit/resource_input_hashes.csv",
+        "rows": 680,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "resource_audit/resource_intervals.csv",
+        "rows": 13883,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "resource_audit/resource_observations.csv",
+        "rows": 13895,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "replay_audit/case_comparisons.csv",
+        "rows": 42,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "replay_audit/missing_trace_selection.csv",
+        "rows": 0,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "replay_audit/panel_summary.csv",
+        "rows": 2,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      },
+      {
+        "file": "replay_audit/trace_file_coverage.csv",
+        "rows": 168,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_or_inventory_differences": []
+      }
+    ],
+    "figure_definition_mismatch": false,
+    "figure_checks": [
+      {
+        "figure": "F1",
+        "file": "F1_common_outcomes_all18.png",
+        "png_byte_equal": true
+      },
+      {
+        "figure": "F2",
+        "file": "F2_component_validation.png",
+        "png_byte_equal": true
+      },
+      {
+        "figure": "F3",
+        "file": "F3_selected_matched_classifications.png",
+        "png_byte_equal": true
+      },
+      {
+        "figure": "SF1",
+        "file": "SF1_observable_symptoms.png",
+        "png_byte_equal": true
+      },
+      {
+        "figure": "SF2",
+        "file": "SF2_first_failure_and_censoring.png",
+        "png_byte_equal": true
+      },
+      {
+        "figure": "SF3",
+        "file": "SF3_computational_cost_scopes.png",
+        "png_byte_equal": true
+      },
+      {
+        "figure": "SF4",
+        "file": "SF4_observable_symptoms.png",
+        "png_byte_equal": true
+      },
+      {
+        "figure": "SF5",
+        "file": "SF5_tester_run_stability.png",
+        "png_byte_equal": true
+      },
+      {
+        "figure": "SF6",
+        "file": "SF6_independent_run_contrasts.png",
+        "png_byte_equal": true
+      },
+      {
+        "figure": "SF7",
+        "file": "SF7_saved_horizon_sensitivity.png",
+        "png_byte_equal": true
+      },
+      {
+        "figure": "SF8",
+        "file": "SF8_recorded_resource_windows.png",
+        "png_byte_equal": true
+      }
+    ],
+    "reconstructed_original_files": 3490,
+    "derived_measurement_files": 1,
+    "original_collection_files_verified_at_export": 4490,
+    "run_files": 664,
+    "episode_rows": 178663,
+    "summary_registry_mismatches": 0,
+    "row_inconsistencies": 0,
+    "planned_pairwise_slots": 660,
+    "tested_pairwise_slots": 180,
+    "unavailable_pairwise_slots": 480,
+    "replay_measurement_reduction": {
+      "cases": 42,
+      "trace_measurements": 168,
+      "panels": [
+        {
+          "framework": "GMBT",
+          "selected_cases": 21,
+          "fully_raw_covered_cases": 21,
+          "trace_files_present": 84,
+          "sidecars_present": 84,
+          "source_faulty_csv_actions_unequal": 21,
+          "clean_repeat_csv_actions_equal": 21,
+          "source_faulty_raw_actions_unequal": 21,
+          "clean_repeat_all_arrays_exactly_equal": 21,
+          "source_faulty_setup_actions_equal": 21,
+          "source_faulty_environment_fingerprints_through_handover_equal": 21,
+          "source_faulty_observations_through_handover_equal": 21,
+          "initial_source_faulty_probabilities_differ": 21,
+          "initial_source_faulty_latents_equal": 21,
+          "initial_source_faulty_carry_fingerprints_equal": 21,
+          "all_sidecar_cases_equal": 21,
+          "all_sidecar_environments_equal": 21,
+          "all_sidecar_result_identities_equal": 21,
+          "first_different_executed_action_physical_ordinal_min": 11,
+          "first_different_executed_action_physical_ordinal_max": 76,
+          "first_different_executed_action_policy_ordinal_min": 1,
+          "first_different_executed_action_policy_ordinal_max": 61,
+          "initial_probability_max_absolute_difference_min": 4.9292793846689165e-08,
+          "initial_probability_max_absolute_difference_max": 7.790891686454415e-05
+        },
+        {
+          "framework": "QD-Testing",
+          "selected_cases": 21,
+          "fully_raw_covered_cases": 21,
+          "trace_files_present": 84,
+          "sidecars_present": 84,
+          "source_faulty_csv_actions_unequal": 21,
+          "clean_repeat_csv_actions_equal": 21,
+          "source_faulty_raw_actions_unequal": 21,
+          "clean_repeat_all_arrays_exactly_equal": 21,
+          "source_faulty_setup_actions_equal": 21,
+          "source_faulty_environment_fingerprints_through_handover_equal": 21,
+          "source_faulty_observations_through_handover_equal": 21,
+          "initial_source_faulty_probabilities_differ": 21,
+          "initial_source_faulty_latents_equal": 21,
+          "initial_source_faulty_carry_fingerprints_equal": 21,
+          "all_sidecar_cases_equal": 21,
+          "all_sidecar_environments_equal": 21,
+          "all_sidecar_result_identities_equal": 21,
+          "first_different_executed_action_physical_ordinal_min": 8,
+          "first_different_executed_action_physical_ordinal_max": 204,
+          "first_different_executed_action_policy_ordinal_min": 1,
+          "first_different_executed_action_policy_ordinal_max": 180,
+          "initial_probability_max_absolute_difference_min": 2.384185791015625e-07,
+          "initial_probability_max_absolute_difference_max": 0.00017392635345458984
+        }
+      ],
+      "scope": "Original summary reductions over saved per-case numeric-array comparisons. Raw arrays and sidecars were verified at CSV export; this step does not reread omitted image tensors."
+    },
+    "figure_caption_checks": {
+      "SF2_all_common_runs_have_observed_events": true
+    },
+    "raw_replay_scope": "Original per-case numeric array comparisons; raw image tensors are omitted from the public CSV input.",
+    "analysis_scope": "Original table, bootstrap, permutation, Holm, episode and resource reductions. Historical snapshot presence and hashes are distinct from the smaller public CSV transport. No unavailable native result is filled with zero.",
+    "new_experiments": false,
+    "original_scientific_sources_modified": false,
+    "final_supplement_and_manuscript_selection": "pending"
+  }
+}

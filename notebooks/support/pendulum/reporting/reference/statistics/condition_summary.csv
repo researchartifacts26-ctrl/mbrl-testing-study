@@ -1,0 +1,6 @@
+condition,original_family_slots,computed_overlap_contrasts,held_slots,global_Holm_family_size,Holm_rejections_at_0p05,n_left_overlap_range,n_right_overlap_range,allocation_count_range,effect_CIs_withheld_singleton
+clean,78,21,57,342,0,"[8, 10]","[7, 10]","[324, 4320]",21
+sham,66,21,45,342,0,"[6, 10]","[5, 10]","[108, 4320]",21
+cem_low_elites,66,21,45,342,0,"[7, 9]","[5, 10]","[144, 2160]",21
+dyn_delta_0p9,66,21,45,342,0,"[8, 10]","[6, 9]","[162, 2880]",21
+member_lock_0,66,21,45,342,0,"[8, 10]","[7, 10]","[324, 4320]",21

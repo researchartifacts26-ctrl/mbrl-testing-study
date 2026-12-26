@@ -1,0 +1,218 @@
+{
+  "source_refs": [
+    "muzero_study/search_methods.py:1300-1363 (MDPMorphTester)",
+    "muzero_study/search_methods.py:1258-1265 (sequence_distance)"
+  ],
+  "evidence": {
+    "pairs": 12500,
+    "status_counts": {
+      "pass": 12500
+    },
+    "basis_counts": {
+      "exact_deterministic_common_random_tape_domain_specification": 12500
+    },
+    "threshold_counts": {
+      "{\"MR4\":1e-10,\"MR5\":1e-10}": 12500
+    },
+    "distance_min": {
+      "MR4": 0.0,
+      "MR5": 0.0
+    },
+    "distance_max": {
+      "MR4": 0.0,
+      "MR5": 0.0
+    },
+    "all_zero_distance_pairs": 12500,
+    "verdict_mismatches": 0,
+    "supported_relations_counts": {
+      "[\"MR4\",\"MR5\"]": 12500
+    },
+    "conditions": {
+      "clean": 2500,
+      "sham": 2500,
+      "dynamics_action_shift": 2500,
+      "reward_sign": 2500,
+      "backup_player_sign": 2500
+    }
+  },
+  "interpretation": {
+    "entry": [
+      "search_methods.py",
+      "MDPMorphTester"
+    ],
+    "family": "metamorphic_sequence_repeatability",
+    "native_target": "MR violations in state and reward sequences, including nine original relations",
+    "access_required": "Re-executable starts, state/reward sequences and valid input transformations/thresholds",
+    "implemented_procedure": "MR4/MR5 only: two fresh complete-game evaluations from the same reachable board with identical seeds; aligned Euclidean state/reward sequence distance plus length penalty; strict threshold comparisons.",
+    "adaptations": "Same seed couples controller tie-breaking and opponent tape. Thresholds 1e-10 for both relations under exact_deterministic_common_random_tape_domain_specification; optional regression-threshold API exists but is not evidence it was used.",
+    "fidelity_class": "two_relation_domain_specified_repeatability_subset",
+    "limitations": [
+      "Only two of nine relations are implemented and evaluated.",
+      "Deterministic systematic faults can satisfy both relations; zero alarms is not absence of MBRL faults.",
+      "Threshold fitting was not demonstrated merely because its helper exists.",
+      "Input-domain arguments are current interface restrictions, not a universal proof that omitted relations are inapplicable to MBRL."
+    ],
+    "omissions": [
+      "MR1.1/1.2/1.3 and MR3.1/3.2/3.3 continuous perturbation/translation/scaling are not implemented or validated for reachable categorical board starts.",
+      "MR2 is not implemented/validated. The saved rationale refers to signed terminal rewards, but actual MR5 uses sparse physical move rewards (0 or 1), distinct from signed episode score. Strict cumulative growth is not established for arbitrary longer prefixes in either representation.",
+      "Unexecuted alternative observation interfaces or relation definitions are not retroactively added."
+    ],
+    "native_unit": "MR4/MR5 source/follow-up execution pair",
+    "primary_FR_comparable": false,
+    "extra_refs": [
+      "search_methods.py:1258-1363",
+      "subject.py:694-731"
+    ]
+  },
+  "relation_coverage": [
+    {
+      "relation": "MR1.1",
+      "native_relation_brief": "small noise: initial action",
+      "implemented": false,
+      "evaluated": false,
+      "eligible_pair_records": 0,
+      "threshold": null,
+      "threshold_basis": "not_applicable_to_unexecuted_relation",
+      "audit_classification": "omitted_not_implemented_or_validated",
+      "interpretation": "Not implemented/validated on the declared reachable categorical-board input interface. The source's continuous-perturbation domain argument is not a universal inapplicability proof or evidence of preregistration. An observation-channel alternative would be a different unevaluated assay.",
+      "source_refs": [
+        "search_methods.py:1300-1363",
+        "subject.py:694-738"
+      ],
+      "primary_url": "https://valerio-terragni.github.io/assets/pdf/li-issre-2025.pdf"
+    },
+    {
+      "relation": "MR1.2",
+      "native_relation_brief": "small translation: initial action",
+      "implemented": false,
+      "evaluated": false,
+      "eligible_pair_records": 0,
+      "threshold": null,
+      "threshold_basis": "not_applicable_to_unexecuted_relation",
+      "audit_classification": "omitted_not_implemented_or_validated",
+      "interpretation": "Not implemented/validated on the declared reachable categorical-board input interface. The source's continuous-perturbation domain argument is not a universal inapplicability proof or evidence of preregistration. An observation-channel alternative would be a different unevaluated assay.",
+      "source_refs": [
+        "search_methods.py:1300-1363",
+        "subject.py:694-738"
+      ],
+      "primary_url": "https://valerio-terragni.github.io/assets/pdf/li-issre-2025.pdf"
+    },
+    {
+      "relation": "MR1.3",
+      "native_relation_brief": "small scaling: initial action",
+      "implemented": false,
+      "evaluated": false,
+      "eligible_pair_records": 0,
+      "threshold": null,
+      "threshold_basis": "not_applicable_to_unexecuted_relation",
+      "audit_classification": "omitted_not_implemented_or_validated",
+      "interpretation": "Not implemented/validated on the declared reachable categorical-board input interface. The source's continuous-perturbation domain argument is not a universal inapplicability proof or evidence of preregistration. An observation-channel alternative would be a different unevaluated assay.",
+      "source_refs": [
+        "search_methods.py:1300-1363",
+        "subject.py:694-738"
+      ],
+      "primary_url": "https://valerio-terragni.github.io/assets/pdf/li-issre-2025.pdf"
+    },
+    {
+      "relation": "MR2",
+      "native_relation_brief": "longer-horizon cumulative reward growth",
+      "implemented": false,
+      "evaluated": false,
+      "eligible_pair_records": 0,
+      "threshold": null,
+      "threshold_basis": "not_applicable_to_unexecuted_relation",
+      "audit_classification": "omitted_not_implemented_or_validated",
+      "interpretation": "Not implemented/validated. Recorded signed-reward rationale conflates episode score with physical move rewards; sparse terminal-only rewards do not establish strict cumulative growth for arbitrary longer prefixes.",
+      "source_refs": [
+        "search_methods.py:1300-1363",
+        "subject.py:694-738"
+      ],
+      "primary_url": "https://valerio-terragni.github.io/assets/pdf/li-issre-2025.pdf"
+    },
+    {
+      "relation": "MR3.1",
+      "native_relation_brief": "small noise: tail states",
+      "implemented": false,
+      "evaluated": false,
+      "eligible_pair_records": 0,
+      "threshold": null,
+      "threshold_basis": "not_applicable_to_unexecuted_relation",
+      "audit_classification": "omitted_not_implemented_or_validated",
+      "interpretation": "Not implemented/validated on the declared reachable categorical-board input interface. The source's continuous-perturbation domain argument is not a universal inapplicability proof or evidence of preregistration. An observation-channel alternative would be a different unevaluated assay.",
+      "source_refs": [
+        "search_methods.py:1300-1363",
+        "subject.py:694-738"
+      ],
+      "primary_url": "https://valerio-terragni.github.io/assets/pdf/li-issre-2025.pdf"
+    },
+    {
+      "relation": "MR3.2",
+      "native_relation_brief": "small translation: tail states",
+      "implemented": false,
+      "evaluated": false,
+      "eligible_pair_records": 0,
+      "threshold": null,
+      "threshold_basis": "not_applicable_to_unexecuted_relation",
+      "audit_classification": "omitted_not_implemented_or_validated",
+      "interpretation": "Not implemented/validated on the declared reachable categorical-board input interface. The source's continuous-perturbation domain argument is not a universal inapplicability proof or evidence of preregistration. An observation-channel alternative would be a different unevaluated assay.",
+      "source_refs": [
+        "search_methods.py:1300-1363",
+        "subject.py:694-738"
+      ],
+      "primary_url": "https://valerio-terragni.github.io/assets/pdf/li-issre-2025.pdf"
+    },
+    {
+      "relation": "MR3.3",
+      "native_relation_brief": "small scaling: tail states",
+      "implemented": false,
+      "evaluated": false,
+      "eligible_pair_records": 0,
+      "threshold": null,
+      "threshold_basis": "not_applicable_to_unexecuted_relation",
+      "audit_classification": "omitted_not_implemented_or_validated",
+      "interpretation": "Not implemented/validated on the declared reachable categorical-board input interface. The source's continuous-perturbation domain argument is not a universal inapplicability proof or evidence of preregistration. An observation-channel alternative would be a different unevaluated assay.",
+      "source_refs": [
+        "search_methods.py:1300-1363",
+        "subject.py:694-738"
+      ],
+      "primary_url": "https://valerio-terragni.github.io/assets/pdf/li-issre-2025.pdf"
+    },
+    {
+      "relation": "MR4",
+      "native_relation_brief": "same-start state sequence",
+      "implemented": true,
+      "evaluated": true,
+      "eligible_pair_records": 12500,
+      "threshold": 1e-10,
+      "threshold_basis": "domain_specified_coupled_repeatability",
+      "audit_classification": "implemented_subset",
+      "interpretation": "Implemented same-board, same-seed paired execution. Coupled controller/opponent randomness limits detection to inconsistency; deterministic defects may pass.",
+      "source_refs": [
+        "search_methods.py:1300-1363",
+        "subject.py:694-738"
+      ],
+      "primary_url": "https://valerio-terragni.github.io/assets/pdf/li-issre-2025.pdf"
+    },
+    {
+      "relation": "MR5",
+      "native_relation_brief": "same-start reward sequence",
+      "implemented": true,
+      "evaluated": true,
+      "eligible_pair_records": 12500,
+      "threshold": 1e-10,
+      "threshold_basis": "domain_specified_coupled_repeatability",
+      "audit_classification": "implemented_subset",
+      "interpretation": "Implemented same-board, same-seed paired execution. Coupled controller/opponent randomness limits detection to inconsistency; deterministic defects may pass.",
+      "source_refs": [
+        "search_methods.py:1300-1363",
+        "subject.py:694-738"
+      ],
+      "primary_url": "https://valerio-terragni.github.io/assets/pdf/li-issre-2025.pdf"
+    }
+  ],
+  "reward_semantics_note": {
+    "physical_move_reward": "1 for a terminal winning move, otherwise0 (subject.py:738); not the signed tested-player episode score",
+    "MDPMorph_MR5_sequence": "physical per-move reward sequence from action_trace, including either player's moves",
+    "native_training_scale": "training config reward_scale=10; learning targets must not be conflated with evaluation score ±1 or physical rewards0/1"
+  }
+}

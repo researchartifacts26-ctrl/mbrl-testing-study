@@ -1,0 +1,52 @@
+{
+  "original_receipt_sha256": "256b50f22b013f6fa23314c7ca5c693abd835fa1e536c63c9125270fda227b59",
+  "path_normalization": "Absolute review paths use {repo}, {analysis_output} and {review_workspace}; numerical values and original input/output identities are unchanged.",
+  "receipt": {
+    "bootstrap_draws": 10000,
+    "configuration": "FrozenLake",
+    "independent_tester_units": 1080,
+    "main_native_population_scope": "saved native procedure outcomes; not re-executed from unavailable main-population blocks",
+    "original_analysis_source_verified": true,
+    "pairwise_contrasts_recomputed": 60,
+    "recorded_limitations": [
+      "FrozenLake GMBT remains descriptive.",
+      "Matched outcomes cover one repetition per framework-condition; no repeated-run CI.",
+      "Input overlap uses distinct-state count proofs; unknown exact overlaps remain blank.",
+      "CSV recomputation does not repeat full trajectory/oracle validation."
+    ],
+    "remaining_final_alignment": [
+      {
+        "reason": "Per-run counts are available; the final added 10000-resample bootstrap implementation/seed was not in the recovered original reporter.",
+        "scope": "95% intervals only",
+        "table": "R82"
+      }
+    ],
+    "saved_inputs_unchanged": true,
+    "saved_reference_cells_checked": 2948,
+    "separate_muprl_final_stage": "match",
+    "status": "matched_saved_csv_recalculations_with_final_alignment_limit",
+    "tables_recalculated": [
+      "R106",
+      "R115",
+      "R14",
+      "R19",
+      "R27",
+      "R28",
+      "R29",
+      "R3",
+      "R41",
+      "R43",
+      "R49",
+      "R58",
+      "R6",
+      "R65",
+      "R71",
+      "R77",
+      "R79",
+      "R82",
+      "R91",
+      "R99"
+    ],
+    "training_or_episode_execution": false
+  }
+}

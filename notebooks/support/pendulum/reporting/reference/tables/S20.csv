@@ -1,0 +1,17 @@
+﻿Identity,Value,Evidence scope
+Original source identity,31dfafdf8f6ce79f6adce9ce49d54d63d9b90607ec333664d1b9c0268d2c4f83,"Exact original package file-hash manifest matches saved A/B source_id. This does not independently attest runtime monkeypatches, replay experiments, or make C's distinct execution variant equivalent."
+Recomputed source manifest,31dfafdf8f6ce79f6adce9ce49d54d63d9b90607ec333664d1b9c0268d2c4f83,Parsed embedded literal ZIP payloads from notebook code using AST without executing either notebook; all twenty-one member file bytes matched the saved original package source identity.
+Embedded original package,cf7be17c9bbec9462fde3a372f7e71861ac1dbda4a26db6b94b3cc2f3618af2c,Not independent runtime-monkeypatch attestation
+study_id,"[""pets_pendulum_neural_reuse_v3_audit_v3_0_2""]",Distinct identities preserved; not silently pooled
+source_id,"[""31dfafdf8f6ce79f6adce9ce49d54d63d9b90607ec333664d1b9c0268d2c4f83"",""c09c3d0ae7f9649114a69da5d2ce8d13343db96e5f03f323f632bc6b4a95135d""]",Distinct identities preserved; not silently pooled
+scientific_config_id,"[""ed0625b39bc06c051cd9356ecdcf23105eaa34aeaa38657b8719c5cdb8d2c82b""]",Distinct identities preserved; not silently pooled
+subject_id,"[""1d936e9605541e9f80f7f287d3ec6477514665ad2f4dcec23d39c4ffa74003f0"",""204d91a6908a95c921a1645c490f927a292ca4629a1303fd13011c938a0c7efc"",""4a14d4bd35da2378acb4317e8b54756281bae43eed9da7bdaf3321a36317e2c7"",""5ab457657d9f8397a65df6a136ed327d2e5952e84812a273c5122013c839abbe"",""a24cb5f875a509a945cdc479a9ed9e3e23a94748cfe282699977d659c65a7808"",""c7a982fd150de6a1752258df7295c8b9236f51cf83231655785b0eb69e3e0054""]",Distinct identities preserved; not silently pooled
+model_id,"[""454af28a48721bd8d1f7fa9aa66c8e0d50498af297249b0f550dfae0e635acf6"",""4ee1729c93477d950732e3f9b14b0f1a2778cd0f566b67e7467bc2f13a13b902"",""59435a16c3c0b00d6b85a9e0d822447e2f0a8258d9c1cdfd004c86e8659b2bdc"",""88805a959e849bb8b5cc3988a690260b3d8627c513cedfe51e56f4b22cd30c82"",""cb147b8302ea1edae268301ee266803792d7fcc6108afe063dea5d75ea91c6e2"",""d3bdd31d9e1cd0b14cfef9180fddb155193547e8c2a73e9566484d3c3882651f""]",Distinct identities preserved; not silently pooled
+controller_id,"[""04e87425d47ac608a3c668849abbd7ae1157b91d23ec00ea1d537834ac010e1a"",""13a419f6417b37b4abd49ee49c3a73a8c39e5ce6f4ce30aca88fedede3c5968a"",""219f160cc3eadfdfd354fefe1761ebf83bfd1dacf152fb574e97ae2ea7fe6bed"",""4f38c4c03a2b1be17a58c367fa220e4ab49374172cf353cdb1640c25dc8dea83"",""762bf2d28a0b2a1c617783fbc2a8e9cc7c75009ca3f23f62eb022fd979237e5f"",""999ec00cb67e55d5acf2f32fef861ca34c33e1590f5f3eba6e577239e4b17388""]",Distinct identities preserved; not silently pooled
+oracle_id,"[""pendulum_return_le_-300_h200_v1""]",Distinct identities preserved; not silently pooled
+taxonomy_id,"[""pendulum_multilabel_v1""]",Distinct identities preserved; not silently pooled
+execution_variant,"[""C_explicit_msu_handoff"",""original_AB""]",Distinct identities preserved; not silently pooled
+C lineage,Imported blocks 1–9; new block 10,Preserve original execution statuses and the separate population
+STARLA record/cost disposition,A/member_lock_0/tester_rep3,Record-complete 500 evaluations; final session running at 499. Cost remains incomplete; no evidence mutation.
+Recovered metadata archive,a37daf5d18ab7aa90d542cd9c575f7a331b0f9f377b2f88ff649ea503a1384eb,"All 6,072 manifested files checked; binds later ordered plan"
+Strong selected CF verdicts,4228,All request/draw verdicts and scalar links verified; original raw arrays not replayed

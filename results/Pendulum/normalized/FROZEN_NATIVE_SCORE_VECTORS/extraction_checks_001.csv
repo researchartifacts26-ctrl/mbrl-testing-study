@@ -1,0 +1,2 @@
+configuration_environment_cache_keys_verified,episode_identity_hashes_verified,episodes,exact_10_blocks_20_returns_per_suite,matched_start_order_by_block_verified,request_hashes_verified,score_vectors,stable_subject_model_per_configuration_block,suites
+true,21600,21600,true,true,21600,108,true,1080

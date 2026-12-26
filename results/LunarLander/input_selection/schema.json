@@ -1,0 +1,13 @@
+{
+  "format": "ordered_csv_shards_v1",
+  "files": [
+    {
+      "path": "test_inputs_001.csv",
+      "rows": 111000,
+      "sha256": "413da695035841317e40e9738acf13bcec217726d9b0ba0c093fb31bf9c9cd86"
+    }
+  ],
+  "rows": 111000,
+  "original_csv_sha256": "413da695035841317e40e9738acf13bcec217726d9b0ba0c093fb31bf9c9cd86",
+  "original_gzip_sha256": "86078a7e09014d9acc9eaefaf26f13180d2fe5df317820475b64fdbbec406d8c"
+}

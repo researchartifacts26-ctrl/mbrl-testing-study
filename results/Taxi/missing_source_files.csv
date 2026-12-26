@@ -1,0 +1,5 @@
+file,status,required_for,original_relative_directory
+episode_index.csv.gz,not_in_available_archives,Full episode-level metric and chronological validation,statistical_analysis/taxi/taxi_complete_v1/analysis_completed_campaign_v6
+matched_counterfactuals.csv.gz,not_in_available_archives,All matched faulty-clean episode decisions,statistical_analysis/taxi/taxi_complete_v1/analysis_completed_campaign_v6
+native_decisions.csv.gz,not_in_available_archives,Full native decision and reference rederivation,statistical_analysis/taxi/taxi_complete_v1/analysis_completed_campaign_v6
+coverage_progress.csv.gz,not_in_available_archives,Full chronological coverage and budget-prefix rederivation,statistical_analysis/taxi/taxi_complete_v1/analysis_completed_campaign_v6

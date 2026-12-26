@@ -1,0 +1,73 @@
+{
+  "schema": "pets_parallel_continuation_bundle_v1",
+  "study_id": "pets_pendulum_neural_reuse_v3_audit_v3_0_2",
+  "frozen_source_id": "31dfafdf8f6ce79f6adce9ce49d54d63d9b90607ec333664d1b9c0268d2c4f83",
+  "scientific_config_id": "ed0625b39bc06c051cd9356ecdcf23105eaa34aeaa38657b8719c5cdb8d2c82b",
+  "historical_subject_id": "b583c8af3be74b6db500ef0733038d6734793c1ed6c4de554e408e3f93f3e711",
+  "production_executed_locally": false,
+  "validation": {
+    "safety_tests": 27,
+    "analysis_merge_tests": 10,
+    "notebook_integration_tests": 4,
+    "total_passed": 41
+  },
+  "files": [
+    {
+      "path": "PETS_Parallel_A_Reps_2_5.ipynb",
+      "bytes": 919090,
+      "sha256": "9885f3e4629a07d75f067f2adfd8cb57649874c4ad0ae277525d4e41cc1f0168"
+    },
+    {
+      "path": "PETS_Parallel_B_Reps_6_10.ipynb",
+      "bytes": 915085,
+      "sha256": "a5acd77d62d7d251896693574052cb86c9e1193295c52bc7ef398d3cf11e62c1"
+    },
+    {
+      "path": "README.md",
+      "bytes": 12766,
+      "sha256": "c94360becc14134cd2f77f1fe04c10a381a08e29b86591b5413957847acc3941"
+    },
+    {
+      "path": "REP01_AUDIT.md",
+      "bytes": 27951,
+      "sha256": "b3c38823793bf29106c7fe634e130fa89afd8a284b8d64a75f6746c49a15dc67"
+    },
+    {
+      "path": "VALIDATION.md",
+      "bytes": 6746,
+      "sha256": "3ddcacfdca96a55a747c9cbc77acbff3f4b2412104bb0c55f6178c487145d0c3"
+    },
+    {
+      "path": "merge_analysis.py",
+      "bytes": 17386,
+      "sha256": "8738598e3486992fdcc832abcffff3a30138eab407a06a06653192ed3dfa812c"
+    },
+    {
+      "path": "pets_parallel.py",
+      "bytes": 53065,
+      "sha256": "41e1fed01cf30cddc9e2746124b67d7a361d0854563dd13b2a52d20743e2d77f"
+    },
+    {
+      "path": "rep01_audit.json",
+      "bytes": 55141,
+      "sha256": "1c193c7fe4f8a4150083ea57132e6540690bc8ad4d8301445c76d0bc9cc66bd9"
+    },
+    {
+      "path": "tests/test_merge_analysis.py",
+      "bytes": 9090,
+      "sha256": "b8529ba5b21d38c956db7fbbde6212d31b7d014a4d51ca9adda76cf915d139ea"
+    },
+    {
+      "path": "tests/test_notebooks.py",
+      "bytes": 4533,
+      "sha256": "586720f9fa2883be0b644b1a6c11d3e63f12bb7daaf1b13a7b047c6951df84fb"
+    },
+    {
+      "path": "tests/test_parallel_safety.py",
+      "bytes": 29369,
+      "sha256": "30167237bb0b7cc198d3341a1c30b39338cc9668d27422879b2e56437e65fa69"
+    }
+  ],
+  "frozen_release_manifest_sha256": "4c9d9101de133855bb7e8cb565b3621f99c8fb7eaba6f0ce7eb2654ddaf8344b",
+  "manifest_self_excluded": true
+}

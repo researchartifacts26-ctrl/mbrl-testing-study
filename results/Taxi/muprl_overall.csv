@@ -1,0 +1,9 @@
+condition,weak_mutation_score,strong_mutation_score,sensitivity,sensitivity_status,selected_operators
+clean,,,,undefined_zero_or_missing_strong_score,0
+model_missed_terminal,,,,undefined_zero_or_missing_strong_score,0
+model_premature_terminal,,,,undefined_zero_or_missing_strong_score,0
+model_reward_sign,,,,undefined_zero_or_missing_strong_score,0
+model_transition_repeat,,,,undefined_zero_or_missing_strong_score,0
+native_clean,,,,undefined_zero_or_missing_strong_score,0
+planner_successor_min,,,,undefined_zero_or_missing_strong_score,0
+sham,,,,undefined_zero_or_missing_strong_score,0

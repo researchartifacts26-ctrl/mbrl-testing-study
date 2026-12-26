@@ -1,0 +1,65 @@
+{
+  "cost_scope": "external_diagnostic_only; never production efficiency",
+  "differences_from_original": {
+    "full_hardware_id_equal": false,
+    "host": {},
+    "strict": {
+      "device": {
+        "current": "NVIDIA A100-SXM4-80GB",
+        "reference": "NVIDIA A100-SXM4-40GB"
+      },
+      "gpu_memory_bytes": {
+        "current": 85094825984,
+        "reference": 42405855232
+      }
+    }
+  },
+  "execution_device": "cuda",
+  "hardware": {
+    "cpu_count": 12,
+    "cuda_available": true,
+    "cuda_version": "13.0",
+    "device": "NVIDIA A100-SXM4-80GB",
+    "gpu_memory_bytes": 85094825984,
+    "hardware_id": "b61ff62b55b15177c856748763d4e054a9197ee403346675674c13b17bb95eca",
+    "packages": {
+      "gymnasium": "1.2.2",
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.17.0",
+      "torch": "2.14.1+cu130"
+    },
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "python": "3.13.16",
+    "torch_threads": 1
+  },
+  "original_hardware": {
+    "cpu_count": 12,
+    "cuda_available": true,
+    "cuda_version": "13.0",
+    "device": "NVIDIA A100-SXM4-40GB",
+    "gpu_memory_bytes": 42405855232,
+    "hardware_id": "9b37356e7df81768fd15606f94a9c6492b1dd7bd376061049d695db41e2c0998",
+    "packages": {
+      "gymnasium": "1.2.2",
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.17.0",
+      "torch": "2.14.1+cu130"
+    },
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "python": "3.13.16",
+    "torch_threads": 1
+  },
+  "precision": {
+    "cuda_matmul_allow_tf32": false,
+    "cudnn_allow_tf32": true,
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": false,
+    "default_dtype": "torch.float32",
+    "deterministic_algorithms": false,
+    "float32_matmul_precision": "highest"
+  }
+}

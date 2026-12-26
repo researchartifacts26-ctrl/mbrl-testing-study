@@ -1,0 +1,127 @@
+{
+  "archives": {
+    "base": {
+      "path": "source.zip",
+      "sha256": "f7bed70f58cff71c682925df5ff549954d4f1236c516d8dadf3a7bc0a91098eb",
+      "root": "MuZero_Connect4_Complete_Package"
+    },
+    "targeted": {
+      "path": "targeted.zip",
+      "sha256": "bcb55de2428861e425de7200029fad7be27344a7409849c792734c9143dbd1a6",
+      "root": "targeted"
+    },
+    "starla": {
+      "path": "starla.zip",
+      "sha256": "94f76dd85911cbf1c40e413fca99e03275253948c50d171dbb80772216ec54d1",
+      "root": "starla"
+    },
+    "verification": {
+      "path": "verification.zip",
+      "sha256": "ed0c0dcbdc19cf360048c94496baa9e70834fa3e6cc2107603efec38acf9f7af",
+      "root": "verification"
+    }
+  },
+  "release_version": "3.0.4",
+  "base_source": {
+    "files": {
+      "muzero_study/__init__.py": "5255b88128f087f2c2e15e344ee99655ef6e6c6851edc76858d49190c8a89077",
+      "muzero_study/__main__.py": "0e1c4e3ad4d0aafe4fe3c9ee7d75efd67ba6c5347af114fdb1030334fd34cf4b",
+      "muzero_study/analysis.py": "472e4c2442f30c002ed208c1b0bf817e9223c2b8b9e503222c2cdcbaae474646",
+      "muzero_study/campaign.py": "6a0e7fe2b480941655001cf7b199d3eda4430f3a9c940dc9f7ebcda2e30e6053",
+      "muzero_study/native_assets.py": "83d3ea5a0d07b429d376c694fb1c9cc42888a41e2a2947edb2d7236956cbf29d",
+      "muzero_study/native_methods.py": "f551621027c715758e1b5f0a1f5ea90ee40831a0c1d426229ac3c2d3ee2c1f90",
+      "muzero_study/protocol.py": "1fc7b10a8791d9f75dc40b2a94c5b7f164573c8eb844315777c95dba53e8a481",
+      "muzero_study/readiness.py": "58800bde888c7ab214d62bff7cc599065e9cc3433293710ba14ca953da717522",
+      "muzero_study/search_methods.py": "ffadc7c04fa08d4b94082e0443cd824d63b0ef134e264a8155da0554e9944fdd",
+      "muzero_study/statistics.py": "9b3f87572d13a89ff550b3e82da9356566a0c17a0e4384ca24f11e1d16cdf336",
+      "muzero_study/storage.py": "d705ce0ac1c2a575ac37ab9ee6d4db3a089848aaaad9781d1f3857e3a1e13fc1",
+      "muzero_study/subject.py": "fc2d4404a31026c2b7f1cd2f77d13e712e1738c3149d2e5f75a6b8199dd5d6b1",
+      "muzero_study/tester_models.py": "071514c40fd3fa0b5ad93524c8b8b40a21b08ce39831c25f988a8f1628029d70",
+      "muzero_study/training.py": "956f718b6395790fa8a180127a61bc763dfe67d2018326055ed8ee6a440f6bb8",
+      "muzero_study/validation.py": "ad5bc1767604ec7ffda233f39cf4b378375c08a2134e204f8688b63d6cbec0e3",
+      "muzero_study/vendor/MUZERO_GENERAL_SOURCE.json": "e13679c903b0a0d64ba3959266b54ce5ab52d1c2b6b827d6a14d522eb4b948cf",
+      "muzero_study/vendor/__init__.py": "f9e269b53f4ce8722c3622904f6456576cf9c1382ac7b5eb601101792f2e9697",
+      "muzero_study/vendor/muzero_general_models.py": "649188948d72b9b0a83016cc3048992cfd614482a53f0737619e0bfbaed2d0d4",
+      "muzero_study/vendor/muzero_general_self_play_reference.py": "7b8779c94cba140ebcbc9101f1ad45ae9249842f0d540e43153c42abd6750c3b"
+    },
+    "sha256": "a379e1e5c0de91288f72c00d21dbb1c210b405065813c1875a25763b068fb18e"
+  },
+  "base_campaign_id": "db8951fd1544bc0d090e16bbb4ba715590c34d896fa42d7f3bc6ad4326468b79",
+  "final_starla_source": {
+    "files": {
+      "muzero_study/__init__.py": "5255b88128f087f2c2e15e344ee99655ef6e6c6851edc76858d49190c8a89077",
+      "muzero_study/__main__.py": "0e1c4e3ad4d0aafe4fe3c9ee7d75efd67ba6c5347af114fdb1030334fd34cf4b",
+      "muzero_study/analysis.py": "472e4c2442f30c002ed208c1b0bf817e9223c2b8b9e503222c2cdcbaae474646",
+      "muzero_study/campaign.py": "6a0e7fe2b480941655001cf7b199d3eda4430f3a9c940dc9f7ebcda2e30e6053",
+      "muzero_study/mdpmorph_checks.py": "b7c8c1b8f25329de1a7d49b4c1c471a2bc9e047f584f637f5d17e32935f6c7e3",
+      "muzero_study/native_assets.py": "83d3ea5a0d07b429d376c694fb1c9cc42888a41e2a2947edb2d7236956cbf29d",
+      "muzero_study/native_methods.py": "f551621027c715758e1b5f0a1f5ea90ee40831a0c1d426229ac3c2d3ee2c1f90",
+      "muzero_study/protocol.py": "1fc7b10a8791d9f75dc40b2a94c5b7f164573c8eb844315777c95dba53e8a481",
+      "muzero_study/readiness.py": "58800bde888c7ab214d62bff7cc599065e9cc3433293710ba14ca953da717522",
+      "muzero_study/repair_cusum.py": "b4edee4a57fe4eff2ce837c009ab848dd4c7fc3192089b9cdc90f9ecd3925d35",
+      "muzero_study/repair_muprl.py": "73001714c310106b9621ab8eb8d07ee45e3b6840a373e4a06abab6aef6280d46",
+      "muzero_study/repair_parallel_cusum.py": "f82d538326a6b837b27af9be591a86761ca079db84fa6b440d0a38ecde5a8ee7",
+      "muzero_study/repair_parallel_selector_v2.py": "5a7b1a70913a1cccec2de253b2331c4a55811145c44c307a8ad4f8acffded142",
+      "muzero_study/repair_parallel_workers.py": "208d9830a9aa7fe87b5f3d6701a67d029d5c091d697ba4cbdf321894b672e8ba",
+      "muzero_study/repair_reuse_v2.py": "2f230e1c10709442751d7960cddc0d99737c7d78c27b4975abf252476a5233da",
+      "muzero_study/repair_runner_v2.py": "992813e73dd152733b999a53bbba840544aba8087f326934392494da23e861a8",
+      "muzero_study/repair_selector_v2.py": "35370d3556b45981416a4629f9eb15bf278fbb31f03d59ff6ae5e6ff1c025c5c",
+      "muzero_study/repair_starla.py": "358165dd9b7df5823b4eb1f2158c33f845eb46cf567685d22d6064889ad243f1",
+      "muzero_study/repair_workflow.py": "fcd4449c40947c53901fd9806aed490763876c355349c82c0c05078358e17159",
+      "muzero_study/search_methods.py": "ffadc7c04fa08d4b94082e0443cd824d63b0ef134e264a8155da0554e9944fdd",
+      "muzero_study/statistics.py": "9b3f87572d13a89ff550b3e82da9356566a0c17a0e4384ca24f11e1d16cdf336",
+      "muzero_study/storage.py": "d705ce0ac1c2a575ac37ab9ee6d4db3a089848aaaad9781d1f3857e3a1e13fc1",
+      "muzero_study/subject.py": "fc2d4404a31026c2b7f1cd2f77d13e712e1738c3149d2e5f75a6b8199dd5d6b1",
+      "muzero_study/tester_models.py": "071514c40fd3fa0b5ad93524c8b8b40a21b08ce39831c25f988a8f1628029d70",
+      "muzero_study/training.py": "956f718b6395790fa8a180127a61bc763dfe67d2018326055ed8ee6a440f6bb8",
+      "muzero_study/validation.py": "ad5bc1767604ec7ffda233f39cf4b378375c08a2134e204f8688b63d6cbec0e3",
+      "muzero_study/vendor/MUZERO_GENERAL_SOURCE.json": "e13679c903b0a0d64ba3959266b54ce5ab52d1c2b6b827d6a14d522eb4b948cf",
+      "muzero_study/vendor/__init__.py": "f9e269b53f4ce8722c3622904f6456576cf9c1382ac7b5eb601101792f2e9697",
+      "muzero_study/vendor/muzero_general_models.py": "649188948d72b9b0a83016cc3048992cfd614482a53f0737619e0bfbaed2d0d4",
+      "muzero_study/vendor/muzero_general_self_play_reference.py": "7b8779c94cba140ebcbc9101f1ad45ae9249842f0d540e43153c42abd6750c3b"
+    },
+    "sha256": "0f551d452ac4dc0ef50718191c27e1ae1a214b0f4c02fc8b5af1e05829e07221"
+  },
+  "config_sha256": "428775f2477d09a65e6c176e34cac36b69e985b1830ca84f2dec440e41b32b0d",
+  "recorded_runtime": {
+    "python_major_minor": [
+      3,
+      13
+    ],
+    "packages": {
+      "numpy": "2.4.6",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "torch": "2.14.1+cu130",
+      "pandas": "2.2.3",
+      "matplotlib": "3.10.0"
+    }
+  },
+  "source_checkpoint": {
+    "name": "2025-07-23--18-28-26/model.checkpoint.zip",
+    "bytes": 8869658,
+    "sha256": "e48f4b7f43cda6e3795612fcc139910134cd4aad2bb5b82b78e701e9c2349fba"
+  },
+  "prepared_checkpoint_sha256": "c29945ae1bc0e56640501e8eb58806899ca4effc1e8e33af4f6dbee49a617e49",
+  "support_files": {
+    "calibration_metadata/PROTOCOL_FROZEN.json": "50fe41507632b119d539589c2fe605f78cdfae2a7301ef0b10887bd6729c2bac",
+    "calibration_metadata/starla_calibration/backup_player_sign/manifest.json": "aa724b2d7c4e15d85ff64410414358abcda14c08aefbb5a934633e5e1c94dd91",
+    "calibration_metadata/starla_calibration/clean/manifest.json": "9e6f1ac19bed81d1b40c88947b1291b9993a07d3c5ae829ede2b604dd4215d42",
+    "calibration_metadata/starla_calibration/dynamics_action_shift/manifest.json": "9f2d52a9e1cbc613957aa9296afd035332399aeca3859fef187f1e6ad38237b5",
+    "calibration_metadata/starla_calibration/reward_sign/manifest.json": "7885f4cbe5771eefcc2ef89bc6949537e9fc9aa765ab122ca407094724999f95",
+    "calibration_metadata/starla_calibration/sham/manifest.json": "ee5bc3a6f5c0157bc7729a43a6a71e733e6a9109336add1e3e8bafec28641f2b",
+    "recorded_starla_environment.json": "8030dd051a0e831ba2b584b636c1ad46cb0863c3843d8a29029d40f11d52a1bc",
+    "recorded_starla_protocol.json": "131caef8f395b55ac9becc1a834c53bec84d2a10e2faa332e0ebf0002e8dfeab",
+    "requirements-recorded.txt": "63bc4c75f3bc011970b566b1b6380d50eb0556460dea927bfacf3c559c8cd6cb",
+    "run_recorded.py": "9d36936ff31e772f0c9bee7f3375fbc30ac6b9c14f94e35739e2e9b272c3583f",
+    "source_reconciliation.json": "a30a41ea5ad7c355ec7c4082be7e5491c7a4a026858f24ebea77f4c01bd6c0ef",
+    "study_config.json": "428775f2477d09a65e6c176e34cac36b69e985b1830ca84f2dec440e41b32b0d",
+    "required_inputs.json": "de589a1909ce12279a56f4c820aa0b70405421979dfb1e221e11a5e314d89ae4"
+  },
+  "validation_scope": "source equality and software fixtures; retained 64-channel subject and pinned calibration records are not locally available",
+  "dependency_availability": {
+    "recorded_pins_verified_available": true,
+    "source": "Official PyPI and PyTorch cu130 indexes",
+    "historical_gpu_runtime_locally_recreated": false
+  }
+}

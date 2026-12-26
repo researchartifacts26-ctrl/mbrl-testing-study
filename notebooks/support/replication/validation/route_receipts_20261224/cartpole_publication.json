@@ -1,0 +1,534 @@
+{
+  "original_receipt_sha256": "c5cd6d6542cf3faa62b0cf49d331fe37b2a06445c5dedbaf3cc89afb76893f3c",
+  "path_normalization": "Absolute review paths use {repo}, {analysis_output} and {review_workspace}; numerical values and original input/output identities are unchanged.",
+  "receipt": {
+    "status": "matched_saved_outputs",
+    "csv_comparisons": [
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/common/common_failure_rates.csv",
+        "rows": 296,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/common/diagnostics.csv",
+        "rows": 2960,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/common/discovery_curves.csv.gz",
+        "rows": 135800,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/common/efficiency.csv",
+        "rows": 28,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/common/execution_coverage.csv",
+        "rows": 74,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/common/failure_diversity.csv",
+        "rows": 112,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/common/job_metrics.csv",
+        "rows": 740,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/common/run_failure_labels.csv",
+        "rows": 1120,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/common/separate_role_outcomes.csv",
+        "rows": 1969,
+        "byte_equal": false,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/common/stability.csv",
+        "rows": 28,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/common/statistics_all_pairs.csv",
+        "rows": 28,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/common/store_integrity.csv",
+        "rows": 754,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/common/tester_costs.csv",
+        "rows": 74,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/native/native_R14_all18.csv",
+        "rows": 20,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/native/native_alphatest_blocks.csv",
+        "rows": 36,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/native/native_alphatest_points.csv",
+        "rows": 13,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/native/native_asset_training_costs.csv",
+        "rows": 176,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/native/native_calculation_checks.csv",
+        "rows": 20156,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/native/native_claims_all_conditions.csv",
+        "rows": 40,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/native/native_claims_by_condition.csv",
+        "rows": 169,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/native/native_decisions.csv.gz",
+        "rows": 209459,
+        "byte_equal": false,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/native/native_dlbt_final_goals.csv",
+        "rows": 280,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/native/native_fidelity_all18.csv",
+        "rows": 18,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/native/native_job_coverage.csv",
+        "rows": 18,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/native/native_jobs.csv",
+        "rows": 740,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/native/native_learning_reports.csv",
+        "rows": 5,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/native/native_muprl_filter.csv",
+        "rows": 6,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/native/native_muprl_mutation_scores.csv",
+        "rows": 40,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/native/native_muprl_pair_sensitivity.csv",
+        "rows": 1600,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/native/native_muprl_suite_populations.csv",
+        "rows": 160,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/native/native_operational_false_alarms.csv",
+        "rows": 3,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/native/native_reference_coverage_all18.csv",
+        "rows": 18,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/native/native_rlmutation_fom.csv",
+        "rows": 48,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/native/native_training_cost_by_consumer_set.csv",
+        "rows": 5,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/native/native_training_cost_segments.csv",
+        "rows": 1556,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/fault/fault_activation_per_run.csv",
+        "rows": 740,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/fault/fault_control_episodes.csv",
+        "rows": 40,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/fault/fault_counterfactual_annotations_per_run.csv",
+        "rows": 360,
+        "byte_equal": false,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/fault/fault_counterfactual_annotations_summary.csv",
+        "rows": 36,
+        "byte_equal": false,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/fault/fault_fr_by_condition.csv",
+        "rows": 28,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/fault/fault_fr_per_run.csv",
+        "rows": 280,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/fault/fault_fr_prefix_per_run.csv",
+        "rows": 840,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/fault/fault_input_overlap_per_run.csv",
+        "rows": 200,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/fault/fault_input_overlap_summary.csv",
+        "rows": 20,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/fault/fault_observed_matches_per_run.csv",
+        "rows": 200,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/fault/fault_observed_matches_summary.csv",
+        "rows": 20,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/fault/fault_unit_integrity.csv",
+        "rows": 754,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/fault/fault_validation_pairs.csv",
+        "rows": 240,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/machine_readable/fault/fault_validation_summary.csv",
+        "rows": 12,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/tables/CP-P1.csv",
+        "rows": 8,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/tables/CP-R1.csv",
+        "rows": 18,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/tables/CP-R10.csv",
+        "rows": 8,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/tables/CP-R11.csv",
+        "rows": 8,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/tables/CP-R12.csv",
+        "rows": 25,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/tables/CP-R13.csv",
+        "rows": 5,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/tables/CP-R14.csv",
+        "rows": 8,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/tables/CP-R15.csv",
+        "rows": 32,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/tables/CP-R16.csv",
+        "rows": 25,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/tables/CP-R17.csv",
+        "rows": 5,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/tables/CP-R18.csv",
+        "rows": 5,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/tables/CP-R19.csv",
+        "rows": 4,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/tables/CP-R2.csv",
+        "rows": 8,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/tables/CP-R20.csv",
+        "rows": 20,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/tables/CP-R21.csv",
+        "rows": 4,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/tables/CP-R22.csv",
+        "rows": 6,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/tables/CP-R23.csv",
+        "rows": 6,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/tables/CP-R24.csv",
+        "rows": 4,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/tables/CP-R25.csv",
+        "rows": 5,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/tables/CP-R26.csv",
+        "rows": 48,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/tables/CP-R27.csv",
+        "rows": 13,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/tables/CP-R3.csv",
+        "rows": 35,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/tables/CP-R4.csv",
+        "rows": 2,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/tables/CP-R5.csv",
+        "rows": 6,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/tables/CP-R6.csv",
+        "rows": 6,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/tables/CP-R7.csv",
+        "rows": 18,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/tables/CP-R8.csv",
+        "rows": 7,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/tables/CP-R9.csv",
+        "rows": 3,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/tables/CP-S1.csv",
+        "rows": 9,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/tables/CP-S2.csv",
+        "rows": 5,
+        "byte_equal": true,
+        "mismatches": []
+      },
+      {
+        "file": "{analysis_output}/Cartpole/publication/input_overlap/independent_physical_input_overlap.csv",
+        "rows": 200,
+        "byte_equal": true,
+        "mismatches": []
+      }
+    ],
+    "scientific_field_mismatches": 0,
+    "native_calculation_checks": 20156,
+    "native_calculation_mismatches": 0,
+    "figure_checks": [
+      {
+        "figure": "CP_F1_Clean_Failure_Rates",
+        "definition_equal": true,
+        "png_byte_equal": true
+      },
+      {
+        "figure": "CP_F2_Failure_Discovery",
+        "definition_equal": true,
+        "png_byte_equal": true
+      },
+      {
+        "figure": "CP_F3_Execution_Cost",
+        "definition_equal": true,
+        "png_byte_equal": true
+      },
+      {
+        "figure": "CP_F4_Failure_Types",
+        "definition_equal": true,
+        "png_byte_equal": true
+      },
+      {
+        "figure": "CP_F5_Fixed_Input_Effects",
+        "definition_equal": true,
+        "png_byte_equal": true
+      }
+    ],
+    "figure_definition_mismatches": 0,
+    "png_byte_differences": 0,
+    "saved_per_job_measurements": 740,
+    "retained_common_input_records_rechecked": 135800,
+    "retained_panel_records_rechecked": 280,
+    "current_physical_overlap_comparisons": 200,
+    "source_row_audit_at_export": {
+      "units": 754,
+      "records": 297331
+    },
+    "replay_scope": "Recalculate original reductions from saved per-job measurements and native records; recheck retained common physical inputs and panel outcomes. Full review ZIP/row audit occurred at CSV export. Omitted full trajectories and RNG states are not replayed.",
+    "latest_generated_matched_audit": "separate halted audit; verified rates remain unavailable",
+    "new_experiments": false,
+    "original_scientific_sources_modified": false,
+    "publication_selection": "Current Cartpole contribution only; final combined supplements/manuscript pending."
+  }
+}

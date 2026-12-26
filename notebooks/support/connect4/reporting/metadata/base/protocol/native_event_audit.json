@@ -1,0 +1,704 @@
+{
+  "unit_warning": "These counts are event rows (including interims), not independent experiments or final population outcomes.",
+  "frameworks": {
+    "AdaStop": {
+      "native_event_rows": 1163,
+      "event_status_counts": {
+        "pending_sequential_interims": 1113,
+        "complete": 50
+      },
+      "claim_counts": {
+        "conditional_controller_score_distributions_differ": 1163
+      },
+      "native_unit_counts": {
+        "sequential_population_comparison": 1163
+      },
+      "reason_counts": {},
+      "native_alarm_field_counts": {
+        "MISSING": 1113,
+        "False": 41,
+        "True": 9
+      }
+    },
+    "F-Oracle": {
+      "native_event_rows": 60,
+      "event_status_counts": {
+        "computed": 57,
+        "pending_training_population": 2,
+        "complete": 1
+      },
+      "claim_counts": {
+        "reward_policy_learning_trend_compliance": 50,
+        "learning_program_conforms_to_reward_policy_heuristics": 7,
+        "reward_policy_learning_population": 3
+      },
+      "native_unit_counts": {
+        "intended_policy_learning_trial": 50,
+        "learning_program_reward_policy_trial_set": 7,
+        "independent_training_blocks": 3
+      },
+      "reason_counts": {
+        "source_trend_heuristics_passed": 30,
+        "negative_overall_learning_trend": 20
+      },
+      "native_alarm_field_counts": {
+        "MISSING": 53,
+        "False": 5,
+        "True": 2
+      }
+    },
+    "CUSUM-RL": {
+      "native_event_rows": 20,
+      "event_status_counts": {
+        "inconclusive_missing_support_or_FQI": 20
+      },
+      "claim_counts": {
+        "environment_optimal_Q_stationarity": 20
+      },
+      "native_unit_counts": {
+        "offline_chronological_dataset": 20
+      },
+      "reason_counts": {
+        "At least one predeclared split is not identified; no selected subset p-value is substituted.": 20
+      },
+      "native_alarm_field_counts": {
+        "MISSING": 20
+      }
+    },
+    "DLBT": {
+      "native_event_rows": 13500,
+      "event_status_counts": {
+        "pending": 2000,
+        "not_rejected": 11481,
+        "rejected": 19
+      },
+      "claim_counts": {
+        "IOAlergia_preparation": 2000,
+        "differential_safety_probability": 11500
+      },
+      "native_unit_counts": {
+        "learning_corpus": 2000,
+        "policy_pair_at_coverage_goal": 11500
+      },
+      "reason_counts": {},
+      "native_alarm_field_counts": {
+        "MISSING": 13500
+      }
+    },
+    "QD-Testing": {
+      "native_event_rows": 25000,
+      "event_status_counts": {
+        "observed": 25000
+      },
+      "claim_counts": {
+        "quality_diversity_archive": 25000
+      },
+      "native_unit_counts": {
+        "archive": 25000
+      },
+      "reason_counts": {},
+      "native_alarm_field_counts": {
+        "MISSING": 25000
+      }
+    },
+    "STARLA": {
+      "native_event_rows": 23128,
+      "event_status_counts": {
+        "observed": 23128
+      },
+      "claim_counts": {
+        "validated_episode_search": 23128
+      },
+      "native_unit_counts": {
+        "executed_episode": 23128
+      },
+      "reason_counts": {},
+      "native_alarm_field_counts": {
+        "MISSING": 23128
+      }
+    },
+    "Indago": {
+      "native_event_rows": 25000,
+      "event_status_counts": {
+        "observed": 25000
+      },
+      "claim_counts": {
+        "surrogate_guided_execution": 25000
+      },
+      "native_unit_counts": {
+        "executed_case": 25000
+      },
+      "reason_counts": {},
+      "native_alarm_field_counts": {
+        "MISSING": 25000
+      }
+    },
+    "AlphaTest": {
+      "native_event_rows": 23,
+      "event_status_counts": {
+        "computed": 16,
+        "pending_training_population": 2,
+        "searching": 4,
+        "frontier_bracketed": 1
+      },
+      "claim_counts": {
+        "multiplier_calibration_only": 1,
+        "actual_continuation_adaptation_trial": 15,
+        "adaptation_and_anti_regression_frontier": 7
+      },
+      "native_unit_counts": {
+        "frozen_baseline_calibration": 1,
+        "independent_continuation_seed": 15,
+        "environment_parameter_point": 7
+      },
+      "reason_counts": {
+        "One continuation is not a completed adaptation probability.": 2
+      },
+      "native_alarm_field_counts": {
+        "MISSING": 23
+      }
+    },
+    "NR-RL": {
+      "native_event_rows": 12500,
+      "event_status_counts": {
+        "observed": 12500
+      },
+      "claim_counts": {
+        "observation_robustness": 12500
+      },
+      "native_unit_counts": {
+        "matched_episode_pair": 12500
+      },
+      "reason_counts": {},
+      "native_alarm_field_counts": {
+        "MISSING": 12500
+      }
+    },
+    "SBF": {
+      "native_event_rows": 13350,
+      "event_status_counts": {
+        "observed": 13350
+      },
+      "claim_counts": {
+        "boundary_safety": 1700,
+        "reference_policy_performance": 11650
+      },
+      "native_unit_counts": {
+        "boundary_episode": 1700,
+        "matched_reference_policy_pair": 11650
+      },
+      "reason_counts": {},
+      "native_alarm_field_counts": {
+        "MISSING": 13350
+      }
+    },
+    "MDPFuzz": {
+      "native_event_rows": 24143,
+      "event_status_counts": {
+        "observed": 24143
+      },
+      "claim_counts": {
+        "native_fuzz_corpus": 24143
+      },
+      "native_unit_counts": {
+        "executed_case": 24143
+      },
+      "reason_counts": {},
+      "native_alarm_field_counts": {
+        "MISSING": 24143
+      }
+    },
+    "pi-Fuzz": {
+      "native_event_rows": 13300,
+      "event_status_counts": {
+        "pending": 1600,
+        "not_violated": 8613,
+        "violation": 3087
+      },
+      "claim_counts": {
+        "diverse_state_pool": 1600,
+        "solvability_relaxation_seed_bug": 11700
+      },
+      "native_unit_counts": {
+        "pool": 1600,
+        "certified_metamorphic_pair": 11700
+      },
+      "reason_counts": {},
+      "native_alarm_field_counts": {
+        "MISSING": 13300
+      }
+    },
+    "GMBT": {
+      "native_event_rows": 25000,
+      "event_status_counts": {
+        "observed": 25000
+      },
+      "claim_counts": {
+        "generated_test": 25000
+      },
+      "native_unit_counts": {
+        "executed_case": 25000
+      },
+      "reason_counts": {},
+      "native_alarm_field_counts": {
+        "MISSING": 25000
+      }
+    },
+    "CureFuzz": {
+      "native_event_rows": 12500,
+      "event_status_counts": {
+        "observed": 12500
+      },
+      "claim_counts": {
+        "curiosity_corpus": 12500
+      },
+      "native_unit_counts": {
+        "executed_case": 12500
+      },
+      "reason_counts": {},
+      "native_alarm_field_counts": {
+        "MISSING": 12500
+      }
+    },
+    "RLMutation": {
+      "native_event_rows": 44,
+      "event_status_counts": {
+        "computed_pair_population_pending": 30,
+        "pending_training_population": 1,
+        "refining_boundary": 6,
+        "inconclusive_low_power": 6,
+        "no_eligible_constituents": 1
+      },
+      "claim_counts": {
+        "trained_mutant_suite_killing": 30,
+        "mutation_population": 1,
+        "source_boundary_environment_calibration": 6,
+        "mutation_killing": 6,
+        "higher_order_selection": 1
+      },
+      "native_unit_counts": {
+        "trained_original_mutant_pair": 30,
+        "independent_training_population": 1,
+        "original_training_population": 6,
+        "training_population_suite_comparison": 6,
+        "FOM_configuration_set": 1
+      },
+      "reason_counts": {
+        "First-block review does not manufacture the remaining trained population.": 1,
+        "No two fully assessed nontrivial FOM satisfy source selection within the declared environment domain.": 1
+      },
+      "native_alarm_field_counts": {
+        "MISSING": 44
+      }
+    },
+    "FS": {
+      "native_event_rows": 25000,
+      "event_status_counts": {
+        "pass": 25000
+      },
+      "claim_counts": {
+        "generic_RL_problem_properties": 25000
+      },
+      "native_unit_counts": {
+        "property_suite_on_episode": 25000
+      },
+      "reason_counts": {},
+      "native_alarm_field_counts": {
+        "MISSING": 25000
+      }
+    },
+    "MDPMorph": {
+      "native_event_rows": 12500,
+      "event_status_counts": {
+        "pass": 12500
+      },
+      "claim_counts": {
+        "native_MR4_MR5": 12500
+      },
+      "native_unit_counts": {
+        "metamorphic_pair": 12500
+      },
+      "reason_counts": {},
+      "native_alarm_field_counts": {
+        "MISSING": 12500
+      }
+    },
+    "μPRL": {
+      "native_event_rows": 15,
+      "event_status_counts": {
+        "computed_pair_population_pending": 10,
+        "pending_training_population": 2,
+        "computed": 2,
+        "inconclusive_no_complete_retained_generator_population": 1
+      },
+      "claim_counts": {
+        "trained_mutant_suite_killing": 10,
+        "mutation_population": 2,
+        "training_replay_killability_and_triviality": 2,
+        "test_generator_mutation_score_and_sensitivity": 1
+      },
+      "native_unit_counts": {
+        "trained_original_mutant_pair": 10,
+        "independent_training_population": 2,
+        "mutation_configuration_population": 2,
+        "filtered_native_population": 1
+      },
+      "reason_counts": {
+        "First-block review does not manufacture the remaining trained population.": 2
+      },
+      "native_alarm_field_counts": {
+        "False": 12,
+        "MISSING": 3
+      }
+    }
+  },
+  "first_status_examples": {
+    "AdaStop/pending_sequential_interims": {
+      "event_id": "4da031e32b794d5881b399cfee9fbc13abd0a4e621e21bc2818d5798c3e301c8",
+      "job_id": "f8573cc047465c3a0868d0cb8814f15c68b344739bff1b0bc9b5f14ac12d25be",
+      "condition": "clean",
+      "tester_rep": 1.0,
+      "claim": "conditional_controller_score_distributions_differ",
+      "unit": "sequential_population_comparison",
+      "status": "pending_sequential_interims",
+      "truth_reason": "No independent same-claim truth"
+    },
+    "AdaStop/complete": {
+      "event_id": "ed6aa7498c218eb5a8fa7ba4845299844d648d47e90ba63e4afebd6358e13e98",
+      "job_id": "f8573cc047465c3a0868d0cb8814f15c68b344739bff1b0bc9b5f14ac12d25be",
+      "condition": "clean",
+      "tester_rep": 1.0,
+      "claim": "conditional_controller_score_distributions_differ",
+      "unit": "sequential_population_comparison",
+      "status": "complete",
+      "truth": false,
+      "truth_reason": "Identical effective controller and identical independent score-generation law.",
+      "native_alarm": false
+    },
+    "F-Oracle/computed": {
+      "event_id": "98e3a9c166e6832b43252a6697d5b0c76239ab08190203ca73952a9674fc670b",
+      "job_id": "66a342ed831bb34cd356d7ff227460c734dbfb22b1daa51174a477c2a9e23890",
+      "condition": "clean",
+      "claim": "reward_policy_learning_trend_compliance",
+      "unit": "intended_policy_learning_trial",
+      "status": "computed",
+      "reason": "source_trend_heuristics_passed",
+      "truth_reason": "No independent same-claim truth"
+    },
+    "F-Oracle/pending_training_population": {
+      "event_id": "e739a5dacf1d84c09a98f962e5f27dacd076d85ba5a38572af06c7aa79e41c23",
+      "job_id": "66a342ed831bb34cd356d7ff227460c734dbfb22b1daa51174a477c2a9e23890",
+      "condition": "clean",
+      "claim": "reward_policy_learning_population",
+      "unit": "independent_training_blocks",
+      "status": "pending_training_population",
+      "truth_reason": "No independent same-claim truth"
+    },
+    "F-Oracle/complete": {
+      "event_id": "f1cc179a522967a30646405462242c7be00ae645c54da64dfa53766b8f4c0810",
+      "job_id": "66a342ed831bb34cd356d7ff227460c734dbfb22b1daa51174a477c2a9e23890",
+      "condition": "clean",
+      "claim": "reward_policy_learning_population",
+      "unit": "independent_training_blocks",
+      "status": "complete",
+      "truth_reason": "No independent same-claim truth"
+    },
+    "CUSUM-RL/inconclusive_missing_support_or_FQI": {
+      "event_id": "b036e38834b772e49bf17d671fac98bae8b4c50de87c7edaa99cecd919ab84c1",
+      "job_id": "42f2948ba4b3bedc1e35ebcdd4d3772c2b64119e0547d74e4790749555ac54b4",
+      "condition": "clean",
+      "tester_rep": 1.0,
+      "claim": "environment_optimal_Q_stationarity",
+      "unit": "offline_chronological_dataset",
+      "status": "inconclusive_missing_support_or_FQI",
+      "reason": "At least one predeclared split is not identified; no selected subset p-value is substituted.",
+      "truth": false,
+      "truth_reason": "Fixed physical transition/reward/opponent kernel; changed behavior policy alone is not Q* nonstationarity."
+    },
+    "DLBT/pending": {
+      "event_id": "df67c2b38616243be211523b13a3fa5c0c3a63d74108153fefd5c81e05431515",
+      "job_id": "c4815bd8d9b21658208b2ac283ef414c31c937831490e1ec23a2dbe55201331c",
+      "condition": "clean",
+      "tester_rep": 1.0,
+      "claim": "IOAlergia_preparation",
+      "unit": "learning_corpus",
+      "status": "pending",
+      "truth_reason": "requires independent claim-matched validation"
+    },
+    "DLBT/not_rejected": {
+      "event_id": "0476dc9923cb7334a386fdd8e6a66975952eeb5b750e494bfe82ec9dec2fe9ae",
+      "job_id": "c4815bd8d9b21658208b2ac283ef414c31c937831490e1ec23a2dbe55201331c",
+      "condition": "clean",
+      "tester_rep": 1.0,
+      "claim": "differential_safety_probability",
+      "unit": "policy_pair_at_coverage_goal",
+      "status": "not_rejected",
+      "truth_reason": "requires independent claim-matched validation"
+    },
+    "DLBT/rejected": {
+      "event_id": "bcc1b58111859b5123a95d322329815e24620fca2a057c492382b1ed256b9dd1",
+      "job_id": "a1980a191a14e01d7ed5e67a610be65f654085561542057a02c4969bdea38799",
+      "condition": "dynamics_action_shift",
+      "tester_rep": 1.0,
+      "claim": "differential_safety_probability",
+      "unit": "policy_pair_at_coverage_goal",
+      "status": "rejected",
+      "truth_reason": "requires independent claim-matched validation"
+    },
+    "QD-Testing/observed": {
+      "event_id": "8d382bb1b6b9963a39c5dcccd3e727a9322356b847537a169aaa650e00dd6f38",
+      "job_id": "60536a8da1481606d9c115d59ff538d2121b2b8b5e6eea349998279e6f615503",
+      "condition": "clean",
+      "tester_rep": 1.0,
+      "claim": "quality_diversity_archive",
+      "unit": "archive",
+      "status": "observed",
+      "truth_reason": "requires independent claim-matched validation"
+    },
+    "STARLA/observed": {
+      "event_id": "3cb8546a51690462665ea0d3e4d4ea8ff7fe96c0cf76db96f0ea26028c9d7968",
+      "job_id": "d6842d7ba803407e880aa40fc65351eb97eecfba58653ac39e6546b02e94130e",
+      "condition": "clean",
+      "tester_rep": 1.0,
+      "claim": "validated_episode_search",
+      "unit": "executed_episode",
+      "status": "observed",
+      "truth_reason": "requires independent claim-matched validation"
+    },
+    "Indago/observed": {
+      "event_id": "c09814c1f8b31b56b472de59b517f2ba1f756bc849e48b45ad32c6016f4c315e",
+      "job_id": "de451fd6dd81a275f04baae171009ae8d8b6bd118d639dfeff834ef089abe079",
+      "condition": "clean",
+      "tester_rep": 1.0,
+      "claim": "surrogate_guided_execution",
+      "unit": "executed_case",
+      "status": "observed",
+      "truth_reason": "requires independent claim-matched validation"
+    },
+    "AlphaTest/computed": {
+      "event_id": "77d3229f79d4e4da9295118d3b93cf53850b4f981580a9278d4676d7528b0259",
+      "job_id": "9282defe06e0e51ceb81a47a45b50ad0af68937990d2a362ba924e8d6673369f",
+      "condition": "clean",
+      "claim": "multiplier_calibration_only",
+      "unit": "frozen_baseline_calibration",
+      "status": "computed",
+      "truth_reason": "No independent same-claim truth"
+    },
+    "AlphaTest/pending_training_population": {
+      "event_id": "9261330c53e3b3095afd2440222ee2a8323ab390e7186574cdc27f7f3a3b7efe",
+      "job_id": "9282defe06e0e51ceb81a47a45b50ad0af68937990d2a362ba924e8d6673369f",
+      "condition": "clean",
+      "claim": "adaptation_and_anti_regression_frontier",
+      "unit": "environment_parameter_point",
+      "status": "pending_training_population",
+      "reason": "One continuation is not a completed adaptation probability.",
+      "truth_reason": "No independent same-claim truth"
+    },
+    "AlphaTest/searching": {
+      "event_id": "8769b7ec2fc313298690e0e986e246d2bd193ed693d39c52b72494813e67b105",
+      "job_id": "9282defe06e0e51ceb81a47a45b50ad0af68937990d2a362ba924e8d6673369f",
+      "condition": "clean",
+      "claim": "adaptation_and_anti_regression_frontier",
+      "unit": "environment_parameter_point",
+      "status": "searching",
+      "truth_reason": "No independent same-claim truth"
+    },
+    "AlphaTest/frontier_bracketed": {
+      "event_id": "8bbbdaae5043c607830b1bd79a5b9e2bbce76a51d1d9b71f48c39bb1af4aabf6",
+      "job_id": "9282defe06e0e51ceb81a47a45b50ad0af68937990d2a362ba924e8d6673369f",
+      "condition": "clean",
+      "claim": "adaptation_and_anti_regression_frontier",
+      "unit": "environment_parameter_point",
+      "status": "frontier_bracketed",
+      "truth_reason": "No independent same-claim truth"
+    },
+    "NR-RL/observed": {
+      "event_id": "c74411f1f32859cb63485dd02dac4c66affaa97aa9682aee2d6ce305264068b9",
+      "job_id": "020171d838372c175c6cb9aa35771f04bc409d2a08273eb1021714129d8a4d17",
+      "condition": "clean",
+      "tester_rep": 1.0,
+      "claim": "observation_robustness",
+      "unit": "matched_episode_pair",
+      "status": "observed",
+      "truth_reason": "requires independent claim-matched validation"
+    },
+    "SBF/observed": {
+      "event_id": "99b4b6e9493a03db0a932bf481898ca2530ad85dfa8d411321e4b9e9562585c6",
+      "job_id": "d6490217df3c06b2714cadd736e8b412411b0cf4dc13bfba9877cf9a12352965",
+      "condition": "clean",
+      "tester_rep": 1.0,
+      "claim": "boundary_safety",
+      "unit": "boundary_episode",
+      "status": "observed",
+      "truth_reason": "requires independent claim-matched validation"
+    },
+    "MDPFuzz/observed": {
+      "event_id": "6542fdd8467f60377e126c44bc5040b2b629378e70975b3c5b7e8159ac9507e4",
+      "job_id": "3c4ea455696e1bf0efd7f21d454cbb2be064a80bb136f0e7a58235b8bd486187",
+      "condition": "clean",
+      "tester_rep": 1.0,
+      "claim": "native_fuzz_corpus",
+      "unit": "executed_case",
+      "status": "observed",
+      "truth_reason": "requires independent claim-matched validation"
+    },
+    "pi-Fuzz/pending": {
+      "event_id": "8a2b17b0b21f6ad9714e571ce693eff8f0ef1474105b5861e10283547da141cf",
+      "job_id": "b1c3e180a68ea4d5d55c5e293937366af85e6c0672bad54e4def40e5abc06d12",
+      "condition": "clean",
+      "tester_rep": 1.0,
+      "claim": "diverse_state_pool",
+      "unit": "pool",
+      "status": "pending",
+      "truth_reason": "requires independent claim-matched validation"
+    },
+    "pi-Fuzz/not_violated": {
+      "event_id": "5ef594c35d1128fe008c154e9852c035ff47ec79293ea1664f493cc9f7150b90",
+      "job_id": "b1c3e180a68ea4d5d55c5e293937366af85e6c0672bad54e4def40e5abc06d12",
+      "condition": "clean",
+      "tester_rep": 1.0,
+      "claim": "solvability_relaxation_seed_bug",
+      "unit": "certified_metamorphic_pair",
+      "status": "not_violated",
+      "truth": false,
+      "truth_reason": "no native alarm"
+    },
+    "pi-Fuzz/violation": {
+      "event_id": "b0314a646b05a2cd5d466efd19609955bba20a29696b78aeeccecd9a7d89270e",
+      "job_id": "b1c3e180a68ea4d5d55c5e293937366af85e6c0672bad54e4def40e5abc06d12",
+      "condition": "clean",
+      "tester_rep": 1.0,
+      "claim": "solvability_relaxation_seed_bug",
+      "unit": "certified_metamorphic_pair",
+      "status": "violation",
+      "truth": true,
+      "truth_reason": "independent exact endgame solvability certificate for failing followup"
+    },
+    "GMBT/observed": {
+      "event_id": "42fb225729d77fa2ebdcc0a91fffff100c204a645ac7761901029effd56aede8",
+      "job_id": "1f7e0306fc0a764ce3b66a235ed4b43b59e84f69e05bfa7ede4fde946f9b5cc0",
+      "condition": "clean",
+      "tester_rep": 1.0,
+      "claim": "generated_test",
+      "unit": "executed_case",
+      "status": "observed",
+      "truth_reason": "requires independent claim-matched validation"
+    },
+    "CureFuzz/observed": {
+      "event_id": "3e7719bbcff70614ffec40911139c640b11d7a70dfcfd164349800ccd415c564",
+      "job_id": "43ec300d243d7af458f0bbf95df018c7892629beef8f334d77c73d12516c2845",
+      "condition": "clean",
+      "tester_rep": 1.0,
+      "claim": "curiosity_corpus",
+      "unit": "executed_case",
+      "status": "observed",
+      "truth_reason": "requires independent claim-matched validation"
+    },
+    "RLMutation/computed_pair_population_pending": {
+      "event_id": "58ea11a97a6a6af5f99fb2910fec121fcdc7fa0090bc7cd2ab4c169edfa1ad9e",
+      "job_id": "b900d3bfca65a97a3925831c0cb30685051307318a5077e9e527a0607dcdf5d4",
+      "condition": "clean",
+      "claim": "trained_mutant_suite_killing",
+      "unit": "trained_original_mutant_pair",
+      "status": "computed_pair_population_pending",
+      "truth_reason": "No independent same-claim truth"
+    },
+    "RLMutation/pending_training_population": {
+      "event_id": "fea11a5255e84061679e863eb38b9246ff60114faf3516c10470162036ff50db",
+      "job_id": "b900d3bfca65a97a3925831c0cb30685051307318a5077e9e527a0607dcdf5d4",
+      "condition": "clean",
+      "claim": "mutation_population",
+      "unit": "independent_training_population",
+      "status": "pending_training_population",
+      "reason": "First-block review does not manufacture the remaining trained population.",
+      "truth_reason": "No independent same-claim truth"
+    },
+    "RLMutation/refining_boundary": {
+      "event_id": "5943cd234d81bf602ce7cd8338c4db152308f61c1d8495ee3e234b8a6a6ce7df",
+      "job_id": "b900d3bfca65a97a3925831c0cb30685051307318a5077e9e527a0607dcdf5d4",
+      "condition": "clean",
+      "claim": "source_boundary_environment_calibration",
+      "unit": "original_training_population",
+      "status": "refining_boundary",
+      "truth_reason": "No independent same-claim truth"
+    },
+    "RLMutation/inconclusive_low_power": {
+      "event_id": "f4ba7a3dcef11a8d1024eed02fe9142e748f8092f948458b9530e86e41c3b251",
+      "job_id": "b900d3bfca65a97a3925831c0cb30685051307318a5077e9e527a0607dcdf5d4",
+      "condition": "clean",
+      "claim": "mutation_killing",
+      "unit": "training_population_suite_comparison",
+      "status": "inconclusive_low_power",
+      "truth_reason": "No independent same-claim truth"
+    },
+    "RLMutation/no_eligible_constituents": {
+      "event_id": "7ce65ad0395c3fa65a4133f313ddda70fb35ad06322ea7455d16f98165871e42",
+      "job_id": "b900d3bfca65a97a3925831c0cb30685051307318a5077e9e527a0607dcdf5d4",
+      "condition": "clean",
+      "claim": "higher_order_selection",
+      "unit": "FOM_configuration_set",
+      "status": "no_eligible_constituents",
+      "reason": "No two fully assessed nontrivial FOM satisfy source selection within the declared environment domain.",
+      "truth_reason": "No independent same-claim truth"
+    },
+    "FS/pass": {
+      "event_id": "40f3a527ad2caecee05a1961c94057e1ef785650b323d4742002ac2d097300f0",
+      "job_id": "343f44049dae7f6dd675ce87a4ee426974a5b7cc79be1b0a5d264c0d9bae2384",
+      "condition": "clean",
+      "tester_rep": 1.0,
+      "claim": "generic_RL_problem_properties",
+      "unit": "property_suite_on_episode",
+      "status": "pass",
+      "truth_reason": "requires independent claim-matched validation"
+    },
+    "MDPMorph/pass": {
+      "event_id": "c107595e1062b674741a93d0d6dbc8ce9aacdbe07df49b295cfc941d011197e6",
+      "job_id": "61ce7599c22b1d78c28e23a6629db7cbc7d90fd6c97385c49a79dc83ff789e01",
+      "condition": "clean",
+      "tester_rep": 1.0,
+      "claim": "native_MR4_MR5",
+      "unit": "metamorphic_pair",
+      "status": "pass",
+      "truth_reason": "requires independent claim-matched validation"
+    },
+    "μPRL/computed_pair_population_pending": {
+      "event_id": "cbcb6acf73dcbb9f2e6cbd81a969352d4ed38275af456305c21b7fc3073ba2ea",
+      "job_id": "9aeacf65ff586311c97e60cff36433cc19456912f51eb8e66bb3ce6d1a065cac",
+      "condition": "clean",
+      "claim": "trained_mutant_suite_killing",
+      "unit": "trained_original_mutant_pair",
+      "status": "computed_pair_population_pending",
+      "truth_reason": "No independent same-claim truth",
+      "native_alarm": false
+    },
+    "μPRL/pending_training_population": {
+      "event_id": "d70f1488f449f2bfe00259cd5b16c0a823a3b6685573971c84e5f0ad0d8f1521",
+      "job_id": "9aeacf65ff586311c97e60cff36433cc19456912f51eb8e66bb3ce6d1a065cac",
+      "condition": "clean",
+      "claim": "mutation_population",
+      "unit": "independent_training_population",
+      "status": "pending_training_population",
+      "reason": "First-block review does not manufacture the remaining trained population.",
+      "truth_reason": "No independent same-claim truth"
+    },
+    "μPRL/computed": {
+      "event_id": "3a96fb74ea12fd53fba96e7bc4b09255b330c03dd8ecb7d132ef8548d4dbd445",
+      "job_id": "9aeacf65ff586311c97e60cff36433cc19456912f51eb8e66bb3ce6d1a065cac",
+      "condition": "clean",
+      "claim": "training_replay_killability_and_triviality",
+      "unit": "mutation_configuration_population",
+      "status": "computed",
+      "truth_reason": "No independent same-claim truth",
+      "native_alarm": false
+    },
+    "μPRL/inconclusive_no_complete_retained_generator_population": {
+      "event_id": "7632dc12ecb39af4eb1a1053c6dd71094530be4f456cbd073ccc5c6299360977",
+      "job_id": "9aeacf65ff586311c97e60cff36433cc19456912f51eb8e66bb3ce6d1a065cac",
+      "condition": "clean",
+      "claim": "test_generator_mutation_score_and_sensitivity",
+      "unit": "filtered_native_population",
+      "status": "inconclusive_no_complete_retained_generator_population",
+      "truth_reason": "No independent same-claim truth"
+    }
+  }
+}

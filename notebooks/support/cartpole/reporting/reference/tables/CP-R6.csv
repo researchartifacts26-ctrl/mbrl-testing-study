@@ -1,0 +1,7 @@
+Framework A,Framework B,Diff. (pp),Cliff's δ,p,Holm p
+CureFuzz,GMBT,-45.92,-1.000,1.08e-05,6.50e-05
+CureFuzz,MDPFuzz,-39.04,-0.960,3.25e-05,1.30e-04
+CureFuzz,QD-Testing,-42.18,-1.000,1.08e-05,6.50e-05
+GMBT,MDPFuzz,6.88,0.280,0.2875,0.8349
+GMBT,QD-Testing,3.74,0.390,0.2783,0.8349
+MDPFuzz,QD-Testing,-3.14,-0.110,0.6542,0.8349

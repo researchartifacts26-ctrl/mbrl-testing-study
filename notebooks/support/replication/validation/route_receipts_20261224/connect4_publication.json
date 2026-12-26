@@ -1,0 +1,620 @@
+{
+  "original_receipt_sha256": "455a6cf74f9eec8e4f72559a7a4aa475171ef97918882bbbd5f0602c04421452",
+  "path_normalization": "Absolute review paths use {repo}, {analysis_output} and {review_workspace}; numerical values and original input/output identities are unchanged.",
+  "receipt": {
+    "status": "matched_saved_reporting_outputs",
+    "current_runs": 300,
+    "planned_contrasts": 225,
+    "valid_contrasts": 150,
+    "oracle_run_rule_rows": 900,
+    "csv_comparisons": [
+      {
+        "file": "S1.csv",
+        "rows": 18,
+        "byte_equal": false,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "S10.csv",
+        "rows": 9,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "S11.csv",
+        "rows": 15,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "S12.csv",
+        "rows": 18,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "S13.csv",
+        "rows": 18,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "S14.csv",
+        "rows": 54,
+        "byte_equal": false,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "S14_timing_coverage.csv",
+        "rows": 36,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "S15.csv",
+        "rows": 6,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "S16.csv",
+        "rows": 140,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "S17.csv",
+        "rows": 450,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "S18.csv",
+        "rows": 2,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "S19.csv",
+        "rows": 17,
+        "byte_equal": false,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "S2.csv",
+        "rows": 18,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "S20.csv",
+        "rows": 13,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "S21.csv",
+        "rows": 6,
+        "byte_equal": false,
+        "mismatches": [],
+        "runtime_metadata_differences": [
+          {
+            "row": 5,
+            "field": "packages",
+            "saved": "{\"Pillow\": \"13.0.0\", \"matplotlib\": \"3.10.8\", \"numpy\": \"2.3.5\", \"pandas\": \"2.2.3\", \"pypdf\": \"6.21.4\", \"reportlab\": \"4.4.9\", \"scipy\": \"1.17.0\"}",
+            "recalculated": "{\"Pillow\": \"13.0.0\", \"matplotlib\": \"3.10.8\", \"numpy\": \"2.3.5\", \"pandas\": \"2.2.3\", \"pypdf\": \"6.21.4\", \"reportlab\": \"4.4.10\", \"scipy\": \"1.17.0\"}"
+          },
+          {
+            "row": 5,
+            "field": "python",
+            "saved": "3.12.14",
+            "recalculated": "3.12.16"
+          }
+        ]
+      },
+      {
+        "file": "S22.csv",
+        "rows": 38,
+        "byte_equal": false,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "S23.csv",
+        "rows": 42,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "S3.csv",
+        "rows": 90,
+        "byte_equal": false,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "S3_native_roles.csv",
+        "rows": 158,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "S4.csv",
+        "rows": 54,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "S5.csv",
+        "rows": 18,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "S6.csv",
+        "rows": 96,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "S7.csv",
+        "rows": 18,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "S8.csv",
+        "rows": 9,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "S9.csv",
+        "rows": 10,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "STARLA_v2_costs.csv",
+        "rows": 5,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "STARLA_v2_first_failure_clock_summary.csv",
+        "rows": 5,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "STARLA_v2_first_failure_clocks.csv",
+        "rows": 50,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "STARLA_v2_matched_repetitions.csv",
+        "rows": 30,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "STARLA_v2_repetitions.csv",
+        "rows": 50,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "T1.csv",
+        "rows": 11,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "T2.csv",
+        "rows": 10,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "T3.csv",
+        "rows": 18,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "T4.csv",
+        "rows": 4,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "T4_stage_detail.csv",
+        "rows": 16,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "T5.csv",
+        "rows": 9,
+        "byte_equal": false,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "availability_inventory.csv",
+        "rows": 42,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "current_common_runs.csv",
+        "rows": 300,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "current_descriptive_statistics.csv",
+        "rows": 90,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "current_omnibus_statistics.csv",
+        "rows": 15,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "current_oracle_sensitivity_runs.csv",
+        "rows": 900,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "current_oracle_sensitivity_summary.csv",
+        "rows": 90,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "current_pairwise_statistics.csv",
+        "rows": 225,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "native_outcome_overview.csv",
+        "rows": 18,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "native_verification_amendment.csv",
+        "rows": 3,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "F1_connect4_common_outcomes.csv",
+        "rows": 90,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "F2_connect4_fault_observability.csv",
+        "rows": 16,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "F3_connect4_matched_behavioral_exposure.csv",
+        "rows": 54,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "SF1_connect4_fault_symptoms.csv",
+        "rows": 216,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "SF2_connect4_first_event_status.csv",
+        "rows": 54,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "SF3_connect4_timing_coverage.csv",
+        "rows": 36,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "SF4_connect4_clean_symptoms.csv",
+        "rows": 72,
+        "byte_equal": true,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      }
+    ],
+    "scientific_field_mismatches": 0,
+    "figure_definitions": [
+      {
+        "figure": "F1_connect4_common_outcomes",
+        "match": true
+      },
+      {
+        "figure": "F2_connect4_fault_observability",
+        "match": true
+      },
+      {
+        "figure": "F3_connect4_matched_behavioral_exposure",
+        "match": true
+      },
+      {
+        "figure": "SF1_connect4_fault_symptoms",
+        "match": true
+      },
+      {
+        "figure": "SF2_connect4_first_event_status",
+        "match": true
+      },
+      {
+        "figure": "SF3_connect4_timing_coverage",
+        "match": true
+      },
+      {
+        "figure": "SF4_connect4_clean_symptoms",
+        "match": true
+      }
+    ],
+    "figure_images": [
+      {
+        "figure": "F1_connect4_common_outcomes",
+        "png_byte_equal": true
+      },
+      {
+        "figure": "F2_connect4_fault_observability",
+        "png_byte_equal": true
+      },
+      {
+        "figure": "F3_connect4_matched_behavioral_exposure",
+        "png_byte_equal": true
+      },
+      {
+        "figure": "SF1_connect4_fault_symptoms",
+        "png_byte_equal": true
+      },
+      {
+        "figure": "SF2_connect4_first_event_status",
+        "png_byte_equal": true
+      },
+      {
+        "figure": "SF3_connect4_timing_coverage",
+        "png_byte_equal": true
+      },
+      {
+        "figure": "SF4_connect4_clean_symptoms",
+        "png_byte_equal": true
+      }
+    ],
+    "new_experiments": false,
+    "full_raw_revalidation": false,
+    "baseline_reductions": {
+      "status": "matched_retained_baseline",
+      "recalculated_objects": [
+        "panel",
+        "opponents",
+        "native_roles",
+        "T1",
+        "T3",
+        "T4",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S9",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "common",
+        "matched_summary",
+        "native_summary",
+        "symptoms",
+        "ttf_summary",
+        "timing_coverage"
+      ],
+      "inputs": {
+        "reporting/audit/audit_ttf.csv": {
+          "path": "audit/audit_ttf.csv",
+          "bytes": 234416,
+          "sha256": "abe045b2c37bff219b41ece57851f17ba8be15ada3a99d062ea8f9ab26edb8cc",
+          "archive_member": "configurations/muzero_connect_four/outputs/release_v3/publication/audit/audit_ttf.csv"
+        },
+        "reporting/audit/audit_prefixes.csv": {
+          "path": "audit/audit_prefixes.csv",
+          "bytes": 248758,
+          "sha256": "e78aa7638b3668563099942c76d1bf067dd9319e7bfba023d875f0ae47775ddb",
+          "archive_member": "configurations/muzero_connect_four/outputs/release_v3/publication/audit/audit_prefixes.csv"
+        },
+        "reporting/audit/matched_run_audit.csv": {
+          "path": "audit/matched_run_audit.csv",
+          "bytes": 72165,
+          "sha256": "b31cc05c923288e604f6c0bfab0471c37dc2a8bbb6b99e82068808a97b0539bc",
+          "archive_member": "configurations/muzero_connect_four/outputs/release_v3/publication/audit/matched_run_audit.csv"
+        },
+        "reporting/audit/native_operational_agreement.csv": {
+          "path": "audit/native_operational_agreement.csv",
+          "bytes": 25376,
+          "sha256": "1d549102c4dd08a7ae0113a35e741412e0dcac672f4bea702634339ab549937e",
+          "archive_member": "configurations/muzero_connect_four/outputs/release_v3/publication/audit/native_operational_agreement.csv"
+        },
+        "reporting/audit/native_status_counts.csv": {
+          "path": "audit/native_status_counts.csv",
+          "bytes": 10660,
+          "sha256": "9d74fb36aee469b8154b362c7a6f6926202c35dad338497e20405fd742d7316d",
+          "archive_member": "configurations/muzero_connect_four/outputs/release_v3/publication/audit/native_status_counts.csv"
+        },
+        "reporting/audit/cost_scope_audit.csv": {
+          "path": "audit/cost_scope_audit.csv",
+          "bytes": 135183,
+          "sha256": "a91c93b2851bd797e899ddacd0d93151d217fe042a679cd982d37cba79c0f64a",
+          "archive_member": "configurations/muzero_connect_four/outputs/release_v3/publication/audit/cost_scope_audit.csv"
+        },
+        "reporting/audit/mdpmorph_observed_relations.csv": {
+          "path": "audit/mdpmorph_observed_relations.csv",
+          "bytes": 1062,
+          "sha256": "90454cd6b5e26e7676f891f6b368e25a3b91977ae5a8d27251fd32b62b89e68c",
+          "archive_member": "configurations/muzero_connect_four/outputs/release_v3/publication/audit/mdpmorph_observed_relations.csv"
+        },
+        "original_export/native_execution_metrics_all_repetitions.csv": {
+          "bytes": 451626,
+          "sha256": "710c547e223e8dd6feaf322bbc7842fb9eecea57ac82d6ed4fcde6a260558d55",
+          "archive_member": "configurations/muzero_connect_four/inputs/export/native_execution_metrics_all_repetitions.csv"
+        },
+        "original_export/run_metrics_all_repetitions.csv": {
+          "bytes": 699669,
+          "sha256": "fdd84554339ac4780cb73d6a31baeda5aa07bb036a8977e712426df4ac9bbb54",
+          "archive_member": "configurations/muzero_connect_four/inputs/export/run_metrics_all_repetitions.csv"
+        },
+        "original_export/run_aggregates_all_repetitions.csv": {
+          "bytes": 48515,
+          "sha256": "75c65b26480c52cb03fc30cc73aebea7c6362d9bbf34df8787c799a2ee192e0d",
+          "archive_member": "configurations/muzero_connect_four/inputs/export/run_aggregates_all_repetitions.csv"
+        },
+        "original_export/independent_fault_panel_all_repetitions.csv": {
+          "bytes": 121935,
+          "sha256": "a8044991497e7f6cc3be1a32fb5cb020c77be638e77d126f6c2cb9c1fbd42129",
+          "archive_member": "configurations/muzero_connect_four/inputs/export/independent_fault_panel_all_repetitions.csv"
+        },
+        "original_export/opponent_sensitivity_all_repetitions.csv": {
+          "bytes": 14589,
+          "sha256": "cd238b3b2f27b1ebb132e0a176a6694596cdb67eb4d1cf7dc1a125503550aca4",
+          "archive_member": "configurations/muzero_connect_four/inputs/export/opponent_sensitivity_all_repetitions.csv"
+        },
+        "original_export/auxiliary_status_all_repetitions.csv": {
+          "bytes": 18345,
+          "sha256": "9c01172ed39251ee1d88ee7a6693f1a999c9d165751eaf85f27a4e4e7ed92a1f",
+          "archive_member": "configurations/muzero_connect_four/inputs/export/auxiliary_status_all_repetitions.csv"
+        },
+        "original_export/cost_measurement_gaps_all_repetitions.csv": {
+          "bytes": 1147,
+          "sha256": "1fae7e48930c3783b5851d500e70e299fa96033b7d4ca4e9dcfcf23062b481cd",
+          "archive_member": "configurations/muzero_connect_four/inputs/export/cost_measurement_gaps_all_repetitions.csv"
+        },
+        "original_export/failure_diversity_all_repetitions.csv": {
+          "bytes": 276523,
+          "sha256": "f76504275a2060cc32cbb2a8165280393751e108326ce80083c087f0356d4128",
+          "archive_member": "configurations/muzero_connect_four/inputs/export/failure_diversity_all_repetitions.csv"
+        },
+        "reporting/audit/audit_run_metrics.csv": {
+          "path": "audit/audit_run_metrics.csv",
+          "bytes": 725892,
+          "sha256": "cac42a2661dd9666a9830243a5437bc7abff39430422b1e0f6f051427e48599e"
+        }
+      },
+      "original_sources": {
+        "baseline_source/tables.py": {
+          "archive_member": "configurations/muzero_connect_four/analysis/tables.py",
+          "sha256": "8f90d7d54f2d5efdb83af5a15d7485f3fd870870210415f6b75b71ab0d1cc97b"
+        },
+        "baseline_source/evidence_audit.py": {
+          "archive_member": "configurations/muzero_connect_four/analysis/evidence_audit.py",
+          "sha256": "51b4dffb14e648edee5bce2d8a1b01155bc2bee1290f1104fb5fe943211c7d16"
+        }
+      },
+      "scope": "Original baseline table reductions from retained per-run, per-claim and per-scope measurements. Historical metadata stays labelled; full raw-index/native-event/pair-trace validation is not repeated.",
+      "target_values_used_as_calculation_inputs": false,
+      "raw_index_validation_repeated": false,
+      "retained_historical_measurements": [
+        "Per-run first-failure, matched-pair and prefix audit measurements",
+        "Per-claim native alarm/reference and per-scope cost measurements",
+        "S9 observed repeatability audit and S10 bounded guidance diagnostics",
+        "Receipt/trace-replay counts, source identities, recorded environments and historical schema inventory"
+      ]
+    },
+    "presentation": {
+      "status": "observed_display_values_from_csv_calculations",
+      "current_common_descriptives": "Fresh unchanged saved_statistics output for every eligible framework/condition",
+      "count_fields": [
+        "T1",
+        "T3",
+        "S1",
+        "S2",
+        "S3",
+        "S9",
+        "S12",
+        "S13",
+        "S16",
+        "S18",
+        "S19",
+        "native_verification_amendment",
+        "native_outcome_overview"
+      ],
+      "historical_metadata": "Archive incompleteness, trace replay, source identity, recorded runtime and schema-inventory receipts remain explicitly historical; they are not newly validated measurements.",
+      "scientific_calculations_changed": false,
+      "original_source_modified": false,
+      "reference_output_used_as_calculation_input": false
+    },
+    "scope": "Saved reporting revision v3. Unchanged original baseline reductions and current statistical calculations read retained CSV measurements. Observed display counts use those calculations. Historical raw-audit receipts remain labelled; their underlying raw indexes are not revalidated. Final Supplementary Material 2/manuscript selection is pending.",
+    "limitations": [
+      "Current methods are version-labelled cohorts, not a newly rerun experiment.",
+      "Native inconclusive, unsupported and unmeasured outcomes remain distinct from observed zero.",
+      "All 75 elapsed-time contrasts remain unavailable under the original gate.",
+      "The later CUSUM/MDPMorph source audit qualifies fidelity interpretation separately; it does not change these saved measurements."
+    ]
+  }
+}

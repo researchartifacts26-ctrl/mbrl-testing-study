@@ -1,0 +1,37 @@
+row,column,value,numerator,denominator,status,reason,missing_code,missing_reason_category
+clean: low_return,QD-Testing,55.44,2772,5000,OBSERVED,"Clean/sham task symptom, never detector false-positive count",,available
+clean: low_return,MDPFuzz,65.5048076923077,3270,4992,OBSERVED,"Clean/sham task symptom, never detector false-positive count",,available
+clean: low_return,CureFuzz,15.24,762,5000,OBSERVED,"Clean/sham task symptom, never detector false-positive count",,available
+clean: low_return,Indago,96.54,4827,5000,OBSERVED,"Clean/sham task symptom, never detector false-positive count",,available
+clean: low_return,GMBT,28.64,1432,5000,OBSERVED,"Clean/sham task symptom, never detector false-positive count",,available
+clean: low_return,STARLA,,,,UNAVAILABLE,Outside common symptom cohort,OUT,UNAVAILABLE
+clean: low_return,NR-RL,,,,UNAVAILABLE,Outside common symptom cohort,OUT,UNAVAILABLE
+clean: low_return,pi-Fuzz,,,,UNAVAILABLE,Outside common symptom cohort,OUT,UNAVAILABLE
+clean: low_return,SBF,,,,UNAVAILABLE,Outside common symptom cohort,OUT,UNAVAILABLE
+clean: low_return,MDPMorph,28.06,1403,5000,OBSERVED,"Clean/sham task symptom, never detector false-positive count",,available
+clean: low_return,DLBT,,,,UNAVAILABLE,Outside common symptom cohort,OUT,UNAVAILABLE
+clean: low_return,AdaStop,,,,UNAVAILABLE,Outside common symptom cohort,OUT,UNAVAILABLE
+clean: low_return,CUSUM-RL,,,,UNAVAILABLE,Outside common symptom cohort,OUT,UNAVAILABLE
+clean: low_return,F-Oracle,,,,UNAVAILABLE,Outside common symptom cohort,OUT,UNAVAILABLE
+clean: low_return,AlphaTest,,,,UNAVAILABLE,Outside common symptom cohort,OUT,UNAVAILABLE
+clean: low_return,RLMutation,,,,UNAVAILABLE,Outside common symptom cohort,OUT,UNAVAILABLE
+clean: low_return,μPRL,,,,UNAVAILABLE,Outside common symptom cohort,OUT,UNAVAILABLE
+clean: low_return,FS,27.62,1381,5000,OBSERVED,"Clean/sham task symptom, never detector false-positive count",,available
+sham: low_return,QD-Testing,58.42,2921,5000,OBSERVED,"Clean/sham task symptom, never detector false-positive count",,available
+sham: low_return,MDPFuzz,54.90981963927856,2740,4990,OBSERVED,"Clean/sham task symptom, never detector false-positive count",,available
+sham: low_return,CureFuzz,31.94,1597,5000,OBSERVED,"Clean/sham task symptom, never detector false-positive count",,available
+sham: low_return,Indago,96.3,4815,5000,OBSERVED,"Clean/sham task symptom, never detector false-positive count",,available
+sham: low_return,GMBT,29.36,1468,5000,OBSERVED,"Clean/sham task symptom, never detector false-positive count",,available
+sham: low_return,STARLA,,,,UNAVAILABLE,Outside common symptom cohort,OUT,UNAVAILABLE
+sham: low_return,NR-RL,,,,UNAVAILABLE,Outside common symptom cohort,OUT,UNAVAILABLE
+sham: low_return,pi-Fuzz,,,,UNAVAILABLE,Outside common symptom cohort,OUT,UNAVAILABLE
+sham: low_return,SBF,,,,UNAVAILABLE,Outside common symptom cohort,OUT,UNAVAILABLE
+sham: low_return,MDPMorph,27.04,1352,5000,OBSERVED,"Clean/sham task symptom, never detector false-positive count",,available
+sham: low_return,DLBT,,,,UNAVAILABLE,Outside common symptom cohort,OUT,UNAVAILABLE
+sham: low_return,AdaStop,,,,UNAVAILABLE,Outside common symptom cohort,OUT,UNAVAILABLE
+sham: low_return,CUSUM-RL,,,,UNAVAILABLE,Outside common symptom cohort,OUT,UNAVAILABLE
+sham: low_return,F-Oracle,,,,UNAVAILABLE,Outside common symptom cohort,OUT,UNAVAILABLE
+sham: low_return,AlphaTest,,,,UNAVAILABLE,Outside common symptom cohort,OUT,UNAVAILABLE
+sham: low_return,RLMutation,,,,UNAVAILABLE,Outside common symptom cohort,OUT,UNAVAILABLE
+sham: low_return,μPRL,,,,UNAVAILABLE,Outside common symptom cohort,OUT,UNAVAILABLE
+sham: low_return,FS,26.18,1309,5000,OBSERVED,"Clean/sham task symptom, never detector false-positive count",,available

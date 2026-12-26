@@ -1,0 +1,64 @@
+{
+  "analysis_unit": "one sequential population comparison per independent training block and condition",
+  "campaign_manifest_matches_final_pin": true,
+  "campaign_manifest_sha256": "55b3747a6738b8f4fa79654dcb5d33fcf09c5c33a689f776a824852bc858f65f",
+  "comparison_count": 40,
+  "conditions": [
+    "model_premature_terminal",
+    "model_reward_sign",
+    "model_transition_repeat",
+    "planner_successor_min"
+  ],
+  "fault_catalogue_metadata_rows_matching_final_export": 70,
+  "fault_catalogue_sha256": "8346c4ba3e427bf5995329dc19653596082c9d0e38c7c1c608eb89c40fa6ced4",
+  "files": {
+    "comparisons.csv": "790449346b162c8d5741865a8b930f39420ab9f05f4869310d079a0ae028d79f",
+    "decision_records.csv": "1f98f3bb7b01112c50725b6aeb22f0e905a202a61a913ea116cf4eece44fd773",
+    "domain.csv": "1bbb15d795f09c9d29eea2957abecae6b8ae49e06513216ddf6ae31e705d5df7",
+    "reference_returns.csv": "8ef59caf314f403c0c33d036329bda70344c0b75171e1418ce3a97344cf897ca",
+    "state_bindings.csv": "c70852f792c075f38876f7b5497958f5181ffe74ec0d0bb17997fe290e7212a6"
+  },
+  "full_reference_journal_chains_revalidated": false,
+  "limitations": [
+    "This is a fixed-policy return-distribution claim, not a general task-failure claim.",
+    "Non-rejection does not establish equivalence.",
+    "The saved exhaustive census returns are compared again; policies and reference trajectories are not rerun.",
+    "Saved census receipt verification is retained from the provided provenance audit; full journal chains are not revalidated here."
+  ],
+  "native_decisions": {
+    "filename": "native_decisions.csv.gz",
+    "matches_recorded_index_sha256": true,
+    "recorded_rows": 599817,
+    "selected_rows": 40,
+    "sha256": "a24e505e381cf5df09026e102ce2d341e3327bc01c5008dfc44fdf1b7abcdf8b"
+  },
+  "new_policy_or_environment_executions": 0,
+  "raw_reference_trajectories_revalidated": false,
+  "reachable_nonterminal_states": 400,
+  "reference_table_count": 49,
+  "reset_states": 300,
+  "return_comparison_recalculated_from_saved_censuses": true,
+  "rule": "truth = sorted(subject_census[str(s)]['return'] for s in RESET_STATES) != sorted(reference_census[str(s)]['return'] for s in RESET_STATES)",
+  "rule_source": "notebooks/support/taxi/source/campaign.py: run_frameworks; adastop_taxi.py: run",
+  "saved_provenance_receipt_sha256": "06f72cebedb7e1d552156c26add9db6864e6ce920f8e29d681f2423a0e345614",
+  "schema_note": "Original AdaStop saved truth_reason. The generic drive reporter required truth_basis and therefore omitted these resolved native comparisons. This dedicated calculation preserves the original claim, unit and truth rule.",
+  "scientific_source_sha256": {
+    "adastop_taxi.py": "ad51882f1102410bf62ecbdc2b6aaa61847558acea21873b7d23fb248a6d43a6",
+    "campaign.py": "77aa5dc84cdff32df2b272813eaf87e3a61530c858fdbbab4c9cdde4400f1364",
+    "experiment_core.py": "9624ab226d0ed9d9c47c1a6c9f32af233fa4902496c73f23e538cd36913eb6da",
+    "study_io.py": "b60469c9975d2462b10b1b29a846a94b51aef7a3415d67fd34de1a9dd166b182"
+  },
+  "scope": "AdaStop native return-distribution comparisons for manuscript Table 10 and Online Resource 2 R113",
+  "source_archives": [
+    {
+      "filename": "Taxi_Fidelity_Source_And_Provenance.zip",
+      "sha256": "18d31508c3ce34aca80caf2bb3d7bcf7a566d45df51b20cb51568887eb47fddf"
+    },
+    {
+      "filename": "Taxi_Drive_Validation_Results.zip",
+      "sha256": "873aa66b2395ba64e04b9a734321e6ac469a39dce9199641432afe40ada888ed"
+    }
+  ],
+  "state_envelopes_and_component_hashes_verified": 50,
+  "study_fingerprint": "228de72c0ba0e920c317aad16afdcd7523af6eecea14726ce48f9cca7543ac4a"
+}

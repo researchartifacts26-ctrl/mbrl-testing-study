@@ -1,0 +1,32 @@
+{
+  "source": "supplementary/Online_Resource_1_Experimental_Settings.pdf",
+  "source_sha256": "7fb607c60bc8988c315ff87dce921d9729a0185142138c561996c27785d171cc",
+  "setting": "Final protocol p.19: independent tester-run percentile intervals, seed 20261219; 2000 LunarLander and 10000 Crafter resamples.",
+  "historical_final_caller_retrieved": false,
+  "previous_verification": "validation/aggregation_figure3_protocol_20261225.json",
+  "profiles": {
+    "LunarLander": {
+      "source": "lunarlander/source/src/lunar_revision/analysis.py",
+      "sha256": "b976e2507cbad26abc984f4ea20e1e990183b1990758ede34ae2500cbec59013",
+      "functions": [
+        "_finite",
+        "bootstrap_mean"
+      ],
+      "arguments": {
+        "seed": 20261219,
+        "samples": 2000
+      }
+    },
+    "Crafter": {
+      "source": "crafter/source/crafter_revision/analysis.py",
+      "sha256": "c10bdf81695ea32428bc126a2c6f6ab69dffbe5586fee8190e7f6ce85174337d",
+      "functions": [
+        "bootstrap_mean"
+      ],
+      "arguments": {
+        "seed": 20261219,
+        "resamples": 10000
+      }
+    }
+  }
+}

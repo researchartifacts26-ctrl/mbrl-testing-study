@@ -1,0 +1,172 @@
+{
+  "study_id": "muzero_lunarlander_reconstructed_0825bd_v1",
+  "task": "muzero_lunarlander",
+  "protocol": "neural_reuse_v3",
+  "source_relative": "muzero/lunalander",
+  "original_agents_root": null,
+  "project_root": "/content/drive/MyDrive/mbrl-testing-revision",
+  "local_work_root": "/content/mbrl_testing_revision/muzero_lunarlander",
+  "mode": "continue_campaign",
+  "frameworks": [
+    "AdaStop",
+    "F-Oracle",
+    "CUSUM-RL",
+    "DLBT",
+    "QD-Testing",
+    "STARLA",
+    "Indago",
+    "AlphaTest",
+    "NR-RL",
+    "SBF",
+    "MDPFuzz",
+    "pi-Fuzz",
+    "GMBT",
+    "CureFuzz",
+    "RLMutation",
+    "FS",
+    "MDPMorph",
+    "μPRL"
+  ],
+  "conditions": [
+    "clean",
+    "sham",
+    "dynamics_latent_scale",
+    "reward_sign",
+    "value_sign",
+    "planner_discount_zero"
+  ],
+  "tester_repetitions": 10,
+  "selected_repetitions": null,
+  "first_repetition": 1,
+  "stages": [
+    "preparation",
+    "testing",
+    "validation",
+    "review"
+  ],
+  "worker_id": "worker_0",
+  "worker_index": 0,
+  "worker_count": 1,
+  "base_seed": 20261112,
+  "episode_budget": 500,
+  "prefixes": [
+    300,
+    500
+  ],
+  "horizon": 1000,
+  "heartbeat_seconds": 30,
+  "device": "cpu",
+  "cpu_threads": 1,
+  "profile_frozen": true,
+  "allow_native_learning": true,
+  "profile": {
+    "max_episodes": 2,
+    "max_policy_actions": 2000,
+    "max_learning_updates": 2,
+    "max_learning_episodes": 1,
+    "seed": 981726,
+    "disposable": true
+  },
+  "subject": {
+    "checkpoint_sha256": "e35caa344e5128ff087e7c4c65e6a202a4f9a3f5f57ddc24aa3f9f55a027e3db",
+    "effective_config": {
+      "action_space": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "discount": 0.999,
+      "encoding_size": 10,
+      "fc_dynamics_layers": [
+        64
+      ],
+      "fc_policy_layers": [
+        64
+      ],
+      "fc_representation_layers": [],
+      "fc_reward_layers": [
+        64
+      ],
+      "fc_value_layers": [
+        64
+      ],
+      "network": "fullyconnected",
+      "num_simulations": 50,
+      "observation_shape": [
+        1,
+        1,
+        8
+      ],
+      "pb_c_base": 19652,
+      "pb_c_init": 1.25,
+      "players": [
+        0
+      ],
+      "root_dirichlet_alpha": 0.25,
+      "root_exploration_fraction": 0.25,
+      "stacked_observations": 0,
+      "support_size": 10
+    },
+    "environment_manifest": {
+      "action_mapping": [
+        "noop",
+        "left_orientation_engine",
+        "main_engine",
+        "right_orientation_engine"
+      ],
+      "box2d_version": "2.3.10",
+      "game_source_sha256": "5ce3a640afef27922a969ead1254807595a1765abd1034b973fa76ad0896807c",
+      "gym_version": "0.23.1",
+      "outer_wrappers": [
+        "DeterministicLunarLander"
+      ],
+      "raw_class": "DeterministicLunarLander",
+      "raw_observation_shape": [
+        8
+      ],
+      "reward_scale": 0.3333333333333333,
+      "wind_enabled": false
+    },
+    "reconstruction_rationale": "Prospective evaluation of the existing saved MuZero checkpoint, requiring a match to the recorded public-artifact SHA-256, using the pinned bundled source, configuration and environment candidate. The original historical source/configuration/environment remain unverified. Results use this separate reconstruction identity.",
+    "source_commit": "0825bd544fc172a2e2dcc96d43711123222c4a2f",
+    "subject_identity_mode": "reconstructed_declared",
+    "checkpoint_path": null,
+    "source_root": null,
+    "provenance_path": null,
+    "trust_checkpoint_pickle": false
+  },
+  "oracle": {
+    "common_failure": "crash_or_out_of_bounds",
+    "horizon_is_failure": false,
+    "legacy_reward_unit": "Game.step reward; scale verified at preflight",
+    "legacy_threshold": 50.0,
+    "low_return_is_separate_diagnostic": true,
+    "version": "lunar_terminal_v1"
+  },
+  "validation": {
+    "matched_clean_for_all_fault_episodes": true,
+    "max_extra_executions_per_unit": 500,
+    "seed_namespace": "paired_counterfactual"
+  },
+  "native": {
+    "batch_size": 16,
+    "checkpoint_every_updates": 10,
+    "episodes_per_job": 10,
+    "first_block": 1,
+    "learning_scope": "continuation_window",
+    "native_budget_requires_profile_review": true,
+    "td_steps": 10,
+    "training_blocks": 10,
+    "unroll_steps": 5,
+    "updates_per_job": 100
+  },
+  "framework_settings": {},
+  "analysis": {
+    "alpha": 0.05,
+    "bootstrap_resamples": 2000,
+    "minimum_valid_runs": 2,
+    "paired_comparisons": false,
+    "require_ten_for_final": true
+  }
+}

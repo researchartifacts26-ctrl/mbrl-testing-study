@@ -1,0 +1,43 @@
+{
+  "release_id": "dynaq_frozenlake_accelerated_resume_20261114_v1",
+  "purpose": "explicit compatible native execution profile",
+  "frozen_scientific_source_modified": false,
+  "files": [
+    {
+      "path": "checks/checks_manifest.json",
+      "sha256": "15cb16547f11a2e58c2c2024d69745bb38ea2e7c7452dedebd96bdd029472506"
+    },
+    {
+      "path": "checks/profile/benchmark_native_candidates.py",
+      "sha256": "4bd3b58f9a80e449b61a6c903e9c7b43be05f28e1651e6a2bcf5d6ae792bafa7"
+    },
+    {
+      "path": "checks/profile/native_profile_candidate.py",
+      "sha256": "9b17dcded40e4f60de6cde242a9e32211eae4aa55cff8492e11bd882c1c338cf"
+    },
+    {
+      "path": "frozenlake_accelerated_resume.py",
+      "sha256": "3c1f69f61d31ebdda571d037fd121b3eb457676948ff660b3accef87510e15cc"
+    },
+    {
+      "path": "frozenlake_analysis_recovery.py",
+      "sha256": "dca487b167f72b8510354ce5f9c92d76a848ddec4b2354daeffadaf335311383"
+    },
+    {
+      "path": "frozenlake_cached_validation.py",
+      "sha256": "b03a89c4bc5b727a6b86e6d6d8f88d9a265b151457946a2cee8f7ceffb62c8b7"
+    },
+    {
+      "path": "frozenlake_campaign_bridge.py",
+      "sha256": "49e10942f5cb9309da60df01b967db89a5e8974e8fc23dd7dc44b436bee6ae9d"
+    },
+    {
+      "path": "frozenlake_native_acceleration.py",
+      "sha256": "3eae3b3de2782a1de10ac77b093df190972b834177e29f3c80ccd14f04d33a35"
+    },
+    {
+      "path": "frozenlake_profile_costs.py",
+      "sha256": "7892814596c3391374dee409e5e11a53354a22c607d80233d802ec6306226fd4"
+    }
+  ]
+}
