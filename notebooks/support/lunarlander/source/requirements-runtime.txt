@@ -1,0 +1,11 @@
+# Colab provides PyTorch. Keep its device-compatible build and record its version.
+# The Gym/Box2D pins below are a tested reconstruction candidate, NOT historical evidence.
+numpy>=1.26,<3
+scipy>=1.13,<2
+pandas>=2.2,<3
+matplotlib>=3.8,<4
+scikit-learn>=1.5,<2
+aalpy==2.0.0
+gym==0.23.1
+Box2D==2.3.10
+packaging>=23

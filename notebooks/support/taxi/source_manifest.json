@@ -1,0 +1,74 @@
+{
+  "campaign_fingerprint": "228de72c0ba0e920c317aad16afdcd7523af6eecea14726ce48f9cca7543ac4a",
+  "source_fingerprint": "2e3e76a762c6834c0fa6ec4581b413e90dc0e8f39780ab5085814c6f434ee27e",
+  "config_sha256": "b4d83570e4a81175c2c76a0b4bb7ed1d3fe1d99dd3ce421e78b544ded27868d4",
+  "sources": {
+    "adastop_taxi.py": "ad51882f1102410bf62ecbdc2b6aaa61847558acea21873b7d23fb248a6d43a6",
+    "alpha_taxi.py": "283262a11e73e2dabd134273b084290a4c9738e2b3154865c95930e04c585e15",
+    "analysis.py": "035435f2f4defbef302702a7f8a09b07a5e02c62e1da5768f51a1b16dd1c07b6",
+    "campaign.py": "77aa5dc84cdff32df2b272813eaf87e3a61530c858fdbbab4c9cdde4400f1364",
+    "cost_accounting.py": "1eccdeede5af72b0cea1f1a77cc92010a275a7dae642d06d1c0272892120b7f9",
+    "cure_fuzz.py": "afeccd846d72c703da019df8d8578356b538d55ca887a0abe692ae0a8aaddc24",
+    "cusum_taxi.py": "a0feb41365c0d32ae1ff3173270e770d78b476305aa6a29f82770982b3d3bb40",
+    "dlbt_taxi.py": "c84c35a5e8d4f6dfa9da6787b8323a2b7668779ffa5bb6f5eb1c8b0a659e42b1",
+    "experiment_core.py": "9624ab226d0ed9d9c47c1a6c9f32af233fa4902496c73f23e538cd36913eb6da",
+    "fault_conditions.py": "21a14917bd28afc0d1d4a58185cc513b492b9aede4b46c82e236f0ee47ca588a",
+    "gmbt_taxi.py": "8e7b096748d847f64e7c20aaa9faa5a46b4e2088182bfdd54abb8351b7afe50f",
+    "indago_taxi.py": "4089b87506516438143256d249b4bac3edb1b72218b0e7c3a24e531407d63351",
+    "inferential_statistics.py": "65c50017e25d9f3682ad2bf6f97b4a5ca6dd49321d71890193d2df6d986b8472",
+    "inspect_agent_files.py": "ad5c17ecb8b6d7c993a18180e63e5e1b86a41cd862d3147598ab1a184dba04f0",
+    "learning_frameworks.py": "4dd9594a83650865ebf08d2e30f463162aed8fc0cd374631f7f782e49777e964",
+    "learning_support.py": "e0d8beb98270f40545fb58f218c1292b968f037dc8d6a7b22ec53fedf9d4bbd9",
+    "mutation_taxi.py": "910bb46c3335c2e4a88b67eb8c6168c593373b27b1e66e17e667184f9efdf9ef",
+    "native_search.py": "7eb320f1052b60865dd8ff33eed2bb39039bfc8ba64d5f7792e5036102d210f2",
+    "native_statistics.py": "eaad144f7126b124e22aa8370de9f65d74e2ac4a747d6c0db2780f988204ca3b",
+    "oracle_methods.py": "67862daaa09f30ed8215a862b2be7560e5ad1c3266e0e3fda4a3b2c5a2c5d926",
+    "pi_fuzz.py": "ed0eb49de292962b383fb8b0f30660670034067d18dd2826f13b9c7bd6991dac",
+    "reviewer_analyses.py": "c7e4053366323db406a834a9957b34e2bfa4e0c70ae98458c543b5a6823e9215",
+    "robustness.py": "49151fbf6e1f4fab652f47d55d8fe31569090c55599d8b56385a6d66aeab8409",
+    "sbf_taxi.py": "523ae868d35b87b7edcf99dc24b1c5e4facc4c99bd2866f48769eabd8001f798",
+    "search_methods.py": "fcaf7ea6b79d179e52c333f2e34362f9eb3badf1a5aa7ee5ccc4b0dd11005d22",
+    "search_support.py": "e88ea35216550c3b037db286009a40b1eb6d3b16e6f719ae6388c609abeb1d97",
+    "starla_taxi.py": "af035df59e39b50d8e1d757471f2b30872fbf4085270b76845c4c2d0816486c6",
+    "study_io.py": "b60469c9975d2462b10b1b29a846a94b51aef7a3415d67fd34de1a9dd166b182",
+    "taxi_reference.py": "254f61cf552a093fc4bea9166ac010549c869896db0619ac23c9b814c906be22",
+    "taxi_task.py": "022b27bcb58c77e17c180c8b464be0aa4e05919679af0ae592cd3cee73cebed6",
+    "train_dynaq.py": "3756541898998f92065d52787cc06c7925a73a4283c290363e194ed13731ea8e",
+    "visual_style.py": "9db9f8aadba1c94475e486280f974c221285f37ae94b09dd301fe147b7a338d0"
+  },
+  "corrections": {
+    "rlmutation_finite_glm_v1": {
+      "glm_finite_diagnostics_v1.py": "103bb86315e6ce88a083d1e8bebddf627262333a6dd0dcd580ed2ae8682913b3",
+      "run_with_glm_correction.py": "8b840760e50b7fb40dc3397da3eed67fa31af953665bb1375ed048109f6f64b7"
+    },
+    "indago_committed_case_resume_v1": {
+      "indago_resume_v1.py": "21d2e12bba876e22a190a7ca7d2093407b6cbfa68a1c8d59f0909fe869a561d9",
+      "run_with_taxi_recovery.py": "4f22725f33873966685ae805bf597fcc0a57f4a5d9c1513f773d0777e96eeca2"
+    },
+    "analysis_streaming_v1": {
+      "run_streaming_analysis.py": "ce79dcd0eaade3d9203fc049359b6a8b90530f85696fe26807009f0a04babbe9",
+      "streaming_analysis.py": "98e433692dce8d18ba414f9168ce03eff4c49e765e9c62f313182a9540215890",
+      "streaming_costs.py": "bfcdfeedbc17411aaf994c26a961bc3a3c89dd2cffd97038547f0917719c1f7c",
+      "streaming_derived.py": "dddf539ab9848d6f41a0645ba5dbdd0217642e8ac40211eb9034d4aab345a085",
+      "streaming_units.py": "70840ee80ed8c1d9761149aa38ec21d9f0621263e43f4ea8eeb0a443b27cf34a"
+    }
+  },
+  "packages": {
+    "aalpy": "2.0.0",
+    "gymnasium": "0.29.1",
+    "matplotlib": "3.10.8",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "pydot": "4.0.1",
+    "pyparsing": "3.3.2",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.17.0",
+    "torch": "2.7.1+cpu"
+  },
+  "recorded_python": "3.13.18",
+  "agent_repository": "https://github.com/researchartifacts26-ctrl/mbrl-testing-study",
+  "agent_commit": "2dd72d9f841dec46299aaf9c41742ce9e2aa35b4",
+  "agent_path": "agents/dynaq/taxi/dynaq_q.npy",
+  "published_q_file_sha256": "11b5d1a27edc1fb3577757a5ea5c27c18e6c48b517d7d27cb520ee04a2a1c5eb",
+  "published_policy_sha256": "26652c27e0b0670cd71e74f503a82a7f0e7f5d929127fb629aaaf24fced3e67d"
+}

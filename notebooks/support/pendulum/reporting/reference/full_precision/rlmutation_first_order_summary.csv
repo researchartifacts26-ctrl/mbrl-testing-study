@@ -1,0 +1,11 @@
+﻿configuration,framework,maximum_absolute_cohen_d,maximum_native_p_value,minimum_absolute_cohen_d,minimum_native_p_value,native_details_recovered,native_environments,native_killed_environments,native_not_killed_environments,native_state,operator,paired_signflip_max_p,paired_signflip_min_p,selected_for_HOM_parent_set,source,source_power_filter_eligible_environments,training_blocks,undefined_verdict_environments
+ILF_l1,RLMutation,0.12670624135889047,0.9903794800218122,0.0053924236631022636,0.776928658524602,True,9,0,9,not_killed_in_any_tested_environment,ILF,0.98046875,0.08984375,False,C,0,10,0
+MSU,RLMutation,9.508778419691442,1.0975184985455309e-89,8.980178764403059,2.5381008676660666e-100,True,9,9,0,killed_in_every_tested_environment,MSU,0.001953125,0.001953125,False,C,9,10,0
+M_p0.5,RLMutation,17.82321257159628,4.556714159443442e-280,15.992545898097072,0.0,True,9,9,0,killed_in_every_tested_environment,M,0.001953125,0.001953125,False,C,9,10,0
+M_p1,RLMutation,18.57046883738464,1.963224338959377e-289,16.25979757144298,0.0,True,9,9,0,killed_in_every_tested_environment,M,0.001953125,0.001953125,False,C,9,10,0
+PAC_tanh,RLMutation,0.5269445055691906,0.8360623869980668,0.09254313471057786,0.23868350993740206,True,9,0,9,not_killed_in_any_tested_environment,PAC,0.173828125,0.00390625,False,C,0,10,0
+POC_sgd,RLMutation,8.382368130144632,8.19788530573614e-67,7.7224699275069515,2.185689580273265e-78,True,9,9,0,killed_in_every_tested_environment,POC,0.001953125,0.001953125,False,C,9,10,0
+R_p0.5,RLMutation,23.84704924753599,1.788048946660692e-117,10.30449156213226,0.0,True,9,9,0,killed_in_every_tested_environment,R,0.001953125,0.001953125,False,C,9,10,0
+R_p1,RLMutation,23.155225833343476,0.0,18.07360366903212,0.0,True,9,9,0,killed_in_every_tested_environment,R,0.001953125,0.001953125,False,C,9,10,0
+Ra_p0.5,RLMutation,17.82321257159628,4.556714159443442e-280,15.992545898097072,0.0,True,9,9,0,killed_in_every_tested_environment,Ra,0.001953125,0.001953125,False,C,9,10,0
+Ra_p1,RLMutation,18.51437193396678,6.980156350278658e-290,16.272502754342263,0.0,True,9,9,0,killed_in_every_tested_environment,Ra,0.001953125,0.001953125,False,C,9,10,0

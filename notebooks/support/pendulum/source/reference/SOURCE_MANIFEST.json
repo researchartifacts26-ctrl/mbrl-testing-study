@@ -1,0 +1,29 @@
+{
+  "version": "mbrl_handoff_20261107_v2",
+  "files": [
+    {
+      "path": "original_notebook/N05_PETS_Pendulum.ipynb",
+      "source": "mbrl-testing-study/Phase_1_MBRL_Testing/N05_PETS_Pendulum.ipynb",
+      "bytes": 264856,
+      "sha256": "1f63fdf8153551eda0835ffac5f386108bf41e9b1510069c0803a4f5e00534ce"
+    },
+    {
+      "path": "observed_repository_configs/config.json",
+      "source": "mbrl-testing-study/agents/pets/pendulum/pets_pendulum_base/config.json",
+      "bytes": 484,
+      "sha256": "541a125798ba297c80fd393fbc154e0a0cb54e67fc1869453acdc96787f76a54"
+    },
+    {
+      "path": "observed_repository_configs/env_spec.json",
+      "source": "mbrl-testing-study/agents/pets/pendulum/pets_pendulum_base/env_spec.json",
+      "bytes": 195,
+      "sha256": "982992d321c067341c193d9647e9fecbcb86d0830f1720ad78355ac99a6abed3"
+    },
+    {
+      "path": "observed_repository_configs/components_manifest.json",
+      "source": "mbrl-testing-study/agents/pets/pendulum/pets_pendulum_base/components_manifest.json",
+      "bytes": 904,
+      "sha256": "902f073f73a4b4ea84591fa9de512f7d812e54088eb31dbf9b7fc9c0c418cc71"
+    }
+  ]
+}

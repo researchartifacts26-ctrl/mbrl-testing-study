@@ -1,0 +1,29 @@
+{
+  "scope": "All 24 R102 groups: four common frameworks, six conditions, MCTS controller only. The separate policy-head and matched-audit cohorts are not pooled.",
+  "original_helper": "notebooks/support/cartpole/reporting/source/cartpole_adapter.py:bootstrap",
+  "original_input": "results/Cartpole/inputs/common/jobs.csv via the unchanged typed-CSV Store reader",
+  "original_call": "bootstrap(v.fr.dropna(), [base, 'fr']) with source row order preserved and base containing framework, controller, condition",
+  "resamples": 10000,
+  "base_seed": 20261221,
+  "group_seed": "Integer from first 16 hex digits of SHA256(canonical([BOOTSTRAP_SEED, key])); original canonical sorted-key JSON",
+  "quantiles": "0.025 and 0.975 with the unchanged NumPy linear convention",
+  "before_compatibility": "Validate all table means, actual per-run episode denominators, ten-run inventories and all retained helper outputs against their previous stored reference; bind targets to final TeX and PDF pages 51-52.",
+  "diagnostic": "Exact empirical bootstrap mean distribution from 92,378 multinomial count compositions for ten runs; total ordered-sample multiplicity 10^10 with exact first/second-moment verification. Conservative beta order-statistic bounds for adjacent ranks of the B=10000 linear sample quantile.",
+  "diagnostic_groups": "All 22 nonconstant groups, regardless of previous agreement. Two constant groups remain point-only.",
+  "simultaneous_family": "44 published plus 44 retained endpoints; Bonferroni familywise alpha 0.05 across 88 endpoints. Also report pointwise alpha 0.05.",
+  "published_comparison": "Published two-decimal bounds represented by closed +/-0.005 percentage-point rounding bins; compatibility requires interval intersection.",
+  "retained_comparison": "Raw retained calculated endpoints checked directly, with 1e-12 percentage-point floating arithmetic tolerance.",
+  "preserved_limitations": [
+    "CureFuzz value-sign uses 80 eligible episodes per run and retains its native initialization limitation.",
+    "QD-Testing value-sign and CureFuzz value-sign are descriptive constant samples without a confidence interval.",
+    "Different condition runs have different seeds and inputs; these differences are not matched causal fault effects.",
+    "The unavailable matched QD-Testing dynamics-swap result belongs to R109/R110, not the resolved common-FR result in R102.",
+    "The diagnostic establishes conditional compatibility, not recovery of the historical final manuscript calling state."
+  ],
+  "prohibitions": [
+    "No new RL experiments",
+    "No changed observations, denominators, algorithms or statistical methods",
+    "No alternate seeds, labels, row orders or RNG searches",
+    "No replacement publication endpoints or diagnostic envelopes as scientific confidence intervals"
+  ]
+}

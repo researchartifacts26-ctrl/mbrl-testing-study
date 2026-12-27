@@ -1,0 +1,1091 @@
+{
+  "protocol": "neural_reuse_v3",
+  "subject_restored": false,
+  "frameworks": [
+    {
+      "framework": "AdaStop",
+      "selected": true,
+      "conditions": [
+        "clean",
+        "sham",
+        "dyn_delta_0p9",
+        "member_lock_0",
+        "cem_low_elites"
+      ],
+      "output_unit": "tester_repetition",
+      "independent_unit_count": 10,
+      "repetitions_do_not_mean_training_repetitions": true,
+      "evaluation_cap_per_unit": 500,
+      "native_evaluation_separate_cap": 12000,
+      "native_population_evaluation_separate_cap": 200000,
+      "calibration_separate_cap": 1200,
+      "fresh_execution_upper_bound": 25000
+    },
+    {
+      "framework": "F-Oracle",
+      "selected": true,
+      "conditions": [
+        "clean"
+      ],
+      "output_unit": "native_learning_or_dataset_unit",
+      "independent_unit_count": 1,
+      "repetitions_do_not_mean_training_repetitions": true,
+      "evaluation_cap_per_unit": 500,
+      "native_evaluation_separate_cap": 12000,
+      "native_population_evaluation_separate_cap": 200000,
+      "calibration_separate_cap": 1200
+    },
+    {
+      "framework": "CUSUM-RL",
+      "selected": true,
+      "conditions": [
+        "clean"
+      ],
+      "output_unit": "native_learning_or_dataset_unit",
+      "independent_unit_count": 10,
+      "repetitions_do_not_mean_training_repetitions": true,
+      "evaluation_cap_per_unit": 500,
+      "native_evaluation_separate_cap": 12000,
+      "native_population_evaluation_separate_cap": 200000,
+      "calibration_separate_cap": 1200
+    },
+    {
+      "framework": "DLBT",
+      "selected": true,
+      "conditions": [
+        "clean",
+        "sham",
+        "dyn_delta_0p9",
+        "member_lock_0",
+        "cem_low_elites"
+      ],
+      "output_unit": "tester_repetition",
+      "independent_unit_count": 10,
+      "repetitions_do_not_mean_training_repetitions": true,
+      "evaluation_cap_per_unit": 500,
+      "native_evaluation_separate_cap": 12000,
+      "native_population_evaluation_separate_cap": 200000,
+      "calibration_separate_cap": 1200,
+      "native_budget_plan": {
+        "framework": "DLBT",
+        "cap_physical_evaluation_executions": 500,
+        "subject_full_training_required_by_this_tester": false,
+        "cost_status": "unmeasured_until_actual_checkpoint_profile",
+        "estimated_seconds": null,
+        "statistical_unit": "tester_repetition_conditional_on_declared_assets",
+        "initialization_executions": 64,
+        "targets": 4,
+        "maximum_pairs_per_target": 54,
+        "unique_preparation": [
+          "IOAlergia fit on actual arm-specific policy traces"
+        ],
+        "fresh_execution_upper_bound": 496,
+        "native_unit": "conditional differential target; independent arm trials"
+      },
+      "fresh_execution_upper_bound": 24800
+    },
+    {
+      "framework": "QD-Testing",
+      "selected": true,
+      "conditions": [
+        "clean",
+        "sham",
+        "dyn_delta_0p9",
+        "member_lock_0",
+        "cem_low_elites"
+      ],
+      "output_unit": "tester_repetition",
+      "independent_unit_count": 10,
+      "repetitions_do_not_mean_training_repetitions": true,
+      "evaluation_cap_per_unit": 500,
+      "native_evaluation_separate_cap": 12000,
+      "native_population_evaluation_separate_cap": 200000,
+      "calibration_separate_cap": 1200,
+      "native_budget_plan": {
+        "framework": "QD-Testing",
+        "cap_physical_evaluation_executions": 500,
+        "subject_full_training_required_by_this_tester": false,
+        "cost_status": "unmeasured_until_actual_checkpoint_profile",
+        "estimated_seconds": null,
+        "statistical_unit": "tester_repetition_conditional_on_declared_assets",
+        "initialization_executions": 50,
+        "maximum_guided_executions": 450,
+        "unique_preparation": [],
+        "fitted_assets": [],
+        "fresh_execution_upper_bound": 500
+      },
+      "fresh_execution_upper_bound": 25000
+    },
+    {
+      "framework": "STARLA",
+      "selected": true,
+      "conditions": [
+        "clean",
+        "sham",
+        "dyn_delta_0p9",
+        "member_lock_0",
+        "cem_low_elites"
+      ],
+      "output_unit": "tester_repetition",
+      "independent_unit_count": 10,
+      "repetitions_do_not_mean_training_repetitions": true,
+      "evaluation_cap_per_unit": 500,
+      "native_evaluation_separate_cap": 12000,
+      "native_population_evaluation_separate_cap": 200000,
+      "calibration_separate_cap": 1200,
+      "native_budget_plan": {
+        "framework": "STARLA",
+        "cap_physical_evaluation_executions": 500,
+        "subject_full_training_required_by_this_tester": false,
+        "cost_status": "unmeasured_until_actual_checkpoint_profile",
+        "estimated_seconds": null,
+        "statistical_unit": "tester_repetition_conditional_on_declared_assets",
+        "initialization_executions": 64,
+        "archive_confirmation_reserve": 50,
+        "maximum_search_executions": 386,
+        "unique_preparation": [
+          "Recorded CEM candidate-value abstraction; no additional planner calls",
+          "one RF fit with disjoint calibration groups"
+        ],
+        "maximum_synthetic_candidates": 960,
+        "fresh_execution_upper_bound": 500,
+        "scientific_preconditions": [
+          "complete CEM first-action-bin coverage",
+          "both task classes in classifier fit split"
+        ],
+        "inactive_native_operator": "policy-action-probability certainty objective: saved controller supplies no such probability"
+      },
+      "fresh_execution_upper_bound": 25000
+    },
+    {
+      "framework": "Indago",
+      "selected": true,
+      "conditions": [
+        "clean",
+        "sham",
+        "dyn_delta_0p9",
+        "member_lock_0",
+        "cem_low_elites"
+      ],
+      "output_unit": "tester_repetition",
+      "independent_unit_count": 10,
+      "repetitions_do_not_mean_training_repetitions": true,
+      "evaluation_cap_per_unit": 500,
+      "native_evaluation_separate_cap": 12000,
+      "native_population_evaluation_separate_cap": 200000,
+      "calibration_separate_cap": 1200,
+      "native_budget_plan": {
+        "framework": "Indago",
+        "cap_physical_evaluation_executions": 500,
+        "subject_full_training_required_by_this_tester": false,
+        "cost_status": "unmeasured_until_actual_checkpoint_profile",
+        "estimated_seconds": null,
+        "statistical_unit": "tester_repetition_conditional_on_declared_assets",
+        "unique_preparation": [
+          "certified genuine chronological training interaction asset",
+          "one compatible saliency surrogate fit"
+        ],
+        "data_reuse": "Same reconstructed-from-start original block1 as RLMutation and muPRL, if transfer profile selected",
+        "missing_history_job": "reconstructed_online_delta_ensemble_v1 original block1:5 warmup+20 learning episodes;50 minibatches/member/learning episode",
+        "additional_indago_training_jobs": 0,
+        "native_same_training_run": false,
+        "provenance_mode": "genuine_training_transfer",
+        "fitter_epochs": 100,
+        "surrogate_candidate_upper_bound": 137500,
+        "fresh_execution_upper_bound": 500,
+        "external_dependency": "Matching original training trace or explicitly selected genuine training transfer"
+      },
+      "fresh_execution_upper_bound": 25000
+    },
+    {
+      "framework": "AlphaTest",
+      "selected": true,
+      "conditions": [
+        "clean"
+      ],
+      "output_unit": "native_learning_or_dataset_unit",
+      "independent_unit_count": 1,
+      "repetitions_do_not_mean_training_repetitions": true,
+      "evaluation_cap_per_unit": 500,
+      "native_evaluation_separate_cap": 12000,
+      "native_population_evaluation_separate_cap": 200000,
+      "calibration_separate_cap": 1200
+    },
+    {
+      "framework": "NR-RL",
+      "selected": true,
+      "conditions": [
+        "clean"
+      ],
+      "output_unit": "tester_repetition",
+      "independent_unit_count": 10,
+      "repetitions_do_not_mean_training_repetitions": true,
+      "evaluation_cap_per_unit": 500,
+      "native_evaluation_separate_cap": 12000,
+      "native_population_evaluation_separate_cap": 200000,
+      "calibration_separate_cap": 1200,
+      "native_budget_plan": {
+        "framework": "NR-RL",
+        "cap_physical_evaluation_executions": 500,
+        "subject_full_training_required_by_this_tester": false,
+        "cost_status": "unmeasured_until_actual_checkpoint_profile",
+        "estimated_seconds": null,
+        "statistical_unit": "tester_repetition_conditional_on_declared_assets",
+        "shared_controls": 3,
+        "attack_profiles": 152,
+        "executions_per_profile": 3,
+        "unique_preparation": [],
+        "fresh_execution_upper_bound": 459,
+        "note": "Controls shared across profiles retain dependence; native attack strengths remain separate"
+      },
+      "fresh_execution_upper_bound": 4590
+    },
+    {
+      "framework": "SBF",
+      "selected": true,
+      "conditions": [
+        "clean",
+        "sham",
+        "dyn_delta_0p9",
+        "member_lock_0",
+        "cem_low_elites"
+      ],
+      "output_unit": "tester_repetition",
+      "independent_unit_count": 10,
+      "repetitions_do_not_mean_training_repetitions": true,
+      "evaluation_cap_per_unit": 500,
+      "native_evaluation_separate_cap": 12000,
+      "native_population_evaluation_separate_cap": 200000,
+      "calibration_separate_cap": 1200,
+      "native_budget_plan": {
+        "framework": "SBF",
+        "cap_physical_evaluation_executions": 500,
+        "subject_full_training_required_by_this_tester": false,
+        "cost_status": "unmeasured_until_actual_checkpoint_profile",
+        "estimated_seconds": null,
+        "statistical_unit": "tester_repetition_conditional_on_declared_assets",
+        "budget_allocation": {
+          "dfs": 175,
+          "boundary": 75,
+          "fuzz": 175,
+          "performance": 75
+        },
+        "unique_preparation": [
+          "within-cap DFS successful reference trace"
+        ],
+        "fresh_execution_upper_bound": 500,
+        "conditional_dependency": "Boundary/fuzz/performance phases require an actual successful DFS reference",
+        "note": "Unused bounded stage allocations are disclosed, never padded with unrelated episodes"
+      },
+      "fresh_execution_upper_bound": 25000
+    },
+    {
+      "framework": "MDPFuzz",
+      "selected": true,
+      "conditions": [
+        "clean",
+        "sham",
+        "dyn_delta_0p9",
+        "member_lock_0",
+        "cem_low_elites"
+      ],
+      "output_unit": "tester_repetition",
+      "independent_unit_count": 10,
+      "repetitions_do_not_mean_training_repetitions": true,
+      "evaluation_cap_per_unit": 500,
+      "native_evaluation_separate_cap": 12000,
+      "native_population_evaluation_separate_cap": 200000,
+      "calibration_separate_cap": 1200,
+      "native_budget_plan": {
+        "framework": "MDPFuzz",
+        "unique_subject_training_jobs": 0,
+        "shared_fitting_jobs": 0,
+        "initial_evaluation_executions_per_tester": 48,
+        "charged_unit": "full episode; source and sensitivity probe each charge one",
+        "max_evaluation_executions_per_tester": 500,
+        "native_test_unit": "catastrophic trajectory; task-return endpoint separate",
+        "estimated_seconds": null,
+        "time_estimate_kind": "unknown_until_actual_subject_profile"
+      },
+      "fresh_execution_upper_bound": 25000
+    },
+    {
+      "framework": "pi-Fuzz",
+      "selected": true,
+      "conditions": [
+        "clean",
+        "sham",
+        "dyn_delta_0p9",
+        "member_lock_0",
+        "cem_low_elites"
+      ],
+      "output_unit": "tester_repetition",
+      "independent_unit_count": 10,
+      "repetitions_do_not_mean_training_repetitions": true,
+      "evaluation_cap_per_unit": 500,
+      "native_evaluation_separate_cap": 12000,
+      "native_population_evaluation_separate_cap": 200000,
+      "calibration_separate_cap": 1200,
+      "native_budget_plan": {
+        "framework": "pi-Fuzz",
+        "unique_subject_training_jobs": 0,
+        "shared_fitting_jobs": 0,
+        "initial_evaluation_executions_per_tester": 24,
+        "charged_unit": "pool-generator episode, oracle source/follow-up and optional witness each charge one",
+        "max_evaluation_executions_per_tester": 500,
+        "native_test_unit": "relaxation pair plus positive executable witness",
+        "estimated_seconds": null,
+        "time_estimate_kind": "unknown_until_actual_subject_profile"
+      },
+      "fresh_execution_upper_bound": 25000
+    },
+    {
+      "framework": "GMBT",
+      "selected": true,
+      "conditions": [
+        "clean",
+        "sham",
+        "dyn_delta_0p9",
+        "member_lock_0",
+        "cem_low_elites"
+      ],
+      "output_unit": "tester_repetition",
+      "independent_unit_count": 10,
+      "repetitions_do_not_mean_training_repetitions": true,
+      "evaluation_cap_per_unit": 500,
+      "native_evaluation_separate_cap": 12000,
+      "native_population_evaluation_separate_cap": 200000,
+      "calibration_separate_cap": 1200,
+      "native_budget_plan": {
+        "framework": "GMBT",
+        "unique_subject_training_jobs": 0,
+        "shared_fitting_jobs": 1,
+        "unique_prerequisite_kind": "unconditional_DDPM_on_valid_physical_inputs",
+        "shared_fit_inputs": 1000,
+        "shared_fit_input_dimension": 2,
+        "shared_fit_optimizer_updates": 1600,
+        "diffusion_steps": 50,
+        "denoiser_widths": [
+          256,
+          512,
+          256
+        ],
+        "shared_fit_physical_executions": 0,
+        "fitting_reuse_identity": "normal_input_distribution + seed + DDPM configuration + implementation",
+        "cycle_normal_executions": 32,
+        "cycle_generated_executions": 32,
+        "max_evaluation_executions_per_tester": 500,
+        "native_test_unit": "generated valid physical input and terminal novelty",
+        "estimated_seconds": null,
+        "time_estimate_kind": "unknown_until_actual_subject_profile"
+      },
+      "fresh_execution_upper_bound": 25000
+    },
+    {
+      "framework": "CureFuzz",
+      "selected": true,
+      "conditions": [
+        "clean",
+        "sham",
+        "dyn_delta_0p9",
+        "member_lock_0",
+        "cem_low_elites"
+      ],
+      "output_unit": "tester_repetition",
+      "independent_unit_count": 10,
+      "repetitions_do_not_mean_training_repetitions": true,
+      "evaluation_cap_per_unit": 500,
+      "native_evaluation_separate_cap": 12000,
+      "native_population_evaluation_separate_cap": 200000,
+      "calibration_separate_cap": 1200,
+      "native_budget_plan": {
+        "framework": "CureFuzz",
+        "unique_subject_training_jobs": 0,
+        "shared_fitting_jobs": 0,
+        "initial_evaluation_executions_per_tester": 48,
+        "private_fitting": "RND predictor, one update per observed state of each principal trajectory",
+        "max_evaluation_executions_per_tester": 500,
+        "native_test_unit": "catastrophic trajectory; <=−300 is not a native catastrophe",
+        "estimated_seconds": null,
+        "time_estimate_kind": "unknown_until_actual_subject_profile"
+      },
+      "fresh_execution_upper_bound": 25000
+    },
+    {
+      "framework": "RLMutation",
+      "selected": true,
+      "conditions": [
+        "clean"
+      ],
+      "output_unit": "native_learning_or_dataset_unit",
+      "independent_unit_count": 10,
+      "repetitions_do_not_mean_training_repetitions": true,
+      "evaluation_cap_per_unit": 500,
+      "native_evaluation_separate_cap": 12000,
+      "native_population_evaluation_separate_cap": 200000,
+      "calibration_separate_cap": 1200
+    },
+    {
+      "framework": "FS",
+      "selected": true,
+      "conditions": [
+        "clean",
+        "sham",
+        "dyn_delta_0p9",
+        "member_lock_0",
+        "cem_low_elites"
+      ],
+      "output_unit": "tester_repetition",
+      "independent_unit_count": 10,
+      "repetitions_do_not_mean_training_repetitions": true,
+      "evaluation_cap_per_unit": 500,
+      "native_evaluation_separate_cap": 12000,
+      "native_population_evaluation_separate_cap": 200000,
+      "calibration_separate_cap": 1200,
+      "native_budget_plan": {
+        "framework": "FS",
+        "unique_subject_training_jobs": 0,
+        "shared_fitting_jobs": 0,
+        "property_checks_per_episode": 5,
+        "max_evaluation_executions_per_tester": 500,
+        "native_test_unit": "property assertion",
+        "ineligible": "TD/BDL/Q-table-specific operators",
+        "estimated_seconds": null,
+        "time_estimate_kind": "unknown_until_actual_subject_profile"
+      },
+      "fresh_execution_upper_bound": 25000
+    },
+    {
+      "framework": "MDPMorph",
+      "selected": true,
+      "conditions": [
+        "clean",
+        "sham",
+        "dyn_delta_0p9",
+        "member_lock_0",
+        "cem_low_elites"
+      ],
+      "output_unit": "tester_repetition",
+      "independent_unit_count": 10,
+      "repetitions_do_not_mean_training_repetitions": true,
+      "evaluation_cap_per_unit": 500,
+      "native_evaluation_separate_cap": 12000,
+      "native_population_evaluation_separate_cap": 200000,
+      "calibration_separate_cap": 1200,
+      "native_budget_plan": {
+        "framework": "MDPMorph",
+        "unique_subject_training_jobs": 0,
+        "shared_fitting_jobs": 1,
+        "unique_prerequisite_kind": "threshold_calibration_and_disjoint_mutant_validation",
+        "calibration_subject_versions": 3,
+        "calibration_input_groups": 16,
+        "physical_executions_per_input_group": 5,
+        "unique_calibration_executions": 240,
+        "validation_subject_versions": 3,
+        "validation_input_groups": 4,
+        "unique_fit_validation_executions": 60,
+        "total_unique_preparation_executions": 300,
+        "inference_only_mutant_recipes": 4,
+        "fitting_reuse_identity": "clean model + clean controller + transforms + physical split + mutant IDs + threshold implementation",
+        "max_evaluation_executions_per_tester": 500,
+        "native_relations_per_input_group": 9,
+        "native_test_unit": "MR and physical input group",
+        "claim": "empirical regression adaptation; stochastic CEM violates native deterministic-policy premises",
+        "estimated_seconds": null,
+        "time_estimate_kind": "unknown_until_actual_subject_profile"
+      },
+      "fresh_execution_upper_bound": 25000
+    },
+    {
+      "framework": "μPRL",
+      "selected": true,
+      "conditions": [
+        "clean"
+      ],
+      "output_unit": "native_learning_or_dataset_unit",
+      "independent_unit_count": 10,
+      "repetitions_do_not_mean_training_repetitions": true,
+      "evaluation_cap_per_unit": 500,
+      "native_evaluation_separate_cap": 12000,
+      "native_population_evaluation_separate_cap": 200000,
+      "calibration_separate_cap": 1200
+    }
+  ],
+  "native_dependency_bounds": [
+    {
+      "prerequisite": "shared_original_populations",
+      "consumers": [
+        "RLMutation",
+        "μPRL",
+        "Indago.genuine_training_transfer"
+      ],
+      "unique_training_jobs": 10,
+      "first_validation_jobs": 1,
+      "remaining_jobs": 9,
+      "shared_original_profiles_compatible": true,
+      "effective_learner_profiles": {
+        "RLMutation": {
+          "episodes": 20,
+          "warmup_episodes": 5,
+          "train_batches_per_ep": 50,
+          "batch_size": 256,
+          "learning_rate": 0.001,
+          "loss": "mse",
+          "optimizer": "adam",
+          "activation": "relu",
+          "training_seed_base": 34000
+        },
+        "μPRL": {
+          "episodes": 20,
+          "warmup_episodes": 5,
+          "train_batches_per_ep": 50,
+          "batch_size": 256,
+          "learning_rate": 0.001,
+          "loss": "mse",
+          "optimizer": "adam",
+          "activation": "relu",
+          "training_seed_base": 34000
+        }
+      },
+      "origin": "reconstructed_from_start",
+      "per_job_online_episodes": 20,
+      "per_job_warmup_episodes": 5,
+      "per_online_episode_updates": 50,
+      "reuse_key_excludes": [
+        "framework",
+        "tester_rep"
+      ],
+      "native_unit": "independent_training_seed",
+      "estimated_seconds": null,
+      "estimate_status": "unknown_until_actual_subject_profile",
+      "disk_bytes": null,
+      "ram_bytes": null,
+      "cost_accounting": "exclusive_measured_preparation_learning_fitting_execution_persistence_scopes",
+      "selected": true,
+      "scheduled_stages": [
+        "preparation",
+        "native_population"
+      ]
+    },
+    {
+      "prerequisite": "RLMutation_first_order",
+      "consumers": [
+        "RLMutation"
+      ],
+      "configurations": [
+        {
+          "id": "M_p0.5",
+          "operator": "M",
+          "operators": [
+            {
+              "operator": "M",
+              "site": "replay_transition",
+              "probability": 0.5
+            }
+          ],
+          "updates": {}
+        },
+        {
+          "id": "M_p1",
+          "operator": "M",
+          "operators": [
+            {
+              "operator": "M",
+              "site": "replay_transition",
+              "probability": 1.0
+            }
+          ],
+          "updates": {}
+        },
+        {
+          "id": "Ra_p0.5",
+          "operator": "Ra",
+          "operators": [
+            {
+              "operator": "Ra",
+              "site": "replay_transition",
+              "probability": 0.5
+            }
+          ],
+          "updates": {}
+        },
+        {
+          "id": "Ra_p1",
+          "operator": "Ra",
+          "operators": [
+            {
+              "operator": "Ra",
+              "site": "replay_transition",
+              "probability": 1.0
+            }
+          ],
+          "updates": {}
+        },
+        {
+          "id": "R_p0.5",
+          "operator": "R",
+          "operators": [
+            {
+              "operator": "R",
+              "site": "replay_transition",
+              "probability": 0.5
+            }
+          ],
+          "updates": {}
+        },
+        {
+          "id": "R_p1",
+          "operator": "R",
+          "operators": [
+            {
+              "operator": "R",
+              "site": "replay_transition",
+              "probability": 1.0
+            }
+          ],
+          "updates": {}
+        },
+        {
+          "id": "MSU",
+          "operator": "MSU",
+          "operators": [
+            {
+              "operator": "MSU",
+              "site": "state_input",
+              "probability": 1.0
+            }
+          ],
+          "updates": {}
+        },
+        {
+          "id": "ILF_l1",
+          "operator": "ILF",
+          "operators": [
+            {
+              "operator": "ILF",
+              "site": "dynamics_loss",
+              "value": "l1"
+            }
+          ],
+          "updates": {
+            "loss": "l1"
+          }
+        },
+        {
+          "id": "PAC_tanh",
+          "operator": "PAC",
+          "operators": [
+            {
+              "operator": "PAC",
+              "site": "dynamics_activation",
+              "value": "tanh"
+            }
+          ],
+          "updates": {
+            "activation": "tanh"
+          }
+        },
+        {
+          "id": "POC_sgd",
+          "operator": "POC",
+          "operators": [
+            {
+              "operator": "POC",
+              "site": "dynamics_optimizer",
+              "value": "sgd"
+            }
+          ],
+          "updates": {
+            "optimizer": "sgd"
+          }
+        }
+      ],
+      "unique_training_jobs": 100,
+      "first_validation_jobs": 10,
+      "remaining_jobs": 90,
+      "per_job_online_episodes": 20,
+      "per_job_warmup_episodes": 5,
+      "origin": "full_training_program_mutation",
+      "first_block_evaluation_episodes": 220,
+      "population_finalization_requires": "all matched independent first-order blocks and block evidence",
+      "estimated_seconds": null,
+      "estimate_status": "unknown_until_actual_subject_profile",
+      "disk_bytes": null,
+      "ram_bytes": null,
+      "cost_accounting": "exclusive_measured_preparation_learning_fitting_execution_persistence_scopes",
+      "selected": true,
+      "scheduled_stages": [
+        "preparation",
+        "native_population"
+      ]
+    },
+    {
+      "prerequisite": "RLMutation_higher_order",
+      "consumers": [
+        "RLMutation"
+      ],
+      "dynamic": true,
+      "condition": "nontrivial source-selected first-order configurations of different operators",
+      "training_jobs_upper_bound": 420,
+      "first_validation_jobs": 0,
+      "native_population_evaluation_episodes_upper_bound_including_boundary_search": 148200,
+      "boundary_environments_upper_bound": 9,
+      "dependencies": [
+        "complete_first_order_population",
+        "source_boundary_search",
+        "FOM_nontriviality"
+      ],
+      "estimated_seconds": null,
+      "estimate_status": "unknown_until_actual_subject_profile",
+      "disk_bytes": null,
+      "ram_bytes": null,
+      "cost_accounting": "exclusive_measured_preparation_learning_fitting_execution_persistence_scopes",
+      "selected": true,
+      "scheduled_stages": [
+        "preparation",
+        "native_population"
+      ]
+    },
+    {
+      "prerequisite": "muPRL_matched_configuration_populations",
+      "consumers": [
+        "μPRL"
+      ],
+      "configurations": [
+        {
+          "id": "NEI_online_2",
+          "operator": "NEI",
+          "value": 2,
+          "distance_from_original": 18,
+          "operators": [
+            {
+              "operator": "NEI",
+              "site": "online_training_episodes",
+              "value": 2
+            }
+          ],
+          "updates": {
+            "episodes": 2
+          },
+          "exact_prefix_eligible": true
+        },
+        {
+          "id": "NEI_online_6",
+          "operator": "NEI",
+          "value": 6,
+          "distance_from_original": 14,
+          "operators": [
+            {
+              "operator": "NEI",
+              "site": "online_training_episodes",
+              "value": 6
+            }
+          ],
+          "updates": {
+            "episodes": 6
+          },
+          "exact_prefix_eligible": true
+        },
+        {
+          "id": "NEI_online_8",
+          "operator": "NEI",
+          "value": 8,
+          "distance_from_original": 12,
+          "operators": [
+            {
+              "operator": "NEI",
+              "site": "online_training_episodes",
+              "value": 8
+            }
+          ],
+          "updates": {
+            "episodes": 8
+          },
+          "exact_prefix_eligible": true
+        },
+        {
+          "id": "NEI_online_9",
+          "operator": "NEI",
+          "value": 9,
+          "distance_from_original": 11,
+          "operators": [
+            {
+              "operator": "NEI",
+              "site": "online_training_episodes",
+              "value": 9
+            }
+          ],
+          "updates": {
+            "episodes": 9
+          },
+          "exact_prefix_eligible": true
+        },
+        {
+          "id": "NEI_online_11",
+          "operator": "NEI",
+          "value": 11,
+          "distance_from_original": 9,
+          "operators": [
+            {
+              "operator": "NEI",
+              "site": "online_training_episodes",
+              "value": 11
+            }
+          ],
+          "updates": {
+            "episodes": 11
+          },
+          "exact_prefix_eligible": true
+        },
+        {
+          "id": "SLS_warmup_1",
+          "operator": "SLS",
+          "value": 1,
+          "distance_from_original": 4,
+          "operators": [
+            {
+              "operator": "SLS",
+              "site": "learning_start_episode",
+              "value": 1
+            }
+          ],
+          "updates": {
+            "warmup_episodes": 1,
+            "episodes": 24
+          },
+          "exact_prefix_eligible": false,
+          "fixed_total_environment_episodes": 25
+        },
+        {
+          "id": "SLS_warmup_2",
+          "operator": "SLS",
+          "value": 2,
+          "distance_from_original": 3,
+          "operators": [
+            {
+              "operator": "SLS",
+              "site": "learning_start_episode",
+              "value": 2
+            }
+          ],
+          "updates": {
+            "warmup_episodes": 2,
+            "episodes": 23
+          },
+          "exact_prefix_eligible": false,
+          "fixed_total_environment_episodes": 25
+        },
+        {
+          "id": "SLS_warmup_4",
+          "operator": "SLS",
+          "value": 4,
+          "distance_from_original": 1,
+          "operators": [
+            {
+              "operator": "SLS",
+              "site": "learning_start_episode",
+              "value": 4
+            }
+          ],
+          "updates": {
+            "warmup_episodes": 4,
+            "episodes": 21
+          },
+          "exact_prefix_eligible": false,
+          "fixed_total_environment_episodes": 25
+        },
+        {
+          "id": "SLS_warmup_8",
+          "operator": "SLS",
+          "value": 8,
+          "distance_from_original": 3,
+          "operators": [
+            {
+              "operator": "SLS",
+              "site": "learning_start_episode",
+              "value": 8
+            }
+          ],
+          "updates": {
+            "warmup_episodes": 8,
+            "episodes": 17
+          },
+          "exact_prefix_eligible": false,
+          "fixed_total_environment_episodes": 25
+        },
+        {
+          "id": "SLS_warmup_12",
+          "operator": "SLS",
+          "value": 12,
+          "distance_from_original": 7,
+          "operators": [
+            {
+              "operator": "SLS",
+              "site": "learning_start_episode",
+              "value": 12
+            }
+          ],
+          "updates": {
+            "warmup_episodes": 12,
+            "episodes": 13
+          },
+          "exact_prefix_eligible": false,
+          "fixed_total_environment_episodes": 25
+        }
+      ],
+      "unique_training_jobs": 100,
+      "first_validation_jobs": 10,
+      "remaining_jobs": 90,
+      "verified_original_prefix_reuse_candidates": 50,
+      "per_job_training_budget": "NEI: 5 warmup + declared online prefix; SLS: fixed 25 total with declared start boundary",
+      "first_block_training_start_replay_episodes": 275,
+      "native_population_evaluation_episodes_upper_bound": 7000,
+      "selection_dependencies": [
+        "actual_original_training_starts",
+        "killability",
+        "triviality",
+        "closest_effective_configuration"
+      ],
+      "tester_fit_jobs_upper_bound": 2,
+      "tester_fit_type": "neural_failure_predictor_on_training-start_replay",
+      "estimated_seconds": null,
+      "estimate_status": "unknown_until_actual_subject_profile",
+      "disk_bytes": null,
+      "ram_bytes": null,
+      "cost_accounting": "exclusive_measured_preparation_learning_fitting_execution_persistence_scopes",
+      "selected": true,
+      "scheduled_stages": [
+        "preparation",
+        "native_population"
+      ]
+    },
+    {
+      "prerequisite": "F_Oracle_reward_policy_panel",
+      "consumers": [
+        "F-Oracle"
+      ],
+      "unique_training_jobs": 10,
+      "first_validation_jobs": 10,
+      "remaining_jobs": 0,
+      "per_job_online_episodes": 20,
+      "per_job_warmup_episodes": 5,
+      "native_unit": "one_program_verdict_per_independent_reward-policy_panel",
+      "dependencies": [
+        "actual_reward-aware_planning_and_online_learning",
+        "logged_pre-action_state/action_epochs"
+      ],
+      "estimated_seconds": null,
+      "estimate_status": "unknown_until_actual_subject_profile",
+      "disk_bytes": null,
+      "ram_bytes": null,
+      "cost_accounting": "exclusive_measured_preparation_learning_fitting_execution_persistence_scopes",
+      "selected": true,
+      "scheduled_stages": [
+        "preparation",
+        "native_population"
+      ]
+    },
+    {
+      "prerequisite": "AlphaTest_continuations",
+      "consumers": [
+        "AlphaTest"
+      ],
+      "dynamic": true,
+      "first_validation_jobs_upper_bound": 3,
+      "training_jobs_upper_bound": 192,
+      "per_job_online_episodes": 20,
+      "per_job_warmup_episodes": 5,
+      "origin": "actual_baseline_weights_recovered_continuation",
+      "native_unit": "one_frontier_with_independent_continuation_trials_per_point",
+      "dependencies": [
+        "historical_baseline_capability",
+        "multiplier_calibration",
+        "explicit_continuation_data_policy"
+      ],
+      "first_validation_output": "one_changed_point_then_pending_frontier",
+      "native_evaluation_episodes_upper_bound": 8980,
+      "estimated_seconds": null,
+      "estimate_status": "unknown_until_actual_subject_profile",
+      "disk_bytes": null,
+      "ram_bytes": null,
+      "cost_accounting": "exclusive_measured_preparation_learning_fitting_execution_persistence_scopes",
+      "selected": true,
+      "scheduled_stages": [
+        "preparation",
+        "native_population"
+      ]
+    },
+    {
+      "prerequisite": "CUSUM_auxiliary_datasets_and_fits",
+      "consumers": [
+        "CUSUM-RL"
+      ],
+      "unique_training_jobs": 0,
+      "native_blocks": 10,
+      "physical_episodes_per_block": 200,
+      "full_episode_steps": 200,
+      "tester_fit_jobs_per_block": 28,
+      "bootstrap_samples_per_control": 2000,
+      "dependencies": [
+        "explicit_action_grid_MDP",
+        "actual_chronological_trajectories",
+        "support_and_FQI_premises"
+      ],
+      "estimated_seconds": null,
+      "estimate_status": "unknown_until_actual_subject_profile",
+      "disk_bytes": null,
+      "ram_bytes": null,
+      "cost_accounting": "exclusive_measured_preparation_learning_fitting_execution_persistence_scopes",
+      "selected": true,
+      "scheduled_stages": [
+        "preparation",
+        "native_population"
+      ]
+    },
+    {
+      "prerequisite": "AdaStop_conditional_score_streams",
+      "consumers": [
+        "AdaStop"
+      ],
+      "unique_training_jobs": 0,
+      "episodes_per_eligible_condition_and_tester_rep_cap": 500,
+      "native_unit": "independent_episode_score_conditional_on_fixed_controller",
+      "permutations": 10000,
+      "estimated_seconds": null,
+      "estimate_status": "unknown_until_actual_subject_profile",
+      "disk_bytes": null,
+      "ram_bytes": null,
+      "cost_accounting": "exclusive_measured_preparation_learning_fitting_execution_persistence_scopes",
+      "selected": true,
+      "scheduled_stages": [
+        "preparation",
+        "native_population"
+      ]
+    }
+  ],
+  "physical_work_equation": [
+    "unique_preparation",
+    "unique_required_native_learning",
+    "fresh_test_execution",
+    "independent_validation",
+    "persistence_and_recovery"
+  ],
+  "N300": "Actual charged prefix only where reached; not a separately configured 300-test experiment",
+  "summary": {
+    "unique_static_asset_ids": 220,
+    "existing_complete_static_assets": 0,
+    "new_static_assets_missing": 220,
+    "potential_exact_prefix_reuses": 50,
+    "new_physical_static_learning_jobs_upper_if_prefix_reuse_verified": 170,
+    "first_validation_static_assets": 31,
+    "first_validation_potential_prefix_reuses": 5,
+    "first_validation_new_physical_static_jobs_upper": 26,
+    "adaptive_AlphaTest_first_block_upper": 3,
+    "common_testing_physical_execution_upper_bound": 304390,
+    "independent_panel_validation_executions": 60,
+    "per_unit_counterfactual_validation_cap": 12,
+    "all_native_and_fitting_costs_included_in_total_bound": false,
+    "total_makespan_seconds": null,
+    "total_makespan_reason": "Unknown until subject/fitter/learning/persistence costs and adaptive prerequisites are observed"
+  }
+}

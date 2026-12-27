@@ -1,0 +1,941 @@
+[
+  {
+    "framework": "AdaStop",
+    "entry_point": "native_frameworks.run_native",
+    "conditions": [
+      "clean",
+      "sham",
+      "dynamics_latent_scale",
+      "reward_sign",
+      "value_sign",
+      "planner_discount_zero"
+    ],
+    "status": "implemented_declared_adaptation_with_runtime_preconditions",
+    "actual_recovered_weights_bounded_path_tested": false,
+    "fixture_mechanism_tests": true,
+    "production_repetitions": 0,
+    "source_references": [
+      {
+        "title": "AdaStop: adaptive statistical testing for sound comparisons of Deep RL agents",
+        "locations": "Supplied AdaStop.pdf, §§3.2 and 4, Eqs.7–9, Algorithm 3",
+        "url": "https://arxiv.org/abs/2306.10882",
+        "doi": null
+      },
+      {
+        "repository": "https://pypi.org/project/adastop/0.1.3/",
+        "commit": null,
+        "release": "0.1.3",
+        "note": "Inspected reference; paper equations are the implementation target."
+      }
+    ],
+    "effective_defaults": {
+      "scores_per_arm_per_look": 10,
+      "permutations": 9999,
+      "alpha": 0.05
+    },
+    "detailed_fidelity_ledger": "docs/native_evidence.md",
+    "unit_policy": "native claims retain their units; common physical task endpoint only where eligible",
+    "native_mechanism": "Sequential permutation testing with cumulative scores, survival-conditioned rejection boundaries, alpha spending and step-down handling of the comparison family.",
+    "task_adaptation": "Compare LunarLander return distributions for declared controller conditions, conditional on the recovered fixed MuZero checkpoint.",
+    "prerequisites": "Verified execution contract; declared comparison family, sequential looks, independent score batches and permutation count; exchangeability under the null.",
+    "output_statistical_unit": "Sequential distribution-difference decision from episode scores. Final decisions count once; interim looks remain separate evidence.",
+    "limitations": "This is not an independently trained population comparison. A distribution difference does not by itself diagnose a software defect.",
+    "common_endpoint_family": null,
+    "native_production_completed": false,
+    "local_verification_scope": "Mechanism fixtures; separately labelled bounded public-weight path checks where indicated. No production repetition or complete eighteen-method validation."
+  },
+  {
+    "framework": "F-Oracle",
+    "entry_point": "native_frameworks.run_native",
+    "conditions": [
+      "native_learning"
+    ],
+    "status": "implemented_declared_adaptation_with_runtime_preconditions",
+    "actual_recovered_weights_bounded_path_tested": false,
+    "fixture_mechanism_tests": true,
+    "production_repetitions": 0,
+    "source_references": [
+      {
+        "title": "Fuzzy Logic Guided Reward Function Variation: An Oracle for Testing Reinforcement Learning Programs",
+        "locations": "Supplied F-Oracle.pdf, Algorithms 1–3 and §3.1; §4.2.1 settings",
+        "url": "https://arxiv.org/abs/2406.19812",
+        "doi": null
+      },
+      {
+        "repository": "https://github.com/QixinWangCpsLab/RL-testing-new",
+        "commit": "b8da2cbffb95f2b9e22f7a27fca35dcbadc185a2",
+        "release": null,
+        "note": null
+      }
+    ],
+    "effective_defaults": {
+      "intended_policies": 3,
+      "reference_states": 6,
+      "reference_episodes": 3,
+      "state_threshold": 0.1,
+      "window": 3,
+      "convergence_epsilon": 0.01,
+      "passing_fraction": 0.8,
+      "reward_scale": 1.0
+    },
+    "detailed_fidelity_ledger": "docs/native_evidence.md",
+    "unit_policy": "native claims retain their units; common physical task endpoint only where eligible",
+    "native_mechanism": "Fuzzy intended policies, substituted reward policies during actual learning, and native compliance/trend analysis.",
+    "task_adaptation": "Reachable LunarLander observations, categorical membership for four discrete actions, and genuine MuZero continuation updates. The paper equation/Algorithm 2 interpretation is documented.",
+    "prerequisites": "Verified checkpoint, calibrated reference states/scales, supported reward transformation, resumable learning state and declared continuation blocks.",
+    "output_statistical_unit": "Compliance trajectories and verdict for an independent continuation block containing the policy family. Reused policy-family evidence counts once.",
+    "limitations": "A short continuation window may provide inadequate exposure or state support. Non-improvement is not independent defect truth; original full training is not recreated.",
+    "common_endpoint_family": null,
+    "native_production_completed": false,
+    "local_verification_scope": "Mechanism fixtures; separately labelled bounded public-weight path checks where indicated. No production repetition or complete eighteen-method validation."
+  },
+  {
+    "framework": "CUSUM-RL",
+    "entry_point": "native_frameworks.run_native",
+    "conditions": [
+      "offline_stationarity"
+    ],
+    "status": "implemented_declared_adaptation_with_runtime_preconditions",
+    "actual_recovered_weights_bounded_path_tested": false,
+    "fixture_mechanism_tests": true,
+    "production_repetitions": 0,
+    "source_references": [
+      {
+        "title": "Testing Stationarity and Change Point Detection in Reinforcement Learning",
+        "locations": "Supplied CUSUM_RL.pdf, §§3.1–3.3, Eqs.7–14, Algorithm 1",
+        "url": "https://arxiv.org/abs/2203.01707",
+        "doi": null
+      },
+      {
+        "repository": "https://github.com/limengbinggz/CUSUM-RL",
+        "commit": "bb3bdd9fca98b208977e741c282084bc1a9a72f2",
+        "release": null,
+        "note": null
+      }
+    ],
+    "effective_defaults": {
+      "auxiliary_trajectories": 24,
+      "behavior_epsilon": 0.5,
+      "window_steps": 64,
+      "split_fractions": [
+        0.25,
+        0.5,
+        0.75
+      ],
+      "bootstrap_samples": 1999,
+      "alpha": 0.05,
+      "controls": [
+        "stationary",
+        "reward_scale_change"
+      ],
+      "positive_reward_scale": 1.25
+    },
+    "detailed_fidelity_ledger": "docs/native_evidence.md",
+    "unit_policy": "native claims retain their units; common physical task endpoint only where eligible",
+    "native_mechanism": "Genuine fitted Q-iteration, Bellman/TD influence quantities, a maximum CUSUM statistic and shared Gaussian multiplier bootstrap across declared splits.",
+    "task_adaptation": "Actual exploratory LunarLander trajectories; declared action-interacted linear basis and leading trajectory window; stationary and reward-change controls.",
+    "prerequisites": "Complete required windows, adequate state-action support, full-rank well-conditioned fitted systems, FQI convergence and valid Bellman derivatives.",
+    "output_statistical_unit": "Stationarity verdict for an identified offline dataset and function class, with support diagnostics, statistic, bootstrap p-value and control identity.",
+    "limitations": "Insufficient support, early termination or failed fitting is inconclusive. Trajectories are not selectively retained to manufacture support. Nonstationarity is not automatically a checkpoint defect.",
+    "common_endpoint_family": null,
+    "native_production_completed": false,
+    "local_verification_scope": "Mechanism fixtures; separately labelled bounded public-weight path checks where indicated. No production repetition or complete eighteen-method validation."
+  },
+  {
+    "framework": "DLBT",
+    "entry_point": "search_frameworks.run_search",
+    "conditions": [
+      "clean",
+      "sham",
+      "dynamics_latent_scale",
+      "reward_sign",
+      "value_sign",
+      "planner_discount_zero"
+    ],
+    "status": "implemented_declared_adaptation_with_runtime_preconditions",
+    "actual_recovered_weights_bounded_path_tested": true,
+    "fixture_mechanism_tests": true,
+    "production_repetitions": 0,
+    "source_references": [
+      {
+        "title": "Differential Safety Testing of Deep RL Agents Enabled by Automata Learning",
+        "locations": "Supplied DLBT.pdf, §§4.1–4.5, Algorithms 1–2",
+        "url": "https://github.com/mtappler/dlbt-smb-rl",
+        "doi": null
+      },
+      {
+        "repository": "https://github.com/mtappler/dlbt-smb-rl",
+        "commit": "7d1a01aa72fed46d83d7ce4d655e1e551b3951c4",
+        "release": null,
+        "note": null
+      },
+      {
+        "repository": "https://github.com/DES-Lab/AALpy",
+        "commit": "da5612c31c0c40a62eb371e0997e3b26f71bdbe0",
+        "release": "2.0.0",
+        "note": "Actual run_Alergia(..., automaton_type=\"mdp\") implementation dependency."
+      }
+    ],
+    "effective_defaults": {
+      "initial_executions": 60,
+      "mutation_sigma": 0.05,
+      "learning_per_arm": 60,
+      "alergia_epsilon": 0.05,
+      "setup_horizon": 60,
+      "safety_suffix_steps": 20,
+      "learning_steps": 200,
+      "alpha": 0.05,
+      "learning_action_noise": 0.2,
+      "target_names": [
+        "low_descent",
+        "left_edge",
+        "right_edge",
+        "leg_contact"
+      ]
+    },
+    "detailed_fidelity_ledger": "docs/framework_search_evidence.md",
+    "unit_policy": "native claims retain their units; common physical task endpoint only where eligible",
+    "native_mechanism": "Actual IOAlergia stochastic abstraction learning, finite-horizon reachability, online belief-based setup scheduling and differential conditional-safety testing.",
+    "task_adaptation": "AALpy 2.0.0; actual 200-step learning windows with declared action exploration; four LunarLander goals, at most 60 setup steps and 20 safety-suffix steps. Compatible fixed-seed preparation is shared.",
+    "prerequisites": "Actual trajectories for both controllers, supported abstraction labels/transitions, compatible models and reachable setup goals.",
+    "output_statistical_unit": "Matched conditional-safety pair; exact paired discordance is primary, with Bonferroni allocation across four terminal comparisons. Source Fisher is a diagnostic. A 120-slot preparation reservation leaves at most 380 fresh safety executions.",
+    "limitations": "Unsupported setup or reachability is inconclusive. Learned abstractions are not proofs of safety. Runs are conditional on shared preparation; cache hits are not physical executions.",
+    "common_endpoint_family": null,
+    "native_production_completed": false,
+    "local_verification_scope": "Mechanism fixtures; separately labelled bounded public-weight path checks where indicated. No production repetition or complete eighteen-method validation."
+  },
+  {
+    "framework": "QD-Testing",
+    "entry_point": "search_frameworks.run_search",
+    "conditions": [
+      "clean",
+      "sham",
+      "dynamics_latent_scale",
+      "reward_sign",
+      "value_sign",
+      "planner_discount_zero"
+    ],
+    "status": "implemented_declared_adaptation_with_runtime_preconditions",
+    "actual_recovered_weights_bounded_path_tested": true,
+    "fixture_mechanism_tests": true,
+    "production_repetitions": 0,
+    "source_references": [
+      {
+        "title": "Testing for Fault Diversity in Reinforcement Learning",
+        "locations": "Supplied QD.pdf, §§3–5, Algorithm 1",
+        "url": "https://doi.org/10.1145/3644032.3644458",
+        "doi": "10.1145/3644032.3644458"
+      },
+      {
+        "repository": "https://github.com/QuentinMaz/QD_Based_Testing_RL",
+        "commit": null,
+        "release": null,
+        "note": "Paper-based independent implementation. An author repository commit was not recorded in the available source audit; no pin is invented."
+      }
+    ],
+    "effective_defaults": {
+      "initial_executions": 60,
+      "mutation_sigma": 0.05,
+      "descriptor_bins": 20
+    },
+    "detailed_fidelity_ledger": "docs/framework_search_evidence.md",
+    "unit_policy": "native claims retain their units; common physical task endpoint only where eligible",
+    "native_mechanism": "MAP-Elites with executed initialization, uniform elite selection, local mutation, behavior-space placement and minimum-return elite replacement.",
+    "task_adaptation": "Mutate one legitimate reset-force coordinate while preserving terrain/reset seed; use terminal horizontal position and vertical speed as behavior descriptors. Sixty initialization episodes precede guided search within the physical cap.",
+    "prerequisites": "Verified subject, reproducible reset-force controls, physical trajectory observations and fixed descriptor bins.",
+    "output_statistical_unit": "Executed candidate, archive update and retained elite; inferential comparisons aggregate complete eligible episodes by independent tester run.",
+    "limitations": "Behavior bins describe observed diversity, not root faults. Overflow bins remain visible. This is a declared LunarLander adaptation.",
+    "common_endpoint_family": "complete_reset_episode_discovery",
+    "native_production_completed": false,
+    "local_verification_scope": "Mechanism fixtures; separately labelled bounded public-weight path checks where indicated. No production repetition or complete eighteen-method validation."
+  },
+  {
+    "framework": "STARLA",
+    "entry_point": "search_frameworks.run_search",
+    "conditions": [
+      "clean",
+      "sham",
+      "dynamics_latent_scale",
+      "reward_sign",
+      "value_sign",
+      "planner_discount_zero"
+    ],
+    "status": "implemented_declared_adaptation_with_runtime_preconditions",
+    "actual_recovered_weights_bounded_path_tested": false,
+    "fixture_mechanism_tests": true,
+    "production_repetitions": 0,
+    "source_references": [
+      {
+        "title": "A Search-Based Testing Approach for Deep Reinforcement Learning Agents",
+        "locations": "Supplied STARLA.pdf, §§IV.C–IV.F",
+        "url": "https://doi.org/10.1109/TSE.2023.3269804",
+        "doi": "10.1109/TSE.2023.3269804"
+      },
+      {
+        "repository": "https://github.com/amirhosseinzlf/STARLA",
+        "commit": "cb6de453e9301647b9ecd61956ea21f4c1d3079c",
+        "release": null,
+        "note": null
+      }
+    ],
+    "effective_defaults": {
+      "initial_executions": 80,
+      "mutation_sigma": 0.05,
+      "population": 30,
+      "q_abstraction_width": 0.1,
+      "classifier_trees": 64,
+      "crossover_probability": 0.8,
+      "sensor_sigma": 0.01,
+      "max_generations": 1000,
+      "archive_fraction": 0.15,
+      "training_dataset_path": null
+    },
+    "detailed_fidelity_ledger": "docs/framework_search_evidence.md",
+    "unit_policy": "native claims retain their units; common physical task endpoint only where eligible",
+    "native_mechanism": "Action-value abstraction, fitted Random Forest, MOSA preference selection, nondominated sorting/crowding, abstraction-matched crossover, mutation and final archive validation.",
+    "task_adaptation": "Actual root MCTS values and unvisited masks; configuration-disjoint fit/holdout from source-permitted initialization episodes; declared sensor mutation and physical replay. Eighty initial episodes and 75 archive replays are reserved.",
+    "prerequisites": "Actual MCTS evidence, both genuine outcome classes, sufficient trajectories and physical replay support.",
+    "output_statistical_unit": "Search candidate and replay-validated archive member. Assembled histories are not executed failures. Native archive outcomes are separate from the common-discovery family.",
+    "limitations": "Zero-temperature certainty is constant and inactive. Visit proportions do not replace action probabilities. Single-class fitting or inconsistent replay is inconclusive; initialization alone is not the whole native method.",
+    "common_endpoint_family": null,
+    "native_production_completed": false,
+    "local_verification_scope": "Mechanism fixtures; separately labelled bounded public-weight path checks where indicated. No production repetition or complete eighteen-method validation."
+  },
+  {
+    "framework": "Indago",
+    "entry_point": "search_frameworks.run_search",
+    "conditions": [
+      "clean",
+      "sham",
+      "dynamics_latent_scale",
+      "reward_sign",
+      "value_sign",
+      "planner_discount_zero"
+    ],
+    "status": "requires_genuine_training_history",
+    "actual_recovered_weights_bounded_path_tested": false,
+    "fixture_mechanism_tests": true,
+    "production_repetitions": 0,
+    "source_references": [
+      {
+        "title": "Testing of Deep Reinforcement Learning Agents with Surrogate Models",
+        "locations": "Supplied indago.pdf, §§4.1–4.3, Algorithm 1",
+        "url": "https://doi.org/10.1145/3631970",
+        "doi": "10.1145/3631970"
+      },
+      {
+        "repository": "https://github.com/matteobiagiola/drl-testing-experiments",
+        "commit": "887bca5f26241dbe60cc10f7883fd46fa5d289a0",
+        "release": null,
+        "note": null
+      }
+    ],
+    "effective_defaults": {
+      "initial_executions": 60,
+      "mutation_sigma": 0.05,
+      "training_dataset_path": null,
+      "fit_updates": 500,
+      "hill_steps": 25,
+      "neighbors": 10,
+      "training_fraction": 0.8,
+      "allow_transfer_guidance": false
+    },
+    "detailed_fidelity_ledger": "docs/framework_search_evidence.md",
+    "unit_policy": "native claims retain their units; common physical task endpoint only where eligible",
+    "native_mechanism": "Failure prediction from actual subject training history, class-weighted MLP, saliency gradients, failure-seeded hill climbing and execution of selected cases.",
+    "task_adaptation": "Chronological LunarLander reset-force inputs/outcomes, configuration-disjoint fit/validation, compatible saved predictor assets and saliency-guided reset search.",
+    "prerequisites": "Genuine training_history.json with subject, learning-instance, condition, chronology, reset-input and outcome provenance; sufficient usable data. This artifact is absent from the supplied checkpoint-only handoff.",
+    "output_statistical_unit": "Executed selected configuration, predictor diagnostics and search history. Fitting is separate from physical test counts; independent tester runs supply comparison replicates.",
+    "limitations": "The loader/fitter/search pipeline exists, but readiness is artifact-blocked. Frozen-checkpoint calibration is not training history. Changed-condition transfer is disabled unless explicitly declared.",
+    "common_endpoint_family": "complete_reset_episode_discovery",
+    "native_production_completed": false,
+    "local_verification_scope": "Mechanism fixtures; separately labelled bounded public-weight path checks where indicated. No production repetition or complete eighteen-method validation."
+  },
+  {
+    "framework": "AlphaTest",
+    "entry_point": "native_frameworks.run_native",
+    "conditions": [
+      "native_learning"
+    ],
+    "status": "implemented_declared_adaptation_with_runtime_preconditions",
+    "actual_recovered_weights_bounded_path_tested": false,
+    "fixture_mechanism_tests": true,
+    "production_repetitions": 0,
+    "source_references": [
+      {
+        "title": "Testing the Plasticity of Reinforcement Learning Based Systems",
+        "locations": "Supplied AlphaTest.pdf, Algorithms 1–4, §§3.3–3.4",
+        "url": "https://doi.org/10.1145/3511701",
+        "doi": "10.1145/3511701"
+      },
+      {
+        "repository": "https://github.com/testingautomated-usi/rl-plasticity-experiments",
+        "commit": "69fb22d6cfd604b52294af28e9a9dab1ec5d7c5c",
+        "release": null,
+        "note": null
+      }
+    ],
+    "effective_defaults": {
+      "parameters": [
+        "gravity",
+        "side_engine_power"
+      ],
+      "origin": [
+        -10.0,
+        0.6
+      ],
+      "bounds": [
+        [
+          -15.0,
+          -5.0
+        ],
+        [
+          0.3,
+          0.9
+        ]
+      ],
+      "adaptation_restarts": 3,
+      "evaluation_episodes": 10,
+      "adaptation_success_fraction": 0.8,
+      "regression_success_fraction": 0.8,
+      "multiplier": 1.5,
+      "frontier_epsilon": 0.05,
+      "max_points": 6,
+      "max_binary_iterations": 6,
+      "grid_size": 50,
+      "use_dominance": false
+    },
+    "detailed_fidelity_ledger": "docs/native_evidence.md",
+    "unit_policy": "native claims retain their units; common physical task endpoint only where eligible",
+    "native_mechanism": "Genuine adaptation and regression restarts, exponential/binary environmental boundary refinement and adaptation-region volume estimation.",
+    "task_adaptation": "Continue from the recovered checkpoint under declared gravity and side-engine changes; establish baseline acceptance; evaluate changed-environment adaptation and original-environment regression.",
+    "prerequisites": "Accepted baseline, verified parameter controls, declared continuation profile, restart/evaluation suites, bounds, precision and finite query limits.",
+    "output_statistical_unit": "Adaptation/regression evidence per environment point and restart family, with a bounded frontier and interpolated volume for each tester run.",
+    "limitations": "Results concern the declared pretrained continuation window. Finite search can leave a partial frontier; interpolation is an estimate. Unverified dominance shortcuts are disabled.",
+    "common_endpoint_family": null,
+    "native_production_completed": false,
+    "local_verification_scope": "Mechanism fixtures; separately labelled bounded public-weight path checks where indicated. No production repetition or complete eighteen-method validation."
+  },
+  {
+    "framework": "NR-RL",
+    "entry_point": "search_frameworks.run_search",
+    "conditions": [
+      "clean",
+      "sham",
+      "dynamics_latent_scale",
+      "reward_sign",
+      "value_sign",
+      "planner_discount_zero"
+    ],
+    "status": "implemented_declared_adaptation_with_runtime_preconditions",
+    "actual_recovered_weights_bounded_path_tested": true,
+    "fixture_mechanism_tests": true,
+    "production_repetitions": 0,
+    "source_references": [
+      {
+        "title": "A study of natural robustness of deep reinforcement learning algorithms towards adversarial perturbations",
+        "locations": "AI Open 5(2024),126–141, §3.2 and Figure 1; supplied NR_RL.pdf",
+        "url": "https://doi.org/10.1016/j.aiopen.2024.08.005",
+        "doi": "10.1016/j.aiopen.2024.08.005"
+      },
+      {
+        "repository": "https://github.com/super864/Natural-Robustness-RL",
+        "commit": "e97351595ce3bb324cec4a21d9156ea93ba18184",
+        "release": null,
+        "note": null
+      }
+    ],
+    "effective_defaults": {
+      "initial_executions": 60,
+      "mutation_sigma": 0.05,
+      "strengths": [
+        0.05,
+        0.1,
+        0.15,
+        0.2,
+        0.25,
+        0.5,
+        1.0,
+        2.0
+      ],
+      "starts": 3
+    },
+    "detailed_fidelity_ledger": "docs/framework_search_evidence.md",
+    "unit_policy": "native claims retain their units; common physical task endpoint only where eligible",
+    "native_mechanism": "Matched robustness evaluation under nine numerical black-box perturbation profiles on observation and action channels.",
+    "task_adaptation": "Eighteen channel/profile combinations at eight strengths on three starts; three identified controls. Six continuous observation coordinates preserve categorical contacts; thrust-vector perturbations project to four legal actions.",
+    "prerequisites": "Declared channel normalization, legal-action projection, matched starts and proposed/executed perturbation traces.",
+    "output_statistical_unit": "Matched profile/strength/start attack-control result: 144 attack profiles times three starts plus three controls, or 435 physical executions.",
+    "limitations": "FGSM, PGD and MAS are not claimed for actual nondifferentiable MCTS. Three controls do not represent a complete common-discovery pipeline. Unused capacity is not padded.",
+    "common_endpoint_family": null,
+    "native_production_completed": false,
+    "local_verification_scope": "Mechanism fixtures; separately labelled bounded public-weight path checks where indicated. No production repetition or complete eighteen-method validation."
+  },
+  {
+    "framework": "SBF",
+    "entry_point": "search_frameworks.run_search",
+    "conditions": [
+      "clean",
+      "sham",
+      "dynamics_latent_scale",
+      "reward_sign",
+      "value_sign",
+      "planner_discount_zero"
+    ],
+    "status": "implemented_declared_adaptation_with_runtime_preconditions",
+    "actual_recovered_weights_bounded_path_tested": false,
+    "fixture_mechanism_tests": true,
+    "production_repetitions": 0,
+    "source_references": [
+      {
+        "title": "Search-Based Testing of Reinforcement Learning",
+        "locations": "Supplied SBF.pdf, §§3–6, Algorithms 1–3, full version appendix",
+        "url": "https://doi.org/10.24963/ijcai.2022/72",
+        "doi": "10.24963/ijcai.2022/72"
+      },
+      {
+        "repository": null,
+        "commit": null,
+        "release": null,
+        "note": "Paper-based independent implementation. No corresponding author artifact URL/commit was established in the supplied source audit."
+      }
+    ],
+    "effective_defaults": {
+      "initial_executions": 60,
+      "mutation_sigma": 0.05,
+      "dfs_fraction": 0.3,
+      "safety_fraction": 0.2,
+      "fuzz_fraction": 0.35,
+      "dfs_depth": 1000,
+      "action_coverage_k": 1,
+      "boundary_interval": 1,
+      "fuzz_population": 20,
+      "fuzz_generations": 10,
+      "crossover_probability": 0.25,
+      "performance_prefix_step": 20,
+      "max_mutation_operations": 20,
+      "mutation_stop_probability": 0.2
+    },
+    "detailed_fidelity_ledger": "docs/framework_search_evidence.md",
+    "unit_policy": "native claims retain their units; common physical task endpoint only where eligible",
+    "native_mechanism": "Replay-based DFS, observed safety boundaries, simple/interval/action-coverage suites, fitness-proportional genetic fuzzing and fuzz-trace/policy performance comparisons.",
+    "task_adaptation": "Replay action prefixes from genuine resets; published Gym heuristic orders DFS choices only. Declared ten-step macro actions retain the 1000-step task horizon; compare executed fittest fuzz traces with the subject from matched prefixes.",
+    "prerequisites": "A genuinely executed successful reference, physical prefix replay, observed boundary evidence and capacity for later phases.",
+    "output_statistical_unit": "Prefix/suffix trial, action trace or matched performance pair. Cap allocation: 30% DFS, 20% boundary, 35% fuzz and remainder performance.",
+    "limitations": "Failure to find a successful reference is inconclusive. Observed boundaries do not prove inevitable unsafety. Rounded observations are not simulator snapshots; a fuzz reference is not an optimality proof.",
+    "common_endpoint_family": null,
+    "native_production_completed": false,
+    "local_verification_scope": "Mechanism fixtures; separately labelled bounded public-weight path checks where indicated. No production repetition or complete eighteen-method validation."
+  },
+  {
+    "framework": "MDPFuzz",
+    "entry_point": "search_frameworks.run_search",
+    "conditions": [
+      "clean",
+      "sham",
+      "dynamics_latent_scale",
+      "reward_sign",
+      "value_sign",
+      "planner_discount_zero"
+    ],
+    "status": "implemented_declared_adaptation_with_runtime_preconditions",
+    "actual_recovered_weights_bounded_path_tested": false,
+    "fixture_mechanism_tests": true,
+    "production_repetitions": 0,
+    "source_references": [
+      {
+        "title": "MDPFuzz: Testing Models Solving Markov Decision Processes",
+        "locations": "Original ISSTA 2022 Algorithms 1–3 and detailed Algorithms 4–5",
+        "url": "https://doi.org/10.1145/3533767.3534388",
+        "doi": "10.1145/3533767.3534388"
+      },
+      {
+        "title": "Policy Testing with MDPFuzz (Replicability Study)",
+        "locations": "Supplied MDPFuzz(2).pdf, §§2.2,4,5",
+        "url": "https://doi.org/10.1145/3650212.3680382",
+        "doi": "10.1145/3650212.3680382"
+      },
+      {
+        "repository": "https://github.com/QuentinMaz/MDPFuzz_Replication",
+        "commit": "68d717101b3a055f513cee309cb8c2290c4e7d03",
+        "release": null,
+        "note": null
+      }
+    ],
+    "effective_defaults": {
+      "initial_executions": 60,
+      "mutation_sigma": 0.05,
+      "mixture_components": 8,
+      "online_em_rate": 0.01,
+      "density_threshold": 0.01,
+      "covariance_floor": 0.0001
+    },
+    "detailed_fidelity_ledger": "docs/framework_search_evidence.md",
+    "unit_policy": "native claims retain their units; common physical task endpoint only where eligible",
+    "native_mechanism": "State and joint-transition Gaussian-mixture trajectory density, online sufficient-statistic EM, local return-sensitivity selection and lower-return/low-density corpus retention.",
+    "task_adaptation": "Normalize physical observations and mutate legitimate reset forces. Physically execute neighboring sensitivity probes; sixty initial candidates and their probes are charged within the cap.",
+    "prerequisites": "Valid reset inputs, actual trajectories/returns and sufficient observations for the declared mixtures.",
+    "output_statistical_unit": "Corpus candidate and separately identified sensitivity probe, with density, sensitivity and retention evidence; independent tester runs are inferential replicates.",
+    "limitations": "Full covariance uses a declared numerical floor. Valid resets do not certify solvability. Density and sensitivity are search signals rather than independent failure truth.",
+    "common_endpoint_family": "complete_reset_episode_discovery",
+    "native_production_completed": false,
+    "local_verification_scope": "Mechanism fixtures; separately labelled bounded public-weight path checks where indicated. No production repetition or complete eighteen-method validation."
+  },
+  {
+    "framework": "pi-Fuzz",
+    "entry_point": "search_frameworks.run_search",
+    "conditions": [
+      "clean",
+      "sham",
+      "dynamics_latent_scale",
+      "reward_sign",
+      "value_sign",
+      "planner_discount_zero"
+    ],
+    "status": "requires_justified_relaxation_contract",
+    "actual_recovered_weights_bounded_path_tested": false,
+    "fixture_mechanism_tests": true,
+    "production_repetitions": 0,
+    "source_references": [
+      {
+        "title": "Metamorphic Relations via Relaxations: An Approach to Obtain Oracles for Action-Policy Testing",
+        "locations": "Supplied pi-fuzz.pdf, §§3,6–7, Algorithms 1–2",
+        "url": "https://doi.org/10.1145/3533767.3534392",
+        "doi": "10.1145/3533767.3534392"
+      },
+      {
+        "repository": "https://github.com/Practical-Formal-Methods/pi-fuzz",
+        "commit": "89f597862e9a23fbee18bbcb62d90fbb78310559",
+        "release": null,
+        "note": null
+      }
+    ],
+    "effective_defaults": {
+      "initial_executions": 60,
+      "mutation_sigma": 0.05,
+      "relaxation_contract_path": null,
+      "pool_walks": 60,
+      "walk_steps": 20,
+      "distance_threshold": 0.25,
+      "relation": "Basic"
+    },
+    "detailed_fidelity_ledger": "docs/framework_search_evidence.md",
+    "unit_policy": "native claims retain their units; common physical task endpoint only where eligible",
+    "native_mechanism": "Conditional executable Basic metamorphic oracle over an identified pool of independently certified harder/easier reset pairs.",
+    "task_adaptation": "Execute certified pairs and check the source orientation: harder succeeds while easier fails. Retain certification and relation references.",
+    "prerequisites": "A justified LunarLander relaxation relation and independently certified compatible pair pool; neither is supplied.",
+    "output_statistical_unit": "Certified metamorphic pair requiring two physical executions; common summaries only after the relation prerequisite is met.",
+    "limitations": "Native applicability remains unresolved. Smaller force or a modified observation does not prove relaxation. A full LunarLander fuzz-pool derivation is not claimed; default status is scientific_precondition_unmet.",
+    "common_endpoint_family": "complete_reset_episode_discovery",
+    "native_production_completed": false,
+    "local_verification_scope": "Mechanism fixtures; separately labelled bounded public-weight path checks where indicated. No production repetition or complete eighteen-method validation."
+  },
+  {
+    "framework": "GMBT",
+    "entry_point": "search_frameworks.run_search",
+    "conditions": [
+      "clean",
+      "sham",
+      "dynamics_latent_scale",
+      "reward_sign",
+      "value_sign",
+      "planner_discount_zero"
+    ],
+    "status": "implemented_declared_adaptation_with_runtime_preconditions",
+    "actual_recovered_weights_bounded_path_tested": true,
+    "fixture_mechanism_tests": true,
+    "production_repetitions": 0,
+    "source_references": [
+      {
+        "title": "Generative Model-Based Testing on Decision-Making Policies",
+        "locations": "Supplied GMBT.pdf, §III, Algorithm 1",
+        "url": "https://doi.org/10.1109/ASE56229.2023.00153",
+        "doi": "10.1109/ASE56229.2023.00153"
+      },
+      {
+        "repository": "https://github.com/lizhuo-1994/mdp_testing",
+        "commit": "db3f74fde1f40fe65d9e52f94f041b42ab2debff",
+        "release": null,
+        "note": "Author ACAS artifact inspected. The LunarLander implementation uses an explicitly declared score-function estimator of the paper novelty objective; numerical artifact equivalence is not claimed."
+      }
+    ],
+    "effective_defaults": {
+      "initial_executions": 50,
+      "mutation_sigma": 0.05,
+      "diffusion_steps": 50,
+      "pretrain_updates": 500,
+      "pretrain_configurations": 1024,
+      "normal_batch": 25,
+      "generated_batch": 25,
+      "novelty_bins": 10,
+      "novelty_weight": 1.0,
+      "invalid_attempt_limit": 100
+    },
+    "detailed_fidelity_ledger": "docs/framework_search_evidence.md",
+    "unit_policy": "native claims retain their units; common physical task endpoint only where eligible",
+    "native_mechanism": "Denoising diffusion, terminal-grid novelty, normal/generated phases and novelty-dependent generator tuning.",
+    "task_adaptation": "Invertible tanh mapping to valid reset forces; reusable prior on 1024 unexecuted configurations and 500 tester updates; 50 executed normal cases then alternating 25/25 generated/normal batches. On-policy score-function gradient estimates expected novelty.",
+    "prerequisites": "Bounded input domain, compatible prior, actual terminal observations and recorded novelty memory; guidance observations require physical execution.",
+    "output_statistical_unit": "Executed generated or identified normal-guidance case, with diffusion/novelty state and gradient evidence. Unexecuted prior samples are not tests.",
+    "limitations": "This estimator is a declared paper-objective adaptation, not numerical reproduction of the author artifact. It optimizes local expected novelty; detection improvements need production evidence.",
+    "common_endpoint_family": "complete_reset_episode_discovery",
+    "native_production_completed": false,
+    "local_verification_scope": "Mechanism fixtures; separately labelled bounded public-weight path checks where indicated. No production repetition or complete eighteen-method validation."
+  },
+  {
+    "framework": "CureFuzz",
+    "entry_point": "search_frameworks.run_search",
+    "conditions": [
+      "clean",
+      "sham",
+      "dynamics_latent_scale",
+      "reward_sign",
+      "value_sign",
+      "planner_discount_zero"
+    ],
+    "status": "implemented_declared_adaptation_with_runtime_preconditions",
+    "actual_recovered_weights_bounded_path_tested": true,
+    "fixture_mechanism_tests": true,
+    "production_repetitions": 0,
+    "source_references": [
+      {
+        "title": "Curiosity-Driven Testing for Sequential Decision-Making Process",
+        "locations": "Supplied CureFuzz.pdf, §§3.1–3.4, Algorithms 1–3, Eq.2",
+        "url": "https://doi.org/10.1145/3597503.3639149",
+        "doi": "10.1145/3597503.3639149"
+      },
+      {
+        "repository": "https://github.com/soarsmu/CureFuzz",
+        "commit": "0b9442cea39ceea4519019bc2d5ed27d378c3d0d",
+        "release": null,
+        "note": null
+      }
+    ],
+    "effective_defaults": {
+      "initial_executions": 60,
+      "mutation_sigma": 0.05,
+      "curiosity_threshold": 1.0,
+      "reward_energy_scale": 0.01,
+      "curiosity_energy_scale": 1.0,
+      "robustness_scale": 1.0
+    },
+    "detailed_fidelity_ledger": "docs/framework_search_evidence.md",
+    "unit_policy": "native claims retain their units; common physical task endpoint only where eligible",
+    "native_mechanism": "Fixed random target, learned novelty predictor, per-state RND updates, exponential reward/curiosity energy and executed-neighbor robustness probes.",
+    "task_adaptation": "Physical trajectories supply curiosity, terminal-state neighbors supply robustness, and genuine reset forces are mutated. Sixty initialization candidates plus probes precede guided work within the cap.",
+    "prerequisites": "Actual trajectories, returns/outcomes and a nonempty eligible noncrashing corpus for guided work.",
+    "output_statistical_unit": "Executed candidate and separate robustness probe, with curiosity, robustness, energy and corpus changes. Independent tester runs supply replicates.",
+    "limitations": "An empty noncrashing corpus is inconclusive. Safe seeds and classes are not fabricated. RND tester fitting is separate from the frozen MuZero subject.",
+    "common_endpoint_family": "complete_reset_episode_discovery",
+    "native_production_completed": false,
+    "local_verification_scope": "Mechanism fixtures; separately labelled bounded public-weight path checks where indicated. No production repetition or complete eighteen-method validation."
+  },
+  {
+    "framework": "RLMutation",
+    "entry_point": "native_frameworks.run_native",
+    "conditions": [
+      "native_learning"
+    ],
+    "status": "implemented_declared_adaptation_with_runtime_preconditions",
+    "actual_recovered_weights_bounded_path_tested": false,
+    "fixture_mechanism_tests": true,
+    "production_repetitions": 0,
+    "source_references": [
+      {
+        "title": "Mutation Testing of Deep Reinforcement Learning Based on Real Faults",
+        "locations": "Supplied RLMutation(1).pdf, §III, Algorithms 1–2, §IV; ICST 2023",
+        "url": "https://github.com/FlowSs/RLMutation",
+        "doi": null
+      },
+      {
+        "repository": "https://github.com/FlowSs/RLMutation",
+        "commit": "2acbd105005a01313cbb186c4c007ccdd71dbc6c",
+        "release": null,
+        "note": null
+      }
+    ],
+    "effective_defaults": {
+      "evaluation_episodes": 10,
+      "boundary_calibration_episodes": 4,
+      "boundary_max_iterations": 4,
+      "boundary_precision": 0.05,
+      "parameters": [
+        "gravity",
+        "side_engine_power"
+      ],
+      "origin": [
+        -10.0,
+        0.6
+      ],
+      "bounds": [
+        [
+          -15.0,
+          -5.0
+        ],
+        [
+          0.3,
+          0.9
+        ]
+      ],
+      "max_boundary_points": 9,
+      "boundary_refinement_depth": 1,
+      "max_higher_order_mutants": 1,
+      "alpha": 0.05,
+      "effect_threshold": 0.5,
+      "power_threshold": 0.8
+    },
+    "detailed_fidelity_ledger": "docs/native_evidence.md",
+    "unit_policy": "native claims retain their units; common physical task endpoint only where eligible",
+    "native_mechanism": "Actual first-order learner mutations, environmental test-boundary search, original/mutant population comparison and eligible higher-order mutants with coupling/subsumption.",
+    "task_adaptation": "Matched independently seeded MuZero continuation blocks, applicable mutation sites and LunarLander environmental tests; compatible originals are shared across consumers.",
+    "prerequisites": "Verified learner-site mapping, declared continuation profile, completed independent original/mutant populations, evaluation suites and constituent eligibility before higher-order learning.",
+    "output_statistical_unit": "Training-pair and population return evidence; source Gaussian-GLM/Cohen-d/power statistics, corrected power diagnostics, paired sign-flip sensitivity, complete-family Holm adjustment and higher-order relationships.",
+    "limitations": "The claim is pretrained continuation, not mutations throughout lost historical training. Unsupported sites remain inapplicable. One block cannot establish population killing or higher-order relationships.",
+    "common_endpoint_family": null,
+    "native_production_completed": false,
+    "local_verification_scope": "Mechanism fixtures; separately labelled bounded public-weight path checks where indicated. No production repetition or complete eighteen-method validation."
+  },
+  {
+    "framework": "FS",
+    "entry_point": "search_frameworks.run_search",
+    "conditions": [
+      "clean",
+      "sham",
+      "dynamics_latent_scale",
+      "reward_sign",
+      "value_sign",
+      "planner_discount_zero"
+    ],
+    "status": "native_specification_correspondence_unestablished",
+    "actual_recovered_weights_bounded_path_tested": true,
+    "fixture_mechanism_tests": true,
+    "production_repetitions": 0,
+    "source_references": [
+      {
+        "title": "Formal Specification and Testing for Reinforcement Learning",
+        "locations": "PACMPL 7(ICFP 2023), article 193; supplied FS.pdf, §4.3, §§5.1–5.2, Eqs.17–32",
+        "url": "https://doi.org/10.1145/3607835",
+        "doi": "10.1145/3607835"
+      },
+      {
+        "repository": null,
+        "commit": null,
+        "release": null,
+        "note": "Only study-added instrumented MuZero MCTS algebra checks are implemented. Correspondence to the published backup-diagram learner specification remains unestablished; native FS completion is false."
+      }
+    ],
+    "effective_defaults": {
+      "initial_executions": 60,
+      "mutation_sigma": 0.05,
+      "native_specification_path": null,
+      "property_cases": 100,
+      "run_study_muzero_properties": true
+    },
+    "detailed_fidelity_ledger": "docs/framework_search_evidence.md",
+    "unit_policy": "native claims retain their units; common physical task endpoint only where eligible",
+    "native_mechanism": "Native mapping to the source backup-diagram learner specifications is unestablished. The executable path supplies explicitly study-added MCTS white-box checks.",
+    "task_adaptation": "Observe node backup algebra, visit increments, root visit mass and the clean-discount contract; 100 one-decision windows by default.",
+    "prerequisites": "Actual MCTS instrumentation for study checks; a justified source-specification-to-MuZero-learner mapping for any native completion claim.",
+    "output_statistical_unit": "Observed component-property case and trace. Study-property completion and native FS completion are separate; native completion remains false.",
+    "limitations": "Study-added checks are not attributed to the source as native FS. Finite observed agreement is not a formal proof, and these windows do not enter full-episode common failure denominators.",
+    "common_endpoint_family": null,
+    "native_production_completed": false,
+    "local_verification_scope": "Mechanism fixtures; separately labelled bounded public-weight path checks where indicated. No production repetition or complete eighteen-method validation."
+  },
+  {
+    "framework": "MDPMorph",
+    "entry_point": "search_frameworks.run_search",
+    "conditions": [
+      "clean",
+      "sham",
+      "dynamics_latent_scale",
+      "reward_sign",
+      "value_sign",
+      "planner_discount_zero"
+    ],
+    "status": "implemented_declared_adaptation_with_runtime_preconditions",
+    "actual_recovered_weights_bounded_path_tested": true,
+    "fixture_mechanism_tests": true,
+    "production_repetitions": 0,
+    "source_references": [
+      {
+        "title": "MDPMorph: An MDP-Based Metamorphic Testing Framework for Deep Reinforcement Learning Agents",
+        "locations": "Full ISSRE 2025 paper, MR 4/MR 5; full primary PDF recovered beyond supplied short version",
+        "url": "https://valerio-terragni.github.io/assets/pdf/li-issre-2025.pdf",
+        "doi": "10.1109/ISSRE66568.2025.00028"
+      },
+      {
+        "repository": null,
+        "commit": null,
+        "release": null,
+        "note": "Paper-based realization of the identified LunarLander MR4/MR5 deterministic seeded-replay subset; no all-relations or author-artifact equivalence claim."
+      }
+    ],
+    "effective_defaults": {
+      "initial_executions": 60,
+      "mutation_sigma": 0.05,
+      "relations": [
+        "MR4",
+        "MR5"
+      ],
+      "state_tolerance": 1e-07,
+      "reward_tolerance": 1e-07,
+      "pair_policy_seed": 173
+    },
+    "detailed_fidelity_ledger": "docs/framework_search_evidence.md",
+    "unit_policy": "native claims retain their units; common physical task endpoint only where eligible",
+    "native_mechanism": "Separate MR4 state-sequence and MR5 reward-sequence checks on actual identical-input, identical-policy-seed pairs.",
+    "task_adaptation": "Replay a genuine LunarLander reset and preserved discrete MuZero controller twice; compare physical states and rewards using a fixed numerical tolerance, retaining length/shape mismatches.",
+    "prerequisites": "Reproducible reset/controller seed identities, physical state/reward traces and declared tolerance.",
+    "output_statistical_unit": "Metamorphic pair with separate state/reward verdicts; 250 pairs at 500 attempts. Pair members stay linked; independent tester runs supply replicates.",
+    "limitations": "This is the identified MR4/MR5 subset, not all nine relations. Other premises are unestablished. A consistently incorrect policy can pass deterministic replay.",
+    "common_endpoint_family": "complete_reset_episode_discovery",
+    "native_production_completed": false,
+    "local_verification_scope": "Mechanism fixtures; separately labelled bounded public-weight path checks where indicated. No production repetition or complete eighteen-method validation."
+  },
+  {
+    "framework": "μPRL",
+    "entry_point": "native_frameworks.run_native",
+    "conditions": [
+      "native_learning"
+    ],
+    "status": "implemented_declared_adaptation_with_runtime_preconditions",
+    "actual_recovered_weights_bounded_path_tested": false,
+    "fixture_mechanism_tests": true,
+    "production_repetitions": 0,
+    "source_references": [
+      {
+        "title": "μPRL: A Mutation Testing Pipeline for Deep Reinforcement Learning based on Real Faults",
+        "locations": "Supplied µPRL(1).pdf, TableII, §§IV-B andV-B; author artifact identifies ICSE 2025 package",
+        "url": "https://arxiv.org/abs/2408.15150",
+        "doi": null
+      },
+      {
+        "repository": "https://github.com/testingautomated-usi/muPRL",
+        "commit": "3fcf3c5c22b4e6b1cea0a51cf28352cf743ad93d",
+        "release": null,
+        "note": null
+      }
+    ],
+    "effective_defaults": {
+      "suite_size": 10,
+      "candidate_pool_size": 30,
+      "reference_replay_cases": 10,
+      "predictor_hidden": 16,
+      "predictor_epochs": 100,
+      "alpha": 0.05,
+      "kill_rate_threshold": 0.5,
+      "triviality_threshold": 0.9
+    },
+    "detailed_fidelity_ledger": "docs/native_evidence.md",
+    "unit_policy": "native claims retain their units; common physical task endpoint only where eligible",
+    "native_mechanism": "Genuine mutant training, killability/triviality filtering, mutant-based failure prediction and measured weak/strong suite adequacy.",
+    "task_adaptation": "Applicable SDF, NEI and SLS sites in MuZero; NEI reuses an exact original prefix. Actual replay cases and generated suites produce paired outcomes; original-weaker pairs follow the source exclusion.",
+    "prerequisites": "Declared continuation profile, independent training blocks, saved replay, original-success cases for triviality, predictor fit data and held-out weak/strong evaluations.",
+    "output_statistical_unit": "Paired training outcomes and population killability/triviality/suite killing/sensitivity; source Fisher and paired McNemar diagnostics remain distinct.",
+    "limitations": "No original-success replay makes triviality undefined. Killability depends on exposure/suites. Predictor superiority needs held-out evidence; continuation does not recreate lost historical training.",
+    "common_endpoint_family": null,
+    "native_production_completed": false,
+    "local_verification_scope": "Mechanism fixtures; separately labelled bounded public-weight path checks where indicated. No production repetition or complete eighteen-method validation."
+  }
+]

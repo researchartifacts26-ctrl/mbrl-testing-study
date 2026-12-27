@@ -1,0 +1,22 @@
+{
+  "purpose": "Conditional finite-Monte-Carlo compatibility diagnostic; no replacement final CIs.",
+  "method": "Exact empirical n=10 bootstrap-mean distribution via integer multinomial counts; beta-order-statistic bounds for the two adjacent order statistics bracketing the B=10000 linear sample quantile.",
+  "groups": "All 17 previously checked nonconstant R105 groups, no selection by agreement.",
+  "probabilities": [
+    "1/40",
+    "39/40"
+  ],
+  "pointwise_alpha": 0.05,
+  "simultaneous_alpha": 0.05,
+  "simultaneous_endpoint_count": 68,
+  "simultaneous_rule": "Bonferroni over 34 published plus 34 retained endpoints; no independence of groups or endpoints required.",
+  "target_comparison": "Published two-decimal bounds treated as closed +/-0.005 percentage-point rounding bins; retained raw bounds checked directly with 1e-12 percentage-point arithmetic tolerance.",
+  "assumptions": "Both sets are treated conditionally as percentile CIs of the same empirical ten run fractions from B=10000 iid with-replacement bootstrap draws. Historical caller/input/RNG binding is not established.",
+  "prohibitions": [
+    "No random resampling",
+    "No alternate seed/order/RNG trials",
+    "No helper imports or executions",
+    "No experiment rerun",
+    "No scientific package or publication amendment"
+  ]
+}

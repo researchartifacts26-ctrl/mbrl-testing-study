@@ -1,0 +1,50 @@
+{
+  "schema": "crafter_small_metadata_recovery_v1",
+  "created_utc": "2026-12-24T23:02:22.617261+00:00",
+  "source_root": "/content/drive/MyDrive/mbrl-testing-revision/dreamerv3_crafter/dreamerv3_crafter_revision_v1",
+  "files": [
+    {
+      "path": "artifacts/inference_cache/13b3672b4c1bb6b29451c666a0fef31b34b095eff2681b6586677fd4a38f3a7d/manifest.json",
+      "expected_sha256": "a84a9995d32ce8ce1b81d7a0d29cdca58b125fbe13b597d365727a61d41568a2",
+      "bytes": 14477,
+      "observed_sha256": "a84a9995d32ce8ce1b81d7a0d29cdca58b125fbe13b597d365727a61d41568a2",
+      "status": "verified"
+    },
+    {
+      "path": "artifacts/inference_cache/13b3672b4c1bb6b29451c666a0fef31b34b095eff2681b6586677fd4a38f3a7d/source_config.yaml",
+      "expected_sha256": "2bc5b2422bda98a783c57a67873fe936fc189bb6ac8533dc8056841bbafaa040",
+      "bytes": 4385,
+      "observed_sha256": "2bc5b2422bda98a783c57a67873fe936fc189bb6ac8533dc8056841bbafaa040",
+      "status": "verified"
+    },
+    {
+      "path": "metadata/inference_export.json",
+      "expected_sha256": "fa0bea4b144bf0437726b3f32132c1890c31fd7abd1195720d944eeba44f6fac",
+      "bytes": 1963,
+      "observed_sha256": "fa0bea4b144bf0437726b3f32132c1890c31fd7abd1195720d944eeba44f6fac",
+      "status": "verified"
+    },
+    {
+      "path": "metadata/staged_manifest.json",
+      "expected_sha256": "26b63e51956a8307f4494d1087c8907401691730ac5fcb24a1b0be738eaa5d19",
+      "bytes": 2493,
+      "observed_sha256": "26b63e51956a8307f4494d1087c8907401691730ac5fcb24a1b0be738eaa5d19",
+      "status": "verified"
+    }
+  ],
+  "experiments_run": false,
+  "models_loaded": false,
+  "original_files_modified": false,
+  "scope": "Fresh metadata recovery. This is not the original collection receipt, and it does not include or hash the acting cache.",
+  "acting_cache": {
+    "path": "/content/drive/MyDrive/mbrl-testing-revision/dreamerv3_crafter/dreamerv3_crafter_revision_v1/artifacts/inference_cache/13b3672b4c1bb6b29451c666a0fef31b34b095eff2681b6586677fd4a38f3a7d/acting.npz",
+    "expected_bytes": 527524906,
+    "expected_sha256": "707347a7bf0f05c7bb6e118351e51816ac494fd452cb6301d75afb8ae83bdeca",
+    "sha256_checked": false,
+    "payload_included": false,
+    "observed_bytes": 527524906,
+    "status": "present_size_matches_content_unchecked"
+  },
+  "verified_metadata_files": 4,
+  "metadata_status": "complete"
+}

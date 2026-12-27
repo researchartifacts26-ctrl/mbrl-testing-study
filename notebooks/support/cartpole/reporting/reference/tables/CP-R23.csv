@@ -1,0 +1,7 @@
+Configuration,Eligible pairs / blocks,Source killing rate,Retained,Exclusion reason
+"{""name"":""SDF"",""value"":0.95}",10/10,1.00,True,—
+"{""name"":""SDF"",""value"":0.8}",9/10,1.00,True,—
+"{""name"":""SDF"",""value"":0.5}",10/10,0.90,True,—
+"{""episodes"":50,""name"":""NEI""}",6/10,0.00,False,likely_equivalent
+"{""episodes"":25,""name"":""NEI""}",7/10,0.29,False,likely_equivalent
+"{""episodes"":50,""name"":""SLS""}",8/10,0.62,True,—

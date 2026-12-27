@@ -1,0 +1,18 @@
+{
+  "source_archive": "Cartpole_Matched_S8_3_20261221T221318Z_977e173d.zip",
+  "source_archive_sha256": "a34191d3525bdcc816a5639cd87b4c10bd9bbede984569cda2beaae4eb18a248",
+  "source_ledger_sha256": "125280765c8ed67d95e3f04cef926e39b07b5e684ec73ba4e5a4af1f806dd8f0",
+  "ledger_canonical_sha256": "2c1132f17adfab55f2d633f0e657a01557a8d22181a3f9e016493655cb25e297",
+  "reference_output_sha256": {
+    "per_run.csv": "88dc1d63a8a3fb0b2aa72564e33ce4cc5fc7a61419fbd787093ad3a1046dd185",
+    "summary.csv": "e4a7adb1886a16e2f4c02f3aeef3ca2d071046308bde8bd8d2fef598e1eb229a",
+    "RQ7_matched_new_failure_types_per_run.csv": "01a4ff7f85d57c36c260f5eb35a0e20c828f81db1c9f8373750635e802592736",
+    "RQ7_matched_new_failure_types_summary.csv": "66cb3ed2a82c478a90806e33ba7f45f2069fd1a92f1645b100bbd91b3182ec06",
+    "S8_3_matched_fault_results.md": "61f25d5f03d65dbf4df85e583d3ebf46621f58488b0a9cd84b13de883dc61a58",
+    "S8_3_matched_fault_results.tex": "82f6acd4c7d57826bc40783535135d903752445de2ef8e118fcdc01370659b38"
+  },
+  "conversion": "Lossless typed CSV; every original case disposition was compared after round trip.",
+  "source_status": "complete_audit_with_unresolved_records",
+  "scientific_values_changed": false,
+  "new_experiments": false
+}

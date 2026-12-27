@@ -1,0 +1,4 @@
+framework,unit,outcome,interpretation
+MDPMorph,"12,500 coupled MR4/MR5 pairs",0 observed pair violations,Restricted same-state/full-random-tape repeatability; not general correctness or full-method effectiveness.
+CUSUM-RL,20 datasets / 120 attempted fits,0 valid native decisions; inconclusive,"104 support/rank failures, 14 nonconvergences and 2 nonfinite fits. Native effectiveness and false-positive rate unavailable, not zero."
+μPRL,10 calibration comparisons / 2 configurations,0 calibration alarms; 0 retained configurations,"Calibration/filtering verified in the later retry; downstream generator adequacy unmeasured, not zero."

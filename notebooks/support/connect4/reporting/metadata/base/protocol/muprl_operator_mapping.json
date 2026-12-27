@@ -1,0 +1,242 @@
+[
+  {
+    "operator": "SDF",
+    "target_brief": "discount",
+    "implemented_in_original_tool": true,
+    "connect4_status": "selected_executed",
+    "connect4_audit": "Training discount changes from1 to0.95 in planner and targets; evaluation planner stays fixed.",
+    "source_refs": [
+      "native_assets.py:69-98",
+      "training.py:30-98",
+      "training.py:459-488",
+      "docs/native_sources.md:37-45"
+    ],
+    "primary_url": "https://arxiv.org/html/2408.15150v1",
+    "primary_location": "TableII; SectionsIV-B andV-B",
+    "original_tool_status_reference": "turn378453256view0"
+  },
+  {
+    "operator": "SPR",
+    "target_brief": "sparse rewards",
+    "implemented_in_original_tool": false,
+    "connect4_status": "not_selected",
+    "connect4_audit": "Physical task rewards already terminal-only; no additional sparsification operator evaluated.",
+    "source_refs": [
+      "native_assets.py:69-98",
+      "training.py:30-98",
+      "training.py:459-488",
+      "docs/native_sources.md:37-45"
+    ],
+    "primary_url": "https://arxiv.org/html/2408.15150v1",
+    "primary_location": "TableII; SectionsIV-B andV-B",
+    "original_tool_status_reference": "turn378453256view0"
+  },
+  {
+    "operator": "SRS",
+    "target_brief": "reward scale",
+    "implemented_in_original_tool": false,
+    "connect4_status": "potential_target_not_selected",
+    "connect4_audit": "Actual reward_scale exists in training config but is not this panel's μPRL mutation.",
+    "source_refs": [
+      "native_assets.py:69-98",
+      "training.py:30-98",
+      "training.py:459-488",
+      "docs/native_sources.md:37-45"
+    ],
+    "primary_url": "https://arxiv.org/html/2408.15150v1",
+    "primary_location": "TableII; SectionsIV-B andV-B",
+    "original_tool_status_reference": "turn378453256view0"
+  },
+  {
+    "operator": "SNR",
+    "target_brief": "rollout length",
+    "implemented_in_original_tool": true,
+    "connect4_status": "mechanism_mismatch",
+    "connect4_audit": "No on-policy rollout-step target. Recurrent unroll length is a different target.",
+    "source_refs": [
+      "native_assets.py:69-98",
+      "training.py:30-98",
+      "training.py:459-488",
+      "docs/native_sources.md:37-45"
+    ],
+    "primary_url": "https://arxiv.org/html/2408.15150v1",
+    "primary_location": "TableII; SectionsIV-B andV-B",
+    "original_tool_status_reference": "turn378453256view0"
+  },
+  {
+    "operator": "SLS",
+    "target_brief": "learning start",
+    "implemented_in_original_tool": true,
+    "connect4_status": "not_implemented_or_selected",
+    "connect4_audit": "Source-implemented, not proposed-only. No declared source-equivalent learning-start mutant in the two-operator panel.",
+    "source_refs": [
+      "native_assets.py:69-98",
+      "training.py:30-98",
+      "training.py:459-488",
+      "docs/native_sources.md:37-45"
+    ],
+    "primary_url": "https://arxiv.org/html/2408.15150v1",
+    "primary_location": "TableII; SectionsIV-B andV-B",
+    "original_tool_status_reference": "turn378453256view0"
+  },
+  {
+    "operator": "NEI",
+    "target_brief": "learning exposure",
+    "implemented_in_original_tool": true,
+    "connect4_status": "selected_executed",
+    "connect4_audit": "Half-update exact original learning prefix:128 versus256updates, same initialization and stream; retained milestone reuse only with proven identity.",
+    "source_refs": [
+      "native_assets.py:69-98",
+      "training.py:30-98",
+      "training.py:459-488",
+      "docs/native_sources.md:37-45"
+    ],
+    "primary_url": "https://arxiv.org/html/2408.15150v1",
+    "primary_location": "TableII; SectionsIV-B andV-B",
+    "original_tool_status_reference": "turn378453256view0"
+  },
+  {
+    "operator": "NRS",
+    "target_brief": "fixed initial state",
+    "implemented_in_original_tool": false,
+    "connect4_status": "potential_target_not_selected",
+    "connect4_audit": "Reachable opening sampler exists; no deterministic-start mutation is evaluated.",
+    "source_refs": [
+      "native_assets.py:69-98",
+      "training.py:30-98",
+      "training.py:459-488",
+      "docs/native_sources.md:37-45"
+    ],
+    "primary_url": "https://arxiv.org/html/2408.15150v1",
+    "primary_location": "TableII; SectionsIV-B andV-B",
+    "original_tool_status_reference": "turn378453256view0"
+  },
+  {
+    "operator": "MNA",
+    "target_brief": "action normalization",
+    "implemented_in_original_tool": false,
+    "connect4_status": "mechanism_mismatch",
+    "connect4_audit": "Actions are categorical legal columns, not normalized continuous controls.",
+    "source_refs": [
+      "native_assets.py:69-98",
+      "training.py:30-98",
+      "training.py:459-488",
+      "docs/native_sources.md:37-45"
+    ],
+    "primary_url": "https://arxiv.org/html/2408.15150v1",
+    "primary_location": "TableII; SectionsIV-B andV-B",
+    "original_tool_status_reference": "turn378453256view0"
+  },
+  {
+    "operator": "MNO",
+    "target_brief": "observation normalization",
+    "implemented_in_original_tool": false,
+    "connect4_status": "not_implemented_or_validated",
+    "connect4_audit": "Contract is absolute board planes. No source-equivalent observation-normalization-removal mutation is established or evaluated.",
+    "source_refs": [
+      "native_assets.py:69-98",
+      "training.py:30-98",
+      "training.py:459-488",
+      "docs/native_sources.md:37-45"
+    ],
+    "primary_url": "https://arxiv.org/html/2408.15150v1",
+    "primary_location": "TableII; SectionsIV-B andV-B",
+    "original_tool_status_reference": "turn378453256view0"
+  },
+  {
+    "operator": "SEC",
+    "target_brief": "entropy coefficient",
+    "implemented_in_original_tool": true,
+    "connect4_status": "mechanism_mismatch",
+    "connect4_audit": "No entropy-regularized learner objective in this configuration.",
+    "source_refs": [
+      "native_assets.py:69-98",
+      "training.py:30-98",
+      "training.py:459-488",
+      "docs/native_sources.md:37-45"
+    ],
+    "primary_url": "https://arxiv.org/html/2408.15150v1",
+    "primary_location": "TableII; SectionsIV-B andV-B",
+    "original_tool_status_reference": "turn378453256view0"
+  },
+  {
+    "operator": "SNU",
+    "target_brief": "update frequency",
+    "implemented_in_original_tool": true,
+    "connect4_status": "potential_target_not_selected",
+    "connect4_audit": "updates_per_selfplay exists, but no source-mapped SNU mutant was selected/evaluated.",
+    "source_refs": [
+      "native_assets.py:69-98",
+      "training.py:30-98",
+      "training.py:459-488",
+      "docs/native_sources.md:37-45"
+    ],
+    "primary_url": "https://arxiv.org/html/2408.15150v1",
+    "primary_location": "TableII; SectionsIV-B andV-B",
+    "original_tool_status_reference": "turn378453256view0"
+  },
+  {
+    "operator": "SPV",
+    "target_brief": "Polyak averaging",
+    "implemented_in_original_tool": true,
+    "connect4_status": "mechanism_mismatch",
+    "connect4_audit": "No Polyak target-network update in this learner.",
+    "source_refs": [
+      "native_assets.py:69-98",
+      "training.py:30-98",
+      "training.py:459-488",
+      "docs/native_sources.md:37-45"
+    ],
+    "primary_url": "https://arxiv.org/html/2408.15150v1",
+    "primary_location": "TableII; SectionsIV-B andV-B",
+    "original_tool_status_reference": "turn378453256view0"
+  },
+  {
+    "operator": "SBS",
+    "target_brief": "replay capacity",
+    "implemented_in_original_tool": false,
+    "connect4_status": "potential_target_not_selected",
+    "connect4_audit": "replay_capacity exists; no SBS training mutant is in the evaluated panel.",
+    "source_refs": [
+      "native_assets.py:69-98",
+      "training.py:30-98",
+      "training.py:459-488",
+      "docs/native_sources.md:37-45"
+    ],
+    "primary_url": "https://arxiv.org/html/2408.15150v1",
+    "primary_location": "TableII; SectionsIV-B andV-B",
+    "original_tool_status_reference": "turn378453256view0"
+  },
+  {
+    "operator": "SMR",
+    "target_brief": "epsilon floor",
+    "implemented_in_original_tool": true,
+    "connect4_status": "mechanism_mismatch",
+    "connect4_audit": "No epsilon-greedy floor; search noise/temperature is not a substitute.",
+    "source_refs": [
+      "native_assets.py:69-98",
+      "training.py:30-98",
+      "training.py:459-488",
+      "docs/native_sources.md:37-45"
+    ],
+    "primary_url": "https://arxiv.org/html/2408.15150v1",
+    "primary_location": "TableII; SectionsIV-B andV-B",
+    "original_tool_status_reference": "turn378453256view0"
+  },
+  {
+    "operator": "SER",
+    "target_brief": "exploration rate",
+    "implemented_in_original_tool": false,
+    "connect4_status": "not_implemented_or_validated",
+    "connect4_audit": "No source-equivalent exploration-rate mutation evaluated; changing MCTS temperature/noise would require a separately identified mapping.",
+    "source_refs": [
+      "native_assets.py:69-98",
+      "training.py:30-98",
+      "training.py:459-488",
+      "docs/native_sources.md:37-45"
+    ],
+    "primary_url": "https://arxiv.org/html/2408.15150v1",
+    "primary_location": "TableII; SectionsIV-B andV-B",
+    "original_tool_status_reference": "turn378453256view0"
+  }
+]

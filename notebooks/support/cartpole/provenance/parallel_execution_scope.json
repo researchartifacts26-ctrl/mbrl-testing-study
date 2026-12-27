@@ -1,0 +1,27 @@
+{
+  "public_execution": "original tester coordinator and serial native evaluator",
+  "recorded_parallel_execution": "native held-out evaluation, at most four workers",
+  "recorded_parallel_entry_point": "CartPole_A6_Fresh_Runtime_Resume_v1.zip/resume_driver.py:run",
+  "original_extension_entry_point": "historical_a6_bundle/native_extension.py:install",
+  "source_archive_sha256": "48c5418a4814e452560d390f2b12558916056ced5069bc7e8c26a4462b7603fb",
+  "original_guarded_root": "/content/drive/MyDrive/mbrl-testing-revision/muzero_cartpole/muzero_cartpole_neural_reuse_v3",
+  "required_interrupted_invocation": "a6c4cc51f78e4548b72f4bf9ebc610bc",
+  "required_active_state_sha256": "dba070ad4da63319bc509492e97fa3b4e64d512f94b23b5eceee95e30340ad5d",
+  "required_active_state_bytes": 586,
+  "required_historical_state": [
+    "exact interrupted active_session.json and old VM identity",
+    "complete original tester barrier",
+    "original native journal and checkpoint tail",
+    "native trained checkpoints and cached evaluation artifacts",
+    "original immutable admission proof chain"
+  ],
+  "availability": "The compact publication export omits the historical native binary/resume state. The old interrupted active-state precondition was superseded by the final invocation.",
+  "fresh_parallel_entry_point_supplied": false,
+  "fresh_serial_path_scientific_source_unchanged": true,
+  "new_parallel_scheduler_created": false,
+  "historical_guards_modified": false,
+  "recorded_timing_reproduced_from": "saved CSV records through N08",
+  "timing_limit": "A fresh serial native run does not reproduce the recorded parallel makespan.",
+  "source_composition_receipt": "cartpole_runtime_source_composition.json",
+  "recorded_parallel_receipt": "native_parallel_closed.json"
+}

@@ -1,0 +1,23 @@
+{
+  "status": "all_selected_table_cells_match",
+  "table_counts": {
+    "R55": 30,
+    "R56": 72,
+    "R65": 32,
+    "R66": 28,
+    "R67": 4,
+    "R69": 32
+  },
+  "checked_cells_or_components": 198,
+  "matching_cells_or_components": 198,
+  "mismatched_cells_or_components": 0,
+  "reference": "supplementary/Online_Resource_2_Detailed_Results.pdf, pages 29, 34, 35 and 36",
+  "reference_scope": "Manually transcribed validation targets, visually checked against final PDF; no target is used to compute output values.",
+  "rank_scope": "Includes all 72 displayed positions and absence/qualification cells; ties, FR-only and absent outcomes remain distinct.",
+  "timing_scope": "Original timer domains and available-run denominators retained; quantiles and ratio values come from original regenerated figure-cost calculations.",
+  "new_inference": false,
+  "new_experiments": false,
+  "public_check_file": "cell_checks.csv",
+  "public_table_file": "table_checks.csv",
+  "public_source_manifest": "source_manifest.csv"
+}

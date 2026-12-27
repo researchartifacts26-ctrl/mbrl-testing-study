@@ -1,0 +1,19 @@
+row,column,value,numerator,denominator,status,reason,missing_code,missing_reason_category
+low_return,QD-Testing,70.61333333333333,10592,15000,OBSERVED,Injected-fault conditions only; pooled descriptive symptom fraction,,available
+low_return,MDPFuzz,76.24165554072096,11421,14980,OBSERVED,Injected-fault conditions only; pooled descriptive symptom fraction,,available
+low_return,CureFuzz,64.34666666666666,9652,15000,OBSERVED,Injected-fault conditions only; pooled descriptive symptom fraction,,available
+low_return,Indago,93.49333333333334,14024,15000,OBSERVED,Injected-fault conditions only; pooled descriptive symptom fraction,,available
+low_return,GMBT,51.306666666666665,7696,15000,OBSERVED,Injected-fault conditions only; pooled descriptive symptom fraction,,available
+low_return,STARLA,,,,UNAVAILABLE,Outside common symptom cohort,OUT,UNAVAILABLE
+low_return,NR-RL,,,,UNAVAILABLE,Outside common symptom cohort,OUT,UNAVAILABLE
+low_return,pi-Fuzz,,,,UNAVAILABLE,Outside common symptom cohort,OUT,UNAVAILABLE
+low_return,SBF,,,,UNAVAILABLE,Outside common symptom cohort,OUT,UNAVAILABLE
+low_return,MDPMorph,51.36666666666667,7705,15000,OBSERVED,Injected-fault conditions only; pooled descriptive symptom fraction,,available
+low_return,DLBT,,,,UNAVAILABLE,Outside common symptom cohort,OUT,UNAVAILABLE
+low_return,AdaStop,,,,UNAVAILABLE,Outside common symptom cohort,OUT,UNAVAILABLE
+low_return,CUSUM-RL,,,,UNAVAILABLE,Outside common symptom cohort,OUT,UNAVAILABLE
+low_return,F-Oracle,,,,UNAVAILABLE,Outside common symptom cohort,OUT,UNAVAILABLE
+low_return,AlphaTest,,,,UNAVAILABLE,Outside common symptom cohort,OUT,UNAVAILABLE
+low_return,RLMutation,,,,UNAVAILABLE,Outside common symptom cohort,OUT,UNAVAILABLE
+low_return,μPRL,,,,UNAVAILABLE,Outside common symptom cohort,OUT,UNAVAILABLE
+low_return,FS,50.53333333333333,7580,15000,OBSERVED,Injected-fault conditions only; pooled descriptive symptom fraction,,available

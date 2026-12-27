@@ -1,0 +1,16 @@
+{
+  "original_receipt_sha256": "b31d8bca6a2cd1629e0f3e98a370213bfec213560db3fa0578b0743ec08992c2",
+  "path_normalization": "Absolute review paths use {repo}, {analysis_output} and {review_workspace}; numerical values and original input/output identities are unchanged.",
+  "receipt": {
+    "status": "verified",
+    "primary_occurrences": 25000,
+    "jobs": 50,
+    "matched_saved_references": 15000,
+    "overlap_comparisons_unchanged": 40,
+    "payload_seed_and_order_gap_closed": true,
+    "original_clean_trajectory_bytes_rechecked": false,
+    "policy_executions": 0,
+    "current_table_updates": "Evidence-status labels and verified STARLA positional matches only; original overlap and outcome statistics unchanged.",
+    "scope": "Later exported saved payloads resolve the earlier STARLA input/seed/order qualification. Original clean trajectories remain outside this audit."
+  }
+}

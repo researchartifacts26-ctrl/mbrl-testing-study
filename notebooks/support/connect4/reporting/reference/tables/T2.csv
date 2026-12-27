@@ -1,0 +1,11 @@
+setting,value
+Board and legal actions,6 rows by 7 columns; gravity; alternating +1/-1 players; four aligned stones wins; natural maximum 42 moves; integer legal columns 0..6; illegal selections separately classified; no nearest-action projection
+Input and tested player,"reachable nonterminal setup prefix, canonical identity based on board and side-to-play; side to play at setup, not necessarily first player"
+Primary opponent,"immediate win, else choose safe action against immediate opponent win, else center preference; seeded uniform tie breaks"
+Input encoding,"three absolute-player planes, training contract row 0 at bottom; canonical simulator board uses top-origin rows and flips for network input"
+Frozen network,"{""action_space"": 7, ""blocks"": 3, ""channels"": 64, ""downsample"": false, ""fc_policy_layers"": [64], ""fc_reward_layers"": [64], ""fc_value_layers"": [64], ""observation_shape"": [3, 6, 7], ""reduced_channels_policy"": 4, ""reduced_channels_reward"": 2, ""reduced_channels_value"": 2, ""stacked_observations"": 0, ""support_size"": 10}"
+Evaluation planner,repaired_mcts_v1; 50 simulations; constant PUCT c=1.25; discount 1.0; root noise False
+Randomness,Tree ties: seeded uniform. Final visits: numpy argmax (first maximum); do not conflate with tree selection ties. separate keyed controller/opponent turn streams; matching uses declared common keys
+Primary outcome,loss OR illegal action; draw is not task failure
+Main testing budget,"Allocated physical cap 500; prefixes [300, 500]. Actual games and role denominators are recorded separately."
+Repetitions / native learning,"Tester labels [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]; native population blocks 5. 256 updates / 256 games / 1800 cooperative seconds per declared continuation; fresh optimizer and replay, fixed tactical calibration/criteria; this is additional learning, not original historical training reconstruction."

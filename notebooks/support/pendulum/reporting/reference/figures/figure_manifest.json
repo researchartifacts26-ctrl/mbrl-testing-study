@@ -1,0 +1,548 @@
+[
+  {
+    "caption": "Unweighted mean per-run FR. Native/scoped framework slots remain visible as unavailable. This is not an eighteen-framework ranking or detector-accuracy comparison. Unweighted mean of complete eligible tester-run task-failure fractions, in percent. The declared primary Pendulum oracle is base task return <= -300 over a full 200-step episode. All 18 framework slots remain visible; native-only, mixed-role or otherwise ineligible measurements are not inserted into the common comparison. Numerators and denominators in the source CSV retain pooled bookkeeping counts, not the denominator of the unweighted mean. Tester repetitions are conditional on the saved subject, not independently trained agents. This is not an 18-way ranking. Missingness codes distinguish unavailable or outside-scope cells from observed zero.",
+    "column_order": [
+      "QD-Testing",
+      "MDPFuzz",
+      "CureFuzz",
+      "Indago",
+      "GMBT",
+      "STARLA",
+      "NR-RL",
+      "pi-Fuzz",
+      "SBF",
+      "MDPMorph",
+      "DLBT",
+      "AdaStop",
+      "CUSUM-RL",
+      "F-Oracle",
+      "AlphaTest",
+      "RLMutation",
+      "μPRL",
+      "FS"
+    ],
+    "data_file": "F1_pets_common_outcomes.csv",
+    "data_sha256": "715a02412c0427048efb25982db33c7d10206512a818c192a7836daca5772b83",
+    "display_cells": 90,
+    "font": "DejaVu Sans regular 8 pt; dense cell labels 7 pt",
+    "framework_order": [
+      "QD-Testing",
+      "MDPFuzz",
+      "CureFuzz",
+      "Indago",
+      "GMBT",
+      "STARLA",
+      "NR-RL",
+      "pi-Fuzz",
+      "SBF",
+      "MDPMorph",
+      "DLBT",
+      "AdaStop",
+      "CUSUM-RL",
+      "F-Oracle",
+      "AlphaTest",
+      "RLMutation",
+      "μPRL",
+      "FS"
+    ],
+    "generation": "Typed adapter rows only; no empirical arrays embedded in renderer",
+    "height_inches": 3.2899999999999996,
+    "id": "F1",
+    "missing": "OUT outside common assay | NE not evaluated | UD data unavailable | INC inconclusive",
+    "outputs": {
+      "pdf": {
+        "path": "F1_pets_common_outcomes.pdf",
+        "sha256": "48c8edd6c6473b744c33cc2d6917ae2b013b28989e248a7a80920f72d446985a"
+      },
+      "png": {
+        "path": "F1_pets_common_outcomes.png",
+        "sha256": "26726efcd8edf8b9377453fbe0ad74e26dfad461733a9647858db41a0e7672ca"
+      },
+      "svg": {
+        "path": "F1_pets_common_outcomes.svg",
+        "sha256": "de42b0dc00b785f94640cf0d56dbd17dd91ed6df6bdd77f736a5319945556aa7"
+      }
+    },
+    "png_dpi": 600,
+    "renderer_inserted_missing_cells": 0,
+    "renderer_version": "pets_publication_closure_figures_v2",
+    "row_order": [
+      "clean",
+      "sham",
+      "cem_low_elites",
+      "dyn_delta_0p9",
+      "member_lock_0"
+    ],
+    "scale": [
+      0,
+      100
+    ],
+    "source_reference": "publication adapter figure_data; full inputs in the report manifest",
+    "source_rows": 90,
+    "stem": "F1_pets_common_outcomes",
+    "title": "Common task-failure exposure",
+    "units": "Percent",
+    "width_inches": 7.16
+  },
+  {
+    "caption": "Twelve preselected starts, not 12 independent defects; A/B copies counted once. All 12 saved final-RNG checks match per condition, but the full request/layout checks used for F3 are not part of this panel. Clean/sham have zero internal/action changes and one baseline failure each. Full panel and generated-cohort instrumentation have separate exports. This is not a framework detection matrix or APFD denominator. Twelve fixed starts were chosen before framework outcomes. The same panel is used for three fault recipes; A/B copies of the panel are counted once. Internal changes, action-sequence changes and fault-fail/clean-pass outcomes are separate observations. The saved fixed-panel draw check compares final RNG states, a weaker check than the selected-case request/layout validation in F3. Full traces were not replayed here. This is not framework-specific detection recall or a test-by-distinct-fault matrix. Missingness codes distinguish unavailable or outside-scope cells from observed zero.",
+    "column_order": [
+      "Internal change",
+      "Action divergence",
+      "Fault fail / clean pass"
+    ],
+    "data_file": "F2_pets_fault_observability.csv",
+    "data_sha256": "fd2fb9e304b13426e0ff102307b7f0386b631627d36a5f8ce3c60ff8cba028cb",
+    "display_cells": 9,
+    "font": "DejaVu Sans regular 8 pt; dense cell labels 7 pt",
+    "framework_order": null,
+    "generation": "Typed adapter rows only; no empirical arrays embedded in renderer",
+    "height_inches": 2.55,
+    "id": "F2",
+    "missing": "OUT outside common assay | NE not evaluated | UD data unavailable | INC inconclusive",
+    "outputs": {
+      "pdf": {
+        "path": "F2_pets_fault_observability.pdf",
+        "sha256": "3ec30fb7e379c73f90b5c310177f7176159a1d2adb6e262d8c956561cd1b7ed0"
+      },
+      "png": {
+        "path": "F2_pets_fault_observability.png",
+        "sha256": "66f31cc54d0f832f234e8d3d75ae99d503e6d33cdee17d8e2c40063f1049c87e"
+      },
+      "svg": {
+        "path": "F2_pets_fault_observability.svg",
+        "sha256": "933d233dd13aa25aad797a15b322c1c50d2b5d30cf0a862e67ca2a7f0554f777"
+      }
+    },
+    "png_dpi": 600,
+    "renderer_inserted_missing_cells": 0,
+    "renderer_version": "pets_publication_closure_figures_v2",
+    "row_order": [
+      "cem_low_elites",
+      "dyn_delta_0p9",
+      "member_lock_0"
+    ],
+    "scale": [
+      0,
+      100
+    ],
+    "source_reference": "publication adapter figure_data; full inputs in the report manifest",
+    "source_rows": 9,
+    "stem": "F2_pets_fault_observability",
+    "title": "Independent fixed-input fault observability",
+    "units": "Percent",
+    "width_inches": 7.16
+  },
+  {
+    "caption": "359 recovered terminal summaries and 4,228 cases exactly match compact hash commitments and episode scalar links. Source-recorded initial-state, full-request, before/after RNG and planner-draw checks all pass. Full trace arrays were not replayed here. Cases were selected, not randomly sampled; induced/inherited attribution is restricted to these saved pairs, not full-population sensitivity or detector accuracy. Native/scoped parents remain distinct from the seven-framework common cohort. Fraction of selected saved-matched cases with a fault failure and clean pass. Original terminal summaries record successful initial-state, full-request, RNG and planner-draw checks; field-hash commitments and episode scalar links were reverified. The original full trace arrays were not newly replayed. Attribution applies only to these selected cases, not population sensitivity, detector accuracy or unique-bug counts. Inherited and opposite-direction outcomes remain separate in S4. Missingness codes distinguish unavailable or outside-scope cells from observed zero.",
+    "column_order": [
+      "QD-Testing",
+      "MDPFuzz",
+      "CureFuzz",
+      "Indago",
+      "GMBT",
+      "STARLA",
+      "NR-RL",
+      "pi-Fuzz",
+      "SBF",
+      "MDPMorph",
+      "DLBT",
+      "AdaStop",
+      "CUSUM-RL",
+      "F-Oracle",
+      "AlphaTest",
+      "RLMutation",
+      "μPRL",
+      "FS"
+    ],
+    "data_file": "F3_pets_selected_matched_exposure.csv",
+    "data_sha256": "020e94b049dd37d48aa3fb522df6e749d09df84ed9d4e1d52db2d47b806bc805",
+    "display_cells": 54,
+    "font": "DejaVu Sans regular 8 pt; dense cell labels 7 pt",
+    "framework_order": [
+      "QD-Testing",
+      "MDPFuzz",
+      "CureFuzz",
+      "Indago",
+      "GMBT",
+      "STARLA",
+      "NR-RL",
+      "pi-Fuzz",
+      "SBF",
+      "MDPMorph",
+      "DLBT",
+      "AdaStop",
+      "CUSUM-RL",
+      "F-Oracle",
+      "AlphaTest",
+      "RLMutation",
+      "μPRL",
+      "FS"
+    ],
+    "generation": "Typed adapter rows only; no empirical arrays embedded in renderer",
+    "height_inches": 2.6699999999999995,
+    "id": "F3",
+    "missing": "OUT outside common assay | NE not evaluated | UD data unavailable | INC inconclusive",
+    "outputs": {
+      "pdf": {
+        "path": "F3_pets_selected_matched_exposure.pdf",
+        "sha256": "b3c19f37747e961b628982e1310a975b6e7ef1213225c113615e0118f879913e"
+      },
+      "png": {
+        "path": "F3_pets_selected_matched_exposure.png",
+        "sha256": "82e141581520646885e114f0956d1eb6912c60a427071ba26c78c55caeaced21"
+      },
+      "svg": {
+        "path": "F3_pets_selected_matched_exposure.svg",
+        "sha256": "4301c08722c4bc0cda3845f7e9559caa0bda1add6c1d21d6d26a022069a8e7a0"
+      }
+    },
+    "png_dpi": 600,
+    "renderer_inserted_missing_cells": 0,
+    "renderer_version": "pets_publication_closure_figures_v2",
+    "row_order": [
+      "cem_low_elites",
+      "dyn_delta_0p9",
+      "member_lock_0"
+    ],
+    "scale": [
+      0,
+      100
+    ],
+    "source_reference": "publication adapter figure_data; full inputs in the report manifest",
+    "source_rows": 54,
+    "stem": "F3_pets_selected_matched_exposure",
+    "title": "Selected matched-case failure attribution",
+    "units": "Percent",
+    "width_inches": 7.16
+  },
+  {
+    "caption": "Observable symptoms in the injected-fault common cohort. Normal horizon truncation is excluded; symptom labels are not underlying defects. Recorded observable failure-type fractions for the eligible common cohort under the injected fault conditions. Numerators count the stated label and denominators are the adapter's explicit eligible episode counts. Labels may overlap; neither their sum nor their number is a count of distinct underlying defects. Normal 200-step horizon truncation is administrative context, not itself a failure type. No missing trajectory-based subtype is invented from aggregate returns. Missingness codes distinguish unavailable or outside-scope cells from observed zero.",
+    "column_order": [
+      "QD-Testing",
+      "MDPFuzz",
+      "CureFuzz",
+      "Indago",
+      "GMBT",
+      "STARLA",
+      "NR-RL",
+      "pi-Fuzz",
+      "SBF",
+      "MDPMorph",
+      "DLBT",
+      "AdaStop",
+      "CUSUM-RL",
+      "F-Oracle",
+      "AlphaTest",
+      "RLMutation",
+      "μPRL",
+      "FS"
+    ],
+    "data_file": "SF1_pets_fault_symptoms.csv",
+    "data_sha256": "29dabc317bb47106437b9cc76e30edafa5d3511a2f565046147cffcd513bc79b",
+    "display_cells": 18,
+    "font": "DejaVu Sans regular 8 pt; dense cell labels 7 pt",
+    "framework_order": [
+      "QD-Testing",
+      "MDPFuzz",
+      "CureFuzz",
+      "Indago",
+      "GMBT",
+      "STARLA",
+      "NR-RL",
+      "pi-Fuzz",
+      "SBF",
+      "MDPMorph",
+      "DLBT",
+      "AdaStop",
+      "CUSUM-RL",
+      "F-Oracle",
+      "AlphaTest",
+      "RLMutation",
+      "μPRL",
+      "FS"
+    ],
+    "generation": "Typed adapter rows only; no empirical arrays embedded in renderer",
+    "height_inches": 2.55,
+    "id": "SF1",
+    "missing": "OUT outside common assay | NE not evaluated | UD data unavailable | INC inconclusive",
+    "outputs": {
+      "pdf": {
+        "path": "SF1_pets_fault_symptoms.pdf",
+        "sha256": "de993397ded4a51741deaad607fbde5133506e12803d74dd74410d285afb8102"
+      },
+      "png": {
+        "path": "SF1_pets_fault_symptoms.png",
+        "sha256": "38297eb87563913692b44e8ae514b0bdc775e359928cb4abb6ecaecb88d6a5cd"
+      },
+      "svg": {
+        "path": "SF1_pets_fault_symptoms.svg",
+        "sha256": "811afa754b4c139010e71be1fcae4989316f789b97d53012dee95753bfc6d153"
+      }
+    },
+    "png_dpi": 600,
+    "renderer_inserted_missing_cells": 0,
+    "renderer_version": "pets_publication_closure_figures_v2",
+    "row_order": [
+      "low_return"
+    ],
+    "scale": [
+      0,
+      100
+    ],
+    "source_reference": "publication adapter figure_data; full inputs in the report manifest",
+    "source_rows": 18,
+    "stem": "SF1_pets_fault_symptoms",
+    "title": "Observable failure types under injected faults",
+    "units": "Percent",
+    "width_inches": 7.16
+  },
+  {
+    "caption": "Recorded first-common-failure/censoring and scope status across unit stores. For the common-comparison candidates, separately reverified contiguous per-evaluation scope indices establish one-based committed evaluation-execution counts (S13). Those counts exclude other budget scopes and uncommitted work and are not elapsed time. Restricted or otherwise non-common-eligible stores are not coded as no-failure runs. Exact TTF remains unavailable. Recovered session clocks support 349 recorded-active first-failure observations (S13), not full end-to-end TTF. Common first-failure observation statuses across the selected unit stores. An applicable sequence with no observed failure is distinct from a sequence outside the declared common comparison. An unavailable common endpoint is not a right-censored failure. The supported position-counting convention is defined in S13: eligible-episode ordinals and separately verified recorded charged evaluation counts must not be confused with whole-campaign cost or elapsed time. This status display is not a speed ranking. Missingness codes distinguish unavailable or outside-scope cells from observed zero.",
+    "column_order": [
+      "QD-Testing",
+      "MDPFuzz",
+      "CureFuzz",
+      "Indago",
+      "GMBT",
+      "STARLA",
+      "NR-RL",
+      "pi-Fuzz",
+      "SBF",
+      "MDPMorph",
+      "DLBT",
+      "AdaStop",
+      "CUSUM-RL",
+      "F-Oracle",
+      "AlphaTest",
+      "RLMutation",
+      "μPRL",
+      "FS"
+    ],
+    "data_file": "SF2_pets_first_event_status.csv",
+    "data_sha256": "fec5dba6d7b73ba3f05a301856cfd4f5fc6bdad6c5587abba9c55edd28f735d1",
+    "display_cells": 54,
+    "font": "DejaVu Sans regular 8 pt; dense cell labels 7 pt",
+    "framework_order": [
+      "QD-Testing",
+      "MDPFuzz",
+      "CureFuzz",
+      "Indago",
+      "GMBT",
+      "STARLA",
+      "NR-RL",
+      "pi-Fuzz",
+      "SBF",
+      "MDPMorph",
+      "DLBT",
+      "AdaStop",
+      "CUSUM-RL",
+      "F-Oracle",
+      "AlphaTest",
+      "RLMutation",
+      "μPRL",
+      "FS"
+    ],
+    "generation": "Typed adapter rows only; no empirical arrays embedded in renderer",
+    "height_inches": 2.94,
+    "id": "SF2",
+    "missing": "OUT outside common assay | NE not evaluated | UD data unavailable | INC inconclusive",
+    "outputs": {
+      "pdf": {
+        "path": "SF2_pets_first_event_status.pdf",
+        "sha256": "474282a6a65e1a0730998be5a8c57110d03fcd410b8c4797683d5057c6008918"
+      },
+      "png": {
+        "path": "SF2_pets_first_event_status.png",
+        "sha256": "2f461d86d486df4fa47f9ea1d849be27e5ef6e75716dd2979bcdbc21b467a62c"
+      },
+      "svg": {
+        "path": "SF2_pets_first_event_status.svg",
+        "sha256": "601d73d113dc233d703d1362bdd5ad9da163b4a21804abd8cd4340ed8c4a524c"
+      }
+    },
+    "png_dpi": 600,
+    "renderer_inserted_missing_cells": 0,
+    "renderer_version": "pets_publication_closure_figures_v2",
+    "row_order": [
+      "Observed common failure",
+      "No failure in eligible sequence",
+      "Not common-comparison eligible"
+    ],
+    "scale": [
+      0,
+      100
+    ],
+    "source_reference": "publication adapter figure_data; full inputs in the report manifest",
+    "source_rows": 54,
+    "stem": "SF2_pets_first_event_status",
+    "title": "Common first-failure observation status",
+    "units": "Percent",
+    "width_inches": 7.16
+  },
+  {
+    "caption": "332 closed active clocks, 349 first-failure clocks without prior tail, 11 mixed-runtime runs; overlapping indicators across the 350 common runs. Not a speed ranking. Coverage of recovered common-run session clocks, not a speed ranking. Closed recorded active clocks and first-failure clocks without a prior missing tail are distinct, overlapping indicators. A later interruption may leave first-failure time observed but total active time incomplete. Mixed-hardware runs remain in descriptive results. No clock is relabelled as complete end-to-end framework cost. Missingness codes distinguish unavailable or outside-scope cells from observed zero.",
+    "column_order": [
+      "QD-Testing",
+      "MDPFuzz",
+      "CureFuzz",
+      "Indago",
+      "GMBT",
+      "STARLA",
+      "NR-RL",
+      "pi-Fuzz",
+      "SBF",
+      "MDPMorph",
+      "DLBT",
+      "AdaStop",
+      "CUSUM-RL",
+      "F-Oracle",
+      "AlphaTest",
+      "RLMutation",
+      "μPRL",
+      "FS"
+    ],
+    "data_file": "SF3_pets_timing_coverage.csv",
+    "data_sha256": "9377acb2175d557868370cdee56d217cc09b6e39cc1095eec2f85ca4f8c86400",
+    "display_cells": 54,
+    "font": "DejaVu Sans regular 8 pt; dense cell labels 7 pt",
+    "framework_order": [
+      "QD-Testing",
+      "MDPFuzz",
+      "CureFuzz",
+      "Indago",
+      "GMBT",
+      "STARLA",
+      "NR-RL",
+      "pi-Fuzz",
+      "SBF",
+      "MDPMorph",
+      "DLBT",
+      "AdaStop",
+      "CUSUM-RL",
+      "F-Oracle",
+      "AlphaTest",
+      "RLMutation",
+      "μPRL",
+      "FS"
+    ],
+    "generation": "Typed adapter rows only; no empirical arrays embedded in renderer",
+    "height_inches": 3.06,
+    "id": "SF3",
+    "missing": "OUT outside common assay | NE not evaluated | UD data unavailable | INC inconclusive",
+    "outputs": {
+      "pdf": {
+        "path": "SF3_pets_timing_coverage.pdf",
+        "sha256": "b8f33c13b668a3a4b451354e005c407aaed962e8eef9a78add3c4868aa729a1f"
+      },
+      "png": {
+        "path": "SF3_pets_timing_coverage.png",
+        "sha256": "7106d058bab92feb6805611432dab5528a98cfc75d88ba037080f1d3485b8d4e"
+      },
+      "svg": {
+        "path": "SF3_pets_timing_coverage.svg",
+        "sha256": "d50d2f1500d261b0797c31a2ff7ee214674a82498289207f5ff4fb4c402842c7"
+      }
+    },
+    "png_dpi": 600,
+    "renderer_inserted_missing_cells": 0,
+    "renderer_version": "pets_publication_closure_figures_v2",
+    "row_order": [
+      "Closed active clock",
+      "First clock without prior tail",
+      "Mixed runtime"
+    ],
+    "scale": [
+      0,
+      100
+    ],
+    "source_reference": "publication adapter figure_data; full inputs in the report manifest",
+    "source_rows": 54,
+    "stem": "SF3_pets_timing_coverage",
+    "title": "Recorded timing-field coverage",
+    "units": "Percent",
+    "width_inches": 7.16
+  },
+  {
+    "caption": "Clean/sham task symptoms, never detector false positives. Observable common failure-type fractions for clean and sham conditions using the same definition and eligible episode denominator convention as SF1. Clean or sham task failure is not a detector false positive. Low return is a behavioral endpoint, not evidence of a unique implementation bug. Normal horizon truncation is not a failure type; missing labels are not filled with zero. Missingness codes distinguish unavailable or outside-scope cells from observed zero.",
+    "column_order": [
+      "QD-Testing",
+      "MDPFuzz",
+      "CureFuzz",
+      "Indago",
+      "GMBT",
+      "STARLA",
+      "NR-RL",
+      "pi-Fuzz",
+      "SBF",
+      "MDPMorph",
+      "DLBT",
+      "AdaStop",
+      "CUSUM-RL",
+      "F-Oracle",
+      "AlphaTest",
+      "RLMutation",
+      "μPRL",
+      "FS"
+    ],
+    "data_file": "SF4_pets_clean_sham_symptoms.csv",
+    "data_sha256": "cf63321646f49d2eb5ad90904f6d73eba9bcfe9be63903a69e506c57346a54b8",
+    "display_cells": 36,
+    "font": "DejaVu Sans regular 8 pt; dense cell labels 7 pt",
+    "framework_order": [
+      "QD-Testing",
+      "MDPFuzz",
+      "CureFuzz",
+      "Indago",
+      "GMBT",
+      "STARLA",
+      "NR-RL",
+      "pi-Fuzz",
+      "SBF",
+      "MDPMorph",
+      "DLBT",
+      "AdaStop",
+      "CUSUM-RL",
+      "F-Oracle",
+      "AlphaTest",
+      "RLMutation",
+      "μPRL",
+      "FS"
+    ],
+    "generation": "Typed adapter rows only; no empirical arrays embedded in renderer",
+    "height_inches": 2.55,
+    "id": "SF4",
+    "missing": "OUT outside common assay | NE not evaluated | UD data unavailable | INC inconclusive",
+    "outputs": {
+      "pdf": {
+        "path": "SF4_pets_clean_sham_symptoms.pdf",
+        "sha256": "f1af6128e3603eef246a80be3b8b7bf6f0e30c0067c2342022711794ff4a6e55"
+      },
+      "png": {
+        "path": "SF4_pets_clean_sham_symptoms.png",
+        "sha256": "5c620b08e1cc2b96f8ce2f09f6a497aef3b75a22c499cdf2f1370058946109a1"
+      },
+      "svg": {
+        "path": "SF4_pets_clean_sham_symptoms.svg",
+        "sha256": "a0dab219d830571724da60b2893e27d25b7b60ade4daade813bff8cc0ec521af"
+      }
+    },
+    "png_dpi": 600,
+    "renderer_inserted_missing_cells": 0,
+    "renderer_version": "pets_publication_closure_figures_v2",
+    "row_order": [
+      "clean: low_return",
+      "sham: low_return"
+    ],
+    "scale": [
+      0,
+      100
+    ],
+    "source_reference": "publication adapter figure_data; full inputs in the report manifest",
+    "source_rows": 36,
+    "stem": "SF4_pets_clean_sham_symptoms",
+    "title": "Observable failure types in clean/sham conditions",
+    "units": "Percent",
+    "width_inches": 7.16
+  }
+]

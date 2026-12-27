@@ -1,0 +1,42 @@
+{
+  "table_id": "R105",
+  "published_settings_source": "Online Resource 1 p.21: 10000 resamples, seed 20261222, 95% percentile bootstrap.",
+  "sources": {
+    "observations": {
+      "path": "results/Taxi/drive_matched_run_summary.csv",
+      "sha256": "72d3067162d4482a860b8be7d94ff103ec05657c55004d55347e4de5fa97318d"
+    },
+    "statistics": {
+      "path": "notebooks/support/taxi/source/inferential_statistics.py",
+      "sha256": "65c50017e25d9f3682ad2bf6f97b4a5ca6dd49321d71890193d2df6d986b8472"
+    },
+    "csv_reader": {
+      "path": "notebooks/support/taxi/analysis/recalculate.py",
+      "sha256": "128e6165f8959ea7226cf03bc327b67837011eb35c2d48127c964cc2fbd5b5fa"
+    },
+    "study_config": {
+      "path": "results/Taxi/provenance/study_config.json",
+      "sha256": "b4d83570e4a81175c2c76a0b4bb7ed1d3fe1d99dd3ce421e78b544ded27868d4"
+    },
+    "final_protocol": {
+      "path": "supplementary/Online_Resource_1_Experimental_Settings.pdf",
+      "sha256": "7fb607c60bc8988c315ff87dce921d9729a0185142138c561996c27785d171cc"
+    }
+  },
+  "runtime": {
+    "python": "3.12.16",
+    "numpy": "2.3.5"
+  },
+  "bootstrap_arguments": {
+    "right": null,
+    "paired": false,
+    "n_resamples": 10000,
+    "seed": 20261222,
+    "confidence": 0.95
+  },
+  "call_rule": "Sort numeric run identifiers in ascending order and pass the same seed to each original-helper call; it creates a fresh default_rng for each call.",
+  "analysis_unit": "One newly failing fraction per eligible repetition; no episode resampling or pooled rate substitution.",
+  "constant_sample_rule": "Preserve the observed constant rate descriptively with no confidence interval.",
+  "historical_final_caller_retrieved": false,
+  "call_scope": "This explicit reproducible invocation is the single fixed call assessed by the Taxi R105 compatibility review; it is not claimed to recover the historical RNG state."
+}

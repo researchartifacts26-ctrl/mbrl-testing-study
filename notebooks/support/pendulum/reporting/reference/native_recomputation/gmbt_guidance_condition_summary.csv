@@ -1,0 +1,6 @@
+﻿condition,runs,joint_updates_min,joint_updates_max,joint_updates_total,joint_updates_mean,nonzero_novelty_updates_min,nonzero_novelty_updates_max,nonzero_novelty_updates_total,nonzero_novelty_updates_mean,generated_after_nonzero_guidance_min,generated_after_nonzero_guidance_max,generated_after_nonzero_guidance_total,generated_after_nonzero_guidance_mean
+cem_low_elites,10,7,7,70,7.0,7,7,70,7.0,212,212,2120,212.0
+clean,10,7,7,70,7.0,6,7,66,6.6,212,212,2120,212.0
+dyn_delta_0p9,10,7,7,70,7.0,3,7,62,6.2,212,212,2120,212.0
+member_lock_0,10,7,7,70,7.0,4,7,52,5.2,212,212,2120,212.0
+sham,10,7,7,70,7.0,5,7,62,6.2,212,212,2120,212.0

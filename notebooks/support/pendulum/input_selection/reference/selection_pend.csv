@@ -1,0 +1,29 @@
+condition,framework,runs,mean_overlap_pct,identical_sets,only_clean,only_compared
+sham,QD-Testing,10,0.00,0/10,500.0,500.0
+sham,Indago,10,"1.42 [1.15, 2.33]",0/10,123.9,126.4
+sham,MDPFuzz,8,0.00,0/8,499.0,499.0
+sham,GMBT,10,0.00,0/10,500.0,500.0
+sham,CureFuzz,10,0.00,0/10,500.0,500.0
+sham,FS,10,0.00,0/10,500.0,500.0
+sham,MDPMorph,10,0.00,0/10,400.0,400.0
+cem_low_elites,QD-Testing,10,0.00,0/10,500.0,500.0
+cem_low_elites,Indago,10,"1.45 [1.18, 1.75]",0/10,124.0,114.0
+cem_low_elites,MDPFuzz,4,0.00,0/4,499.2,499.2
+cem_low_elites,GMBT,10,0.00,0/10,500.0,500.0
+cem_low_elites,CureFuzz,10,0.00,0/10,500.0,500.0
+cem_low_elites,FS,10,0.00,0/10,500.0,500.0
+cem_low_elites,MDPMorph,10,0.00,0/10,400.0,400.0
+dyn_delta_0p9,QD-Testing,10,0.00,0/10,500.0,500.0
+dyn_delta_0p9,Indago,10,"1.28 [1.10, 1.57]",0/10,124.2,130.9
+dyn_delta_0p9,MDPFuzz,6,0.00,0/6,499.0,499.0
+dyn_delta_0p9,GMBT,10,0.00,0/10,500.0,500.0
+dyn_delta_0p9,CureFuzz,10,0.00,0/10,500.0,500.0
+dyn_delta_0p9,FS,10,0.00,0/10,500.0,500.0
+dyn_delta_0p9,MDPMorph,10,0.00,0/10,400.0,400.0
+member_lock_0,QD-Testing,10,0.00,0/10,500.0,500.0
+member_lock_0,Indago,10,"1.46 [1.06, 2.00]",0/10,123.9,121.2
+member_lock_0,MDPFuzz,6,0.00,0/6,499.0,499.0
+member_lock_0,GMBT,10,0.00,0/10,500.0,500.0
+member_lock_0,CureFuzz,10,0.00,0/10,500.0,500.0
+member_lock_0,FS,10,0.00,0/10,500.0,500.0
+member_lock_0,MDPMorph,10,0.00,0/10,400.0,400.0

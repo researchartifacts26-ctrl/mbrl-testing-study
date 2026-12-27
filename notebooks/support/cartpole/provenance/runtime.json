@@ -1,0 +1,27 @@
+{
+  "python": "3.13.x",
+  "recorded_python_patch": "3.13.16",
+  "numerical_versions": {
+    "torch": "2.14.1+cu130",
+    "numpy": "2.4.6",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.6.1",
+    "aalpy": "2.0.0",
+    "gymnasium": "0.29.1"
+  },
+  "support_dependencies": [
+    "pandas>=2,<4",
+    "matplotlib>=3.7,<4",
+    "threadpoolctl"
+  ],
+  "device": "cpu",
+  "precision": "float32",
+  "torch_threads": 1,
+  "tester_workers": 8,
+  "recorded_native_parallel_workers": 4,
+  "notebook_native_execution": "original serial native evaluator",
+  "original_environment_source": "recorded_environment_setup.py",
+  "historical_runtime_recreated_during_package_preparation": false,
+  "original_parallel_acceleration_provenance": "native_parallel_extension.json",
+  "timing_scope": "Saved recorded timing and new-run timing remain separate."
+}

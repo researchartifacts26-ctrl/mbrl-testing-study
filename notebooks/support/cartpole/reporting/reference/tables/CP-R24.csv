@@ -1,0 +1,5 @@
+Framework,Subsuites,Mean score,Minimum,Maximum
+CureFuzz,10,0.5432,0.4667,0.6315
+GMBT,10,0.6809,0.6338,0.7333
+MDPFuzz,10,0.5981,0.4625,0.8125
+QD-Testing,10,0.6557,0.5583,0.7458

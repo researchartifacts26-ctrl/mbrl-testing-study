@@ -1,0 +1,16 @@
+endpoint,definition,denominator,limit
+Common task failure,crash OR out_of_bounds,known eligible full-reset primary-subject episodes,horizon and return<50 are not substituted physical failures
+Common framework cohort,"CureFuzz, GMBT, Indago, MDPFuzz, MDPMorph, QD-Testing, pi-Fuzz",framework-specific eligible episode counts,"Other native, intervention and training cohorts stay separate"
+Execution completion,saved current head complete flag,830 planned primary units,Completion does not certify native validity
+Common-endpoint completion amendment,complete primary procedure may contribute despite pending independent validation,known complete primary-endpoint runs,frozen head-complete sensitivity retained; no experiment changed
+Cross-framework inference,Mann-Whitney U plus Holm for all eligible pairs in each declared family; Kruskal-Wallis omnibus,10 distinct comparable tester runs per framework,equal repetition numbers do not establish pairing; tests are conditional on shared subject/assets
+Uncertainty,2000-resample percentile bootstrap of run means; run SD,independent tester-run values; at least two,few-run intervals descriptive; no training-population generalization
+Matched task effect,fault fails and exact matched clean run passes,verified within-case matched pairs,"behavioral exposure, not native detector recall; adaptive pairs not independent replicates"
+Native validity,claim-specific prerequisites and aligned reference evidence,conclusive native decision units after shared-asset/sequential-look handling,clean/sham labels alone do not establish an independent negative
+First task failure,first eligible failure located in all physical method attempts,verified chronological physical follow-up,unknown earlier attempts make exact TTF unresolved
+Censoring,no failure by known complete follow-up boundary,complete known eligible follow-up,interrupted/inapplicable follow-up is not a zero-time censored observation
+Cost,parent invocation and child execution/native-training views,measured timer coverage and unique training identities,do not add overlapping timers; unknown or lost work is not zero
+Failure diversity,observable crash/out-of-bounds labels and declared behavioral groups,eligible episodes/runs with available fields,not distinct root causes; labels may overlap
+Budget sensitivity,saved physical prefixes at 300 and 500,actual reached prefix of same frozen run,not a separately configured 300-budget method or independent run
+APFD / APFD-time,requires fixed independently justified fault catalogue and ordered test-fault mapping,not supplied,unavailable; failure rate is not APFD
+Combined configuration analysis,requires compatible completed per-configuration contributions,only LunarLander is handled here,deferred; no combined seven-configuration Results/Discussion

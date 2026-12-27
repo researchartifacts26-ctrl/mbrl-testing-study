@@ -1,0 +1,3 @@
+relation,mechanism,limit
+MR4,same-input same-per-pair-seed state-trajectory repeatability,MR1–MR3 not run; declared fixed pair_policy_seed173 is not read by the executed function
+MR5,same-input same-per-pair-seed reward-trajectory repeatability,repeatability does not establish task correctness; no new relations added

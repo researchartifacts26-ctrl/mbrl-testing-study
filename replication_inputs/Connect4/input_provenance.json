@@ -1,0 +1,35 @@
+{
+  "configuration": "MuZero–Connect4",
+  "scope": "Previously executed revised subject and immutable calibration/preparation inputs.",
+  "original_scientific_source": "notebooks/support/connect4/source_manifest.json",
+  "files": 1562,
+  "bytes": 78746993,
+  "file_manifest": "input_files.csv",
+  "file_manifest_sha256": "155579c4bb2a5fd4024ff99f6ac0f266ab99d9fe0404d67415b41b8257967d3f",
+  "recorded_subject_sha256": "e48f4b7f43cda6e3795612fcc139910134cd4aad2bb5b82b78e701e9c2349fba",
+  "native_training_instance_id": "training_461460ce647e583339dc16df4925f2f01cf5c81694a526eeb0239a1ab5b8edea",
+  "starla_conditions": 5,
+  "starla_games": 1280,
+  "native_episode_records": 256,
+  "original_calibration_plan_and_record_digests_verified": true,
+  "original_bytes_preserved": true,
+  "weights_loaded": false,
+  "experiments_rerun": false,
+  "optional_historical_checkpoint": {
+    "path": "checkpoints/checkpoint_00000047.pt",
+    "sha256": "e2f57756fe95e564d080d32ab9d37309a24cb7fef6bce3a98769d5b96f780061",
+    "included": false,
+    "reason": "The original lean asset verifier does not read the final optimizer/replay checkpoint. The required update-128 milestone is included."
+  },
+  "license_notice": "Original file ownership and any supplied license conditions remain unchanged. The bundled MuZero source license is retained in notebooks/support/connect4/source.zip at MuZero_Connect4_Complete_Package/muzero_study/vendor/MUZERO_GENERAL_LICENSE. These input archives did not include a separate dataset/model license.",
+  "aliases": [
+    {
+      "recorded_path": "/content/drive/MyDrive/mbrl-testing-revision/artifacts/muzero_connect4/native_learning/training_461460ce647e583339dc16df4925f2f01cf5c81694a526eeb0239a1ab5b8edea",
+      "local_path": "native_assets/training_461460ce647e583339dc16df4925f2f01cf5c81694a526eeb0239a1ab5b8edea"
+    },
+    {
+      "recorded_path": "/content/drive/MyDrive/mbrl-testing-revision/muzero_connect4/muzero_connect4_recovered64_20250723_182826_v1/native_prerequisites",
+      "local_path": "native_prerequisites"
+    }
+  ]
+}

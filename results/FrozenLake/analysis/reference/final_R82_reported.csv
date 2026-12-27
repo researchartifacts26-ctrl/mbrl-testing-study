@@ -1,0 +1,11 @@
+framework,failure_type,count,mean_rate_percent,reported_ci_low_percent,reported_ci_high_percent,source,table,page
+QD-Testing,hole_entry,4100,82.0,73.6,90.04,Online_Resource_2_Detailed_Results(1).pdf,R82,43
+QD-Testing,horizon_exhaustion,420,8.4,2.0,16.38,Online_Resource_2_Detailed_Results(1).pdf,R82,43
+Indago,hole_entry,4678,93.56,91.56,95.52,Online_Resource_2_Detailed_Results(1).pdf,R82,43
+Indago,horizon_exhaustion,230,4.6,3.24,5.98,Online_Resource_2_Detailed_Results(1).pdf,R82,43
+MDPFuzz,hole_entry,2576,51.52,38.28,66.16,Online_Resource_2_Detailed_Results(1).pdf,R82,43
+MDPFuzz,horizon_exhaustion,360,7.2,1.44,14.62,Online_Resource_2_Detailed_Results(1).pdf,R82,43
+GMBT,hole_entry,3584,71.68,69.22,74.12,Online_Resource_2_Detailed_Results(1).pdf,R82,43
+GMBT,horizon_exhaustion,788,15.76,14.3,17.26,Online_Resource_2_Detailed_Results(1).pdf,R82,43
+CureFuzz,hole_entry,3266,65.32,62.76,68.06,Online_Resource_2_Detailed_Results(1).pdf,R82,43
+CureFuzz,horizon_exhaustion,861,17.22,15.06,19.4,Online_Resource_2_Detailed_Results(1).pdf,R82,43

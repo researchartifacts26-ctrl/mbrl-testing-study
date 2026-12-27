@@ -1,0 +1,55 @@
+row,column,value,numerator,denominator,status,reason,missing_code,missing_reason_category
+Closed active clock,QD-Testing,96.0,48,50,OBSERVED,"Common-run clock coverage, not complete end-to-end cost",,available
+Closed active clock,MDPFuzz,94.0,47,50,OBSERVED,"Common-run clock coverage, not complete end-to-end cost",,available
+Closed active clock,CureFuzz,96.0,48,50,OBSERVED,"Common-run clock coverage, not complete end-to-end cost",,available
+Closed active clock,Indago,94.0,47,50,OBSERVED,"Common-run clock coverage, not complete end-to-end cost",,available
+Closed active clock,GMBT,94.0,47,50,OBSERVED,"Common-run clock coverage, not complete end-to-end cost",,available
+Closed active clock,STARLA,,,,outside_common,"Common-run clock coverage, not complete end-to-end cost",OUT,outside_common
+Closed active clock,NR-RL,,,,outside_common,"Common-run clock coverage, not complete end-to-end cost",OUT,outside_common
+Closed active clock,pi-Fuzz,,,,outside_common,"Common-run clock coverage, not complete end-to-end cost",OUT,outside_common
+Closed active clock,SBF,,,,outside_common,"Common-run clock coverage, not complete end-to-end cost",OUT,outside_common
+Closed active clock,MDPMorph,96.0,48,50,OBSERVED,"Common-run clock coverage, not complete end-to-end cost",,available
+Closed active clock,DLBT,,,,outside_common,"Common-run clock coverage, not complete end-to-end cost",OUT,outside_common
+Closed active clock,AdaStop,,,,outside_common,"Common-run clock coverage, not complete end-to-end cost",OUT,outside_common
+Closed active clock,CUSUM-RL,,,,outside_common,"Common-run clock coverage, not complete end-to-end cost",OUT,outside_common
+Closed active clock,F-Oracle,,,,outside_common,"Common-run clock coverage, not complete end-to-end cost",OUT,outside_common
+Closed active clock,AlphaTest,,,,outside_common,"Common-run clock coverage, not complete end-to-end cost",OUT,outside_common
+Closed active clock,RLMutation,,,,outside_common,"Common-run clock coverage, not complete end-to-end cost",OUT,outside_common
+Closed active clock,μPRL,,,,outside_common,"Common-run clock coverage, not complete end-to-end cost",OUT,outside_common
+Closed active clock,FS,94.0,47,50,OBSERVED,"Common-run clock coverage, not complete end-to-end cost",,available
+First clock without prior tail,QD-Testing,100.0,50,50,OBSERVED,"Common-run clock coverage, not complete end-to-end cost",,available
+First clock without prior tail,MDPFuzz,100.0,50,50,OBSERVED,"Common-run clock coverage, not complete end-to-end cost",,available
+First clock without prior tail,CureFuzz,100.0,50,50,OBSERVED,"Common-run clock coverage, not complete end-to-end cost",,available
+First clock without prior tail,Indago,100.0,50,50,OBSERVED,"Common-run clock coverage, not complete end-to-end cost",,available
+First clock without prior tail,GMBT,100.0,50,50,OBSERVED,"Common-run clock coverage, not complete end-to-end cost",,available
+First clock without prior tail,STARLA,,,,outside_common,"Common-run clock coverage, not complete end-to-end cost",OUT,outside_common
+First clock without prior tail,NR-RL,,,,outside_common,"Common-run clock coverage, not complete end-to-end cost",OUT,outside_common
+First clock without prior tail,pi-Fuzz,,,,outside_common,"Common-run clock coverage, not complete end-to-end cost",OUT,outside_common
+First clock without prior tail,SBF,,,,outside_common,"Common-run clock coverage, not complete end-to-end cost",OUT,outside_common
+First clock without prior tail,MDPMorph,98.0,49,50,OBSERVED,"Common-run clock coverage, not complete end-to-end cost",,available
+First clock without prior tail,DLBT,,,,outside_common,"Common-run clock coverage, not complete end-to-end cost",OUT,outside_common
+First clock without prior tail,AdaStop,,,,outside_common,"Common-run clock coverage, not complete end-to-end cost",OUT,outside_common
+First clock without prior tail,CUSUM-RL,,,,outside_common,"Common-run clock coverage, not complete end-to-end cost",OUT,outside_common
+First clock without prior tail,F-Oracle,,,,outside_common,"Common-run clock coverage, not complete end-to-end cost",OUT,outside_common
+First clock without prior tail,AlphaTest,,,,outside_common,"Common-run clock coverage, not complete end-to-end cost",OUT,outside_common
+First clock without prior tail,RLMutation,,,,outside_common,"Common-run clock coverage, not complete end-to-end cost",OUT,outside_common
+First clock without prior tail,μPRL,,,,outside_common,"Common-run clock coverage, not complete end-to-end cost",OUT,outside_common
+First clock without prior tail,FS,100.0,50,50,OBSERVED,"Common-run clock coverage, not complete end-to-end cost",,available
+Mixed runtime,QD-Testing,4.0,2,50,OBSERVED,"Common-run clock coverage, not complete end-to-end cost",,available
+Mixed runtime,MDPFuzz,4.0,2,50,OBSERVED,"Common-run clock coverage, not complete end-to-end cost",,available
+Mixed runtime,CureFuzz,2.0,1,50,OBSERVED,"Common-run clock coverage, not complete end-to-end cost",,available
+Mixed runtime,Indago,2.0,1,50,OBSERVED,"Common-run clock coverage, not complete end-to-end cost",,available
+Mixed runtime,GMBT,4.0,2,50,OBSERVED,"Common-run clock coverage, not complete end-to-end cost",,available
+Mixed runtime,STARLA,,,,outside_common,"Common-run clock coverage, not complete end-to-end cost",OUT,outside_common
+Mixed runtime,NR-RL,,,,outside_common,"Common-run clock coverage, not complete end-to-end cost",OUT,outside_common
+Mixed runtime,pi-Fuzz,,,,outside_common,"Common-run clock coverage, not complete end-to-end cost",OUT,outside_common
+Mixed runtime,SBF,,,,outside_common,"Common-run clock coverage, not complete end-to-end cost",OUT,outside_common
+Mixed runtime,MDPMorph,2.0,1,50,OBSERVED,"Common-run clock coverage, not complete end-to-end cost",,available
+Mixed runtime,DLBT,,,,outside_common,"Common-run clock coverage, not complete end-to-end cost",OUT,outside_common
+Mixed runtime,AdaStop,,,,outside_common,"Common-run clock coverage, not complete end-to-end cost",OUT,outside_common
+Mixed runtime,CUSUM-RL,,,,outside_common,"Common-run clock coverage, not complete end-to-end cost",OUT,outside_common
+Mixed runtime,F-Oracle,,,,outside_common,"Common-run clock coverage, not complete end-to-end cost",OUT,outside_common
+Mixed runtime,AlphaTest,,,,outside_common,"Common-run clock coverage, not complete end-to-end cost",OUT,outside_common
+Mixed runtime,RLMutation,,,,outside_common,"Common-run clock coverage, not complete end-to-end cost",OUT,outside_common
+Mixed runtime,μPRL,,,,outside_common,"Common-run clock coverage, not complete end-to-end cost",OUT,outside_common
+Mixed runtime,FS,4.0,2,50,OBSERVED,"Common-run clock coverage, not complete end-to-end cost",,available

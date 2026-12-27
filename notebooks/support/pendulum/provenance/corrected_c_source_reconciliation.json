@@ -1,0 +1,214 @@
+{
+  "execution_identity": {
+    "core_source_id": "31dfafdf8f6ce79f6adce9ce49d54d63d9b90607ec333664d1b9c0268d2c4f83",
+    "evaluation_policy": {
+      "accumulation": "original_float32_order",
+      "action_fallback": "none",
+      "controller_helper_sha256": "6d1c6770c4c89e6cc342c7b8bea994eb635f5d164e755172f7770fe0db674051",
+      "finite_candidate_scores": "bitwise_equality_required_after_recomputation",
+      "finite_population": "frozen_evaluator_returned_unchanged",
+      "frozen_core_source_id": "31dfafdf8f6ce79f6adce9ce49d54d63d9b90607ec333664d1b9c0268d2c4f83",
+      "neural_dtype": "float32",
+      "nonfinite_population": "same_candidates_and_member_recomputed_with_verified_conditional_reward_correction",
+      "numerical_helper_sha256": "e099003115dd5e64a99f17799313532a6b72db76d53ad97141270736c5255fdf",
+      "protocol": "pets_rlmutation_guarded_native_evaluation_v1",
+      "scope": "completed_native_asset_evaluation_only; frozen_learning_unchanged",
+      "state_projection": "none",
+      "unresolved_numerical_values": "preserve_frozen_error"
+    },
+    "execution_id": "c09c3d0ae7f9649114a69da5d2ce8d13343db96e5f03f323f632bc6b4a95135d",
+    "module_hashes": {
+      "PETS_RLMutation_Numerical_Check.py": "e099003115dd5e64a99f17799313532a6b72db76d53ad97141270736c5255fdf",
+      "pets_c_handoff_assets_v1.py": "eb54527fe6062f9a959d56351a2ffceb99d2941946a1d506aa22ceac68db08b1",
+      "pets_c_handoff_population_v1.py": "8497fbf60035d0586a8538dba56acb0933326954c00cae6c0b0034a47a94250f",
+      "pets_c_handoff_v1.py": "6120dfb9e6a52a7fa05b437a02758c098246dff11c5752530179e9252d0103e7",
+      "pets_c_msu_recovery_v1.py": "e02bc5613f674da50b1b68fb11d41e6d82a3ceb52010b9ab206ac0e721e076ef",
+      "pets_parallel.py": "41e1fed01cf30cddc9e2746124b67d7a361d0854563dd13b2a52d20743e2d77f",
+      "pets_rl_c.py": "9e6636f8ec68dfe8cc2a9c3546ea4709420cc533c6c7bfe0ced99162d23faadf",
+      "pets_rl_c_assets.py": "61499f47b9a1d8b99ffcae4537ff7885687ff6f20f0602798a3af7eddf5a6a13",
+      "pets_rl_c_controller.py": "6d1c6770c4c89e6cc342c7b8bea994eb635f5d164e755172f7770fe0db674051",
+      "pets_rl_c_multigpu_v2.py": "f1507fd29b1f0e504fe89a6b5ade8e15d805ccc71d7aed5afb0e2110305b8232",
+      "pets_rlmutation_diagnostic.py": "10ca2c997c954885961cc812fa485e1c3bf0cf72f620326668e3e7f527dd459d"
+    },
+    "policy": {
+      "analysis_and_core_merge": false,
+      "automatic_retry": false,
+      "common_testing_rerun": false,
+      "evaluation": "existing completed-asset conditional reward guard, same neural FP32 computation",
+      "new_block10": "re-evaluate full matched original plus ten FOM baseline suites",
+      "old_blocks_1_9": "foreign completed evidence with verified provenance; no new physical episodes",
+      "old_failure": "retained unchanged; no automatic retry under its failed ID",
+      "old_partial_block10": "retained as predecessor cost/evidence, not imported as new observations",
+      "population": "new verdict identity binds recovery, implementation and foreign evidence",
+      "recovered_MSU": "only block10 logical request maps to separately identified physical recovery asset",
+      "sampling": "retain predecessor population sampling identity for all baseline starts",
+      "schema": "pets_rlmutation_explicit_msu_handoff_v1",
+      "shared_originals": "A-only read-only dependencies; never trained by this handoff",
+      "statistics_and_HOM_selection": "unchanged frozen RLMutation procedure and settings",
+      "timing": "retain actual hardware and predecessor/validation/new-work costs separately; no cross-GPU pooling",
+      "training": "all other missing declared FOM/HOM requests use the unchanged frozen learner"
+    },
+    "predecessor_execution_identity": {
+      "core_source_id": "31dfafdf8f6ce79f6adce9ce49d54d63d9b90607ec333664d1b9c0268d2c4f83",
+      "evaluation_policy": {
+        "accumulation": "original_float32_order",
+        "action_fallback": "none",
+        "controller_helper_sha256": "6d1c6770c4c89e6cc342c7b8bea994eb635f5d164e755172f7770fe0db674051",
+        "finite_candidate_scores": "bitwise_equality_required_after_recomputation",
+        "finite_population": "frozen_evaluator_returned_unchanged",
+        "frozen_core_source_id": "31dfafdf8f6ce79f6adce9ce49d54d63d9b90607ec333664d1b9c0268d2c4f83",
+        "neural_dtype": "float32",
+        "nonfinite_population": "same_candidates_and_member_recomputed_with_verified_conditional_reward_correction",
+        "numerical_helper_sha256": "e099003115dd5e64a99f17799313532a6b72db76d53ad97141270736c5255fdf",
+        "protocol": "pets_rlmutation_guarded_native_evaluation_v1",
+        "scope": "completed_native_asset_evaluation_only; frozen_learning_unchanged",
+        "state_projection": "none",
+        "unresolved_numerical_values": "preserve_frozen_error"
+      },
+      "execution_id": "b0b3d1640f71b8101dc2ff2de7edee5ce6b9daa4f59385a05731a08a2f37d327",
+      "module_hashes": {
+        "asset_broker": "61499f47b9a1d8b99ffcae4537ff7885687ff6f20f0602798a3af7eddf5a6a13",
+        "controller": "6d1c6770c4c89e6cc342c7b8bea994eb635f5d164e755172f7770fe0db674051",
+        "coordinator": "9e6636f8ec68dfe8cc2a9c3546ea4709420cc533c6c7bfe0ced99162d23faadf",
+        "diagnostic_helper": "10ca2c997c954885961cc812fa485e1c3bf0cf72f620326668e3e7f527dd459d",
+        "numerical_diagnostic": "e099003115dd5e64a99f17799313532a6b72db76d53ad97141270736c5255fdf",
+        "parallel_helper": "41e1fed01cf30cddc9e2746124b67d7a361d0854563dd13b2a52d20743e2d77f"
+      },
+      "native_sampling": "unchanged_frozen_RLMutation_population_and_start_generation",
+      "protocol": "pets_rlmutation_separate_corrected_native_execution_v1",
+      "scientific_config_id": "ed0625b39bc06c051cd9356ecdcf23105eaa34aeaa38657b8719c5cdb8d2c82b",
+      "training_policy": "unchanged_frozen_learner; A_owns_shared_originals; C_owns_new_RLMutation_mutants"
+    },
+    "recovery_mapping": {
+      "completion_sha256": "967d88bcd33ad8441fd78e85f34734e8416b3e8dd6ad8ca6d3639989c1d4c82e",
+      "logical_training_instance_id": "e2a3c08769820c8ab0f870151e6e1df632a52b974a6a85ecf2a691af268a599f",
+      "mode": "explicit_variant_alias_not_an_original_asset_replacement",
+      "physical_source_id": "e954bdac55a77c0ae7855a8ef01515b7b10fe346fe57db0980f558dd776653c0",
+      "physical_training_instance_id": "99e4af0df285a3cd36d1e45c3e0edc61f7f4768fbebac9473d5cfe11018ab2e4"
+    },
+    "schema": "pets_rlmutation_explicit_msu_handoff_v1",
+    "scientific_config_id": "ed0625b39bc06c051cd9356ecdcf23105eaa34aeaa38657b8719c5cdb8d2c82b"
+  },
+  "execution_id_recomputed": "c09c3d0ae7f9649114a69da5d2ce8d13343db96e5f03f323f632bc6b4a95135d",
+  "module_checks": [
+    {
+      "name": "PETS_RLMutation_Numerical_Check.py",
+      "sha256": "e099003115dd5e64a99f17799313532a6b72db76d53ad97141270736c5255fdf",
+      "matching_paths": [
+        "source_extract/pendulum_handoff/handoff_review/pets_c_guarded_recovery_inputs/v2/pets_c_multigpu_work/original/modules/PETS_RLMutation_Numerical_Check.py",
+        "source_extract/pendulum_handoff/multigpu_review/pets_c_multigpu_work/original/modules/PETS_RLMutation_Numerical_Check.py",
+        "source_extract/pendulum_handoff/handoff/frozen/PETS_RLMutation_Numerical_Check.py",
+        "source_extract/pendulum_c/PETS_RLMutation_Numerical_Check.py"
+      ],
+      "match": true
+    },
+    {
+      "name": "pets_c_handoff_assets_v1.py",
+      "sha256": "eb54527fe6062f9a959d56351a2ffceb99d2941946a1d506aa22ceac68db08b1",
+      "matching_paths": [
+        "source_extract/pendulum_handoff/handoff/pets_c_handoff_assets_v1.py",
+        "source_extract/pendulum_handoff/handoff_review/pets_c_handoff_work/pets_c_handoff_assets_v1.py"
+      ],
+      "match": true
+    },
+    {
+      "name": "pets_c_handoff_population_v1.py",
+      "sha256": "8497fbf60035d0586a8538dba56acb0933326954c00cae6c0b0034a47a94250f",
+      "matching_paths": [
+        "source_extract/pendulum_handoff/handoff/pets_c_handoff_population_v1.py",
+        "source_extract/pendulum_handoff/handoff_review/pets_c_handoff_work/pets_c_handoff_population_v1.py"
+      ],
+      "match": true
+    },
+    {
+      "name": "pets_c_handoff_v1.py",
+      "sha256": "6120dfb9e6a52a7fa05b437a02758c098246dff11c5752530179e9252d0103e7",
+      "matching_paths": [
+        "source_extract/pendulum_handoff/handoff/pets_c_handoff_v1.py",
+        "source_extract/pendulum_handoff/handoff_review/pets_c_handoff_work/pets_c_handoff_v1.py"
+      ],
+      "match": true
+    },
+    {
+      "name": "pets_c_msu_recovery_v1.py",
+      "sha256": "e02bc5613f674da50b1b68fb11d41e6d82a3ceb52010b9ab206ac0e721e076ef",
+      "matching_paths": [
+        "source_extract/pendulum_handoff/recovery/pets_c_msu_recovery_v1.py",
+        "source_extract/pendulum_handoff/handoff/pets_c_msu_recovery_v1.py",
+        "source_extract/pendulum_handoff/handoff_review/pets_c_guarded_recovery_work/pets_c_msu_recovery_v1.py",
+        "source_extract/pendulum_handoff/recovery_review/pets_c_guarded_recovery_work/pets_c_msu_recovery_v1.py"
+      ],
+      "match": true
+    },
+    {
+      "name": "pets_parallel.py",
+      "sha256": "41e1fed01cf30cddc9e2746124b67d7a361d0854563dd13b2a52d20743e2d77f",
+      "matching_paths": [
+        "source_extract/pendulum_handoff/handoff_review/pets_c_guarded_recovery_inputs/v2/pets_c_multigpu_work/original/modules/pets_parallel.py",
+        "source_extract/pendulum_handoff/recovery/frozen/pets_parallel.py",
+        "source_extract/pendulum_handoff/multigpu_review/pets_c_multigpu_work/original/modules/pets_parallel.py",
+        "source_extract/pendulum_handoff/handoff/frozen/pets_parallel.py",
+        "source_extract/pendulum_handoff/recovery_review/pets_c_guarded_recovery_inputs/v2/pets_c_multigpu_work/original/modules/pets_parallel.py",
+        "source_extract/pendulum_c/pets_parallel.py"
+      ],
+      "match": true
+    },
+    {
+      "name": "pets_rl_c.py",
+      "sha256": "9e6636f8ec68dfe8cc2a9c3546ea4709420cc533c6c7bfe0ced99162d23faadf",
+      "matching_paths": [
+        "source_extract/pendulum_handoff/handoff_review/pets_c_guarded_recovery_inputs/v2/pets_c_multigpu_work/original/modules/pets_rl_c.py",
+        "source_extract/pendulum_handoff/multigpu_review/pets_c_multigpu_work/original/modules/pets_rl_c.py",
+        "source_extract/pendulum_handoff/handoff/frozen/pets_rl_c.py",
+        "source_extract/pendulum_c/pets_rl_c.py"
+      ],
+      "match": true
+    },
+    {
+      "name": "pets_rl_c_assets.py",
+      "sha256": "61499f47b9a1d8b99ffcae4537ff7885687ff6f20f0602798a3af7eddf5a6a13",
+      "matching_paths": [
+        "source_extract/pendulum_handoff/handoff_review/pets_c_guarded_recovery_inputs/v2/pets_c_multigpu_work/original/modules/pets_rl_c_assets.py",
+        "source_extract/pendulum_handoff/multigpu_review/pets_c_multigpu_work/original/modules/pets_rl_c_assets.py",
+        "source_extract/pendulum_handoff/handoff/frozen/pets_rl_c_assets.py",
+        "source_extract/pendulum_c/pets_rl_c_assets.py"
+      ],
+      "match": true
+    },
+    {
+      "name": "pets_rl_c_controller.py",
+      "sha256": "6d1c6770c4c89e6cc342c7b8bea994eb635f5d164e755172f7770fe0db674051",
+      "matching_paths": [
+        "source_extract/pendulum_handoff/handoff_review/pets_c_guarded_recovery_inputs/v2/pets_c_multigpu_work/original/modules/pets_rl_c_controller.py",
+        "source_extract/pendulum_handoff/multigpu_review/pets_c_multigpu_work/original/modules/pets_rl_c_controller.py",
+        "source_extract/pendulum_handoff/handoff/frozen/pets_rl_c_controller.py",
+        "source_extract/pendulum_c/pets_rl_c_controller.py"
+      ],
+      "match": true
+    },
+    {
+      "name": "pets_rl_c_multigpu_v2.py",
+      "sha256": "f1507fd29b1f0e504fe89a6b5ade8e15d805ccc71d7aed5afb0e2110305b8232",
+      "matching_paths": [
+        "source_extract/pendulum_handoff/handoff/pets_rl_c_multigpu_v2.py",
+        "source_extract/pendulum_handoff/handoff_review/pets_c_guarded_recovery_inputs/v2/pets_c_multigpu_work/pets_rl_c_multigpu_v2.py",
+        "source_extract/pendulum_handoff/multigpu_review/pets_c_multigpu_work/pets_rl_c_multigpu_v2.py",
+        "source_extract/pendulum_handoff/multigpu_review/deliverables/PETS_C_MultiGPU_v2/pets_rl_c_multigpu_v2.py",
+        "source_extract/pendulum_c/pets_rl_c_multigpu_v2.py"
+      ],
+      "match": true
+    },
+    {
+      "name": "pets_rlmutation_diagnostic.py",
+      "sha256": "10ca2c997c954885961cc812fa485e1c3bf0cf72f620326668e3e7f527dd459d",
+      "matching_paths": [
+        "source_extract/pendulum_handoff/handoff_review/pets_c_guarded_recovery_inputs/v2/pets_c_multigpu_work/original/modules/pets_rlmutation_diagnostic.py",
+        "source_extract/pendulum_handoff/multigpu_review/pets_c_multigpu_work/original/modules/pets_rlmutation_diagnostic.py",
+        "source_extract/pendulum_handoff/handoff/frozen/pets_rlmutation_diagnostic.py",
+        "source_extract/pendulum_c/pets_rlmutation_diagnostic.py"
+      ],
+      "match": true
+    }
+  ],
+  "scope": "static source bytes and recorded identity; native assets and runtime behavior not rerun"
+}

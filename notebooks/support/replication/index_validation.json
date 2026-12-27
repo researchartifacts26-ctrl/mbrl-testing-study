@@ -1,0 +1,31 @@
+{
+  "schema": "public_framework_reference_index_v1",
+  "frameworks": 18,
+  "configurations": 7,
+  "framework_scope_rows": 126,
+  "paths_checked_against_staged_repository": true,
+  "no_scientific_source_or_result_changes": true,
+  "new_primary_source_claims_added": false,
+  "files": {
+    "configuration_fidelity.csv": "2de49a04c491e64e62aadfe1d60795b0fc908be5c00eb19c2e1399ab759a7874",
+    "fidelity/Cartpole_framework_scope.csv": "2f0b6744be8cc45fafba73b56a94f671e6066757a11d2bf0a02ea9a4911cf706",
+    "fidelity/Connect4_framework_scope.csv": "414185269b37e3669e858690ee7ff1b5964f8f56e4027d1507387959fbff2a95",
+    "fidelity/Crafter_framework_scope.csv": "919c1bfde6a84d68fd875476d4a4aa45dfe6de27794657867573c2c5cfb133ff",
+    "fidelity/FrozenLake_framework_scope.csv": "d4e712227f43418cc6d40f0ddc1e3146a89af29fe23662c17502c56be738ca4a",
+    "fidelity/LunarLander_framework_scope.csv": "a7f2d3eb7e5d60a26f93fbc347682494265f56162184392c2f76eb5b82eacf0d",
+    "fidelity/Pendulum_framework_scope.csv": "0b3a1e5814ac9ea3737b619e5722e4f51a8b8e949b62238709d360a71484415d",
+    "fidelity/Taxi_framework_scope.csv": "12b48281d83e3c58d1c3cf87bd37e283fdf49b2bb37a137dcddef7e9a5808208",
+    "fidelity_index.md": "c735e4a41bcfa53ce0cbfddf10e5a8a32022b698d7ad0d2ccb2c20202e149ebf",
+    "framework_references.csv": "d709295c1ec19ce39580bce92a1fc83d5967eb8d03b09128c0fd837070926144",
+    "framework_references.md": "86d9bc8434dfe7a2d2a44c230abed483938befcfca2210867b55650011c46bcd",
+    "scope_provenance.json": "c96f94539171e40b95273cae2730343d23f970c2433b4f33c5dd407a8d0645dc"
+  },
+  "review_date": "2026-12-24",
+  "source_scope": "Original revised framework-source reviews, current configuration input checks and final author-provided documents.",
+  "current_evidence": [
+    "configuration_checks.json",
+    "final_document_manifest.json",
+    "final_table_sources.csv",
+    "validation/aggregation.json"
+  ]
+}

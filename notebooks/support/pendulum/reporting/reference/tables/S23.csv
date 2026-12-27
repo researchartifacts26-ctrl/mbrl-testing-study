@@ -1,0 +1,13 @@
+﻿Section,Setting,Saved actual contract
+Testing,Study seed / repeats,20261110; A reps 1-5 and B reps 6-10; independent context-derived streams
+Subject,Model,PETS-style deterministic delta ensemble
+Subject,Architecture,"{""ensemble_size"":5,""hidden_dim"":128,""in_dim"":4,""out_dim"":3}"
+Planner,Effective numeric configuration,"{""action_high"":2.0,""action_low"":-2.0,""elite_frac"":0.2,""ensemble_size"":5,""hidden_dim"":128,""horizon"":20,""init_std"":1.0,""num_iters"":4,""pop_size"":400}"
+Planner,Reward and sampling,"[""next_predicted_state_historical"",""one_member_per_candidate_population_per_CEM_iteration""]"
+Training,Source-recorded defaults,"{""activation"":""relu"",""batch_size"":256,""bootstrap_members"":true,""data_stream"":""online_pets_collection_v1"",""episode_len"":200,""episodes"":20,""learning_rate"":0.001,""loss"":""mse"",""normalization"":""identity"",""optimizer"":""Adam"",""train_batches_per_ep"":50,""training_start_episode"":5,""warmup_episodes"":5}"
+Training,Origin,reconstructed_from_start
+Indago,Transfer request,"{""provenance_mode"":""genuine_training_transfer"",""training_request"":{""activation"":""relu"",""architecture"":{""action_high"":2.0,""action_low"":-2.0,""elite_frac"":0.2,""ensemble_size"":5,""hidden_dim"":128,""horizon"":20,""init_std"":1.0,""num_iters"":4,""pop_size"":400},""batch_size"":256,""dataset_split_id"":""native_learning_block_001"",""env_options"":{},""episodes"":20,""exposure"":""full_training"",""kind"":""native_training"",""learner_id"":""reconstructed_online_delta_ensemble_v1"",""learning_rate"":0.001,""loss"":""mse"",""operators"":[],""optimizer"":""adam"",""origin"":""reconstructed_from_start"",""reward_policy"":null,""seed"":34001,""source"":""observed_config_plus_explicit_reconstructed_optimizer_profile_v1"",""train_batches_per_ep"":50,""training_block"":1,""training_seed"":34001,""training_stream_id"":""shared_pendulum_training_starts_block_001_v1"",""warmup_episodes"":5}}"
+Native,Required independent training blocks,10
+Lineage,Corrected C population,Imports blocks 1-9; adds block 10; do not count imported training twice
+No opponent,Pendulum,No Connect Four opponent or Taxi planning settings imported
+Snapshot identifiers,Scientific / source / subject,"[""ed0625b39bc06c051cd9356ecdcf23105eaa34aeaa38657b8719c5cdb8d2c82b"",""31dfafdf8f6ce79f6adce9ce49d54d63d9b90607ec333664d1b9c0268d2c4f83"",""b583c8af3be74b6db500ef0733038d6734793c1ed6c4de554e408e3f93f3e711""]"

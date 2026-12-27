@@ -1,0 +1,53 @@
+{
+  "status": "compatible_finite_bootstrap_variation_historical_seed_binding_unverified",
+  "tables": {
+    "R112": 36
+  },
+  "run_input_rows": 359,
+  "matched_cases": 4228,
+  "coverage_rows": 360,
+  "coverage_rows_without_eligible_case": 1,
+  "scalar_fields_checked": 216,
+  "scalar_fields_matching": 216,
+  "variable_groups": 19,
+  "descriptive_no_CI_groups": 17,
+  "constant_descriptive_groups": 16,
+  "incomplete_descriptive_groups": 1,
+  "interval_pairs_within_published_rounding_bins": 16,
+  "interval_pairs_outside_published_rounding_bins": 3,
+  "endpoints_per_set": 38,
+  "published_pointwise_compatible": 38,
+  "retained_pointwise_compatible": 38,
+  "published_simultaneous_compatible": 38,
+  "retained_simultaneous_compatible": 38,
+  "pointwise_exceptions": [],
+  "simultaneous_exceptions": [],
+  "historical_final_caller_recovered": false,
+  "general_protocol_seed_binding_verified": false,
+  "seed_qualification": "OR1 pp19-20 specifies within-batch sensitivity intervals; p21 gives general seed20261222. The retained helper derives its RNG seed from SHA256([VERSION,label]). The matched label is a declared current binding, not a recovered historical caller. Exact compliance with the printed general seed is not established.",
+  "current_label_recipe": [
+    "matched_new_failure_rate",
+    "<condition>",
+    "<framework>"
+  ],
+  "observations_changed": false,
+  "original_function_bodies_changed": false,
+  "statistical_estimator_changed": false,
+  "manuscript_changed": false,
+  "rl_experiments_rerun": false,
+  "alternate_labels_seeds_orders_tried": false,
+  "source_hashes": {
+    "notebooks/support/pendulum/reporting/source/code/close_statistics.py": "866c795ca7d8506f95aebc34b46ff91030f9ca343b706833e055462e55c545b3",
+    "supplementary/Online_Resource_1_Experimental_Settings.pdf": "7fb607c60bc8988c315ff87dce921d9729a0185142138c561996c27785d171cc",
+    "results/Pendulum/normalized/schema.json": "60ce699bdce38f343bcbb819a6f8191de338535ec2dea778d19c0a1c97c42389",
+    "results/Pendulum/normalized/EVIDENCE_CLOSURE/counterfactual_cases_001.csv": "b18d561f2b1b12e79d95ff71a93b162e7953c9d9dd535bf89561324b064cb580"
+  },
+  "publication_target_sha256": "e010dce4350d241d641db5d166a117175643b4d18eff9946cdd555c212036699",
+  "mc_engine_source_sha256": "5a2dea3d0fa28b1ae8c0856cd762617c38978d4eb46c78b538242bf08eda2a41",
+  "runtime": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "interpretation": "Conditional finite-MC compatibility is not proof of the historical invocation or general-seed compliance. Source-specific sensitivity intervals assume execution conditions do not affect outcomes."
+}

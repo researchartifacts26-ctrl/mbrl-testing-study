@@ -1,0 +1,7 @@
+setting,value
+"""Source-enforced subject interface""","""Pendulum-v1; observation dimension 3; action dimension 1; torque bounds [-2, 2]; complete episode length 200. These are load_subject compatibility checks, not a new rollout."""
+"""Source-enforced primary oracle""","""Finite base task return <= -300, including equality; complete 200-step initial-time episode. Normal horizon truncation alone is not failure."""
+"""Non-development budget contract""","""StudyConfig.validate enforces evaluation_cap=500. Actual denominators remain 499 where recorded; a cap is not an attained count."""
+"""Planner fallback definitions (not effective-config verification)""","""{\""action_high\"": 2.0, \""action_low\"": -2.0, \""elite_frac\"": 0.2, \""ensemble_size\"": 5, \""hidden_dim\"": 128, \""horizon\"": 20, \""init_std\"": 1.0, \""num_iters\"": 4, \""pop_size\"": 400}"""
+"""Effective planner authority""","""subject.py:load_subject uses saved config.json:pets_cfg. PETSConfig defaults and checkpoint metadata are not substituted for that authority. Effective numeric config requires the saved bound configuration."""
+"""Source default auxiliary budgets (not observed workload)""","""native_evaluation_cap=12000; native_population_evaluation_cap=200000; calibration_cap=1200; validation_starts=12; counterfactual_per_unit=12"""

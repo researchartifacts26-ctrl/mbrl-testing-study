@@ -1,0 +1,20 @@
+{
+  "review_date": "2026-12-24",
+  "online_resources": [
+    {
+      "file": "supplementary/Online_Resource_1_Experimental_Settings.pdf",
+      "sha256": "7fb607c60bc8988c315ff87dce921d9729a0185142138c561996c27785d171cc",
+      "bytes": 360583,
+      "source_upload": "Online_Resource_1_Experimental_Settings(1).pdf",
+      "role": "author_supplied_final_online_resource"
+    },
+    {
+      "file": "supplementary/Online_Resource_2_Detailed_Results.pdf",
+      "sha256": "dc204dd90eb5c032b076b3a92e7ba20a134a3c225f1e2cc76609e0c545c386bd",
+      "bytes": 403419,
+      "source_upload": "Online_Resource_2_Detailed_Results(1).pdf",
+      "role": "author_supplied_final_online_resource"
+    }
+  ],
+  "manuscript_use": "Reference for target selection only; not added to public tree."
+}

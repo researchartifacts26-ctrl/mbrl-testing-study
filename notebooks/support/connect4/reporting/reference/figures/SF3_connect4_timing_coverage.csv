@@ -1,0 +1,37 @@
+row,column,value,numerator,denominator,status,reason,source,missing_code,missing_reason_category
+main,QD-Testing,100,50,50,available,Complete observed main-job timer; no claim of cross-hardware comparability,tables/S14_timing_coverage.csv,,available
+main,MDPFuzz,100,50,50,available,Complete observed main-job timer; no claim of cross-hardware comparability,tables/S14_timing_coverage.csv,,available
+main,CureFuzz,100,50,50,available,Complete observed main-job timer; no claim of cross-hardware comparability,tables/S14_timing_coverage.csv,,available
+main,Indago,96,48,50,available,Complete observed main-job timer; no claim of cross-hardware comparability,tables/S14_timing_coverage.csv,,available
+main,GMBT,100,50,50,available,Complete observed main-job timer; no claim of cross-hardware comparability,tables/S14_timing_coverage.csv,,available
+main,STARLA,,,50,unavailable,"V2 observed lower-bound work segments are present, but comparable full-timer coverage is not certified.",tables/S14_timing_coverage.csv,UD,full_timer_coverage_not_certified
+main,NR-RL,98,49,50,available,Complete observed main-job timer; no claim of cross-hardware comparability,tables/S14_timing_coverage.csv,,available
+main,pi-Fuzz,100,50,50,available,Complete observed main-job timer; no claim of cross-hardware comparability,tables/S14_timing_coverage.csv,,available
+main,SBF,100,50,50,available,Complete observed main-job timer; no claim of cross-hardware comparability,tables/S14_timing_coverage.csv,,available
+main,MDPMorph,100,50,50,available,Complete observed main-job timer; no claim of cross-hardware comparability,tables/S14_timing_coverage.csv,,available
+main,DLBT,100,50,50,available,Complete observed main-job timer; no claim of cross-hardware comparability,tables/S14_timing_coverage.csv,,available
+main,AdaStop,100,50,50,available,Complete observed main-job timer; no claim of cross-hardware comparability,tables/S14_timing_coverage.csv,,available
+main,CUSUM-RL,100,10,10,available,Complete observed main-job timer; no claim of cross-hardware comparability,tables/S14_timing_coverage.csv,,available
+main,F-Oracle,100,1,1,available,Complete observed main-job timer; no claim of cross-hardware comparability,tables/S14_timing_coverage.csv,,available
+main,AlphaTest,100,1,1,available,Complete observed main-job timer; no claim of cross-hardware comparability,tables/S14_timing_coverage.csv,,available
+main,RLMutation,100,1,1,available,Complete observed main-job timer; no claim of cross-hardware comparability,tables/S14_timing_coverage.csv,,available
+main,μPRL,100,1,1,available,Complete observed main-job timer; no claim of cross-hardware comparability,tables/S14_timing_coverage.csv,,available
+main,FS,98,49,50,available,Complete observed main-job timer; no claim of cross-hardware comparability,tables/S14_timing_coverage.csv,,available
+auxiliary,QD-Testing,,0,0,not_applicable,Auxiliary complete jobs without recorded timing gaps; native learning is not a tester repetition,tables/S14_timing_coverage.csv,NE,no_recorded_auxiliary_jobs
+auxiliary,MDPFuzz,,0,0,not_applicable,Auxiliary complete jobs without recorded timing gaps; native learning is not a tester repetition,tables/S14_timing_coverage.csv,NE,no_recorded_auxiliary_jobs
+auxiliary,CureFuzz,,0,0,not_applicable,Auxiliary complete jobs without recorded timing gaps; native learning is not a tester repetition,tables/S14_timing_coverage.csv,NE,no_recorded_auxiliary_jobs
+auxiliary,Indago,100,1,1,available,Auxiliary complete jobs without recorded timing gaps; native learning is not a tester repetition,tables/S14_timing_coverage.csv,,available
+auxiliary,GMBT,,0,0,not_applicable,Auxiliary complete jobs without recorded timing gaps; native learning is not a tester repetition,tables/S14_timing_coverage.csv,NE,no_recorded_auxiliary_jobs
+auxiliary,STARLA,,,0,unavailable,"V2 observed lower-bound work segments are present, but comparable full-timer coverage is not certified.",tables/S14_timing_coverage.csv,NE,no_recorded_auxiliary_jobs
+auxiliary,NR-RL,,0,0,not_applicable,Auxiliary complete jobs without recorded timing gaps; native learning is not a tester repetition,tables/S14_timing_coverage.csv,NE,no_recorded_auxiliary_jobs
+auxiliary,pi-Fuzz,,0,0,not_applicable,Auxiliary complete jobs without recorded timing gaps; native learning is not a tester repetition,tables/S14_timing_coverage.csv,NE,no_recorded_auxiliary_jobs
+auxiliary,SBF,,0,0,not_applicable,Auxiliary complete jobs without recorded timing gaps; native learning is not a tester repetition,tables/S14_timing_coverage.csv,NE,no_recorded_auxiliary_jobs
+auxiliary,MDPMorph,,0,0,not_applicable,Auxiliary complete jobs without recorded timing gaps; native learning is not a tester repetition,tables/S14_timing_coverage.csv,NE,no_recorded_auxiliary_jobs
+auxiliary,DLBT,,0,0,not_applicable,Auxiliary complete jobs without recorded timing gaps; native learning is not a tester repetition,tables/S14_timing_coverage.csv,NE,no_recorded_auxiliary_jobs
+auxiliary,AdaStop,,0,0,not_applicable,Auxiliary complete jobs without recorded timing gaps; native learning is not a tester repetition,tables/S14_timing_coverage.csv,NE,no_recorded_auxiliary_jobs
+auxiliary,CUSUM-RL,,0,0,not_applicable,Auxiliary complete jobs without recorded timing gaps; native learning is not a tester repetition,tables/S14_timing_coverage.csv,NE,no_recorded_auxiliary_jobs
+auxiliary,F-Oracle,100,50,50,available,Auxiliary complete jobs without recorded timing gaps; native learning is not a tester repetition,tables/S14_timing_coverage.csv,,available
+auxiliary,AlphaTest,,0,0,not_applicable,Auxiliary complete jobs without recorded timing gaps; native learning is not a tester repetition,tables/S14_timing_coverage.csv,NE,no_recorded_auxiliary_jobs
+auxiliary,RLMutation,95,19,20,available,Auxiliary complete jobs without recorded timing gaps; native learning is not a tester repetition,tables/S14_timing_coverage.csv,,available
+auxiliary,μPRL,100,10,10,available,Auxiliary complete jobs without recorded timing gaps; native learning is not a tester repetition,tables/S14_timing_coverage.csv,,available
+auxiliary,FS,,0,0,not_applicable,Auxiliary complete jobs without recorded timing gaps; native learning is not a tester repetition,tables/S14_timing_coverage.csv,NE,no_recorded_auxiliary_jobs

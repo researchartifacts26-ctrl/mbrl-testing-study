@@ -1,0 +1,55 @@
+row,column,value,numerator,denominator,status,reason,missing_code,missing_reason_category,both_pass,fault_pass_clean_fail,inherited_failures
+cem_low_elites,QD-Testing,64.16666666666667,77,120,SAVED_STRONG_MATCH_SELECTED_CASES,Source-recorded strong matching and exact scalar links; no fresh raw trace replay,,available,0,0,43
+cem_low_elites,MDPFuzz,66.66666666666667,80,120,SAVED_STRONG_MATCH_SELECTED_CASES,Source-recorded strong matching and exact scalar links; no fresh raw trace replay,,available,0,0,40
+cem_low_elites,CureFuzz,78.33333333333333,94,120,SAVED_STRONG_MATCH_SELECTED_CASES,Source-recorded strong matching and exact scalar links; no fresh raw trace replay,,available,0,0,26
+cem_low_elites,Indago,3.3333333333333335,4,120,SAVED_STRONG_MATCH_SELECTED_CASES,Source-recorded strong matching and exact scalar links; no fresh raw trace replay,,available,0,0,116
+cem_low_elites,GMBT,72.5,87,120,SAVED_STRONG_MATCH_SELECTED_CASES,Source-recorded strong matching and exact scalar links; no fresh raw trace replay,,available,0,0,33
+cem_low_elites,STARLA,70.83333333333333,85,120,SAVED_STRONG_MATCH_SELECTED_CASES,Source-recorded strong matching and exact scalar links; no fresh raw trace replay,,available,0,0,35
+cem_low_elites,NR-RL,,,,not_evaluated,No selected saved-matched cases,NE,not_evaluated,,,
+cem_low_elites,pi-Fuzz,67.5,81,120,SAVED_STRONG_MATCH_SELECTED_CASES,Source-recorded strong matching and exact scalar links; no fresh raw trace replay,,available,0,0,39
+cem_low_elites,SBF,100.0,100,100,SAVED_STRONG_MATCH_SELECTED_CASES,Source-recorded strong matching and exact scalar links; no fresh raw trace replay,,available,0,0,0
+cem_low_elites,MDPMorph,80.83333333333333,97,120,SAVED_STRONG_MATCH_SELECTED_CASES,Source-recorded strong matching and exact scalar links; no fresh raw trace replay,,available,0,0,23
+cem_low_elites,DLBT,69.16666666666667,83,120,SAVED_STRONG_MATCH_SELECTED_CASES,Source-recorded strong matching and exact scalar links; no fresh raw trace replay,,available,0,0,37
+cem_low_elites,AdaStop,76.0,76,100,SAVED_STRONG_MATCH_SELECTED_CASES,Source-recorded strong matching and exact scalar links; no fresh raw trace replay,,available,0,0,24
+cem_low_elites,CUSUM-RL,,,,not_evaluated,No selected saved-matched cases,NE,not_evaluated,,,
+cem_low_elites,F-Oracle,,,,not_evaluated,No selected saved-matched cases,NE,not_evaluated,,,
+cem_low_elites,AlphaTest,,,,not_evaluated,No selected saved-matched cases,NE,not_evaluated,,,
+cem_low_elites,RLMutation,,,,not_evaluated,No selected saved-matched cases,NE,not_evaluated,,,
+cem_low_elites,μPRL,,,,not_evaluated,No selected saved-matched cases,NE,not_evaluated,,,
+cem_low_elites,FS,63.333333333333336,76,120,SAVED_STRONG_MATCH_SELECTED_CASES,Source-recorded strong matching and exact scalar links; no fresh raw trace replay,,available,0,0,44
+dyn_delta_0p9,QD-Testing,0.0,0,120,SAVED_STRONG_MATCH_SELECTED_CASES,Source-recorded strong matching and exact scalar links; no fresh raw trace replay,,observed_zero,93,1,26
+dyn_delta_0p9,MDPFuzz,0.0,0,120,SAVED_STRONG_MATCH_SELECTED_CASES,Source-recorded strong matching and exact scalar links; no fresh raw trace replay,,observed_zero,82,2,36
+dyn_delta_0p9,CureFuzz,0.0,0,120,SAVED_STRONG_MATCH_SELECTED_CASES,Source-recorded strong matching and exact scalar links; no fresh raw trace replay,,observed_zero,92,0,28
+dyn_delta_0p9,Indago,0.0,0,120,SAVED_STRONG_MATCH_SELECTED_CASES,Source-recorded strong matching and exact scalar links; no fresh raw trace replay,,observed_zero,5,30,85
+dyn_delta_0p9,GMBT,0.0,0,120,SAVED_STRONG_MATCH_SELECTED_CASES,Source-recorded strong matching and exact scalar links; no fresh raw trace replay,,observed_zero,95,4,21
+dyn_delta_0p9,STARLA,0.0,0,120,SAVED_STRONG_MATCH_SELECTED_CASES,Source-recorded strong matching and exact scalar links; no fresh raw trace replay,,observed_zero,84,4,32
+dyn_delta_0p9,NR-RL,,,,not_evaluated,No selected saved-matched cases,NE,not_evaluated,,,
+dyn_delta_0p9,pi-Fuzz,0.0,0,120,SAVED_STRONG_MATCH_SELECTED_CASES,Source-recorded strong matching and exact scalar links; no fresh raw trace replay,,observed_zero,104,0,16
+dyn_delta_0p9,SBF,0.0,0,100,SAVED_STRONG_MATCH_SELECTED_CASES,Source-recorded strong matching and exact scalar links; no fresh raw trace replay,,observed_zero,100,0,0
+dyn_delta_0p9,MDPMorph,0.0,0,120,SAVED_STRONG_MATCH_SELECTED_CASES,Source-recorded strong matching and exact scalar links; no fresh raw trace replay,,observed_zero,80,0,40
+dyn_delta_0p9,DLBT,0.0,0,120,SAVED_STRONG_MATCH_SELECTED_CASES,Source-recorded strong matching and exact scalar links; no fresh raw trace replay,,observed_zero,86,2,32
+dyn_delta_0p9,AdaStop,0.0,0,120,SAVED_STRONG_MATCH_SELECTED_CASES,Source-recorded strong matching and exact scalar links; no fresh raw trace replay,,observed_zero,83,3,34
+dyn_delta_0p9,CUSUM-RL,,,,not_evaluated,No selected saved-matched cases,NE,not_evaluated,,,
+dyn_delta_0p9,F-Oracle,,,,not_evaluated,No selected saved-matched cases,NE,not_evaluated,,,
+dyn_delta_0p9,AlphaTest,,,,not_evaluated,No selected saved-matched cases,NE,not_evaluated,,,
+dyn_delta_0p9,RLMutation,,,,not_evaluated,No selected saved-matched cases,NE,not_evaluated,,,
+dyn_delta_0p9,μPRL,,,,not_evaluated,No selected saved-matched cases,NE,not_evaluated,,,
+dyn_delta_0p9,FS,0.0,0,120,SAVED_STRONG_MATCH_SELECTED_CASES,Source-recorded strong matching and exact scalar links; no fresh raw trace replay,,observed_zero,85,1,34
+member_lock_0,QD-Testing,5.0,6,120,SAVED_STRONG_MATCH_SELECTED_CASES,Source-recorded strong matching and exact scalar links; no fresh raw trace replay,,available,88,2,24
+member_lock_0,MDPFuzz,1.6666666666666667,2,120,SAVED_STRONG_MATCH_SELECTED_CASES,Source-recorded strong matching and exact scalar links; no fresh raw trace replay,,available,94,0,24
+member_lock_0,CureFuzz,1.6666666666666667,2,120,SAVED_STRONG_MATCH_SELECTED_CASES,Source-recorded strong matching and exact scalar links; no fresh raw trace replay,,available,80,0,38
+member_lock_0,Indago,0.8333333333333334,1,120,SAVED_STRONG_MATCH_SELECTED_CASES,Source-recorded strong matching and exact scalar links; no fresh raw trace replay,,available,0,0,119
+member_lock_0,GMBT,2.5,3,120,SAVED_STRONG_MATCH_SELECTED_CASES,Source-recorded strong matching and exact scalar links; no fresh raw trace replay,,available,89,0,28
+member_lock_0,STARLA,1.8518518518518519,2,108,SAVED_STRONG_MATCH_SELECTED_CASES,Source-recorded strong matching and exact scalar links; no fresh raw trace replay,,available,83,2,21
+member_lock_0,NR-RL,,,,not_evaluated,No selected saved-matched cases,NE,not_evaluated,,,
+member_lock_0,pi-Fuzz,1.6666666666666667,2,120,SAVED_STRONG_MATCH_SELECTED_CASES,Source-recorded strong matching and exact scalar links; no fresh raw trace replay,,available,86,3,29
+member_lock_0,SBF,0.0,0,100,SAVED_STRONG_MATCH_SELECTED_CASES,Source-recorded strong matching and exact scalar links; no fresh raw trace replay,,observed_zero,100,0,0
+member_lock_0,MDPMorph,0.0,0,120,SAVED_STRONG_MATCH_SELECTED_CASES,Source-recorded strong matching and exact scalar links; no fresh raw trace replay,,observed_zero,96,5,19
+member_lock_0,DLBT,0.8333333333333334,1,120,SAVED_STRONG_MATCH_SELECTED_CASES,Source-recorded strong matching and exact scalar links; no fresh raw trace replay,,available,82,1,36
+member_lock_0,AdaStop,2.5,3,120,SAVED_STRONG_MATCH_SELECTED_CASES,Source-recorded strong matching and exact scalar links; no fresh raw trace replay,,available,91,1,25
+member_lock_0,CUSUM-RL,,,,not_evaluated,No selected saved-matched cases,NE,not_evaluated,,,
+member_lock_0,F-Oracle,,,,not_evaluated,No selected saved-matched cases,NE,not_evaluated,,,
+member_lock_0,AlphaTest,,,,not_evaluated,No selected saved-matched cases,NE,not_evaluated,,,
+member_lock_0,RLMutation,,,,not_evaluated,No selected saved-matched cases,NE,not_evaluated,,,
+member_lock_0,μPRL,,,,not_evaluated,No selected saved-matched cases,NE,not_evaluated,,,
+member_lock_0,FS,0.0,0,120,SAVED_STRONG_MATCH_SELECTED_CASES,Source-recorded strong matching and exact scalar links; no fresh raw trace replay,,observed_zero,90,0,30

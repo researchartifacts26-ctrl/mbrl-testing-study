@@ -1,0 +1,13 @@
+{
+  "format": "crafter_csv_nested_shapes_v1",
+  "schema_sha256": "d11df34388a2268d6cf6d3706f01f27c3b2a1633e3b67790e393139aa0558486",
+  "original_collection_sha256": "521152c2b3a716fb2f32d7f15bd7cedfb0af6ec988dc4fb1c93c77eef1c58a09",
+  "original_files_verified": 4490,
+  "retained_files_roundtrip_verified": 3491,
+  "original_source_files_modified": false,
+  "production_or_training_executed": false,
+  "omitted_scope": "Redundant discovery-progress CSVs and selected image-array/sidecar files; exact original array audit was run at export. Per-case comparison measurements are retained for the original replay-summary reduction.",
+  "retained_scope": "All episode and native-decision index field values, run summaries, required configuration and validation manifests, and original resource CSVs. CSV file bytes reconstruct exactly.",
+  "data_bytes": 562274436,
+  "largest_csv_bytes": 23993735
+}

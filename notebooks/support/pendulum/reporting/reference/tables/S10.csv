@@ -1,0 +1,11 @@
+﻿Guidance item,Saved evidence / interpretation
+Variant,GMBT_corrected_discrete_novelty_score_function
+Validated runs,50
+Joint updates,7/run; 350 total
+Nonzero novelty updates,3-7/run; all 50 runs exercised nonzero guidance
+Generated / normal episodes,244 / 256 per run
+Generated after first nonzero guide,212 per run
+Evidence,All terminal summaries match original chunks and projected commitments; per-event guidance telemetry reconciled
+Fidelity,"Explicit on-policy reverse-path score-function estimator with return-to-go credit assignment; report this implemented adaptation, not unchanged author artifact"
+Unfinished cycle,"20 generated + 32 normal episodes in final partial cycle; fixed 500-episode budget boundary, not an incomplete tester run"
+Limit,Guidance was exercised; no unguided ablation establishes its incremental benefit

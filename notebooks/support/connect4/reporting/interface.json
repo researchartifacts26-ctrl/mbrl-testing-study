@@ -1,0 +1,66 @@
+{
+  "configuration": "MuZero Connect4",
+  "module": "support/connect4/reporting/adapter.py",
+  "function": "build",
+  "keyword_arguments": {
+    "data_dir": "results/Connect4",
+    "output_dir": "caller_selected_empty_directory",
+    "counterfactual_dir": "results/Connect4/s85/recorded_counterfactuals",
+    "reference_dir": "optional_saved_publication_target",
+    "support_dir": "defaults_to_adapter_parent"
+  },
+  "support_layout": [
+    "adapter.py",
+    "baseline_reductions.py",
+    "presentation.py",
+    "csv_io.py",
+    "csv_transport.py",
+    "identity.json",
+    "source/",
+    "baseline_source/",
+    "metadata/"
+  ],
+  "input_layout": [
+    "reporting/",
+    "original_export/",
+    "s85/recorded_counterfactuals/"
+  ],
+  "other_saved_evidence": "original_export/ retains the 33 original compact CSVs. Eight of them now feed the original baseline reducers; seven small audit CSVs supply retained per-run/per-claim/per-scope observations. Their historical cohort labels remain explicit.",
+  "command_tested": "work/taxi_validation_env/bin/python work/connect4_notebook/support/connect4/reporting/adapter.py --data-dir work/connect4_results --counterfactual-dir work/connect4_s85_csv/recorded_counterfactuals --output-dir work/connect4_presentation_check --reference-dir work/connect4_notebook/support/connect4/reporting/reference",
+  "outputs": {
+    "table_csvs": 45,
+    "figure_csvs": 7,
+    "figure_pdf": 7,
+    "figure_png": 7,
+    "figure_svg": 7,
+    "audit": "validation.json; audit/saved_data_analysis_closure.json; audit/availability_audit.json; audit/starla_saved_observations_verification.json"
+  },
+  "verification": {
+    "status": "matched_saved_outputs_after_csv_backed_presentation_refresh",
+    "scientific_mismatches": 0,
+    "csv_rows": 3782,
+    "png_byte_equal": true,
+    "baseline_objects_recalculated": 24,
+    "presentation_review_receipt": "work/connect4_presentation_validation.json"
+  },
+  "source_functions": [
+    "amendments.load_amendments/_starla/_native/_muprl",
+    "saved_observations._load_review/_validate_payload/assert_verified_observations",
+    "runner.revise_data/validate_revision",
+    "analysis_closure.complete_saved_analysis",
+    "saved_statistics.compute_statistics",
+    "saved_oracle.compute_oracle_sensitivity",
+    "figures.build_figures",
+    "baseline_source/evidence_audit.audit_native_outcomes",
+    "baseline_source/evidence_audit.audit_faults: unchanged fixed-panel and opponent blocks",
+    "baseline_source/tables.make_tables: unchanged available table reduction blocks",
+    "presentation.refresh and figure_builder: observed display counts only"
+  ],
+  "io_only_adaptation": "Original scientific/statistical source bytes and guards are unchanged. CSV-backed archive I/O preserves source objects; the original baseline reduction statements now recompute available cells. A separate presentation wrapper reads observed numerical values from these calculations and retained native/observation records instead of source literals. Historical metadata remains explicitly scoped.",
+  "scope": "Saved revision-v3 target, with current statistics and available historical table reductions recomputed. No raw-index/native-ground-truth revalidation or policy execution. Later source-audit qualifications remain separate; final Supplementary Material 2/manuscript selection is pending.",
+  "missingness": "No imputation. 75 time contrasts unavailable; inconclusive/unsupported/unmeasured native endpoints remain separate from observed zero.",
+  "experiment_rerun_blockers": [
+    "Revised retained 64-channel checkpoint bytes",
+    "Original STARLA calibration plan and per-game records"
+  ]
+}

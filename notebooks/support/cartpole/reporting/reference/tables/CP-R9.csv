@@ -1,0 +1,4 @@
+Profile,Framework / claim,Condition,False alarms / resolved nulls,Fraction (%)
+MCTS,AdaStop return-distribution difference,Clean,0 / 10,0.00
+MCTS,AdaStop return-distribution difference,Sham,1 / 10,10.00
+Head,AdaStop return-distribution difference,Clean,0 / 10,0.00

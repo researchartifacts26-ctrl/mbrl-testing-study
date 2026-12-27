@@ -1,0 +1,1448 @@
+{
+  "review_date": "2026-12-26",
+  "scope": "Restored the previously verified packaging calls from the persisted review receipts. Re-executed only the figure route and supported R82/R107 adapter functions; original statistical definitions and saved inputs retained.",
+  "historical_final_caller_retrieved": false,
+  "figure_route": {
+    "status": "manuscript_figures_recomputed_with_final_table_limits",
+    "process_status": "complete",
+    "scientific_reproduction_status": "incomplete_final_interval_procedures",
+    "figures": [
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "withheld_figures": [],
+    "clean_group_means_recomputed": 42,
+    "original_confidence_intervals_recomputed": 37,
+    "interval_pairs_from_documented_final_protocol": 11,
+    "historical_final_interval_caller_retrieved": false,
+    "unavailable_interval_pairs": 0,
+    "unavailable_interval_configurations": [],
+    "recorded_interval_pairs_used_as_calculated_outputs": 0,
+    "budget_groups_recomputed": 83,
+    "positions_recomputed": 42,
+    "timing_runs_recomputed": 140,
+    "matched_rate_groups_recomputed": 118,
+    "recomputed_publication_values_match_within_display_precision": true,
+    "full_final_publication_reproduction": false,
+    "experiments_executed": false,
+    "interpretation": "Figures3\u20137 are calculated from saved observations using original functions and plotting layouts. The eleven LunarLander/Crafter interval pairs use the final protocol settings. Their exact historical final caller was not retrieved. Remaining supplementary interval differences are separate. No fresh trace replay is performed."
+  },
+  "additional_interval_checks": [
+    {
+      "table_id": "R82",
+      "row_key": "CureFuzz / hole_entry",
+      "field": "count",
+      "calculated": 3266,
+      "expected": 3266.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R82",
+      "row_key": "CureFuzz / hole_entry",
+      "field": "mean_rate_percent",
+      "calculated": 65.32,
+      "expected": 65.32,
+      "status": "match"
+    },
+    {
+      "table_id": "R82",
+      "row_key": "CureFuzz / hole_entry",
+      "field": "reported_ci_high_percent",
+      "calculated": 68.06,
+      "expected": 68.06,
+      "status": "match"
+    },
+    {
+      "table_id": "R82",
+      "row_key": "CureFuzz / hole_entry",
+      "field": "reported_ci_low_percent",
+      "calculated": 62.75999999999999,
+      "expected": 62.76,
+      "status": "match"
+    },
+    {
+      "table_id": "R82",
+      "row_key": "CureFuzz / horizon_exhaustion",
+      "field": "count",
+      "calculated": 861,
+      "expected": 861.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R82",
+      "row_key": "CureFuzz / horizon_exhaustion",
+      "field": "mean_rate_percent",
+      "calculated": 17.22,
+      "expected": 17.22,
+      "status": "match"
+    },
+    {
+      "table_id": "R82",
+      "row_key": "CureFuzz / horizon_exhaustion",
+      "field": "reported_ci_high_percent",
+      "calculated": 19.400000000000002,
+      "expected": 19.4,
+      "status": "match"
+    },
+    {
+      "table_id": "R82",
+      "row_key": "CureFuzz / horizon_exhaustion",
+      "field": "reported_ci_low_percent",
+      "calculated": 15.059999999999999,
+      "expected": 15.06,
+      "status": "match"
+    },
+    {
+      "table_id": "R82",
+      "row_key": "GMBT / hole_entry",
+      "field": "count",
+      "calculated": 3584,
+      "expected": 3584.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R82",
+      "row_key": "GMBT / hole_entry",
+      "field": "mean_rate_percent",
+      "calculated": 71.67999999999999,
+      "expected": 71.68,
+      "status": "match"
+    },
+    {
+      "table_id": "R82",
+      "row_key": "GMBT / hole_entry",
+      "field": "reported_ci_high_percent",
+      "calculated": 74.12,
+      "expected": 74.12,
+      "status": "match"
+    },
+    {
+      "table_id": "R82",
+      "row_key": "GMBT / hole_entry",
+      "field": "reported_ci_low_percent",
+      "calculated": 69.22,
+      "expected": 69.22,
+      "status": "match"
+    },
+    {
+      "table_id": "R82",
+      "row_key": "GMBT / horizon_exhaustion",
+      "field": "count",
+      "calculated": 788,
+      "expected": 788.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R82",
+      "row_key": "GMBT / horizon_exhaustion",
+      "field": "mean_rate_percent",
+      "calculated": 15.76,
+      "expected": 15.76,
+      "status": "match"
+    },
+    {
+      "table_id": "R82",
+      "row_key": "GMBT / horizon_exhaustion",
+      "field": "reported_ci_high_percent",
+      "calculated": 17.26,
+      "expected": 17.26,
+      "status": "match"
+    },
+    {
+      "table_id": "R82",
+      "row_key": "GMBT / horizon_exhaustion",
+      "field": "reported_ci_low_percent",
+      "calculated": 14.3,
+      "expected": 14.3,
+      "status": "match"
+    },
+    {
+      "table_id": "R82",
+      "row_key": "Indago / hole_entry",
+      "field": "count",
+      "calculated": 4678,
+      "expected": 4678.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R82",
+      "row_key": "Indago / hole_entry",
+      "field": "mean_rate_percent",
+      "calculated": 93.56,
+      "expected": 93.56,
+      "status": "match"
+    },
+    {
+      "table_id": "R82",
+      "row_key": "Indago / hole_entry",
+      "field": "reported_ci_high_percent",
+      "calculated": 95.52000000000001,
+      "expected": 95.52,
+      "status": "match"
+    },
+    {
+      "table_id": "R82",
+      "row_key": "Indago / hole_entry",
+      "field": "reported_ci_low_percent",
+      "calculated": 91.55999999999999,
+      "expected": 91.56,
+      "status": "match"
+    },
+    {
+      "table_id": "R82",
+      "row_key": "Indago / horizon_exhaustion",
+      "field": "count",
+      "calculated": 230,
+      "expected": 230.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R82",
+      "row_key": "Indago / horizon_exhaustion",
+      "field": "mean_rate_percent",
+      "calculated": 4.6,
+      "expected": 4.6,
+      "status": "match"
+    },
+    {
+      "table_id": "R82",
+      "row_key": "Indago / horizon_exhaustion",
+      "field": "reported_ci_high_percent",
+      "calculated": 5.9799999999999995,
+      "expected": 5.98,
+      "status": "match"
+    },
+    {
+      "table_id": "R82",
+      "row_key": "Indago / horizon_exhaustion",
+      "field": "reported_ci_low_percent",
+      "calculated": 3.2400000000000007,
+      "expected": 3.24,
+      "status": "match"
+    },
+    {
+      "table_id": "R82",
+      "row_key": "MDPFuzz / hole_entry",
+      "field": "count",
+      "calculated": 2576,
+      "expected": 2576.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R82",
+      "row_key": "MDPFuzz / hole_entry",
+      "field": "mean_rate_percent",
+      "calculated": 51.51999999999999,
+      "expected": 51.52,
+      "status": "match"
+    },
+    {
+      "table_id": "R82",
+      "row_key": "MDPFuzz / hole_entry",
+      "field": "reported_ci_high_percent",
+      "calculated": 66.16050000000001,
+      "expected": 66.16,
+      "status": "match"
+    },
+    {
+      "table_id": "R82",
+      "row_key": "MDPFuzz / hole_entry",
+      "field": "reported_ci_low_percent",
+      "calculated": 38.28,
+      "expected": 38.28,
+      "status": "match"
+    },
+    {
+      "table_id": "R82",
+      "row_key": "MDPFuzz / horizon_exhaustion",
+      "field": "count",
+      "calculated": 360,
+      "expected": 360.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R82",
+      "row_key": "MDPFuzz / horizon_exhaustion",
+      "field": "mean_rate_percent",
+      "calculated": 7.199999999999999,
+      "expected": 7.2,
+      "status": "match"
+    },
+    {
+      "table_id": "R82",
+      "row_key": "MDPFuzz / horizon_exhaustion",
+      "field": "reported_ci_high_percent",
+      "calculated": 14.620000000000003,
+      "expected": 14.62,
+      "status": "match"
+    },
+    {
+      "table_id": "R82",
+      "row_key": "MDPFuzz / horizon_exhaustion",
+      "field": "reported_ci_low_percent",
+      "calculated": 1.4370000000000027,
+      "expected": 1.44,
+      "status": "match"
+    },
+    {
+      "table_id": "R82",
+      "row_key": "QD-Testing / hole_entry",
+      "field": "count",
+      "calculated": 4100,
+      "expected": 4100.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R82",
+      "row_key": "QD-Testing / hole_entry",
+      "field": "mean_rate_percent",
+      "calculated": 82.0,
+      "expected": 82.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R82",
+      "row_key": "QD-Testing / hole_entry",
+      "field": "reported_ci_high_percent",
+      "calculated": 90.03999999999999,
+      "expected": 90.04,
+      "status": "match"
+    },
+    {
+      "table_id": "R82",
+      "row_key": "QD-Testing / hole_entry",
+      "field": "reported_ci_low_percent",
+      "calculated": 73.6,
+      "expected": 73.6,
+      "status": "match"
+    },
+    {
+      "table_id": "R82",
+      "row_key": "QD-Testing / horizon_exhaustion",
+      "field": "count",
+      "calculated": 420,
+      "expected": 420.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R82",
+      "row_key": "QD-Testing / horizon_exhaustion",
+      "field": "mean_rate_percent",
+      "calculated": 8.399999999999999,
+      "expected": 8.4,
+      "status": "match"
+    },
+    {
+      "table_id": "R82",
+      "row_key": "QD-Testing / horizon_exhaustion",
+      "field": "reported_ci_high_percent",
+      "calculated": 16.38,
+      "expected": 16.38,
+      "status": "match"
+    },
+    {
+      "table_id": "R82",
+      "row_key": "QD-Testing / horizon_exhaustion",
+      "field": "reported_ci_low_percent",
+      "calculated": 2.0,
+      "expected": 2.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R82",
+      "row_key": "row coverage",
+      "field": "distinct_named_rows",
+      "calculated": 10,
+      "expected": 10.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "backup_player_sign | CureFuzz",
+      "field": "95% interval",
+      "calculated": [
+        2.46,
+        3.6199999999999997
+      ],
+      "expected": [
+        2.46,
+        3.62
+      ],
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "backup_player_sign | CureFuzz",
+      "field": "Existing failures",
+      "calculated": 4361,
+      "expected": 4361.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "backup_player_sign | CureFuzz",
+      "field": "Framework",
+      "calculated": "CureFuzz",
+      "expected": "CureFuzz",
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "backup_player_sign | CureFuzz",
+      "field": "Matched pairs",
+      "calculated": 5000,
+      "expected": 5000.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "backup_player_sign | CureFuzz",
+      "field": "Mean new FR (%)",
+      "calculated": 3.02,
+      "expected": 3.02,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "backup_player_sign | CureFuzz",
+      "field": "New failures",
+      "calculated": 151,
+      "expected": 151.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "backup_player_sign | CureFuzz",
+      "field": "New failures (%)",
+      "calculated": 3.02,
+      "expected": 3.02,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "backup_player_sign | CureFuzz",
+      "field": "Runs",
+      "calculated": 10,
+      "expected": 10.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "backup_player_sign | GMBT",
+      "field": "95% interval",
+      "calculated": [
+        1.22,
+        1.7799999999999996
+      ],
+      "expected": [
+        1.22,
+        1.78
+      ],
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "backup_player_sign | GMBT",
+      "field": "Existing failures",
+      "calculated": 4675,
+      "expected": 4675.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "backup_player_sign | GMBT",
+      "field": "Framework",
+      "calculated": "GMBT",
+      "expected": "GMBT",
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "backup_player_sign | GMBT",
+      "field": "Matched pairs",
+      "calculated": 5000,
+      "expected": 5000.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "backup_player_sign | GMBT",
+      "field": "Mean new FR (%)",
+      "calculated": 1.5,
+      "expected": 1.5,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "backup_player_sign | GMBT",
+      "field": "New failures",
+      "calculated": 75,
+      "expected": 75.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "backup_player_sign | GMBT",
+      "field": "New failures (%)",
+      "calculated": 1.5,
+      "expected": 1.5,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "backup_player_sign | GMBT",
+      "field": "Runs",
+      "calculated": 10,
+      "expected": 10.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "backup_player_sign | Indago",
+      "field": "95% interval",
+      "calculated": [
+        3.9,
+        5.4
+      ],
+      "expected": [
+        3.9,
+        5.4
+      ],
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "backup_player_sign | Indago",
+      "field": "Existing failures",
+      "calculated": 4184,
+      "expected": 4184.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "backup_player_sign | Indago",
+      "field": "Framework",
+      "calculated": "Indago",
+      "expected": "Indago",
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "backup_player_sign | Indago",
+      "field": "Matched pairs",
+      "calculated": 5000,
+      "expected": 5000.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "backup_player_sign | Indago",
+      "field": "Mean new FR (%)",
+      "calculated": 4.66,
+      "expected": 4.66,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "backup_player_sign | Indago",
+      "field": "New failures",
+      "calculated": 233,
+      "expected": 233.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "backup_player_sign | Indago",
+      "field": "New failures (%)",
+      "calculated": 4.66,
+      "expected": 4.66,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "backup_player_sign | Indago",
+      "field": "Runs",
+      "calculated": 10,
+      "expected": 10.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "backup_player_sign | MDPFuzz",
+      "field": "95% interval",
+      "calculated": [
+        3.7675350701402808,
+        10.56162324649298
+      ],
+      "expected": [
+        3.77,
+        10.56
+      ],
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "backup_player_sign | MDPFuzz",
+      "field": "Existing failures",
+      "calculated": 3690,
+      "expected": 3690.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "backup_player_sign | MDPFuzz",
+      "field": "Framework",
+      "calculated": "MDPFuzz",
+      "expected": "MDPFuzz",
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "backup_player_sign | MDPFuzz",
+      "field": "Matched pairs",
+      "calculated": 4990,
+      "expected": 4990.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "backup_player_sign | MDPFuzz",
+      "field": "Mean new FR (%)",
+      "calculated": 6.893787575150301,
+      "expected": 6.89,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "backup_player_sign | MDPFuzz",
+      "field": "New failures",
+      "calculated": 344,
+      "expected": 344.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "backup_player_sign | MDPFuzz",
+      "field": "New failures (%)",
+      "calculated": 6.8937875751503,
+      "expected": 6.89,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "backup_player_sign | MDPFuzz",
+      "field": "Runs",
+      "calculated": 10,
+      "expected": 10.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "backup_player_sign | QD-Testing",
+      "field": "95% interval",
+      "calculated": [
+        3.2600000000000002,
+        4.779999999999999
+      ],
+      "expected": [
+        3.26,
+        4.78
+      ],
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "backup_player_sign | QD-Testing",
+      "field": "Existing failures",
+      "calculated": 4179,
+      "expected": 4179.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "backup_player_sign | QD-Testing",
+      "field": "Framework",
+      "calculated": "QD-Testing",
+      "expected": "QD-Testing",
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "backup_player_sign | QD-Testing",
+      "field": "Matched pairs",
+      "calculated": 5000,
+      "expected": 5000.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "backup_player_sign | QD-Testing",
+      "field": "Mean new FR (%)",
+      "calculated": 4.08,
+      "expected": 4.08,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "backup_player_sign | QD-Testing",
+      "field": "New failures",
+      "calculated": 204,
+      "expected": 204.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "backup_player_sign | QD-Testing",
+      "field": "New failures (%)",
+      "calculated": 4.08,
+      "expected": 4.08,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "backup_player_sign | QD-Testing",
+      "field": "Runs",
+      "calculated": 10,
+      "expected": 10.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "dynamics_action_shift | CureFuzz",
+      "field": "95% interval",
+      "calculated": [
+        5.700000000000001,
+        10.040000000000001
+      ],
+      "expected": [
+        5.7,
+        10.04
+      ],
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "dynamics_action_shift | CureFuzz",
+      "field": "Existing failures",
+      "calculated": 4208,
+      "expected": 4208.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "dynamics_action_shift | CureFuzz",
+      "field": "Framework",
+      "calculated": "CureFuzz",
+      "expected": "CureFuzz",
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "dynamics_action_shift | CureFuzz",
+      "field": "Matched pairs",
+      "calculated": 5000,
+      "expected": 5000.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "dynamics_action_shift | CureFuzz",
+      "field": "Mean new FR (%)",
+      "calculated": 7.840000000000001,
+      "expected": 7.84,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "dynamics_action_shift | CureFuzz",
+      "field": "New failures",
+      "calculated": 392,
+      "expected": 392.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "dynamics_action_shift | CureFuzz",
+      "field": "New failures (%)",
+      "calculated": 7.84,
+      "expected": 7.84,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "dynamics_action_shift | CureFuzz",
+      "field": "Runs",
+      "calculated": 10,
+      "expected": 10.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "dynamics_action_shift | GMBT",
+      "field": "95% interval",
+      "calculated": [
+        1.9,
+        2.8600000000000003
+      ],
+      "expected": [
+        1.9,
+        2.86
+      ],
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "dynamics_action_shift | GMBT",
+      "field": "Existing failures",
+      "calculated": 4717,
+      "expected": 4717.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "dynamics_action_shift | GMBT",
+      "field": "Framework",
+      "calculated": "GMBT",
+      "expected": "GMBT",
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "dynamics_action_shift | GMBT",
+      "field": "Matched pairs",
+      "calculated": 5000,
+      "expected": 5000.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "dynamics_action_shift | GMBT",
+      "field": "Mean new FR (%)",
+      "calculated": 2.38,
+      "expected": 2.38,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "dynamics_action_shift | GMBT",
+      "field": "New failures",
+      "calculated": 119,
+      "expected": 119.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "dynamics_action_shift | GMBT",
+      "field": "New failures (%)",
+      "calculated": 2.38,
+      "expected": 2.38,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "dynamics_action_shift | GMBT",
+      "field": "Runs",
+      "calculated": 10,
+      "expected": 10.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "dynamics_action_shift | Indago",
+      "field": "95% interval",
+      "calculated": [
+        10.38,
+        12.619999999999997
+      ],
+      "expected": [
+        10.38,
+        12.62
+      ],
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "dynamics_action_shift | Indago",
+      "field": "Existing failures",
+      "calculated": 4138,
+      "expected": 4138.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "dynamics_action_shift | Indago",
+      "field": "Framework",
+      "calculated": "Indago",
+      "expected": "Indago",
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "dynamics_action_shift | Indago",
+      "field": "Matched pairs",
+      "calculated": 5000,
+      "expected": 5000.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "dynamics_action_shift | Indago",
+      "field": "Mean new FR (%)",
+      "calculated": 11.48,
+      "expected": 11.48,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "dynamics_action_shift | Indago",
+      "field": "New failures",
+      "calculated": 574,
+      "expected": 574.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "dynamics_action_shift | Indago",
+      "field": "New failures (%)",
+      "calculated": 11.48,
+      "expected": 11.48,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "dynamics_action_shift | Indago",
+      "field": "Runs",
+      "calculated": 10,
+      "expected": 10.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "dynamics_action_shift | MDPFuzz",
+      "field": "95% interval",
+      "calculated": [
+        7.635270541082163,
+        14.629258517034069
+      ],
+      "expected": [
+        7.64,
+        14.63
+      ],
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "dynamics_action_shift | MDPFuzz",
+      "field": "Existing failures",
+      "calculated": 3400,
+      "expected": 3400.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "dynamics_action_shift | MDPFuzz",
+      "field": "Framework",
+      "calculated": "MDPFuzz",
+      "expected": "MDPFuzz",
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "dynamics_action_shift | MDPFuzz",
+      "field": "Matched pairs",
+      "calculated": 4990,
+      "expected": 4990.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "dynamics_action_shift | MDPFuzz",
+      "field": "Mean new FR (%)",
+      "calculated": 11.302605210420841,
+      "expected": 11.3,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "dynamics_action_shift | MDPFuzz",
+      "field": "New failures",
+      "calculated": 564,
+      "expected": 564.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "dynamics_action_shift | MDPFuzz",
+      "field": "New failures (%)",
+      "calculated": 11.302605210420841,
+      "expected": 11.3,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "dynamics_action_shift | MDPFuzz",
+      "field": "Runs",
+      "calculated": 10,
+      "expected": 10.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "dynamics_action_shift | QD-Testing",
+      "field": "95% interval",
+      "calculated": [
+        7.3,
+        10.72
+      ],
+      "expected": [
+        7.3,
+        10.72
+      ],
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "dynamics_action_shift | QD-Testing",
+      "field": "Existing failures",
+      "calculated": 4232,
+      "expected": 4232.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "dynamics_action_shift | QD-Testing",
+      "field": "Framework",
+      "calculated": "QD-Testing",
+      "expected": "QD-Testing",
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "dynamics_action_shift | QD-Testing",
+      "field": "Matched pairs",
+      "calculated": 5000,
+      "expected": 5000.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "dynamics_action_shift | QD-Testing",
+      "field": "Mean new FR (%)",
+      "calculated": 9.040000000000001,
+      "expected": 9.04,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "dynamics_action_shift | QD-Testing",
+      "field": "New failures",
+      "calculated": 452,
+      "expected": 452.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "dynamics_action_shift | QD-Testing",
+      "field": "New failures (%)",
+      "calculated": 9.04,
+      "expected": 9.04,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "dynamics_action_shift | QD-Testing",
+      "field": "Runs",
+      "calculated": 10,
+      "expected": 10.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "reward_sign | CureFuzz",
+      "field": "95% interval",
+      "calculated": [
+        8.36,
+        11.360499999999993
+      ],
+      "expected": [
+        8.36,
+        11.36
+      ],
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "reward_sign | CureFuzz",
+      "field": "Existing failures",
+      "calculated": 4223,
+      "expected": 4223.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "reward_sign | CureFuzz",
+      "field": "Framework",
+      "calculated": "CureFuzz",
+      "expected": "CureFuzz",
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "reward_sign | CureFuzz",
+      "field": "Matched pairs",
+      "calculated": 5000,
+      "expected": 5000.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "reward_sign | CureFuzz",
+      "field": "Mean new FR (%)",
+      "calculated": 9.86,
+      "expected": 9.86,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "reward_sign | CureFuzz",
+      "field": "New failures",
+      "calculated": 493,
+      "expected": 493.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "reward_sign | CureFuzz",
+      "field": "New failures (%)",
+      "calculated": 9.86,
+      "expected": 9.86,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "reward_sign | CureFuzz",
+      "field": "Runs",
+      "calculated": 10,
+      "expected": 10.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "reward_sign | GMBT",
+      "field": "95% interval",
+      "calculated": [
+        2.7600000000000002,
+        3.6999999999999997
+      ],
+      "expected": [
+        2.76,
+        3.7
+      ],
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "reward_sign | GMBT",
+      "field": "Existing failures",
+      "calculated": 4679,
+      "expected": 4679.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "reward_sign | GMBT",
+      "field": "Framework",
+      "calculated": "GMBT",
+      "expected": "GMBT",
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "reward_sign | GMBT",
+      "field": "Matched pairs",
+      "calculated": 5000,
+      "expected": 5000.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "reward_sign | GMBT",
+      "field": "Mean new FR (%)",
+      "calculated": 3.2399999999999998,
+      "expected": 3.24,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "reward_sign | GMBT",
+      "field": "New failures",
+      "calculated": 162,
+      "expected": 162.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "reward_sign | GMBT",
+      "field": "New failures (%)",
+      "calculated": 3.24,
+      "expected": 3.24,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "reward_sign | GMBT",
+      "field": "Runs",
+      "calculated": 10,
+      "expected": 10.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "reward_sign | Indago",
+      "field": "95% interval",
+      "calculated": [
+        11.96,
+        14.399999999999999
+      ],
+      "expected": [
+        11.96,
+        14.4
+      ],
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "reward_sign | Indago",
+      "field": "Existing failures",
+      "calculated": 4181,
+      "expected": 4181.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "reward_sign | Indago",
+      "field": "Framework",
+      "calculated": "Indago",
+      "expected": "Indago",
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "reward_sign | Indago",
+      "field": "Matched pairs",
+      "calculated": 5000,
+      "expected": 5000.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "reward_sign | Indago",
+      "field": "Mean new FR (%)",
+      "calculated": 13.180000000000001,
+      "expected": 13.18,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "reward_sign | Indago",
+      "field": "New failures",
+      "calculated": 659,
+      "expected": 659.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "reward_sign | Indago",
+      "field": "New failures (%)",
+      "calculated": 13.18,
+      "expected": 13.18,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "reward_sign | Indago",
+      "field": "Runs",
+      "calculated": 10,
+      "expected": 10.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "reward_sign | MDPFuzz",
+      "field": "95% interval",
+      "calculated": [
+        8.997995991983968,
+        18.897795591182366
+      ],
+      "expected": [
+        9.0,
+        18.9
+      ],
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "reward_sign | MDPFuzz",
+      "field": "Existing failures",
+      "calculated": 3710,
+      "expected": 3710.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "reward_sign | MDPFuzz",
+      "field": "Framework",
+      "calculated": "MDPFuzz",
+      "expected": "MDPFuzz",
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "reward_sign | MDPFuzz",
+      "field": "Matched pairs",
+      "calculated": 4990,
+      "expected": 4990.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "reward_sign | MDPFuzz",
+      "field": "Mean new FR (%)",
+      "calculated": 13.927855711422845,
+      "expected": 13.93,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "reward_sign | MDPFuzz",
+      "field": "New failures",
+      "calculated": 695,
+      "expected": 695.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "reward_sign | MDPFuzz",
+      "field": "New failures (%)",
+      "calculated": 13.927855711422845,
+      "expected": 13.93,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "reward_sign | MDPFuzz",
+      "field": "Runs",
+      "calculated": 10,
+      "expected": 10.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "reward_sign | QD-Testing",
+      "field": "95% interval",
+      "calculated": [
+        8.34,
+        10.600499999999993
+      ],
+      "expected": [
+        8.34,
+        10.6
+      ],
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "reward_sign | QD-Testing",
+      "field": "Existing failures",
+      "calculated": 4233,
+      "expected": 4233.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "reward_sign | QD-Testing",
+      "field": "Framework",
+      "calculated": "QD-Testing",
+      "expected": "QD-Testing",
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "reward_sign | QD-Testing",
+      "field": "Matched pairs",
+      "calculated": 5000,
+      "expected": 5000.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "reward_sign | QD-Testing",
+      "field": "Mean new FR (%)",
+      "calculated": 9.5,
+      "expected": 9.5,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "reward_sign | QD-Testing",
+      "field": "New failures",
+      "calculated": 475,
+      "expected": 475.0,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "reward_sign | QD-Testing",
+      "field": "New failures (%)",
+      "calculated": 9.5,
+      "expected": 9.5,
+      "status": "match"
+    },
+    {
+      "table_id": "R107",
+      "row_key": "reward_sign | QD-Testing",
+      "field": "Runs",
+      "calculated": 10,
+      "expected": 10.0,
+      "status": "match"
+    }
+  ],
+  "R82_matches": 41,
+  "R107_matches": 120,
+  "source_identity_checks": [
+    {
+      "path": "results/FrozenLake/analysis/failure_types_by_run.csv",
+      "sha256": "35512300719129e520f39fdf3c3bd1dc98b99e237ec7d50bea97f6e406f285d1"
+    },
+    {
+      "path": "results/Connect4/reporting/audit/matched_run_audit.csv",
+      "sha256": "b31cc05c923288e604f6c0bfab0471c37dc2a8bbb6b99e82068808a97b0539bc"
+    },
+    {
+      "path": "notebooks/support/frozenlake/reporting/original_analysis.py",
+      "sha256": "ef62ed260c7ce03d25dffca93eb4e1fa7113e39997d61e26ab9071716eeab495"
+    },
+    {
+      "path": "notebooks/support/connect4/reporting/source/saved_statistics.py",
+      "sha256": "750a4f079cdb0a2606b5265e5279f1ac1343c0fc38fb25ada0902ff3d78cd9bc"
+    },
+    {
+      "path": "supplementary/Online_Resource_1_Experimental_Settings.pdf",
+      "sha256": "7fb607c60bc8988c315ff87dce921d9729a0185142138c561996c27785d171cc"
+    }
+  ],
+  "source_statistical_modules_unchanged": true,
+  "saved_observations_modified": false,
+  "experiments_run": false,
+  "full_analysis_pipeline_rerun": false,
+  "full_scientific_reproduction": false,
+  "final_package_wrapper_sha256": {
+    "notebooks/support/aggregation/manuscript_figures.py": "d0a8df7c49f796a28ddb562899637b58c968ea4aa1a153f499df04e2b5d98ef1",
+    "notebooks/support/frozenlake/reporting/csv_adapter.py": "fb403a4c933dbce2181875e6603b36d998645cdd59165830eca20bb86062392a",
+    "notebooks/support/connect4/reporting/adapter.py": "8b64abaf1affc474659023a60df08e189d8eef92e663d51fc1bf23cf5b2dc82c"
+  },
+  "post_execution_changes": "Readable status wording normalized after the targeted numerical checks; original statistical functions and all calculation inputs unchanged. Packaging file identities recorded separately."
+}

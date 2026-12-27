@@ -1,0 +1,21 @@
+﻿Method,Configuration,Blocks,Env. / eligible pairs,Killed,Not killed,Weaker exclusions,Selected,Disposition
+RLMutation,ILF_l1,10,9,0,9,0,False,not_killed_in_any_tested_environment
+RLMutation,MSU,10,9,9,0,0,False,killed_in_every_tested_environment
+RLMutation,M_p0.5,10,9,9,0,0,False,killed_in_every_tested_environment
+RLMutation,M_p1,10,9,9,0,0,False,killed_in_every_tested_environment
+RLMutation,PAC_tanh,10,9,0,9,0,False,not_killed_in_any_tested_environment
+RLMutation,POC_sgd,10,9,9,0,0,False,killed_in_every_tested_environment
+RLMutation,R_p0.5,10,9,9,0,0,False,killed_in_every_tested_environment
+RLMutation,R_p1,10,9,9,0,0,False,killed_in_every_tested_environment
+RLMutation,Ra_p0.5,10,9,9,0,0,False,killed_in_every_tested_environment
+RLMutation,Ra_p1,10,9,9,0,0,False,killed_in_every_tested_environment
+μPRL,NEI_online_11,10,10,0,10,0,False,not_killable_at_prespecified_population_threshold
+μPRL,NEI_online_2,10,10,1,9,0,False,not_killable_at_prespecified_population_threshold
+μPRL,NEI_online_6,10,10,0,10,0,False,not_killable_at_prespecified_population_threshold
+μPRL,NEI_online_8,10,10,0,10,0,False,not_killable_at_prespecified_population_threshold
+μPRL,NEI_online_9,10,10,0,10,0,False,not_killable_at_prespecified_population_threshold
+μPRL,SLS_warmup_1,10,10,0,10,0,False,not_killable_at_prespecified_population_threshold
+μPRL,SLS_warmup_12,10,9,0,9,1,False,not_killable_at_prespecified_population_threshold
+μPRL,SLS_warmup_2,10,10,0,10,0,False,not_killable_at_prespecified_population_threshold
+μPRL,SLS_warmup_4,10,10,0,10,0,False,not_killable_at_prespecified_population_threshold
+μPRL,SLS_warmup_8,10,9,0,9,1,False,not_killable_at_prespecified_population_threshold

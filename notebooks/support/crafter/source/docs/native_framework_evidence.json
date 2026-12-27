@@ -1,0 +1,111 @@
+[
+  {
+    "framework": "AdaStop",
+    "entrypoint": "native.run_adastop",
+    "native_mechanism": "cumulative sequential permutation with surviving paths and step-down families",
+    "unit": "independent episode scores conditional on frozen checkpoint",
+    "prerequisites": "none",
+    "supported_conditions": [
+      "clean",
+      "sham",
+      "active acting components"
+    ],
+    "primary_source": "https://arxiv.org/abs/2306.10882",
+    "limitations": "training-population inference not claimed",
+    "code_status": "implemented",
+    "local_verification": "explicit fixture mechanics only",
+    "real_checkpoint_execution": "not_executed_in_this_workspace"
+  },
+  {
+    "framework": "F-Oracle",
+    "entrypoint": "native.run_foracle",
+    "native_mechanism": "true reward-policy learning; compact fuzzy membership; compliance/trend",
+    "unit": "reward-policy training trial/program",
+    "prerequisites": "exact native learning or genuine saved reward-variation traces",
+    "supported_conditions": [
+      "native learning program"
+    ],
+    "primary_source": "https://arxiv.org/abs/2406.19812",
+    "limitations": "continuation-window origin explicitly separate; reference support assessed",
+    "code_status": "implemented",
+    "local_verification": "explicit fixture mechanics only",
+    "real_checkpoint_execution": "not_executed_in_this_workspace"
+  },
+  {
+    "framework": "CUSUM-RL",
+    "entrypoint": "native.run_cusum",
+    "native_mechanism": "linear sieve FQI; fitted TD influence; shared multiplier max over splits",
+    "unit": "chronological dataset",
+    "prerequisites": "chronological provenance and independently fitted basis",
+    "supported_conditions": [
+      "stationarity dataset"
+    ],
+    "primary_source": "https://arxiv.org/abs/2203.01707",
+    "limitations": "Markov representation is not established for pixel PCA; eligible inference guarded",
+    "code_status": "implemented",
+    "local_verification": "explicit fixture mechanics only",
+    "real_checkpoint_execution": "not_executed_in_this_workspace"
+  },
+  {
+    "framework": "AlphaTest",
+    "entrypoint": "native.run_alphatest",
+    "native_mechanism": "full continuation; multiplier exponential binary frontier; regression",
+    "unit": "continuation trial and frontier",
+    "prerequisites": "full learner/replay/RNG checkpoint; finite declared exposure",
+    "supported_conditions": [
+      "native continual adaptation"
+    ],
+    "primary_source": "https://doi.org/10.1145/3511701",
+    "limitations": "baseline capability gate; dominance disabled; interpolated cells are estimates",
+    "code_status": "implemented",
+    "local_verification": "explicit fixture mechanics only",
+    "real_checkpoint_execution": "not_executed_in_this_workspace"
+  },
+  {
+    "framework": "RLMutation",
+    "entrypoint": "native.run_rlmutation",
+    "native_mechanism": "source-phase FOM learner populations; boundaries; native killing; optional HOM",
+    "unit": "independent training population",
+    "prerequisites": "genuine matched originals/mutants and traces",
+    "supported_conditions": [
+      "native source mutations"
+    ],
+    "primary_source": "https://github.com/FlowSs/RLMutation",
+    "limitations": "source GLM/effect/power and paired sensitivity separate; unsupported transforms explicit",
+    "code_status": "implemented",
+    "local_verification": "explicit fixture mechanics only",
+    "real_checkpoint_execution": "not_executed_in_this_workspace"
+  },
+  {
+    "framework": "FS",
+    "entrypoint": "native.run_fs",
+    "native_mechanism": "generic formal problem domain properties; actual reachable witnesses",
+    "unit": "property case",
+    "prerequisites": "verified actual policy/environment traces",
+    "supported_conditions": [
+      "clean",
+      "sham",
+      "active acting components"
+    ],
+    "primary_source": "https://doi.org/10.1145/3607835",
+    "limitations": "tabular Q/epsilon-greedy/BDL clauses inapplicable; numerical neural checks declared extensions",
+    "code_status": "implemented",
+    "local_verification": "explicit fixture mechanics only",
+    "real_checkpoint_execution": "not_executed_in_this_workspace"
+  },
+  {
+    "framework": "μPRL",
+    "entrypoint": "native.run_muprl",
+    "native_mechanism": "source Fisher; filters; nearest mutant; weak QOC; fitted strong generator",
+    "unit": "trained pair/configuration/generator population",
+    "prerequisites": "actual original training configurations and full native mutations",
+    "supported_conditions": [
+      "native source mutations"
+    ],
+    "primary_source": "https://arxiv.org/abs/2408.15150",
+    "limitations": "one-class predictors remain inconclusive; no semantic distance on seed integers",
+    "code_status": "implemented",
+    "local_verification": "explicit fixture mechanics only",
+    "real_checkpoint_execution": "not_executed_in_this_workspace"
+  }
+]

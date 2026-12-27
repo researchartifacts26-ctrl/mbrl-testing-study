@@ -1,0 +1,116 @@
+{
+  "release": "1.0.0",
+  "input_sources": [
+    {
+      "provided_source": "upload/Pasted markdown(8).md",
+      "bytes": 29490,
+      "sha256": "5565b7a75b8e42d3d342939eaca3a5b83b7d5e972c68a30ad6d9207bedea6d7d"
+    },
+    {
+      "provided_source": "reference/cartpole/MuZero_CartPole_Handoff_v3/historical_inputs/original_notebook/N04_Muzero_Cartpole.ipynb",
+      "bytes": 548455,
+      "sha256": "ce8631cfdf9f4c5ca304e9a8cd1d4ad27ebdd59b39c10f323968a0270a37b30e"
+    },
+    {
+      "provided_source": "reference/common/MBRL_Common_Reference/papers/frameworks/AdaStop.pdf",
+      "bytes": 1466475,
+      "sha256": "3bfbb8840ccd890cb2cd8418b8723493928666986ba2478231b2dbea5f7d64da"
+    },
+    {
+      "provided_source": "reference/common/MBRL_Common_Reference/papers/frameworks/AlphaTest.pdf",
+      "bytes": 3009323,
+      "sha256": "5c7158d7288bf7ca7f14c610f6513e8399429ee1e2f7c260bd0a2760f8fe983b"
+    },
+    {
+      "provided_source": "reference/common/MBRL_Common_Reference/papers/frameworks/CUSUM_RL.pdf",
+      "bytes": 2031204,
+      "sha256": "3b94174a3665d42e86a520926d87c11d486c27a654cd5d47332095eaeb1d69a2"
+    },
+    {
+      "provided_source": "reference/common/MBRL_Common_Reference/papers/frameworks/CureFuzz.pdf",
+      "bytes": 1012091,
+      "sha256": "9c05798021bb8e13494b521ff45995b80640125dce11a1d1776ac860c3e5d42b"
+    },
+    {
+      "provided_source": "reference/common/MBRL_Common_Reference/papers/frameworks/DLBT.pdf",
+      "bytes": 1216572,
+      "sha256": "e2970ddd855215cb52efcaaa1fec25b028871027ad101920d814490e15a25ef8"
+    },
+    {
+      "provided_source": "reference/common/MBRL_Common_Reference/papers/frameworks/FS.pdf",
+      "bytes": 530173,
+      "sha256": "a61e1a4604d0c9e50b5c1d83bfc1188f682938afab1ef4df102bb179cec44d78"
+    },
+    {
+      "provided_source": "reference/common/MBRL_Common_Reference/papers/frameworks/F_Oracle.pdf",
+      "bytes": 857790,
+      "sha256": "d493752febfc1e81f180456ea2cd27e8a4aba93655ef1e2671c7879b5893ef56"
+    },
+    {
+      "provided_source": "reference/common/MBRL_Common_Reference/papers/frameworks/GMBT.pdf",
+      "bytes": 1744475,
+      "sha256": "3da8663bcf6440b521aa87ed0f1318dd0bed460f96c7463604750bf08b00503d"
+    },
+    {
+      "provided_source": "reference/common/MBRL_Common_Reference/papers/frameworks/Indago.pdf",
+      "bytes": 1800421,
+      "sha256": "71ba5846bba664804fb5bbf2d08d4aae8994e6d2ca407a959739ef358cd1aa50"
+    },
+    {
+      "provided_source": "reference/common/MBRL_Common_Reference/papers/frameworks/MDPFuzz_supplied_paper.pdf",
+      "bytes": 2087760,
+      "sha256": "17b0638cb5749306db9f1be1cad0cb5962fb3dcb1a35825502cc6b613acc7f19"
+    },
+    {
+      "provided_source": "reference/common/MBRL_Common_Reference/papers/frameworks/MDPMorph_supplied_paper.pdf",
+      "bytes": 353918,
+      "sha256": "d6ceb2e663999dcb074dcc9c4f9b5ade07b2530c4593a82dd49cd06e1e80c3e6"
+    },
+    {
+      "provided_source": "reference/common/MBRL_Common_Reference/papers/frameworks/NR_RL.pdf",
+      "bytes": 7005137,
+      "sha256": "8f65881fa2840aa92ad996da35b747fdae99e944b0aea4899791ba5d8ea90223"
+    },
+    {
+      "provided_source": "reference/common/MBRL_Common_Reference/papers/frameworks/QD_Testing.pdf",
+      "bytes": 1084434,
+      "sha256": "552217fdf087c82c44b340adc2288d162c1c0140d831b85a9dcd8e67f59a9257"
+    },
+    {
+      "provided_source": "reference/common/MBRL_Common_Reference/papers/frameworks/RLMutation.pdf",
+      "bytes": 385956,
+      "sha256": "150853864526ff687b061d6060160ba1c6db68ca2c92b97a156ad51f2b66bf7e"
+    },
+    {
+      "provided_source": "reference/common/MBRL_Common_Reference/papers/frameworks/SBF.pdf",
+      "bytes": 7133960,
+      "sha256": "121f14ddb01357d7c37fa4ea4203a2cf487262ed777495a5eec689bf844c11a3"
+    },
+    {
+      "provided_source": "reference/common/MBRL_Common_Reference/papers/frameworks/STARLA.pdf",
+      "bytes": 2313512,
+      "sha256": "36354736d715009fd23a5ff5492fde9c8914814bb6ea080804a1ddcdbce70c8b"
+    },
+    {
+      "provided_source": "reference/common/MBRL_Common_Reference/papers/frameworks/muPRL.pdf",
+      "bytes": 300332,
+      "sha256": "31fa73117e64ed84a6b61174c6a76e8610fa0bb9e1dc8969de7fbc82af845354"
+    },
+    {
+      "provided_source": "reference/common/MBRL_Common_Reference/papers/frameworks/pi_Fuzz.pdf",
+      "bytes": 762052,
+      "sha256": "de0f0fdb483f7404bf285a8e423b417d0bc7cb2843ecb4d7f8a3604ae723764e"
+    },
+    {
+      "provided_source": "reference/common/MBRL_Common_Reference/study/Reviewed_Manuscript.pdf",
+      "bytes": 2798739,
+      "sha256": "d8365fb2074bc3e5ac5bb6042681c0e03af121e100b34c6c6e684c0578f4418e"
+    },
+    {
+      "provided_source": "reference/common/MBRL_Common_Reference/study/Reviewer_Comments_and_Responses.pdf",
+      "bytes": 286321,
+      "sha256": "870a2f3f1668c0b8705ce5eb8a3bfd408a2c0c550b0442dc5ef9b03bdbdfdc29"
+    }
+  ],
+  "note": "Hashes identify the supplied audit sources. No production checkpoint was attached or executed locally; pinned compatible implementation source has its own vendor SOURCE.json."
+}

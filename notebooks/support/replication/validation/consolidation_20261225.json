@@ -1,0 +1,138 @@
+{
+  "review_date": "2026-12-25",
+  "review_timezone": "Asia/Riyadh",
+  "status": "consolidated_review_scientific_reproduction_incomplete",
+  "upstream_repository": "https://github.com/researchartifacts26-ctrl/mbrl-testing-study",
+  "upstream_commit": "2dd72d9f841dec46299aaf9c41742ce9e2aa35b4",
+  "upstream_tree": "be1b394a3357483d761d2aafb4f128337cae8b1e",
+  "upstream_blob_identities_verified": 227,
+  "upstream_files_preserved_unchanged": 54,
+  "obsolete_first_study_notebooks_superseded": 7,
+  "obsolete_sample_result_files_superseded": 162,
+  "retained_results_files_unchanged": 558,
+  "result_files_modified": [],
+  "notebooks": [
+    {
+      "name": "N01_DynaQ_Taxi.ipynb",
+      "bytes": 13828,
+      "code_cells": 8,
+      "code_unchanged_from_prior_review": true,
+      "outputs_empty": true,
+      "python_syntax_valid": true
+    },
+    {
+      "name": "N02_DynaQ_FrozenLake.ipynb",
+      "bytes": 13675,
+      "code_cells": 8,
+      "code_unchanged_from_prior_review": true,
+      "outputs_empty": true,
+      "python_syntax_valid": true
+    },
+    {
+      "name": "N03_MuZero_Connect4.ipynb",
+      "bytes": 15026,
+      "code_cells": 8,
+      "code_unchanged_from_prior_review": true,
+      "outputs_empty": true,
+      "python_syntax_valid": true
+    },
+    {
+      "name": "N04_MuZero_Cartpole.ipynb",
+      "bytes": 8319,
+      "code_cells": 7,
+      "code_unchanged_from_prior_review": true,
+      "outputs_empty": true,
+      "python_syntax_valid": true
+    },
+    {
+      "name": "N05_MuZero_LunarLander.ipynb",
+      "bytes": 8698,
+      "code_cells": 7,
+      "code_unchanged_from_prior_review": true,
+      "outputs_empty": true,
+      "python_syntax_valid": true
+    },
+    {
+      "name": "N06_DreamerV3_Crafter.ipynb",
+      "bytes": 9226,
+      "code_cells": 6,
+      "code_unchanged_from_prior_review": true,
+      "outputs_empty": true,
+      "python_syntax_valid": true
+    },
+    {
+      "name": "N07_PETS_Pendulum.ipynb",
+      "bytes": 7786,
+      "code_cells": 7,
+      "code_unchanged_from_prior_review": true,
+      "outputs_empty": true,
+      "python_syntax_valid": true
+    },
+    {
+      "name": "N08_Aggregation.ipynb",
+      "bytes": 4813,
+      "code_cells": 4,
+      "code_unchanged_from_prior_review": false,
+      "outputs_empty": true,
+      "python_syntax_valid": true
+    }
+  ],
+  "saved_results": {
+    "Cartpole": {
+      "files": 47,
+      "csv_files": 40,
+      "bytes": 510175341
+    },
+    "Combined": {
+      "files": 15,
+      "csv_files": 12,
+      "bytes": 296907
+    },
+    "Connect4": {
+      "files": 157,
+      "csv_files": 150,
+      "bytes": 312753029
+    },
+    "Crafter": {
+      "files": 44,
+      "csv_files": 41,
+      "bytes": 601260589
+    },
+    "FrozenLake": {
+      "files": 23,
+      "csv_files": 20,
+      "bytes": 4070059
+    },
+    "LunarLander": {
+      "files": 36,
+      "csv_files": 33,
+      "bytes": 49192530
+    },
+    "Pendulum": {
+      "files": 162,
+      "csv_files": 157,
+      "bytes": 1062998577
+    },
+    "Taxi": {
+      "files": 74,
+      "csv_files": 66,
+      "bytes": 313867412
+    }
+  },
+  "experiment_notebook_code_cells_unchanged": 51,
+  "aggregation_change": "Publication reference intervals are no longer inserted into calculated Figure 3 values. Missing bounds remain unavailable; final Figure 3 images are withheld.",
+  "current_figure_route_validation": "notebooks/support/replication/validation/aggregation_available_outputs_20261225.json",
+  "full_pipeline_reexecuted_for_consolidation": false,
+  "rl_experiments_run": false,
+  "new_model_training": false,
+  "github_writes": false,
+  "manuscript_pdf_included": false,
+  "generated_upstream_cache_files_removed": [
+    "envs/__pycache__/connect4.cpython-312.pyc",
+    "data/test_pools/__pycache__/connect4_pool.cpython-312.pyc"
+  ],
+  "pendulum_metadata_validation": "notebooks/support/replication/validation/pendulum_metadata_preparation_20261225.json",
+  "pendulum_original_indexes_recovered": 2,
+  "pendulum_imported_manifest_values_available": 99,
+  "pendulum_original_experiment_code_changed": false
+}

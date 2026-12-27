@@ -1,0 +1,102 @@
+{
+  "default_conditions": [
+    "clean",
+    "sham",
+    "dyn_delta_0p9",
+    "member_lock_0",
+    "cem_low_elites"
+  ],
+  "optional_conditions": [
+    "reward_current",
+    "action_sign"
+  ],
+  "definitions": {
+    "clean": {
+      "recipe": {
+        "kind": "clean",
+        "classification": "control",
+        "operator": "identity",
+        "magnitude": 0
+      },
+      "source_justification": "Unmodified historical deterministic delta ensemble and next-predicted-state CEM reward.",
+      "code_evidence": "pets_revision/subject.py; pets_revision/task.py",
+      "independent_truth": "Unresolved until actual matched component/read/draw/behaviour evidence exists"
+    },
+    "sham": {
+      "recipe": {
+        "kind": "sham",
+        "classification": "control",
+        "operator": "identity_instrumentation",
+        "magnitude": 0
+      },
+      "source_justification": "Same semantics with condition instrumentation; checks for instrumentation-induced changes.",
+      "code_evidence": "pets_revision/subject.py; pets_revision/task.py",
+      "independent_truth": "Unresolved until actual matched component/read/draw/behaviour evidence exists"
+    },
+    "dyn_delta_0p9": {
+      "recipe": {
+        "kind": "delta_scale",
+        "scale": 0.9,
+        "classification": "MBRL_component",
+        "operator": "scale_active_learned_state_increment",
+        "target": "predict_delta",
+        "magnitude": 0.1
+      },
+      "source_justification": "Perturbs the active learned next-observation increment in PETSSubject.predict_delta.",
+      "code_evidence": "pets_revision/subject.py; pets_revision/task.py",
+      "independent_truth": "Unresolved until actual matched component/read/draw/behaviour evidence exists"
+    },
+    "member_lock_0": {
+      "recipe": {
+        "kind": "member_lock",
+        "member": 0,
+        "classification": "MBRL_component",
+        "operator": "lock_population_model_selection",
+        "target": "CEM_evaluate",
+        "magnitude": 0
+      },
+      "source_justification": "Perturbs the observed population-level ensemble member selection in CEM evaluation.",
+      "code_evidence": "pets_revision/subject.py; pets_revision/task.py",
+      "independent_truth": "Unresolved until actual matched component/read/draw/behaviour evidence exists"
+    },
+    "cem_low_elites": {
+      "recipe": {
+        "kind": "reverse_elites",
+        "classification": "MBRL_planner",
+        "operator": "select_lowest_predicted_return_elites",
+        "target": "CEM_elites",
+        "magnitude": 1
+      },
+      "source_justification": "Perturbs the active return-ranked elite selection used for CEM feedback.",
+      "code_evidence": "pets_revision/subject.py; pets_revision/task.py",
+      "independent_truth": "Unresolved until actual matched component/read/draw/behaviour evidence exists"
+    },
+    "reward_current": {
+      "recipe": {
+        "kind": "reward_current",
+        "classification": "corrected_controller",
+        "operator": "pretransition_planning_reward",
+        "target": "CEM_reward_timing",
+        "magnitude": 1
+      },
+      "source_justification": "Separately identified planning-reward correction; not silently classified as a historical defect.",
+      "code_evidence": "pets_revision/subject.py; pets_revision/task.py",
+      "independent_truth": "Unresolved until actual matched component/read/draw/behaviour evidence exists"
+    },
+    "action_sign": {
+      "recipe": {
+        "kind": "action_sign",
+        "classification": "generic_action",
+        "operator": "invert_executed_torque",
+        "target": "action_interface",
+        "magnitude": -1
+      },
+      "source_justification": "Generic action-interface perturbation, separate from MBRL component faults.",
+      "code_evidence": "pets_revision/subject.py; pets_revision/task.py",
+      "independent_truth": "Unresolved until actual matched component/read/draw/behaviour evidence exists"
+    }
+  },
+  "controls_remain_in_results": true,
+  "unsuccessful_injections_remain_in_results": true,
+  "uncertainty_specific_faults": "Ineligible without a verified uncertainty mechanism in the restored subject"
+}

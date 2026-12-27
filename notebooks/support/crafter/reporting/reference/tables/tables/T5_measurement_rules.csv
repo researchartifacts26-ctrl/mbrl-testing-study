@@ -1,0 +1,13 @@
+measurement,definition,limitation
+common_FR,Mean of per-run failures / eligible full-horizon subject episodes,Do not pool native roles or encode unavailable as zero
+native_alarm,Recorded Boolean decision for its named claim and native unit,Alarm is not automatically a correctly detected injected fault
+RQ2,Physical executions and steps to first common failure; timing only within observed scope,First failure is not a first distinct defect
+RQ4,"Recorded work across setup, execution, preparation, persistence and analysis",Invocation lower bounds are not makespan; nested scopes are not additive
+RQ5,SD over ten independent tester runs conditional on fixed subject,Not ten independently trained subjects
+RQ6,Observable endpoint types and overlapping symptoms,Case identity and symptoms do not count distinct root defects
+RQ7,Fixed component panel and separately discovery-selected replay panels,No population-prevalence inference from first-failure selected panels
+missing,Literal NA plus reason,"No valid native or common unit means unavailable, not 0%"
+statistics,2000 independent-arm percentile bootstrap; deterministic hash seeds,Pointwise exploratory contrasts under frozen protocol; no paired inference from repetition labels
+APFD,Unavailable,No ordered common test-by-distinct-fault matrix
+horizons,Saved H100/H150/H200/H250 prefix observations,"Same executed trajectories, not new adaptive campaigns"
+known_exclusion_sensitivity,Two catalogued zero-policy cases removed only in labelled sensitivity,"Original outcomes, costs and adaptive search histories retained"

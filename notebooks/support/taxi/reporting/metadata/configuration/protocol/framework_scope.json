@@ -1,0 +1,92 @@
+[
+  {
+    "framework": "AdaStop",
+    "scope": "Sequential permutation procedure on score populations conditional on frozen checkpoint pairs; independent reset scores are not a population of independently trained agents.",
+    "source_module": "adastop_taxi.py"
+  },
+  {
+    "framework": "F-Oracle",
+    "scope": "Discrete-Taxi reward-policy and learning-trend adaptation; includes native learning.",
+    "source_module": "learning_frameworks.py"
+  },
+  {
+    "framework": "CUSUM-RL",
+    "scope": "Tabular FQI/TD multiplier stationarity test on exploratory environment-transition data; not a direct test of the stored agent's model or planner. Native inferential prerequisites can fail.",
+    "source_module": "cusum_taxi.py"
+  },
+  {
+    "framework": "DLBT",
+    "scope": "IOAlergia with exact state-ID abstraction and illegal-action monitor; fixed allocation over goals/repeated Fisher looks is a study correction.",
+    "source_module": "dlbt_taxi.py"
+  },
+  {
+    "framework": "QD-Testing",
+    "scope": "Taxi-adapted quality-diversity search with native method-specific initialization and descriptors.",
+    "source_module": "search_methods.py"
+  },
+  {
+    "framework": "STARLA",
+    "scope": "Q-abstraction/RF/MOSA with strict Taxi trace replay; certainty objective is constant under the deterministic policy and explicitly inactive.",
+    "source_module": "starla_taxi.py"
+  },
+  {
+    "framework": "Indago",
+    "scope": "Failure-seeded saliency-guided hill climbing; tester model uses real training history. Published-Q history is transferred from a new retrained subject, not recovered original history.",
+    "source_module": "indago_taxi.py"
+  },
+  {
+    "framework": "AlphaTest",
+    "scope": "Continual-learning frontier search using explicitly adapted Taxi environment parameters and success predicates.",
+    "source_module": "alpha_taxi.py"
+  },
+  {
+    "framework": "NR-RL",
+    "scope": "Black-box numeric observation/action-channel perturbations with discrete projection; FGSM, PGD and MAS excluded for the tabular subject. Native return-change endpoint is not a Boolean task-fault detector.",
+    "source_module": "robustness.py"
+  },
+  {
+    "framework": "SBF",
+    "scope": "DFS/boundary/fuzz/performance Taxi adaptation with identity abstraction, deterministic transitions and illegal-action absorbing monitor.",
+    "source_module": "sbf_taxi.py"
+  },
+  {
+    "framework": "MDPFuzz",
+    "scope": "Taxi-adapted coverage/sensitivity-guided search with dynamic EM and method-specific initialization.",
+    "source_module": "search_methods.py"
+  },
+  {
+    "framework": "pi-Fuzz",
+    "scope": "Basic variant; the implemented structural relation is restricted to default Taxi reset states, unchanged deterministic dynamics and sufficient horizon.",
+    "source_module": "pi_fuzz.py"
+  },
+  {
+    "framework": "GMBT",
+    "scope": "Retained released-artifact-inspired diffusion implementation adapted to Taxi; novelty guidance is detached and has no gradient effect. Not evidence of effective novelty-guided optimization or an evaluated corrected variant.",
+    "source_module": "gmbt_taxi.py"
+  },
+  {
+    "framework": "CureFuzz",
+    "scope": "Taxi seed search with RND tester predictor and real novelty probes; tester learning is distinct from subject learning.",
+    "source_module": "cure_fuzz.py"
+  },
+  {
+    "framework": "RLMutation",
+    "scope": "Applicable first-order tabular operators and generated boundary environments, with a study-side matched-population test correction; neural/loss/optimizer operators excluded.",
+    "source_module": "mutation_taxi.py"
+  },
+  {
+    "framework": "FS",
+    "scope": "Finite-Taxi BDL adaptation plus explicitly added MBRL model properties; not unchanged native FS alone.",
+    "source_module": "learning_frameworks.py"
+  },
+  {
+    "framework": "MDPMorph",
+    "scope": "MR4/MR5 exact-repeatability subset at threshold zero only; deterministic frozen executions can satisfy these despite a consistently faulty policy. No full nine-relation or task-fault-recall claim.",
+    "source_module": "oracle_methods.py"
+  },
+  {
+    "framework": "μPRL",
+    "scope": "Restricted applicable tabular mutation/operator profile with a study-side matched-input test correction and calibration/test procedures; excludes unavailable neural/on-policy/target-network mechanisms.",
+    "source_module": "mutation_taxi.py"
+  }
+]

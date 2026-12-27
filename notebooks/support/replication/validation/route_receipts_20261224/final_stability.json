@@ -1,0 +1,15 @@
+{
+  "original_receipt_sha256": "b58029cae0f79531bcd0e4d336d253bbb66a38847ed8fd9bf5ea2eaab674f5e5",
+  "path_normalization": "Absolute review paths use {repo}, {analysis_output} and {review_workspace}; numerical values and original input/output identities are unchanged.",
+  "receipt": {
+    "status": "matched_final_saved_repetition_summaries",
+    "reference_cells_checked": 1652,
+    "common_repetition_rows": 840,
+    "native_binary_repetition_rows": 661,
+    "native_numeric_repetition_rows": 320,
+    "common_groups": 84,
+    "scope": "Sample SD and descriptive summaries of the final saved repetition vectors. Native unresolved outcomes do not enter resolved-outcome rates.",
+    "source_scope": "Final publication repetition exports; this route does not repeat original raw-event extraction.",
+    "new_experiments": false
+  }
+}

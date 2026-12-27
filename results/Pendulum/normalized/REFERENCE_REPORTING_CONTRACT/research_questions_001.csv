@@ -1,0 +1,8 @@
+evidence,id,question,title
+"[""F1"",""S3"",""S5"",""S6"",""S7""]","""RQ1""","""How effective are existing RL testing frameworks at exposing observable failures in MBRL agents?""","""Failure exposure"""
+"[""S13"",""S16"",""SF2""]","""RQ2""","""How efficiently do the frameworks expose failures in terms of executed test cases and, where comparable, elapsed time?""","""Failure-discovery efficiency"""
+"[""T1"",""T2"",""T3"",""S21"",""S23""]","""RQ3""","""How do framework effectiveness and efficiency vary across the selected MBRL agent–task configurations?""","""Variation across configurations"""
+"[""S14"",""S15"",""SF3"",""S21""]","""RQ4""","""What are the computational costs of applying existing RL testing frameworks to MBRL agents?""","""Computational cost"""
+"[""S2"",""S3"",""S11"",""S12"",""S13""]","""RQ5""","""How stable are the testing results across repeated trials?""","""Stability"""
+"[""S17"",""SF1"",""SF4""]","""RQ6""","""Which types of observable failures do the frameworks expose, and how does failure diversity vary across frameworks?""","""Failure diversity"""
+"[""T4"",""F2"",""F3"",""S4"",""S5"",""S6"",""S7""]","""RQ7""","""To what extent do the frameworks expose the observable consequences of selected injected MBRL-specific faults?""","""MBRL-specific faults"""

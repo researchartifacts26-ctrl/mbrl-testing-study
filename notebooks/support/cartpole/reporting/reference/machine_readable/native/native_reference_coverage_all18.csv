@@ -1,0 +1,19 @@
+framework,noninterim_native_records,resolved_native_binary_decisions,structural_negative_references,recorded_constructive_positive_witnesses_not_raw_reverified,independent_truth_reverified,strict_independent_reference_false_alarm_fraction,structural_operational_false_alarm_fraction,reason
+AdaStop,70,70,30,0,0,,0.03333333333333333,Source-verified same-controller nulls available; no separate empirical truth audit
+F-Oracle,11,11,0,0,0,,,No independently reverified claim-matched negative reference in the compact package; unavailable is not zero
+CUSUM-RL,1,0,0,0,0,,,No independently reverified claim-matched negative reference in the compact package; unavailable is not zero
+DLBT,32054,3133,0,0,0,,,No independently reverified claim-matched negative reference in the compact package; unavailable is not zero
+QD-Testing,70,0,0,0,0,,,No independently reverified claim-matched negative reference in the compact package; unavailable is not zero
+STARLA,18723,8598,0,0,0,,,No independently reverified claim-matched negative reference in the compact package; unavailable is not zero
+Indago,0,0,0,0,0,,,No independently reverified claim-matched negative reference in the compact package; unavailable is not zero
+AlphaTest,12,0,0,0,0,,,No independently reverified claim-matched negative reference in the compact package; unavailable is not zero
+NR-RL,2160,0,0,0,0,,,No independently reverified claim-matched negative reference in the compact package; unavailable is not zero
+SBF,4280,0,0,0,0,,,No independently reverified claim-matched negative reference in the compact package; unavailable is not zero
+MDPFuzz,70,0,0,0,0,,,No independently reverified claim-matched negative reference in the compact package; unavailable is not zero
+π-Fuzz,3670,3670,0,222,0,,,No independently reverified claim-matched negative reference in the compact package; unavailable is not zero
+GMBT,840,0,0,0,0,,,No independently reverified claim-matched negative reference in the compact package; unavailable is not zero
+CureFuzz,15400,0,0,0,0,,,No independently reverified claim-matched negative reference in the compact package; unavailable is not zero
+RLMutation,48,33,0,0,0,,,No independently reverified claim-matched negative reference in the compact package; unavailable is not zero
+FS,105030,105000,0,0,0,,,No independently reverified claim-matched negative reference in the compact package; unavailable is not zero
+μPRL,206,166,0,0,0,,,No independently reverified claim-matched negative reference in the compact package; unavailable is not zero
+MDPMorph,22500,22500,0,0,0,,,No independently reverified claim-matched negative reference in the compact package; unavailable is not zero

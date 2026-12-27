@@ -1,0 +1,25 @@
+framework,row,column,value,numerator,denominator,status,reason,source,aggregation,missing_code,condition,display_transformation
+,clean,injection_recorded,100.0,44015,44015,computed,,numerical/fault_stages.csv,caller_supplied; no renderer aggregation,,clean,100 × source fraction
+,clean,component_exercised,0.0,0,44015,computed,,numerical/fault_stages.csv,caller_supplied; no renderer aggregation,,clean,100 × source fraction
+,clean,local_value_changed,0.0,0,44015,computed,,numerical/fault_stages.csv,caller_supplied; no renderer aggregation,,clean,100 × source fraction
+,clean,altered_latent_consumed,,,,unavailable,The supplied record does not contain an eligible value,numerical/fault_stages.csv,caller_supplied; no renderer aggregation,UD,clean,
+,sham,injection_recorded,100.0,42180,42180,computed,,numerical/fault_stages.csv,caller_supplied; no renderer aggregation,,sham,100 × source fraction
+,sham,component_exercised,95.16121384542437,40139,42180,computed,,numerical/fault_stages.csv,caller_supplied; no renderer aggregation,,sham,100 × source fraction
+,sham,local_value_changed,0.0,0,42180,computed,,numerical/fault_stages.csv,caller_supplied; no renderer aggregation,,sham,100 × source fraction
+,sham,altered_latent_consumed,,,,unavailable,The supplied record does not contain an eligible value,numerical/fault_stages.csv,caller_supplied; no renderer aggregation,UD,sham,
+,dynamics_latent_scale,injection_recorded,100.0,41773,41773,computed,,numerical/fault_stages.csv,caller_supplied; no renderer aggregation,,dynamics_latent_scale,100 × source fraction
+,dynamics_latent_scale,component_exercised,95.09252387906064,39723,41773,computed,,numerical/fault_stages.csv,caller_supplied; no renderer aggregation,,dynamics_latent_scale,100 × source fraction
+,dynamics_latent_scale,local_value_changed,95.09252387906064,39723,41773,computed,,numerical/fault_stages.csv,caller_supplied; no renderer aggregation,,dynamics_latent_scale,100 × source fraction
+,dynamics_latent_scale,altered_latent_consumed,95.09252387906064,39723,41773,computed,,numerical/fault_stages.csv,caller_supplied; no renderer aggregation,,dynamics_latent_scale,100 × source fraction
+,reward_sign,injection_recorded,100.0,40591,40591,computed,,numerical/fault_stages.csv,caller_supplied; no renderer aggregation,,reward_sign,100 × source fraction
+,reward_sign,component_exercised,95.64928186051095,38825,40591,computed,,numerical/fault_stages.csv,caller_supplied; no renderer aggregation,,reward_sign,100 × source fraction
+,reward_sign,local_value_changed,95.64928186051095,38825,40591,computed,,numerical/fault_stages.csv,caller_supplied; no renderer aggregation,,reward_sign,100 × source fraction
+,reward_sign,altered_latent_consumed,,,,unavailable,The supplied record does not contain an eligible value,numerical/fault_stages.csv,caller_supplied; no renderer aggregation,UD,reward_sign,
+,value_sign,injection_recorded,100.0,27664,27664,computed,,numerical/fault_stages.csv,caller_supplied; no renderer aggregation,,value_sign,100 × source fraction
+,value_sign,component_exercised,93.38851937536148,25835,27664,computed,,numerical/fault_stages.csv,caller_supplied; no renderer aggregation,,value_sign,100 × source fraction
+,value_sign,local_value_changed,93.38851937536148,25835,27664,computed,,numerical/fault_stages.csv,caller_supplied; no renderer aggregation,,value_sign,100 × source fraction
+,value_sign,altered_latent_consumed,,,,unavailable,The supplied record does not contain an eligible value,numerical/fault_stages.csv,caller_supplied; no renderer aggregation,UD,value_sign,
+,planner_discount_zero,injection_recorded,100.0,27459,27459,computed,,numerical/fault_stages.csv,caller_supplied; no renderer aggregation,,planner_discount_zero,100 × source fraction
+,planner_discount_zero,component_exercised,93.7251902836957,25736,27459,computed,,numerical/fault_stages.csv,caller_supplied; no renderer aggregation,,planner_discount_zero,100 × source fraction
+,planner_discount_zero,local_value_changed,93.7251902836957,25736,27459,computed,,numerical/fault_stages.csv,caller_supplied; no renderer aggregation,,planner_discount_zero,100 × source fraction
+,planner_discount_zero,altered_latent_consumed,,,,unavailable,The supplied record does not contain an eligible value,numerical/fault_stages.csv,caller_supplied; no renderer aggregation,UD,planner_discount_zero,

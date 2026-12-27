@@ -1,0 +1,399 @@
+[
+  {
+    "id": "F1",
+    "stem": "F1_connect4_common_outcomes",
+    "caption": "Mean common loss-or-illegal-action fraction (%) across completed, allocated-cap tester runs. All 18 framework slots are shown. OUT/NE distinguish separate native-role assays from unallocated conditions; neither means no failures. Separate native-role outcomes are in S3 detail. MDPFuzz actual physical games per completed run: 499–499. All common-cohort runs completed. STARLA uses the separately identified selector-v2 cohort; the original STARLA cohort is superseded, not pooled. All support sizes are in the companion CSV. GMBT is the score-function correction variant; Indago uses the documented continuation/surrogate transfer. This is not an 18-way ranking. Missing-cell codes: OUT = outside this common assay; NE = not evaluated/allocated; UD = required data unavailable; INC = inconclusive. None means zero.",
+    "units": "Percent",
+    "scale": [
+      0,
+      100
+    ],
+    "framework_order": [
+      "QD-Testing",
+      "MDPFuzz",
+      "CureFuzz",
+      "Indago",
+      "GMBT",
+      "STARLA",
+      "NR-RL",
+      "pi-Fuzz",
+      "SBF",
+      "MDPMorph",
+      "DLBT",
+      "AdaStop",
+      "CUSUM-RL",
+      "F-Oracle",
+      "AlphaTest",
+      "RLMutation",
+      "μPRL",
+      "FS"
+    ],
+    "row_order": [
+      "clean",
+      "sham",
+      "dynamics_action_shift",
+      "reward_sign",
+      "backup_player_sign"
+    ],
+    "font": "DejaVu Sans regular 8 pt",
+    "width_inches": 7.16,
+    "height_inches": 3.1399999999999997,
+    "png_dpi": 600,
+    "data_file": "F1_connect4_common_outcomes.csv",
+    "data_sha256": "53b8c10685404cee7f9f99f35466a1c3cb03fab89df02de43bc040a06fdaafb2",
+    "outputs": {
+      "pdf": {
+        "path": "F1_connect4_common_outcomes.pdf",
+        "sha256": "499ff054eb385adfa437e24f5f492b0447edb307fb438ccba84ca7b2841f3bb5"
+      },
+      "svg": {
+        "path": "F1_connect4_common_outcomes.svg",
+        "sha256": "467886d3bab48827a27f9955e78f523c578f61421ec0f4fbed0f25bc7c2a32e1"
+      },
+      "png": {
+        "path": "F1_connect4_common_outcomes.png",
+        "sha256": "52c5b5f9329ae0e67310417ab449472691754be39c0f6fe07ddd184902eebcbd"
+      }
+    },
+    "missing": "OUT/NE/UD/INC, with exact status and reason in the CSV; never zero",
+    "generation": "audited data only; no embedded empirical arrays"
+  },
+  {
+    "id": "F2",
+    "stem": "F2_connect4_fault_observability",
+    "caption": "Stage-specific observations in the fixed held-out matched-start panel. Labels give the actual observed numerator/eligible denominator for each cell. A local target change, a changed tested action sequence and a newly failed game are distinct endpoints. An observed zero in this small panel does not imply the fault is harmless elsewhere. The preserved notebook-00 receipts record selected raw-prefix/checkpoint byte checks; these are not repeated here. This is not native recall and does not count independent trained agents.",
+    "units": "Percent",
+    "scale": [
+      0,
+      100
+    ],
+    "framework_order": [
+      "Component\nread",
+      "Local component\nchange",
+      "Tested action\nsequence changed",
+      "New observable\nfailure"
+    ],
+    "row_order": [
+      "sham",
+      "dynamics_action_shift",
+      "reward_sign",
+      "backup_player_sign"
+    ],
+    "font": "DejaVu Sans regular 8 pt",
+    "width_inches": 7.16,
+    "height_inches": 2.9899999999999998,
+    "png_dpi": 600,
+    "data_file": "F2_connect4_fault_observability.csv",
+    "data_sha256": "a1754fca00568e86ca417ab61326fc5ed7ffe39f849fa23aa8c6731a21603c9c",
+    "outputs": {
+      "pdf": {
+        "path": "F2_connect4_fault_observability.pdf",
+        "sha256": "d1c1590c6c10ffa922e254e4297f3a9edd8ae7293824e91ad41bead285cd4582"
+      },
+      "svg": {
+        "path": "F2_connect4_fault_observability.svg",
+        "sha256": "a1151ad680d1e71cb0602298a9f7c4287821a90de596799aadb2e8d6ad509434"
+      },
+      "png": {
+        "path": "F2_connect4_fault_observability.png",
+        "sha256": "c65e9864f9626f63fd19cc5d6941477e4dbfe242f7eb61914cf0d63d19b5b62d"
+      }
+    },
+    "missing": "OUT/NE/UD/INC, with exact status and reason in the CSV; never zero",
+    "generation": "audited data only; no embedded empirical arrays"
+  },
+  {
+    "id": "F3",
+    "stem": "F3_connect4_matched_behavioral_exposure",
+    "caption": "Completed tester runs with at least one matched newly failed game, divided by eligible completed runs. Color is the percentage; labels retain actual run counts. Newly failed means the faulty execution fails and its saved matched clean counterpart does not. Inherited failures are separate. This is matched behavioral exposure, not native fault-detection recall or a count of distinct bugs. Partial runs are excluded, with actual support shown in each cell. STARLA uses selector-v2 recorded counterpart verdicts; other frameworks retain the base snapshot. Matching reconstruction uses saved verdicts; full paired raw traces remain a verification dependency. Missing-cell codes: OUT = outside this common assay; NE = not evaluated/allocated; UD = required data unavailable; INC = inconclusive. None means zero.",
+    "units": "Percent",
+    "scale": [
+      0,
+      100
+    ],
+    "framework_order": [
+      "QD-Testing",
+      "MDPFuzz",
+      "CureFuzz",
+      "Indago",
+      "GMBT",
+      "STARLA",
+      "NR-RL",
+      "pi-Fuzz",
+      "SBF",
+      "MDPMorph",
+      "DLBT",
+      "AdaStop",
+      "CUSUM-RL",
+      "F-Oracle",
+      "AlphaTest",
+      "RLMutation",
+      "μPRL",
+      "FS"
+    ],
+    "row_order": [
+      "dynamics_action_shift",
+      "reward_sign",
+      "backup_player_sign"
+    ],
+    "font": "DejaVu Sans regular 8 pt",
+    "width_inches": 7.16,
+    "height_inches": 2.6900000000000004,
+    "png_dpi": 600,
+    "data_file": "F3_connect4_matched_behavioral_exposure.csv",
+    "data_sha256": "7b2b5ad775f086e3b2b77288adaf0ce72b35a80fdd0714abc75e9baf4b5df0a4",
+    "outputs": {
+      "pdf": {
+        "path": "F3_connect4_matched_behavioral_exposure.pdf",
+        "sha256": "61769c4d30eb19003f3119c1eff80ed64254317047309173d0f9d6649d00a466"
+      },
+      "svg": {
+        "path": "F3_connect4_matched_behavioral_exposure.svg",
+        "sha256": "621ba74d08e46386cb4a58fb336d9d8f4f7bab53ad47a560968fc85940cc19a2"
+      },
+      "png": {
+        "path": "F3_connect4_matched_behavioral_exposure.png",
+        "sha256": "f2fa4db90efeef0573680298e7b40163f41befc1e13a65b8e980fb5fa0c28410"
+      }
+    },
+    "missing": "OUT/NE/UD/INC, with exact status and reason in the CSV; never zero",
+    "generation": "audited data only; no embedded empirical arrays"
+  },
+  {
+    "id": "SF1",
+    "stem": "SF1_connect4_fault_symptoms",
+    "caption": "Overlapping labels on verified failing games, divided by all common-eligible games from completed tester runs, pooled descriptively within each cell. All three active fault conditions are displayed, without selecting a favorable condition. STARLA labels are reconstructed from v2 recorded counterpart verdicts, not fresh raw-trace replay. These are symptoms, not root-cause diversity; labels may co-occur. Full condition and missingness detail are retained in S17. Missing-cell codes: OUT = outside this common assay; NE = not evaluated/allocated; UD = required data unavailable; INC = inconclusive. None means zero.",
+    "units": "Percent",
+    "scale": [
+      0,
+      100
+    ],
+    "framework_order": [
+      "QD-Testing",
+      "MDPFuzz",
+      "CureFuzz",
+      "Indago",
+      "GMBT",
+      "STARLA",
+      "NR-RL",
+      "pi-Fuzz",
+      "SBF",
+      "MDPMorph",
+      "DLBT",
+      "AdaStop",
+      "CUSUM-RL",
+      "F-Oracle",
+      "AlphaTest",
+      "RLMutation",
+      "μPRL",
+      "FS"
+    ],
+    "row_order": [
+      "dynamics_action_shift/loss",
+      "dynamics_action_shift/immediate_blunder",
+      "dynamics_action_shift/missed_immediate_block",
+      "dynamics_action_shift/missed_immediate_win",
+      "reward_sign/loss",
+      "reward_sign/immediate_blunder",
+      "reward_sign/missed_immediate_block",
+      "reward_sign/missed_immediate_win",
+      "backup_player_sign/loss",
+      "backup_player_sign/immediate_blunder",
+      "backup_player_sign/missed_immediate_block",
+      "backup_player_sign/missed_immediate_win"
+    ],
+    "font": "DejaVu Sans regular 8 pt",
+    "width_inches": 7.16,
+    "height_inches": 5.17,
+    "png_dpi": 600,
+    "data_file": "SF1_connect4_fault_symptoms.csv",
+    "data_sha256": "a5f2a28edb132ec7a3628f74a4086d0df857ff68f9b63efd705d2b8d16c3b2fe",
+    "outputs": {
+      "pdf": {
+        "path": "SF1_connect4_fault_symptoms.pdf",
+        "sha256": "58eea58006bd9f36e7473d1773979aa9c74b81aee80a60c268264535a6a1381e"
+      },
+      "svg": {
+        "path": "SF1_connect4_fault_symptoms.svg",
+        "sha256": "a2b3177c6d2590586470c9c70331f9f7acbc39dd8425ae2eecc866ef3ba6c9aa"
+      },
+      "png": {
+        "path": "SF1_connect4_fault_symptoms.png",
+        "sha256": "df8efc95846ecd927f02d1b0b7e6af418e2bb923bccaccaff2248bec14aaacfd"
+      }
+    },
+    "missing": "OUT/NE/UD/INC, with exact status and reason in the CSV; never zero",
+    "generation": "audited data only; no embedded empirical arrays"
+  },
+  {
+    "id": "SF2",
+    "stem": "SF2_connect4_first_event_status",
+    "caption": "Common first-failure observation status by framework across selected jobs. Labels show records/all selected jobs for that framework. STARLA uses 50 completed selector-v2 jobs; the original initialization-only jobs are historical, not added to this denominator. No-common-endpoint jobs are unavailable, not censored. Event-count clocks and wall-time availability are separate in the per-run audit. Native-alarm and independently confirmed native-detection times are not substituted.",
+    "units": "Percent",
+    "scale": [
+      0,
+      100
+    ],
+    "framework_order": [
+      "QD-Testing",
+      "MDPFuzz",
+      "CureFuzz",
+      "Indago",
+      "GMBT",
+      "STARLA",
+      "NR-RL",
+      "pi-Fuzz",
+      "SBF",
+      "MDPMorph",
+      "DLBT",
+      "AdaStop",
+      "CUSUM-RL",
+      "F-Oracle",
+      "AlphaTest",
+      "RLMutation",
+      "μPRL",
+      "FS"
+    ],
+    "row_order": [
+      "event_observed",
+      "right_censored",
+      "unavailable"
+    ],
+    "font": "DejaVu Sans regular 8 pt",
+    "width_inches": 7.16,
+    "height_inches": 2.45,
+    "png_dpi": 600,
+    "data_file": "SF2_connect4_first_event_status.csv",
+    "data_sha256": "c5339514ac354b05ddbbeb8928d7b23040b68a4b97d6245671350d4a4046da53",
+    "outputs": {
+      "pdf": {
+        "path": "SF2_connect4_first_event_status.pdf",
+        "sha256": "8bd70e9e524f82b340d05b9eb0a2e82c22ee2436cb0cc7fec2ef18699acd59b5"
+      },
+      "svg": {
+        "path": "SF2_connect4_first_event_status.svg",
+        "sha256": "6cc279348131263fe4191c73b232d8e137b70b03eda934f6b2330f30a4f995f7"
+      },
+      "png": {
+        "path": "SF2_connect4_first_event_status.png",
+        "sha256": "fb647928aaaa95011db7d59168537b98187580967a0e6975781fd5210db1e126"
+      }
+    },
+    "missing": "OUT/NE/UD/INC, with exact status and reason in the CSV; never zero",
+    "generation": "audited data only; no embedded empirical arrays"
+  },
+  {
+    "id": "SF3",
+    "stem": "SF3_connect4_timing_coverage",
+    "caption": "Job-level coverage of complete timing records, not speed or total campaign elapsed time. Labels show complete timer records / observed jobs. Auxiliary preparation and counterfactual jobs are separate from tester repetitions. A complete timer does not establish cross-hardware comparability. STARLA-v2 has recovered first-failure active clocks, but these do not certify full-job cost-timer coverage, which remains unavailable. Zero auxiliary jobs is NE, not a missing elapsed measurement. Session gaps, historical training and unmeasured tails are listed separately. Missing-cell codes: OUT = outside this common assay; NE = not evaluated/allocated; UD = required data unavailable; INC = inconclusive. None means zero.",
+    "units": "Percent",
+    "scale": [
+      0,
+      100
+    ],
+    "framework_order": [
+      "QD-Testing",
+      "MDPFuzz",
+      "CureFuzz",
+      "Indago",
+      "GMBT",
+      "STARLA",
+      "NR-RL",
+      "pi-Fuzz",
+      "SBF",
+      "MDPMorph",
+      "DLBT",
+      "AdaStop",
+      "CUSUM-RL",
+      "F-Oracle",
+      "AlphaTest",
+      "RLMutation",
+      "μPRL",
+      "FS"
+    ],
+    "row_order": [
+      "main",
+      "auxiliary"
+    ],
+    "font": "DejaVu Sans regular 8 pt",
+    "width_inches": 7.16,
+    "height_inches": 2.6900000000000004,
+    "png_dpi": 600,
+    "data_file": "SF3_connect4_timing_coverage.csv",
+    "data_sha256": "4f367c8226c156788c8c461755bc091cf46c0945eb20a12e33c48a4c1dcfb44c",
+    "outputs": {
+      "pdf": {
+        "path": "SF3_connect4_timing_coverage.pdf",
+        "sha256": "95d55f0e2567744fca1b20214f89c328d1fecb5a230dd88979bc308b2859ccc1"
+      },
+      "svg": {
+        "path": "SF3_connect4_timing_coverage.svg",
+        "sha256": "0fde3f2248c4cee6e5ba9aee99671276b9e20884f42bf073890bc20369e2d926"
+      },
+      "png": {
+        "path": "SF3_connect4_timing_coverage.png",
+        "sha256": "98d25c646412a97f4cdcf30105c6e6df1b447c978e88e15f949afbe6212b6af2"
+      }
+    },
+    "missing": "OUT/NE/UD/INC, with exact status and reason in the CSV; never zero",
+    "generation": "audited data only; no embedded empirical arrays"
+  },
+  {
+    "id": "SF4",
+    "stem": "SF4_connect4_clean_symptoms",
+    "caption": "Clean-condition observable symptom fractions for the eligible common cohort, using the same definitions and style as SF1. Native statistical, metamorphic, perturbation and learning roles are not silently pooled with this cohort. STARLA-v2 uses the verified saved clean-game observation export: overlapping labels on failing games divided by all 5,000 eligible clean games, not by the failing-game count. No independent trajectory replay is claimed. The high loss fraction is conditional on the specified tactical opponent and generated starts; it does not prove an implementation defect. Missing-cell codes: OUT = outside this common assay; NE = not evaluated/allocated; UD = required data unavailable; INC = inconclusive. None means zero.",
+    "units": "Percent",
+    "scale": [
+      0,
+      100
+    ],
+    "framework_order": [
+      "QD-Testing",
+      "MDPFuzz",
+      "CureFuzz",
+      "Indago",
+      "GMBT",
+      "STARLA",
+      "NR-RL",
+      "pi-Fuzz",
+      "SBF",
+      "MDPMorph",
+      "DLBT",
+      "AdaStop",
+      "CUSUM-RL",
+      "F-Oracle",
+      "AlphaTest",
+      "RLMutation",
+      "μPRL",
+      "FS"
+    ],
+    "row_order": [
+      "clean/loss",
+      "clean/immediate_blunder",
+      "clean/missed_immediate_block",
+      "clean/missed_immediate_win"
+    ],
+    "font": "DejaVu Sans regular 8 pt",
+    "width_inches": 7.16,
+    "height_inches": 2.8499999999999996,
+    "png_dpi": 600,
+    "data_file": "SF4_connect4_clean_symptoms.csv",
+    "data_sha256": "eeb042e93157fa8e0e9d5c70bdae83881b9eb2af384b6db8890876dc982a5809",
+    "outputs": {
+      "pdf": {
+        "path": "SF4_connect4_clean_symptoms.pdf",
+        "sha256": "66cecf952115f3f2b362bff176ad883812794c4ae69d75efcccfab065fd2c5a7"
+      },
+      "svg": {
+        "path": "SF4_connect4_clean_symptoms.svg",
+        "sha256": "1aa34352057001e9bf9854d5072b46792d7c8c6b4f8fbff6cc202b66ccd6226f"
+      },
+      "png": {
+        "path": "SF4_connect4_clean_symptoms.png",
+        "sha256": "292fbfd92f11f1d776a2437fad631144236062342bbce357f4a5c47887226787"
+      }
+    },
+    "missing": "OUT/NE/UD/INC, with exact status and reason in the CSV; never zero",
+    "generation": "audited data only; no embedded empirical arrays"
+  }
+]

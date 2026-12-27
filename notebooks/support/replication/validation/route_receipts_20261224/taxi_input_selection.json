@@ -1,0 +1,162 @@
+{
+  "original_receipt_sha256": "76c541b15d692d365ee746b4fe13bb28589877b2e85eea86f93753f016144684",
+  "path_normalization": "Absolute review paths use {repo}, {analysis_output} and {review_workspace}; numerical values and original input/output identities are unchanged.",
+  "receipt": {
+    "schema": "taxi_s85_analysis_v1",
+    "status": "completed",
+    "planned_comparisons": 300,
+    "eligible_comparisons": 300,
+    "excluded_comparisons": 0,
+    "planned_cohort_units": 350,
+    "eligible_cohort_units": 350,
+    "exact_boundary_rows": 2022,
+    "main_population_boundary_rows": 1422,
+    "secondary_role_boundary_rows": 600,
+    "complete_saved_counterfactual_comparisons": 200,
+    "partial_saved_counterfactual_comparisons": 0,
+    "original_inputs_modified": false,
+    "incomplete_saved_validation_comparisons": 0,
+    "invalid_saved_counterfactual_comparisons": 0,
+    "unavailable_saved_counterfactual_comparisons": 50,
+    "experiments_or_policies_executed": false,
+    "raw_journal_chronology_reconstructed": false,
+    "fresh_reference_execution_audit": false,
+    "source_evidence_scope": "Previously verified frozen v5 snapshots plus newly verified six-unit journal extensions. No claim of a fresh raw-byte audit of the 1,434 inherited units.",
+    "input_files": [
+      {
+        "path": "extraction_receipt.json",
+        "sha256": "0e28ba99c54c196a556705c5d0f9f5fa923af19b0d8427eb9be0ca796499ef61",
+        "size_bytes": 1083,
+        "metadata_changed_during_read": false,
+        "content_verified_against_saved_pin": false
+      },
+      {
+        "path": "inputs/metadata.json",
+        "sha256": "99c1701ed352ce89bf42ecf82456368fa9986b2c6674971b8249d257635be13f",
+        "size_bytes": 4621353,
+        "metadata_changed_during_read": false,
+        "content_verified_against_saved_pin": true
+      },
+      {
+        "path": "{repo}/results/Taxi/s85_inputs",
+        "files": [
+          "selected_episodes_units.csv",
+          "selected_episodes_01.csv",
+          "selected_episodes_02.csv",
+          "selected_episodes_03.csv",
+          "selected_episodes_04.csv",
+          "selected_episodes_05.csv",
+          "selected_episodes_06.csv",
+          "selected_episodes_07.csv"
+        ],
+        "selected_rows": 525000,
+        "canonical_sha256": "1ada7c32c9139a896b6bc46dfa20354f1748054de8f9c4ac32932a92aa0f7be2",
+        "verification": "all_retained_csv_fields_match_original_export",
+        "original_compressed_file_reverified": false
+      },
+      {
+        "path": "{repo}/results/Taxi/s85_inputs",
+        "files": [
+          "matched_pairs_units.csv",
+          "matched_pairs_01.csv",
+          "matched_pairs_02.csv",
+          "matched_pairs_03.csv",
+          "matched_pairs_04.csv"
+        ],
+        "selected_rows": 300000,
+        "canonical_sha256": "3f838854cd1f2fb519a1444c61835a8e7341f6fc0d8d89d4dfb62d3ec97a1542",
+        "verification": "all_retained_csv_fields_match_original_export",
+        "original_compressed_file_reverified": false
+      }
+    ],
+    "output_files": [
+      {
+        "filename": "METHODS_AND_LIMITS.md",
+        "sha256": "b91d7e1aed8c7bc9f2a6b5f2ac9bfc5f49206fd6ef280b61020eab528a4a4041",
+        "size_bytes": 4451
+      },
+      {
+        "filename": "OBSERVED_SUMMARY.md",
+        "sha256": "a11725a6dae81226f009f10cf189587aea7270474f0ef617b00f47edaa3d3180",
+        "size_bytes": 976
+      },
+      {
+        "filename": "S85_Tables.tex",
+        "sha256": "87d73191a5e9803d3c73b59a681e01ad6e5301400e6f78857b3520b0a4e7475c",
+        "size_bytes": 39150
+      },
+      {
+        "filename": "comparison_by_run.csv",
+        "sha256": "89fff1b30012bc9f0d02ab4dba243e7d066239782773d635cce6dba10250e9c6",
+        "size_bytes": 175333
+      },
+      {
+        "filename": "comparison_summary.csv",
+        "sha256": "34c083d6b741b42c5bf4a2150279470f9875d889771bf0afd993ade30defb06b",
+        "size_bytes": 56484
+      },
+      {
+        "filename": "equality_summary.csv",
+        "sha256": "e0c1e90bbd627171ef82aa9225a5ef48137600cf04a1da69f72a15c72c6b8a61",
+        "size_bytes": 6481
+      },
+      {
+        "filename": "exact_boundary_audit.csv",
+        "sha256": "5cfc935582e9bb00a917188f0a4a3b0463bd06b474e821f5ac7590f551e84d3b",
+        "size_bytes": 673661
+      },
+      {
+        "filename": "framework_scope.csv",
+        "sha256": "d64e205038ab89623366828943f69e3d4c99e4aa69fe06cca2e2dfa610d64518",
+        "size_bytes": 1699
+      },
+      {
+        "filename": "gmbt_role_comparison_by_run.csv",
+        "sha256": "d4a328dbc3f2a87adf32a88ae76a2704ec781af06b72606d5b155b3d79574c3c",
+        "size_bytes": 23229
+      },
+      {
+        "filename": "gmbt_role_comparison_summary.csv",
+        "sha256": "a04aabbe48a3364ec8654f673084d2fa97a8609bc3192149ed427a3a3f39ffd3",
+        "size_bytes": 22610
+      },
+      {
+        "filename": "independently_selected_failure_rate_summary.csv",
+        "sha256": "298b15b080384d257f5105616f5f577401afc9a2bd30454fc6f3011d097e07eb",
+        "size_bytes": 13080
+      },
+      {
+        "filename": "role_counts.csv",
+        "sha256": "841577eb6cf74443d37640071a7eff8cc9ba86ebadf7008bd32c2a468239bec8",
+        "size_bytes": 87800
+      },
+      {
+        "filename": "saved_counterfactual_coverage_by_run.csv",
+        "sha256": "311e11fe48cebcb3355f663c0f6305ed62659c7d002eb1106d08144e02c8e1e4",
+        "size_bytes": 101406
+      },
+      {
+        "filename": "saved_counterfactual_outcomes_2x2.csv",
+        "sha256": "1296e16988be49b1428921b9a210f898a9703845855d772c40585cc7e3b971b0",
+        "size_bytes": 891514
+      },
+      {
+        "filename": "state_frequencies_by_run.csv",
+        "sha256": "b08ebbad869d5b12f334c547a9de0be2cd97649b36ee93ffb289763f3b7ba8e4",
+        "size_bytes": 4239805
+      },
+      {
+        "filename": "state_sets_by_comparison.csv",
+        "sha256": "969d8c609eeeae0b42713ee2bd0e1520e78028961b714bba4e3078912453bd60",
+        "size_bytes": 928837
+      },
+      {
+        "filename": "unit_audit.csv",
+        "sha256": "3de3d3e891e5bce0c6f215ccd6aed5d03eabb78ea4e4fd823247a717e5626fd1",
+        "size_bytes": 24542
+      }
+    ],
+    "output_directory": "{analysis_output}/Taxi/input_selection/results",
+    "storage_adapter": "retained_field_csv_join; original_calculations_unchanged"
+  }
+}

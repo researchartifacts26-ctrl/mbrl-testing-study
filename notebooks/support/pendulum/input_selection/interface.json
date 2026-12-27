@@ -1,0 +1,21 @@
+{
+  "configuration": "PETS / Pendulum",
+  "command": "python notebooks/support/pendulum/input_selection/reproduce.py --data-dir results/Pendulum/input_selection --output-dir OUTPUT/Pendulum/input_selection",
+  "data": "results/Pendulum/input_selection",
+  "ordered_record_data": "results/Pendulum/ordered_records",
+  "support": "notebooks/support/pendulum/input_selection",
+  "reader": "notebooks/support/pendulum/reporting/csv_io.py",
+  "outputs": [
+    "per_run.csv",
+    "source_record_verification.csv",
+    "comparisons.csv",
+    "summary.csv",
+    "excluded_comparisons.csv",
+    "selection_pend.csv",
+    "validation.json"
+  ],
+  "status": "actual_saved_start_identities_verified_and_current_draft_table_reproduced",
+  "raw_trajectory_replay": false,
+  "new_experiments": false,
+  "reference_document_status": "working Supplementary Material 2; final document pending"
+}

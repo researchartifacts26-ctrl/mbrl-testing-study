@@ -1,0 +1,19 @@
+framework,scope,source_module
+AdaStop,Sequential permutation procedure on score populations conditional on frozen checkpoint pairs; independent reset scores are not a population of independently trained agents.,adastop_taxi.py
+F-Oracle,Discrete-Taxi reward-policy and learning-trend adaptation; includes native learning.,learning_frameworks.py
+CUSUM-RL,Tabular FQI/TD multiplier stationarity test on exploratory environment-transition data; not a direct test of the stored agent's model or planner. Native inferential prerequisites can fail.,cusum_taxi.py
+DLBT,IOAlergia with exact state-ID abstraction and illegal-action monitor; fixed allocation over goals/repeated Fisher looks is a study correction.,dlbt_taxi.py
+QD-Testing,Taxi-adapted quality-diversity search with native method-specific initialization and descriptors.,search_methods.py
+STARLA,Q-abstraction/RF/MOSA with strict Taxi trace replay; certainty objective is constant under the deterministic policy and explicitly inactive.,starla_taxi.py
+Indago,"Failure-seeded saliency-guided hill climbing; tester model uses real training history. Published-Q history is transferred from a new retrained subject, not recovered original history.",indago_taxi.py
+AlphaTest,Continual-learning frontier search using explicitly adapted Taxi environment parameters and success predicates.,alpha_taxi.py
+NR-RL,"Black-box numeric observation/action-channel perturbations with discrete projection; FGSM, PGD and MAS excluded for the tabular subject. Native return-change endpoint is not a Boolean task-fault detector.",robustness.py
+SBF,"DFS/boundary/fuzz/performance Taxi adaptation with identity abstraction, deterministic transitions and illegal-action absorbing monitor.",sbf_taxi.py
+MDPFuzz,Taxi-adapted coverage/sensitivity-guided search with dynamic EM and method-specific initialization.,search_methods.py
+pi-Fuzz,"Basic variant; the implemented structural relation is restricted to default Taxi reset states, unchanged deterministic dynamics and sufficient horizon.",pi_fuzz.py
+GMBT,Retained released-artifact-inspired diffusion implementation adapted to Taxi; novelty guidance is detached and has no gradient effect. Not evidence of effective novelty-guided optimization or an evaluated corrected variant.,gmbt_taxi.py
+CureFuzz,Taxi seed search with RND tester predictor and real novelty probes; tester learning is distinct from subject learning.,cure_fuzz.py
+RLMutation,"Applicable first-order tabular operators and generated boundary environments, with a study-side matched-population test correction; neural/loss/optimizer operators excluded.",mutation_taxi.py
+FS,Finite-Taxi BDL adaptation plus explicitly added MBRL model properties; not unchanged native FS alone.,learning_frameworks.py
+MDPMorph,MR4/MR5 exact-repeatability subset at threshold zero only; deterministic frozen executions can satisfy these despite a consistently faulty policy. No full nine-relation or task-fault-recall claim.,oracle_methods.py
+μPRL,Restricted applicable tabular mutation/operator profile with a study-side matched-input test correction and calibration/test procedures; excludes unavailable neural/on-policy/target-network mechanisms.,mutation_taxi.py

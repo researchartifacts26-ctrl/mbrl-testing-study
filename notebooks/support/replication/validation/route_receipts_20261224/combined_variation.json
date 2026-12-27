@@ -1,0 +1,16 @@
+{
+  "original_receipt_sha256": "6f15365303fe8f533db066f4749deccb184793ceafc3c5f4f303020db0eeeb42",
+  "path_normalization": "Absolute review paths use {repo}, {analysis_output} and {review_workspace}; numerical values and original input/output identities are unchanged.",
+  "receipt": {
+    "status": "final_supplement_variation_table_reproduced",
+    "available_configurations": 6,
+    "configuration_framework_means": 33,
+    "publication_rows": 6,
+    "saved_display_values_equal": true,
+    "scope": "Observed minimum and maximum of clean common mean task failure rates across six non-Taxi configurations; descriptive only. FrozenLake GMBT is retained as descriptive.",
+    "lunarlander_scope": "All ten observed clean fixed-subject runs and their actual eligible denominators. Complete-run inferential and head-complete sensitivity cohorts remain separate original outputs.",
+    "inference": "No new confidence intervals, hypothesis tests, pooled episode proportions or cross-configuration causal claims.",
+    "reference_status": "Final author-provided Online Resource 2, Table R55, page 29. Reference values are used only for comparison.",
+    "new_experiments": false
+  }
+}

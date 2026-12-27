@@ -1,0 +1,275 @@
+{
+  "configuration": "All saved configuration analyses",
+  "notebook": "notebooks/N08_Aggregation.ipynb",
+  "runner": "notebooks/support/aggregation/run.py",
+  "check_command": [
+    ".analysis_env/bin/python",
+    "notebooks/support/aggregation/run.py",
+    "check",
+    "--repo",
+    "."
+  ],
+  "run_command": [
+    ".analysis_env/bin/python",
+    "notebooks/support/aggregation/run.py",
+    "run",
+    "--repo",
+    ".",
+    "--output",
+    "analysis/reproduction"
+  ],
+  "pipeline": "pipeline.json",
+  "runtime": {
+    "python": "3.12.16",
+    "packages": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scipy": "1.17.0",
+      "matplotlib": "3.10.8",
+      "reportlab": "4.4.10",
+      "Pillow": "13.0.0",
+      "pyparsing": "3.3.2",
+      "fonttools": "4.61.1",
+      "contourpy": "1.3.3",
+      "kiwisolver": "1.4.9",
+      "pypdf": "6.21.4"
+    }
+  },
+  "execution": "Sequential subprocesses running the original reporting adapters and explicit current calls to original interval functions. No production or training; no replacement scientific estimator.",
+  "input_root": "results",
+  "output_rule": "Use a new directory outside results and notebooks. Existing output directories are rejected. Logs and generated outputs are written only beneath the selected directory.",
+  "outputs": [
+    "run_manifest.json",
+    "outputs.csv",
+    "logs/*.log",
+    "<configuration>/publication/",
+    "<configuration>/input_selection/",
+    "Cartpole/matched_audit/",
+    "Connect4/starla_verified/",
+    "Pendulum/native_addendum/",
+    "combined/",
+    "rq_outputs.csv",
+    "RQ_OUTPUTS.md",
+    "FrozenLake/publication/",
+    "Combined/stability/",
+    "Manuscript/figures/",
+    "Taxi/native_truth_audit/",
+    "Manuscript/tables/",
+    "Taxi/final_matched/",
+    "Connect4/final_intervals/",
+    "LunarLander/final_intervals/",
+    "Crafter/final_intervals/",
+    "Pendulum/final_intervals/"
+  ],
+  "routes": [
+    {
+      "name": "taxi_publication",
+      "configuration": "Taxi",
+      "receipt": "Taxi/publication/validation.json",
+      "scope": "Original run/native summaries, statistical procedures, saved reporting measurements, tables and figures."
+    },
+    {
+      "name": "taxi_target_comparison",
+      "configuration": "Taxi",
+      "receipt": "Taxi/publication/target_comparison.json",
+      "scope": "Exact saved Taxi numerical, definition and rendered-figure targets."
+    },
+    {
+      "name": "taxi_input_selection",
+      "configuration": "Taxi",
+      "receipt": "Taxi/input_selection/csv_reproduction.json",
+      "scope": "Saved input selection and matched-decision evidence, with original missing raw-reference limitations."
+    },
+    {
+      "name": "taxi_native_truth",
+      "configuration": "Taxi",
+      "receipt": "Taxi/native_truth_audit/audit_receipt.json",
+      "scope": "AdaStop native reference classifications from saved exhaustive census returns, with the original default-reset return comparison. No policy or trajectory replay."
+    },
+    {
+      "name": "taxi_final_matched_rates",
+      "configuration": "Taxi",
+      "receipt": "Taxi/final_matched/validation.json",
+      "scope": "R105 matched counts, mean run fractions, ranges and original-helper percentile intervals. Finite Monte Carlo differences from the final publication remain documented."
+    },
+    {
+      "name": "frozenlake_publication",
+      "configuration": "FrozenLake",
+      "receipt": "FrozenLake/publication/validation.json",
+      "scope": "Original run-level analysis, statistical tests, native procedure outcomes, final-stage muPRL, count-identified input overlaps and the final R82 intervals."
+    },
+    {
+      "name": "connect4_publication",
+      "configuration": "Connect4",
+      "receipt": "Connect4/publication/validation.json",
+      "scope": "Original revised common/native reporting and five-framework final matched intervals; the corrected STARLA and tactical-label final intervals are calculated by connect4_final_intervals."
+    },
+    {
+      "name": "connect4_input_selection",
+      "configuration": "Connect4",
+      "receipt": "Connect4/input_selection/csv_reproduction_validation.json",
+      "scope": "Original saved input-selection and matched-outcome calculations."
+    },
+    {
+      "name": "connect4_starla_inputs",
+      "configuration": "Connect4",
+      "receipt": "Connect4/starla_verified/validation.json",
+      "scope": "Later saved STARLA payload identity verification; native alarms remain separate."
+    },
+    {
+      "name": "connect4_final_intervals",
+      "configuration": "Connect4",
+      "receipt": "Connect4/final_intervals/receipt.json",
+      "scope": "R83 failure labels and R107 matched rates from saved observations, including corrected STARLA; original interval helpers with documented settings."
+    },
+    {
+      "name": "cartpole_publication",
+      "configuration": "Cartpole",
+      "receipt": "Cartpole/publication/validation.json",
+      "scope": "Original common/native/fixed-panel analyses and current physical-input overlap."
+    },
+    {
+      "name": "cartpole_matched_audit",
+      "configuration": "Cartpole",
+      "receipt": "Cartpole/matched_audit/replication_validation.json",
+      "scope": "Final saved matched-case results; original denominators and bootstrap. QD-Testing dynamics-action-swap remains unresolved."
+    },
+    {
+      "name": "lunarlander_publication",
+      "configuration": "LunarLander",
+      "receipt": "LunarLander/publication/validation.json",
+      "scope": "Original current reporting reductions, including qualified native grouped measurements."
+    },
+    {
+      "name": "lunarlander_input_selection",
+      "configuration": "LunarLander",
+      "receipt": "LunarLander/input_selection/validation.json",
+      "scope": "Recorded input-ID overlaps and crosscheck against saved run measurements; full reset payloads remain unavailable."
+    },
+    {
+      "name": "lunarlander_final_intervals",
+      "configuration": "LunarLander",
+      "receipt": "LunarLander/final_intervals/receipt.json",
+      "scope": "R84 failure types and R108 matched rates from saved eligible observations. Ordinary task and intervention strata remain separate; partial coverage and descriptive SBF groups are retained."
+    },
+    {
+      "name": "crafter_publication",
+      "configuration": "Crafter",
+      "receipt": "Crafter/publication/validation.json",
+      "scope": "Original H250 balanced common, native, replay and recorded-cost procedures."
+    },
+    {
+      "name": "crafter_final_intervals",
+      "configuration": "Crafter",
+      "depends_on": [
+        "crafter_publication"
+      ],
+      "receipt": "Crafter/final_intervals/receipt.json",
+      "scope": "R87 failure labels, R88 episode symptoms and R111 matched rates from freshly regenerated original H250 tables. Constant and nine-run groups remain descriptive; DLBT suffix and discovery-selected subsets stay separate."
+    },
+    {
+      "name": "crafter_input_selection",
+      "configuration": "Crafter",
+      "receipt": "Crafter/input_selection/validation.json",
+      "scope": "Recorded input-ID overlap with retained world/agent seeds and prefix lengths; full action payload limits retained."
+    },
+    {
+      "name": "pendulum_publication",
+      "configuration": "Pendulum",
+      "receipt": "Pendulum/publication/validation.json",
+      "scope": "Original saved v2 procedures, physical prefixes and source/runtime inference; original projection limits retained."
+    },
+    {
+      "name": "pendulum_input_selection",
+      "configuration": "Pendulum",
+      "receipt": "Pendulum/input_selection/validation.json",
+      "scope": "Actual saved start identities and physical-state overlap using the main ordered-event CSVs."
+    },
+    {
+      "name": "pendulum_native_addendum",
+      "configuration": "Pendulum",
+      "receipt": "Pendulum/native_addendum/validation.json",
+      "scope": "Separate recovered source-recorded native vectors; historical v2 publication targets remain unchanged."
+    },
+    {
+      "name": "pendulum_final_intervals",
+      "configuration": "Pendulum",
+      "receipt": "Pendulum/final_intervals/receipt.json",
+      "scope": "R112 selected matched-case rates and original within-batch sensitivity estimator. Current label-derived RNG binding is declared; historical matched caller and exact general-seed binding remain unverified. Constant groups and incomplete STARLA remain descriptive."
+    },
+    {
+      "name": "combined_variation",
+      "configuration": "Combined",
+      "receipt": "combined/validation.json",
+      "scope": "Final Online Resource 2 Table R55 from six configuration analyses; descriptive, without pooled inference."
+    },
+    {
+      "name": "final_stability",
+      "configuration": "Combined",
+      "receipt": "Combined/stability/validation.json",
+      "scope": "Final common and native repetition summaries; original sample SD and resolved-outcome denominators."
+    },
+    {
+      "name": "manuscript_figures",
+      "configuration": "Manuscript",
+      "receipt": "Manuscript/figures/validation.json",
+      "scope": "Figures 3–7 from saved observations; all 42 means and 37 applicable Figure 3 interval pairs are recalculated with the original functions and declared final protocol settings."
+    },
+    {
+      "name": "manuscript_tables",
+      "configuration": "Manuscript",
+      "receipt": "Manuscript/tables/validation.json",
+      "scope": "Selected final manuscript Tables 3–5 and 8–11; Table 6 is generated by the figure route and Table 7 by the stability route. Original statistics, cohorts and denominators are retained."
+    }
+  ],
+  "final_document_targets": "Author-provided final manuscript Figures 3–7 and final Online Resources 1 and 2; source and calculation limits are recorded in each route receipt.",
+  "comparison_rule": "Saved outputs are comparison targets. The runner does not provide experimental values to the calculation functions.",
+  "missingness_rule": "Each original adapter retains missing, unsupported, inconclusive and halted outcomes; the runner performs no imputation.",
+  "combined_route": "Final Online Resource 2 Table R55 from six configuration analyses. No pooled statistical test.",
+  "verification_status": "The current integration run is recorded separately from the dated original analysis verification.",
+  "rq_index": "rq_outputs.csv",
+  "receipt_validation": "Each route has explicit accepted source statuses or recorded mismatch-count predicates. Unknown or missing verification fields stop the run.",
+  "notebook_environment": "Private .analysis_env created with the Python 3.12.16 kernel; install=True by default, pip output saved to .analysis_env/install.log; all adapters use that interpreter.",
+  "rendering_dependencies": {
+    "fonttools": "Pinned to the saved-target Type-42 PDF font-subsetting implementation.",
+    "contourpy": "Pinned to the verified reporting environment.",
+    "kiwisolver": "Pinned to the verified reporting layout environment."
+  },
+  "reporting_import_dependency": {
+    "pypdf": "The original Connect4 report module imports PdfReader and its runtime table queries the installed distribution version."
+  },
+  "final_alignment_limits": [
+    "Calculated counts, denominators and means match the reviewed final-document fields. Some finite-bootstrap endpoints differ at publication precision; all reviewed endpoints pass the predeclared simultaneous Monte Carlo diagnostic within each configuration. Pointwise exceptions and rounding rules remain explicit in bootstrap_variation.md.",
+    "The exact historical final callers are not recovered. Current calls reuse the original statistical estimators with explicit RNG bindings. For Pendulum R112, the original label-derived RNG cannot be reconciled exactly with the general seed printed in Online Resource 1; the declared current matched-rate label and this provenance limitation are retained.",
+    "Unavailable, inconclusive, unsupported and incomplete outcomes retain their original scopes. No RL experiment or native learning is run, and publication endpoints are comparison targets only."
+  ],
+  "scientific_reproduction": {
+    "status": "complete_saved_analysis_with_bootstrap_provenance_limits",
+    "all_requested_calculation_routes_available": true,
+    "full_final_publication_reproduction": false,
+    "full_final_publication_reproduction_definition": "Exact reconstruction of every printed interval and historical final caller is not established.",
+    "exact_reproduction_of_every_printed_interval": false,
+    "historical_final_callers_retrieved": false,
+    "missing_final_interval_tables": [],
+    "documented_finite_bootstrap_variation_tables": [
+      "R83",
+      "R84",
+      "R87",
+      "R88",
+      "R102",
+      "R105",
+      "R107",
+      "R108",
+      "R111",
+      "R112"
+    ],
+    "qualified_current_seed_binding_tables": [
+      "R112"
+    ],
+    "withheld_manuscript_figures": [],
+    "publication_reference_values_are_comparison_targets_only": true,
+    "original_statistical_estimators_changed": false,
+    "source_note": "notebooks/support/replication/bootstrap_variation.md",
+    "published_protocol_seed_binding_fully_verified": false
+  }
+}

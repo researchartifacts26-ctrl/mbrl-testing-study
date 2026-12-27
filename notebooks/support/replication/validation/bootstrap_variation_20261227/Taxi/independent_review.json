@@ -1,0 +1,16 @@
+{
+  "scope": "Independent read-only mathematical review of the diagnostic; no randomized resampling or original helper execution.",
+  "checks": [
+    "All34 endpoints: indices, interpolation weights, beta tail levels, float-to-integer CDF ranks and compatibility recompute.",
+    "Independent repeated-convolution DLBT distribution reproduces exact mass, unique support count, zero mass and all8 saved envelope boundaries.",
+    "DLBT positive2.5th-percentile probability recomputed as P(Binomial(10000,.7^10)<=250)."
+  ],
+  "findings": "No mathematical or classification bug identified in the inspected diagnostic.",
+  "limits": [
+    "Envelopes are conservative conditional Monte Carlo ranges, not confidence intervals for the experimental effect.",
+    "Published rounding bins overlap the envelopes; raw historical endpoints are not known at additional precision.",
+    "All endpoints compatible does not prove historical caller/RNG/input provenance or substantive invariance of unreviewed claims.",
+    "These results apply only to the17 TaxiR105 nonconstant groups and their specified empirical bootstrap model."
+  ],
+  "recommendation": "Retain original Taxi observations. Under the user acceptance of normal stochastic variation, generated intervals can be disclosed with fixed current invocation and finite-bootstrap variation caveat; no manuscript amendment is compelled by this diagnostic. Keep the unadopted replacement proposal outside canonical results, and do not claim exact historical reconstruction."
+}

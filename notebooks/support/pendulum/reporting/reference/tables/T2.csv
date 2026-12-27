@@ -1,0 +1,17 @@
+﻿Setting,Verified saved configuration
+Subject,PETS-style deterministic delta ensemble
+Task / horizon,Pendulum-v1; 200 steps
+Primary oracle,Full-horizon finite base task return <= -300; ordinary horizon truncation alone is not a failure
+Inference unit,Independent tester run conditional on the saved controller; not an independently trained agent
+Study seed,20261110
+Ensemble / hidden / input / output,"{""ensemble_size"":5,""hidden_dim"":128,""in_dim"":4,""out_dim"":3}"
+CEM planner,"{""action_high"":2.0,""action_low"":-2.0,""elite_frac"":0.2,""ensemble_size"":5,""hidden_dim"":128,""horizon"":20,""init_std"":1.0,""num_iters"":4,""pop_size"":400}"
+Reward timing,next_predicted_state_historical
+Numerics / sampling,Model float32; planning samples float64; identity normalization; one ensemble member per candidate population per CEM iteration
+Testing / calibration caps,"[500,1200]"
+Native / population caps,"[12000,200000]"
+Controller backend,batched_semantic
+Fixed starts / selected CF cap,"[12,12]"
+Observed common coverage,"7 frameworks x 5 conditions x 10 tester repetitions; 174,962 episodes, 499 or 500 per run"
+Faults,Reverse CEM elite ordering; dynamics delta x 0.9; ensemble member lock 0
+Runtime,5 saved runtime IDs; not one homogeneous GPU; full metadata S21

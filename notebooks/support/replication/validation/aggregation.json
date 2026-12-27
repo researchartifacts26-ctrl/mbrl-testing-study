@@ -1,0 +1,565 @@
+{
+  "schema": "saved_analysis_integration_verification_v2",
+  "review_date": "2026-12-24",
+  "status": "all_21_saved_analysis_routes_verified_with_documented_interval_limits",
+  "execution_scope": "Nineteen routes executed through the common runner; the two added routes were executed separately using the same final CLI sources, saved inputs and receipt rules. Final ordering, dependencies and all 71 research-question index rows were checked. The full twenty-one-route sequence was not rerun.",
+  "full_experiments_rerun": false,
+  "training_rerun": false,
+  "analysis_routes": 21,
+  "initial_integrated_routes": 19,
+  "additional_cli_routes": 2,
+  "runtime": {
+    "python": "3.12.16",
+    "packages": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scipy": "1.17.0",
+      "matplotlib": "3.10.8",
+      "reportlab": "4.4.10",
+      "Pillow": "13.0.0",
+      "pyparsing": "3.3.2",
+      "fonttools": "4.61.1",
+      "contourpy": "1.3.3",
+      "kiwisolver": "1.4.9",
+      "pypdf": "6.21.4"
+    }
+  },
+  "pipeline_sha256": "f2873cc09821051c26b2539f6fd1decebad2e427b23e3a2c8044fa0befcb041d",
+  "rq_index_sha256": "05ec5fbd77a8fa6a376ab01a30a74da3f2dc028ee81b85d54886c8deee8aa801",
+  "runner_sha256": "c1bca6b7231dc74da6a298ae56eaab51c42b35498cde1080700db812bb8d8ee5",
+  "original_integrated_manifest_sha256": "5a681213234a2a932c2816e84363ebd938d0cf0162871e9ab713703a1d266970",
+  "document_target_scope": "Author-provided final manuscript Figures 3–7 and final Online Resources 1 and 2; source and calculation limits are recorded in each route receipt.",
+  "final_alignment_limits": [
+    "Exact later confidence-interval code or resampling settings are unavailable for Online Resource 2 Tables R8, R11, R82, R83, R84, R87, R88, R105, R107, R108, R111 and R112. The per-run observations and means are retained.",
+    "In Online Resource 2 Table R102, seventeen non-clean CartPole interval cells differ from the available original calculation. The means and denominators agree. Neither the saved data nor the original recipe has been changed.",
+    "Figure 3 retains eleven recorded interval pairs for LunarLander and Crafter, explicitly separate from recalculated estimates. Per-route receipts and the final table map state the remaining evidence scope."
+  ],
+  "jobs": [
+    {
+      "name": "taxi_publication",
+      "configuration": "Taxi",
+      "route": "publication",
+      "status": "complete",
+      "execution": "initial_19_route_run",
+      "scope": "Original run/native summaries, statistical procedures, saved reporting measurements, tables and figures.",
+      "command_template": [
+        "{python}",
+        "{repo}/notebooks/support/taxi/reporting/report_adapter.py",
+        "--data-dir",
+        "{repo}/results/Taxi",
+        "--source-dir",
+        "{repo}/notebooks/support/taxi/source",
+        "--statistics-dir",
+        "{repo}/notebooks/support/taxi/reporting/saved_statistics",
+        "--aggregation-path",
+        "{repo}/notebooks/support/taxi/analysis/recalculate.py",
+        "--output-dir",
+        "{output}/Taxi/publication"
+      ],
+      "entry_point_sha256": "1a90de75c5b83955afcc22cc83c3eb5d645ba3efacc2455212d3ed3b0365ad1e",
+      "original_receipt_sha256": "c9d38831cd3876799a1eb4ee476b394223bbca2588caacf0ea94d778af5ad4f8",
+      "public_receipt": "notebooks/support/replication/validation/route_receipts_20261224/taxi_publication.json",
+      "receipt_checks": {
+        "status": "generated_not_target_compared"
+      },
+      "seconds": 120.141792785
+    },
+    {
+      "name": "taxi_target_comparison",
+      "configuration": "Taxi",
+      "route": "publication",
+      "status": "complete",
+      "execution": "initial_19_route_run",
+      "scope": "Exact saved Taxi numerical, definition and rendered-figure targets.",
+      "command_template": [
+        "{python}",
+        "{repo}/notebooks/support/taxi/reporting/compare_targets.py",
+        "--output-dir",
+        "{output}/Taxi/publication",
+        "--validation-path",
+        "{output}/Taxi/publication/target_comparison.json"
+      ],
+      "entry_point_sha256": "499faeb67bb56257b184e3b81e957e85e2a2a9ba667d5129235b685375f57283",
+      "original_receipt_sha256": "192ee3cfa81d9314b2176f07bdbd5ec04904d666d43a04f6c79e89960ff20b4b",
+      "public_receipt": "notebooks/support/replication/validation/route_receipts_20261224/taxi_target_comparison.json",
+      "receipt_checks": {
+        "status": "match"
+      },
+      "seconds": 0.0858252860000448
+    },
+    {
+      "name": "taxi_input_selection",
+      "configuration": "Taxi",
+      "route": "input_selection",
+      "status": "complete",
+      "execution": "initial_19_route_run",
+      "scope": "Saved input selection and matched-decision evidence, with original missing raw-reference limitations.",
+      "command_template": [
+        "{python}",
+        "{repo}/notebooks/support/taxi/analysis/s85_csv.py",
+        "--data",
+        "{repo}/results/Taxi/s85_inputs",
+        "--source",
+        "{repo}/notebooks/support/taxi/analysis/taxi_s85_analysis.py",
+        "--output",
+        "{output}/Taxi/input_selection"
+      ],
+      "entry_point_sha256": "6d16f3d96873a32611294e65281e89a2f58105429470029b0d533768b61a72e3",
+      "original_receipt_sha256": "76c541b15d692d365ee746b4fe13bb28589877b2e85eea86f93753f016144684",
+      "public_receipt": "notebooks/support/replication/validation/route_receipts_20261224/taxi_input_selection.json",
+      "receipt_checks": {
+        "status": "completed"
+      },
+      "seconds": 99.15510347600002
+    },
+    {
+      "name": "taxi_native_truth",
+      "configuration": "Taxi",
+      "route": "native_truth_audit",
+      "status": "complete",
+      "execution": "additional_cli_run",
+      "scope": "AdaStop native reference classifications from saved exhaustive census returns, with the original default-reset return comparison. No policy or trajectory replay.",
+      "command_template": [
+        "{python}",
+        "{repo}/notebooks/support/taxi/native_truth_audit/recalculate.py",
+        "--data",
+        "{repo}/results/Taxi/native_truth_audit",
+        "--output",
+        "{output}/Taxi/native_truth_audit"
+      ],
+      "entry_point_sha256": "ca0e2225b6bab302117c8401fa761cfc93004d5ff29a54707500d351a6bb17f3",
+      "original_receipt_sha256": "e53527a6baaaab39bd93ddc3c3e1edb3f06b7b9923af50bae3b674bbcfe5dca8",
+      "public_receipt": "notebooks/support/replication/validation/route_receipts_20261224/taxi_native_truth.json",
+      "receipt_checks": {
+        "status": "passed",
+        "comparison_count": 40,
+        "truth_bits_matching_saved_records": 40
+      }
+    },
+    {
+      "name": "frozenlake_publication",
+      "configuration": "FrozenLake",
+      "route": "publication",
+      "status": "complete",
+      "execution": "initial_19_route_run",
+      "scope": "Original run-level analysis, exact statistical tests, native procedure outcomes, final-stage muPRL, and count-identified input overlaps. Final additional diversity intervals remain separately qualified.",
+      "command_template": [
+        "{python}",
+        "{repo}/notebooks/support/frozenlake/reporting/csv_adapter.py",
+        "--data-dir",
+        "{repo}/results/FrozenLake",
+        "--output-dir",
+        "{output}/FrozenLake/publication"
+      ],
+      "entry_point_sha256": "cc477f3e1106e7157eb8b45f5376ec6f096c4bfc750247da83858e117b3a1e75",
+      "original_receipt_sha256": "256b50f22b013f6fa23314c7ca5c693abd835fa1e536c63c9125270fda227b59",
+      "public_receipt": "notebooks/support/replication/validation/route_receipts_20261224/frozenlake_publication.json",
+      "receipt_checks": {
+        "status": "matched_saved_csv_recalculations_with_final_alignment_limit"
+      },
+      "seconds": 6.473027026000182
+    },
+    {
+      "name": "connect4_publication",
+      "configuration": "Connect4",
+      "route": "publication",
+      "status": "complete",
+      "execution": "initial_19_route_run",
+      "scope": "Original revised reporting procedures and current recorded native amendments.",
+      "command_template": [
+        "{python}",
+        "{repo}/notebooks/support/connect4/reporting/adapter.py",
+        "--data-dir",
+        "{repo}/results/Connect4",
+        "--counterfactual-dir",
+        "{repo}/results/Connect4/s85/recorded_counterfactuals",
+        "--output-dir",
+        "{output}/Connect4/publication",
+        "--reference-dir",
+        "{repo}/notebooks/support/connect4/reporting/reference"
+      ],
+      "entry_point_sha256": "e7311656e54534c2c4172ba1ebca4068739d9238e36be5608ec43291033b932a",
+      "original_receipt_sha256": "455a6cf74f9eec8e4f72559a7a4aa475171ef97918882bbbd5f0602c04421452",
+      "public_receipt": "notebooks/support/replication/validation/route_receipts_20261224/connect4_publication.json",
+      "receipt_checks": {
+        "status": "matched_saved_reporting_outputs"
+      },
+      "seconds": 101.64193288199999
+    },
+    {
+      "name": "connect4_input_selection",
+      "configuration": "Connect4",
+      "route": "input_selection",
+      "status": "complete",
+      "execution": "initial_19_route_run",
+      "scope": "Original saved input-selection and matched-outcome calculations.",
+      "command_template": [
+        "{python}",
+        "{repo}/notebooks/support/connect4/s85/reproduce.py",
+        "--data",
+        "{repo}/results/Connect4/s85",
+        "--support",
+        "{repo}/notebooks/support/connect4/s85",
+        "--output",
+        "{output}/Connect4/input_selection"
+      ],
+      "entry_point_sha256": "59fc0ac2137dc7d775970fbd9b3f29d621ae25bdc3cbd2e6c65587bd02aae84e",
+      "original_receipt_sha256": "4559d529d48ef96b35a3cfc370bc4d2f72c86aa87b4341a8c248a67b058551c9",
+      "public_receipt": "notebooks/support/replication/validation/route_receipts_20261224/connect4_input_selection.json",
+      "receipt_checks": {
+        "status": "match"
+      },
+      "seconds": 229.59268720599994
+    },
+    {
+      "name": "connect4_starla_inputs",
+      "configuration": "Connect4",
+      "route": "starla_verified",
+      "status": "complete",
+      "execution": "initial_19_route_run",
+      "scope": "Later saved STARLA payload identity verification; native alarms remain separate.",
+      "command_template": [
+        "{python}",
+        "{repo}/notebooks/support/connect4/s85/verify_starla.py",
+        "--data",
+        "{repo}/results/Connect4/s85",
+        "--support",
+        "{repo}/notebooks/support/connect4/s85",
+        "--reference",
+        "{output}/Connect4/input_selection",
+        "--output",
+        "{output}/Connect4/starla_verified"
+      ],
+      "entry_point_sha256": "f4a53334692bab36156febc65130e5fdcff52a2750e9c5f6497115350baf246d",
+      "original_receipt_sha256": "b31d8bca6a2cd1629e0f3e98a370213bfec213560db3fa0578b0743ec08992c2",
+      "public_receipt": "notebooks/support/replication/validation/route_receipts_20261224/connect4_starla_inputs.json",
+      "receipt_checks": {
+        "status": "verified"
+      },
+      "seconds": 98.82191296200017
+    },
+    {
+      "name": "cartpole_publication",
+      "configuration": "Cartpole",
+      "route": "publication",
+      "status": "complete",
+      "execution": "initial_19_route_run",
+      "scope": "Original common/native/fixed-panel analyses and current physical-input overlap.",
+      "command_template": [
+        "{python}",
+        "{repo}/notebooks/support/cartpole/reporting/adapter.py",
+        "--data-dir",
+        "{repo}/results/Cartpole",
+        "--output-dir",
+        "{output}/Cartpole/publication",
+        "--reference-dir",
+        "{repo}/notebooks/support/cartpole/reporting/reference",
+        "--final-review-dir",
+        "{repo}/notebooks/support/cartpole/reporting/reference/final_review"
+      ],
+      "entry_point_sha256": "43f6de5a9f4ccd4ee1481ae157dc14fbd546504ec174ca46ea91dd64cbe3ad54",
+      "original_receipt_sha256": "c5cd6d6542cf3faa62b0cf49d331fe37b2a06445c5dedbaf3cc89afb76893f3c",
+      "public_receipt": "notebooks/support/replication/validation/route_receipts_20261224/cartpole_publication.json",
+      "receipt_checks": {
+        "status": "matched_saved_outputs"
+      },
+      "seconds": 185.0487685400003
+    },
+    {
+      "name": "cartpole_matched_audit",
+      "configuration": "Cartpole",
+      "route": "matched_audit",
+      "status": "complete",
+      "execution": "initial_19_route_run",
+      "scope": "Final saved matched-case results; original denominators and bootstrap. QD-Testing dynamics-action-swap remains unresolved.",
+      "command_template": [
+        "{python}",
+        "{repo}/notebooks/support/cartpole/matched_audit/reproduce.py",
+        "--data",
+        "{repo}/results/Cartpole/matched_audit",
+        "--output",
+        "{output}/Cartpole/matched_audit"
+      ],
+      "entry_point_sha256": "78798921cf11a15d7f8253e13d7cf1e12edff31eeca33977c3de6d4cd06839d4",
+      "original_receipt_sha256": "3eda0b59d0c27da58c6cfb3e38a6b2b8b31dc315ec853ac9a8b1ce940cebb1b7",
+      "public_receipt": "notebooks/support/replication/validation/route_receipts_20261224/cartpole_matched_audit.json",
+      "receipt_checks": {
+        "status": "exact_final_matched_results_reproduced"
+      },
+      "seconds": 43.35483134799961
+    },
+    {
+      "name": "lunarlander_publication",
+      "configuration": "LunarLander",
+      "route": "publication",
+      "status": "complete",
+      "execution": "initial_19_route_run",
+      "scope": "Original current reporting reductions, including qualified native grouped measurements.",
+      "command_template": [
+        "{python}",
+        "{repo}/notebooks/support/lunarlander/reporting/adapter.py",
+        "--data-dir",
+        "{repo}/results/LunarLander",
+        "--output-dir",
+        "{output}/LunarLander/publication",
+        "--reference-dir",
+        "{repo}/notebooks/support/lunarlander/reporting/reference"
+      ],
+      "entry_point_sha256": "aa2fd91d5adb6f044138d5cfbebf98e63235394ac810878963fc4b4424daf329",
+      "original_receipt_sha256": "6ebc0317792d9b01a195a5be4998caa1898b3bfb2f9cf189471d274f29dc5e98",
+      "public_receipt": "notebooks/support/replication/validation/route_receipts_20261224/lunarlander_publication.json",
+      "receipt_checks": {
+        "status": "matched_saved_outputs"
+      },
+      "seconds": 49.08487000100013
+    },
+    {
+      "name": "lunarlander_input_selection",
+      "configuration": "LunarLander",
+      "route": "input_selection",
+      "status": "complete",
+      "execution": "initial_19_route_run",
+      "scope": "Recorded input-ID overlaps and crosscheck against saved run measurements; full reset payloads remain unavailable.",
+      "command_template": [
+        "{python}",
+        "{repo}/notebooks/support/lunarlander/input_selection/reproduce.py",
+        "--data-dir",
+        "{repo}/results/LunarLander/input_selection",
+        "--run-metrics",
+        "{repo}/results/LunarLander/run_metrics.csv",
+        "--output-dir",
+        "{output}/LunarLander/input_selection"
+      ],
+      "entry_point_sha256": "fa8620c326e4cbb96f38e69d5a1413947a6b3fc0a751b7caf901a1a586853a52",
+      "original_receipt_sha256": "c6dea7752d9e09906fba9c972a8b46a09d745ef0edebc6ed57b8a3d879354ec7",
+      "public_receipt": "notebooks/support/replication/validation/route_receipts_20261224/lunarlander_input_selection.json",
+      "receipt_checks": {
+        "status": "recorded_input_id_overlap_reproduced"
+      },
+      "seconds": 5.378950054000143
+    },
+    {
+      "name": "crafter_publication",
+      "configuration": "Crafter",
+      "route": "publication",
+      "status": "complete",
+      "execution": "initial_19_route_run",
+      "scope": "Original H250 balanced common, native, replay and recorded-cost procedures.",
+      "command_template": [
+        "{python}",
+        "{repo}/notebooks/support/crafter/reporting/adapter.py",
+        "--data-dir",
+        "{repo}/results/Crafter",
+        "--output-dir",
+        "{output}/Crafter/publication",
+        "--reference-dir",
+        "{repo}/notebooks/support/crafter/reporting/reference"
+      ],
+      "entry_point_sha256": "531b7ef9a1cb45ec80549f43b45adf25f2c6908320575ca1d94b76386d96fad0",
+      "original_receipt_sha256": "a9e4852d87a79f184d31bfbed45c71d1c9796a999644e937a407e0ed6d9946ec",
+      "public_receipt": "notebooks/support/replication/validation/route_receipts_20261224/crafter_publication.json",
+      "receipt_checks": {
+        "status": "matched_saved_outputs"
+      },
+      "seconds": 372.53202271400005
+    },
+    {
+      "name": "crafter_input_selection",
+      "configuration": "Crafter",
+      "route": "input_selection",
+      "status": "complete",
+      "execution": "initial_19_route_run",
+      "scope": "Recorded input-ID overlap with retained world/agent seeds and prefix lengths; full action payload limits retained.",
+      "command_template": [
+        "{python}",
+        "{repo}/notebooks/support/crafter/input_selection/reproduce.py",
+        "--data-dir",
+        "{repo}/results/Crafter/input_selection",
+        "--output-dir",
+        "{output}/Crafter/input_selection"
+      ],
+      "entry_point_sha256": "b87af6a90c8a412f9849580b024bc2caa3c4b4bbcf56adb2f6d152aeb176540a",
+      "original_receipt_sha256": "bd16b31b6eec1779262049fd9c9ec2b90e90a6c1730ce46cca453c0c12850d7e",
+      "public_receipt": "notebooks/support/replication/validation/route_receipts_20261224/crafter_input_selection.json",
+      "receipt_checks": {
+        "status": "recorded_input_id_overlap_reproduced"
+      },
+      "seconds": 11.474010152000119
+    },
+    {
+      "name": "pendulum_publication",
+      "configuration": "Pendulum",
+      "route": "publication",
+      "status": "complete",
+      "execution": "initial_19_route_run",
+      "scope": "Original saved v2 procedures, physical prefixes and source/runtime inference; original projection limits retained.",
+      "command_template": [
+        "{python}",
+        "{repo}/notebooks/support/pendulum/reporting/adapter.py",
+        "--data-dir",
+        "{repo}/results/Pendulum",
+        "--output-dir",
+        "{output}/Pendulum/publication",
+        "--reference-dir",
+        "{repo}/notebooks/support/pendulum/reporting/reference"
+      ],
+      "entry_point_sha256": "4c4d64cd49362137257ef1474c42a6089cc9e60419fd272e0152fb9d80764d38",
+      "original_receipt_sha256": "1bd92c68c0c780d9f3aee88dc2ce52c350c83c72ecb687ad654c320908485304",
+      "public_receipt": "notebooks/support/replication/validation/route_receipts_20261224/pendulum_publication.json",
+      "receipt_checks": {
+        "status": "matched_saved_outputs"
+      },
+      "seconds": 516.1497807390001
+    },
+    {
+      "name": "pendulum_input_selection",
+      "configuration": "Pendulum",
+      "route": "input_selection",
+      "status": "complete",
+      "execution": "initial_19_route_run",
+      "scope": "Actual saved start identities and physical-state overlap using the main ordered-event CSVs.",
+      "command_template": [
+        "{python}",
+        "{repo}/notebooks/support/pendulum/input_selection/reproduce.py",
+        "--data-dir",
+        "{repo}/results/Pendulum/input_selection",
+        "--output-dir",
+        "{output}/Pendulum/input_selection"
+      ],
+      "entry_point_sha256": "e3a3c6118e529b77f85f390101b5e1ec90cfc78cc94d69a3d42d32a0968ce1b5",
+      "original_receipt_sha256": "0d23ec1ae01afee306eb6148f600a206fd1f15960de4a8bb29c9601a6a6af779",
+      "public_receipt": "notebooks/support/replication/validation/route_receipts_20261224/pendulum_input_selection.json",
+      "receipt_checks": {
+        "status": "recorded_input_id_overlap_reproduced"
+      },
+      "seconds": 242.51354635300004
+    },
+    {
+      "name": "pendulum_native_addendum",
+      "configuration": "Pendulum",
+      "route": "native_addendum",
+      "status": "complete",
+      "execution": "initial_19_route_run",
+      "scope": "Separate recovered source-recorded native vectors; historical v2 publication targets remain unchanged.",
+      "command_template": [
+        "{python}",
+        "{repo}/notebooks/support/pendulum/native_addendum/reproduce.py",
+        "--data",
+        "{repo}/results/Pendulum/native_addendum",
+        "--main-data",
+        "{repo}/results/Pendulum",
+        "--reporting-support",
+        "{repo}/notebooks/support/pendulum/reporting",
+        "--output",
+        "{output}/Pendulum/native_addendum"
+      ],
+      "entry_point_sha256": "fb08b55d0aa5a29493d158117e6d3229890b6f23044d131382f4d515c5eba2da",
+      "original_receipt_sha256": "50ecf59264e26ed6f492767153ec4907ce3d5fa65794e0c06a40131aaf2e0d0d",
+      "public_receipt": "notebooks/support/replication/validation/route_receipts_20261224/pendulum_native_addendum.json",
+      "receipt_checks": {
+        "summary.tests_with_mismatch": 0,
+        "summary.field_mismatches": 0,
+        "summary.tests_matching_saved": 38,
+        "summary.native_kill_matches": 38
+      },
+      "seconds": 3.885475617999873
+    },
+    {
+      "name": "combined_variation",
+      "configuration": "Combined",
+      "route": "combined",
+      "status": "complete",
+      "execution": "initial_19_route_run",
+      "scope": "Final Online Resource 2 Table R55 from six configuration analyses; descriptive, without pooled inference.",
+      "command_template": [
+        "{python}",
+        "{repo}/notebooks/support/aggregation/combined.py",
+        "--analysis-dir",
+        "{output}",
+        "--output-dir",
+        "{output}/combined"
+      ],
+      "entry_point_sha256": "887637b53c1c1095fafb89579569464481ee40c058b9882ce8ffdd4b81175ea5",
+      "original_receipt_sha256": "6f15365303fe8f533db066f4749deccb184793ceafc3c5f4f303020db0eeeb42",
+      "public_receipt": "notebooks/support/replication/validation/route_receipts_20261224/combined_variation.json",
+      "receipt_checks": {
+        "status": "final_supplement_variation_table_reproduced"
+      },
+      "seconds": 1.590553305999947
+    },
+    {
+      "name": "final_stability",
+      "configuration": "Combined",
+      "route": "stability",
+      "status": "complete",
+      "execution": "initial_19_route_run",
+      "scope": "Final common and native repetition summaries; original sample SD and resolved-outcome denominators.",
+      "command_template": [
+        "{python}",
+        "{repo}/notebooks/support/aggregation/stability.py",
+        "--repo",
+        "{repo}",
+        "--output-dir",
+        "{output}/Combined/stability"
+      ],
+      "entry_point_sha256": "d4ce93d1c834cc9f1f7cfedf8bb7a5d7284a0c91315071318de4768f4b4b281e",
+      "original_receipt_sha256": "b58029cae0f79531bcd0e4d336d253bbb66a38847ed8fd9bf5ea2eaab674f5e5",
+      "public_receipt": "notebooks/support/replication/validation/route_receipts_20261224/final_stability.json",
+      "receipt_checks": {
+        "status": "matched_final_saved_repetition_summaries"
+      },
+      "seconds": 1.2485104040001715
+    },
+    {
+      "name": "manuscript_figures",
+      "configuration": "Manuscript",
+      "route": "figures",
+      "status": "complete",
+      "execution": "initial_19_route_run",
+      "scope": "Figures 3–7 from saved observations. Eleven Figure 3 interval pairs retain their recorded estimates and an explicit missing-procedure status.",
+      "command_template": [
+        "{python}",
+        "{repo}/notebooks/support/aggregation/manuscript_figures.py",
+        "--repo",
+        "{repo}",
+        "--analysis-dir",
+        "{output}",
+        "--output-dir",
+        "{output}/Manuscript/figures"
+      ],
+      "entry_point_sha256": "ef166bee098ff8582be0aa723a905cf7381d424ce06bc76a5d80eeb7cfd7a5bd",
+      "original_receipt_sha256": "66d2d5ca6a35c70a53b2e408bb3948d5b7b53168d1ec01702acaad87a413f2ae",
+      "public_receipt": "notebooks/support/replication/validation/route_receipts_20261224/manuscript_figures.json",
+      "receipt_checks": {
+        "status": "generated_with_recorded_interval_limits"
+      },
+      "seconds": 22.28340148999996
+    },
+    {
+      "name": "manuscript_tables",
+      "configuration": "Manuscript",
+      "route": "tables",
+      "status": "complete",
+      "execution": "additional_cli_run",
+      "scope": "Selected final manuscript Tables 3–5 and 8–11; Table 6 is generated by the figure route and Table 7 by the stability route. Original statistics, cohorts and denominators are retained.",
+      "command_template": [
+        "{python}",
+        "{repo}/notebooks/support/aggregation/manuscript_tables.py",
+        "--repo",
+        "{repo}",
+        "--analysis-dir",
+        "{output}",
+        "--output-dir",
+        "{output}/Manuscript/tables"
+      ],
+      "entry_point_sha256": "53fdc8d56fe80e889e85758717973e33515344f9496fa91410ec0271d7530a12",
+      "original_receipt_sha256": "65cad0f786683f9929b80352870553cf187923c503f30eac523ce1e03d4dd871",
+      "public_receipt": "notebooks/support/replication/validation/route_receipts_20261224/manuscript_tables.json",
+      "receipt_checks": {
+        "status": "matched_final_manuscript_tables_with_source_qualifications",
+        "mismatched_or_unavailable_cells": 0
+      },
+      "seconds": 5.492580876999909
+    }
+  ]
+}

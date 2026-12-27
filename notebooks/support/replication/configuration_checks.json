@@ -1,0 +1,160 @@
+{
+  "schema": "configuration_source_and_execution_inputs_v2",
+  "review_date": "2026-12-24",
+  "scope": "Source identities and static notebook syntax retain their 24 December 2026 validation scope. Input availability is updated from the 26 December 2026 receipts. No model loading, runtime installation or scientific experiment was performed for these file checks.",
+  "source_identity_checks": {
+    "count": 881,
+    "failed": 0,
+    "all_seven_implementations_present": true
+  },
+  "notebook_syntax": [
+    {
+      "notebook": "N01_DynaQ_Taxi.ipynb",
+      "code_cells": 8,
+      "syntax_passed": true,
+      "errors": [],
+      "execution_performed": false
+    },
+    {
+      "notebook": "N02_DynaQ_FrozenLake.ipynb",
+      "code_cells": 8,
+      "syntax_passed": true,
+      "errors": [],
+      "execution_performed": false
+    },
+    {
+      "notebook": "N03_MuZero_Connect4.ipynb",
+      "code_cells": 8,
+      "syntax_passed": true,
+      "errors": [],
+      "execution_performed": false
+    },
+    {
+      "notebook": "N04_MuZero_Cartpole.ipynb",
+      "code_cells": 7,
+      "syntax_passed": true,
+      "errors": [],
+      "execution_performed": false
+    },
+    {
+      "notebook": "N05_MuZero_LunarLander.ipynb",
+      "code_cells": 7,
+      "syntax_passed": true,
+      "errors": [],
+      "execution_performed": false
+    },
+    {
+      "notebook": "N06_DreamerV3_Crafter.ipynb",
+      "code_cells": 6,
+      "syntax_passed": true,
+      "errors": [],
+      "execution_performed": false
+    },
+    {
+      "notebook": "N07_PETS_Pendulum.ipynb",
+      "code_cells": 7,
+      "syntax_passed": true,
+      "errors": [],
+      "execution_performed": false
+    }
+  ],
+  "existing_agent_tree": "The consolidated delivery includes all 41 original upstream agent files unchanged and four verified Crafter metadata/configuration additions. The large Crafter acting payload is an external download.",
+  "historical_checks": {
+    "review_date": "2026-12-21",
+    "path": "notebooks/support/replication/validation/configuration_checks_20261221.json",
+    "sha256": "4f2510d124b2f5b339e7b5c10ed8c7259df9bb88d094db206f3754e101d8a937",
+    "scope": "Earlier bounded execution fixtures and saved-analysis comparisons. Their dates, scopes and earlier unavailable-input statements remain historical; they are not the current upload checklist."
+  },
+  "configuration_inputs": [
+    {
+      "configuration": "Taxi",
+      "source_checks": 42,
+      "status": "existing_repository_subject_and_source_available",
+      "current_upload_gap": false,
+      "note": "Previously requested four event indexes and component-cost ledger were received and verified; fresh training creates new complete learner states."
+    },
+    {
+      "configuration": "FrozenLake",
+      "source_checks": 391,
+      "status": "revised_8x8_complete_states_bundled_final_exports_received",
+      "current_upload_gap": false,
+      "note": "Final publication CSV export and author PDFs received. Old 4x4 files are provenance only. Acceleration evidence is optional for the default original single-worker path."
+    },
+    {
+      "configuration": "Connect4",
+      "source_checks": 66,
+      "status": "exact_execution_inputs_integrated",
+      "input_directory": "replication_inputs/Connect4",
+      "input_files": 1562,
+      "input_bytes": 78746993,
+      "input_manifest": "replication_inputs/Connect4/input_files.csv",
+      "current_upload_gap": false,
+      "path_verification": "prepare_paths.py --check-only passed; actual original path bindings not created in this audit",
+      "runtime_preflight_executed": false,
+      "note": "Original 64-channel checkpoint, 1280 STARLA games, 256 native episodes, inference export and required midpoint checkpoint23 included. Final optimizer/replay checkpoint47 is outside the lean verifier scope."
+    },
+    {
+      "configuration": "Cartpole",
+      "source_checks": 73,
+      "status": "fresh_main_and_native_execution_source_available",
+      "current_upload_gap_for_fresh_route": false,
+      "note": "Existing base checkpoint is retained. Final partial matched evidence received; unresolved references remain unavailable. Old native binary/parallel-resume archives are separate from fresh execution."
+    },
+    {
+      "configuration": "LunarLander",
+      "source_checks": 113,
+      "status": "fresh_main_execution_source_available",
+      "current_upload_gap_for_fresh_route": false,
+      "historical_replay_limit": "Five pinned binaries and all eighteen original baseline snapshots are supplied. Full event payload verification is required only for exact replay of the separate six-unit muPRL allowance; these historical stores are not required by fresh main N05 or saved-CSV N08.",
+      "note": "Historical source/training provenance is not established beyond the declared reconstructed subject.",
+      "current_input_availability": "notebooks/support/replication/input_availability_20261226.json"
+    },
+    {
+      "configuration": "Crafter",
+      "source_checks": 95,
+      "status": "exact_fixed_subject_acting_inputs_available",
+      "required_inventory": "notebooks/support/crafter/provenance/required_subject_assets.json",
+      "files_required": 5,
+      "acting_bytes": 527524906,
+      "full_training_archive_required_for_selected_route": false,
+      "note": "Four exact metadata/configuration files are bundled and the verified 527,524,906-byte acting.npz is supplied as an external download. The original runtime and live preflight gates still apply. No new native learning is selected.",
+      "current_upload_gap": false,
+      "external_download_required": true,
+      "availability_receipt": "notebooks/support/crafter/provenance/subject_asset_availability_20261225.json"
+    },
+    {
+      "configuration": "Pendulum",
+      "source_checks": 101,
+      "status": "fresh_base_and_selected_corrected_native_inputs_available_external_journal_gates_retained",
+      "required_inventory": "notebooks/support/pendulum/provenance/required_resume_assets.json",
+      "native_filename_inventory": "notebooks/support/pendulum/provenance/final_c_minimum_native_inputs.csv",
+      "missing_native_binary_files": 0,
+      "guarded_unit_record_chains": 11,
+      "listed_record_chunks": 24066,
+      "fresh_base_includes_RLMutation": false,
+      "saved_analysis_requires_native_payloads": false,
+      "note": "All 199 previously missing binaries, all 99 original imported manifests, selected seals and recovered MSU evidence are supplied. Eleven original committed journals remain externally linked and have only bounded verification. The corrected route retains its original complete-history and runtime gates; fresh history cannot replace those pins.",
+      "original_imported_manifests_supplied": 99,
+      "current_upload_gap_for_selected_binaries_and_metadata": false,
+      "current_input_availability": "notebooks/support/replication/input_availability_20261226.json"
+    }
+  ],
+  "documents": {
+    "online_resource_1": "received",
+    "online_resource_2": "received",
+    "revised_manuscript": "received",
+    "manifest": "notebooks/support/replication/final_document_manifest.json"
+  },
+  "saved_analysis_scope": "Current final CSV/table/figure validation is recorded by the final aggregation run. The retained 21-Dec aggregation receipt is a historical baseline.",
+  "execution_inputs_document": "notebooks/support/replication/execution_inputs.md",
+  "missing_resources": "notebooks/support/replication/missing_resources.csv",
+  "scientific_scope_index": "notebooks/support/replication/fidelity_index.md",
+  "input_availability_review_date": "2026-12-26",
+  "input_availability_index_updated": "2026-12-27",
+  "current_input_availability": "notebooks/support/replication/input_availability_20261226.json",
+  "current_reporting_review": {
+    "date": "2026-12-27",
+    "receipt": "notebooks/support/replication/validation/reporting_update_20261227.json",
+    "historical_receipt_values_preserved": true
+  }
+}

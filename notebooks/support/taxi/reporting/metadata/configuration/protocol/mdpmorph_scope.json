@@ -1,0 +1,65 @@
+[
+  {
+    "mr": "MR1.1",
+    "relationship": "State noise; first-action equality (discrete-action branch)",
+    "selected": false,
+    "status": "not_instantiated_or_validated",
+    "taxi_reason": "No legal, nonzero categorical-state perturbation with a justified action-invariance expectation was established. Rounding a small perturbation to the same state gives an identity transformation."
+  },
+  {
+    "mr": "MR1.2",
+    "relationship": "State translation; first-action equality (discrete-action branch)",
+    "selected": false,
+    "status": "not_instantiated_or_validated",
+    "taxi_reason": "A grid translation can change wall adjacency, legal movement, and the appropriate next action. No nontrivial transformation preserving the proposed output relation was validated."
+  },
+  {
+    "mr": "MR1.3",
+    "relationship": "State scaling; first-action equality (discrete-action branch)",
+    "selected": false,
+    "status": "not_instantiated_or_validated",
+    "taxi_reason": "Scaling an encoded state ID or passenger/destination category has no established semantic interpretation. A domain-specific alternative would require separate justification."
+  },
+  {
+    "mr": "MR2",
+    "relationship": "Same start; longer-minus-shorter cumulative reward exceeds threshold",
+    "selected": false,
+    "status": "potentially_applicable_but_unvalidated",
+    "taxi_reason": "Prefix lengths, early-termination/truncation handling, and a justified reward threshold were not validated in this protocol. Negative rewards do not make this relation impossible; its threshold may be negative."
+  },
+  {
+    "mr": "MR3.1",
+    "relationship": "State noise; trajectory-tail distance below threshold",
+    "selected": false,
+    "status": "not_instantiated_or_validated",
+    "taxi_reason": "A meaningful nonzero perturbation, categorical-state distance, tail-selection rule, and convergence threshold were not validated."
+  },
+  {
+    "mr": "MR3.2",
+    "relationship": "State translation; trajectory-tail distance below threshold",
+    "selected": false,
+    "status": "not_instantiated_or_validated",
+    "taxi_reason": "A legal translation and comparable trajectory tails require justification despite walls, different route lengths, delivery termination, and the 200-step horizon."
+  },
+  {
+    "mr": "MR3.3",
+    "relationship": "State scaling; trajectory-tail distance below threshold",
+    "selected": false,
+    "status": "not_instantiated_or_validated",
+    "taxi_reason": "Neither a semantically justified scaling nor a tail-distance specification was established for these state encodings."
+  },
+  {
+    "mr": "MR4",
+    "relationship": "Same start; state-sequence distance below threshold",
+    "selected": true,
+    "status": "restricted_exact_repeatability",
+    "taxi_reason": "Two distinct executions of the same frozen deterministic policy, from identical starts under unchanged environment and stopping rules, permit exact state-sequence comparison. This does not establish policy correctness."
+  },
+  {
+    "mr": "MR5",
+    "relationship": "Same start; reward-sequence distance below threshold",
+    "selected": true,
+    "status": "restricted_exact_repeatability",
+    "taxi_reason": "The same execution controls permit exact reward-sequence comparison. A consistently wrong deterministic policy can satisfy the relation."
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "training_episodes": 50000,
+  "population_size": 10,
+  "population_seed": 2026110801,
+  "alpha": 0.05,
+  "configurations_per_operator": 5,
+  "configuration_seed": 2026110802,
+  "replay_episodes": 100,
+  "kill_rate_threshold": 0.5,
+  "triviality_threshold": 0.9,
+  "primary_pair_test": "exact_paired_mcnemar",
+  "calibration_fraction": 0.5,
+  "fitting_episodes_per_selected_mutant": 200,
+  "weak_candidates": 200,
+  "weak_suite_size": 20,
+  "strong_suite_size": 20,
+  "strong_candidates_per_case": 1000,
+  "predictor_hidden": 32,
+  "predictor_layers": 3,
+  "predictor_epochs": 500,
+  "predictor_learning_rate": 0.0003,
+  "predictor_weight_decay": 0.0001,
+  "predictor_batch_size": 32,
+  "predictor_patience": 10,
+  "predictor_validation_fraction": 0.2,
+  "native_budgets": {
+    "training_episodes": 800000,
+    "mutation_calibration": 1600,
+    "tester_fitting": 600
+  },
+  "native_checkpoint_every_episodes": 1000
+}

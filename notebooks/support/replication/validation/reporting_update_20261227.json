@@ -1,0 +1,127 @@
+{
+  "review_date": "2026-12-27",
+  "status": "saved_data_interval_review_complete_with_provenance_qualifications",
+  "configurations": [
+    {
+      "configuration": "Taxi",
+      "tables": [
+        "R105"
+      ],
+      "groups": 56,
+      "nonconstant_interval_pairs": 17,
+      "differing_printed_interval_pairs": 13,
+      "matching_scalar_fields": 336,
+      "published_pointwise_exceptions": 0,
+      "current_pointwise_exceptions": 0,
+      "all_endpoints_configuration_simultaneous_compatible": true,
+      "verification": "notebooks/support/replication/validation/bootstrap_variation_20261227/Taxi/verification.json",
+      "verification_sha256": "555e33e11cd793943c0fab354cd27e6208332e6de04b53904e571b6d562a3f50"
+    },
+    {
+      "configuration": "Connect4",
+      "tables": [
+        "R83",
+        "R107"
+      ],
+      "groups": 48,
+      "nonconstant_interval_pairs": 42,
+      "differing_printed_interval_pairs": 17,
+      "matching_scalar_fields": 168,
+      "published_pointwise_exceptions": 1,
+      "current_pointwise_exceptions": 2,
+      "all_endpoints_configuration_simultaneous_compatible": true,
+      "verification": "notebooks/support/replication/validation/bootstrap_variation_20261227/Connect4/verification.json",
+      "verification_sha256": "b0d11e56da155abeaf5da736f885261925817518d4d676f2a98c9b88924e5805"
+    },
+    {
+      "configuration": "Cartpole",
+      "tables": [
+        "R102"
+      ],
+      "groups": 24,
+      "nonconstant_interval_pairs": 22,
+      "differing_printed_interval_pairs": 17,
+      "matching_scalar_fields": 72,
+      "published_pointwise_exceptions": 3,
+      "current_pointwise_exceptions": 0,
+      "all_endpoints_configuration_simultaneous_compatible": true,
+      "verification": "notebooks/support/replication/validation/bootstrap_variation_20261227/Cartpole/verification.json",
+      "verification_sha256": "9c48bd9dc33c25bf57afb1c775b3343125f1b45c215c2eaeac7b7dbc2d0cc2c7"
+    },
+    {
+      "configuration": "LunarLander",
+      "tables": [
+        "R84",
+        "R108"
+      ],
+      "groups": 48,
+      "nonconstant_interval_pairs": 44,
+      "differing_printed_interval_pairs": 31,
+      "matching_scalar_fields": 248,
+      "published_pointwise_exceptions": 2,
+      "current_pointwise_exceptions": 5,
+      "all_endpoints_configuration_simultaneous_compatible": true,
+      "verification": "notebooks/support/replication/validation/bootstrap_variation_20261227/LunarLander/verification.json",
+      "verification_sha256": "7925fc6dead0d63dbac8fe04ddf0d4be3d68bcc0dff7b6126c8b3b323fff2d73"
+    },
+    {
+      "configuration": "Crafter",
+      "tables": [
+        "R87",
+        "R88",
+        "R111"
+      ],
+      "groups": 61,
+      "nonconstant_interval_pairs": 52,
+      "differing_printed_interval_pairs": 24,
+      "matching_scalar_fields": 174,
+      "published_pointwise_exceptions": 0,
+      "current_pointwise_exceptions": 0,
+      "all_endpoints_configuration_simultaneous_compatible": true,
+      "verification": "notebooks/support/replication/validation/bootstrap_variation_20261227/Crafter/verification.json",
+      "verification_sha256": "cf6da150c0f8d06a23236b741616b551156b87b966dc2df61da8102366cab760"
+    },
+    {
+      "configuration": "Pendulum",
+      "tables": [
+        "R112"
+      ],
+      "groups": 36,
+      "nonconstant_interval_pairs": 19,
+      "differing_printed_interval_pairs": 3,
+      "matching_scalar_fields": 216,
+      "published_pointwise_exceptions": 0,
+      "current_pointwise_exceptions": 0,
+      "all_endpoints_configuration_simultaneous_compatible": true,
+      "verification": "notebooks/support/replication/validation/bootstrap_variation_20261227/Pendulum/verification.json",
+      "verification_sha256": "824118fe014a30214b3a9bd3c878c3de5029273cc2b7e8ec5e7165580698370e"
+    }
+  ],
+  "groups": 273,
+  "nonconstant_interval_pairs": 196,
+  "differing_printed_interval_pairs": 105,
+  "matching_scalar_fields": 1214,
+  "descriptive_groups_without_added_interval": 77,
+  "all_reviewed_endpoints_simultaneous_compatible_within_configuration": true,
+  "pointwise_exceptions_preserved": true,
+  "diagnostic_is_not_a_replacement_scientific_interval_or_test": true,
+  "observations_changed": false,
+  "original_statistical_functions_changed": false,
+  "rl_experiments_run": false,
+  "alternative_rng_search_performed": false,
+  "historical_final_callers_recovered": false,
+  "general_protocol_seed_binding_fully_verified": false,
+  "qualified_current_binding": {
+    "table": "R112",
+    "label": [
+      "matched_new_failure_rate",
+      "<condition>",
+      "<framework>"
+    ],
+    "reason": "Original helper is source-stratified and derives its RNG from VERSION and label. Historical matched label and binding to OR1 p21 general seed are unverified. The declared current label is not a recovered historical invocation."
+  },
+  "note": "notebooks/support/replication/bootstrap_variation.md",
+  "integration_verification": "notebooks/support/replication/validation/aggregation_final_20261227.json",
+  "integration_scope": "All 26 saved-data jobs passed: 22 in the first execution and four after a verified receipt-status interface correction. No RL experiments were run.",
+  "integration_verification_sha256": "5584b4cb84ef871bda684b9050c3a6337d724db8c982c62736f9a9a41ef8148a"
+}

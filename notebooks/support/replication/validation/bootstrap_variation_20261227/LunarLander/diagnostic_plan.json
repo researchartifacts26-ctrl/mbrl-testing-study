@@ -1,0 +1,24 @@
+{
+  "scope": "All10 R84 and38 R108 publication rows; four SBF rows remain descriptive without CI.",
+  "R84_unit": "Common-full-reset role counts pooled within tester repetition before calculating fractions.",
+  "R84_denominator": "All eligible episodes, not only failures; timeout alone is not a task failure.",
+  "R108_unit": "Valid saved matched pairs within tester repetition and comparison stratum.",
+  "R108_coverage": "Partial candidate coverage remains conditional on known pairs, with coverage metadata retained.",
+  "R108_strata": [
+    "ordinary_task",
+    "observation_or_action_intervention"
+  ],
+  "fixed_call": "Unchanged lunar_revision.analysis.bootstrap_mean; seed20261222,samples10000,numeric repetition order.",
+  "historical_final_caller_retrieved": false,
+  "variable_groups_expected": 44,
+  "bootstrap_draws": 10000,
+  "pointwise_alpha": 0.05,
+  "simultaneous_alpha": 0.05,
+  "simultaneous_endpoint_checks": 176,
+  "simultaneous_rule": "Bonferroni over44groups x2bounds x2sets; no independence assumption.",
+  "mc_engine": "Reuse exact multinomial/beta-order-statistic function bodies from the validated Taxi diagnostic.",
+  "publication_comparison": "Closed +/-0.005pp rounding bins intersect the diagnostic envelope.",
+  "retained_comparison": "Raw current endpoints;1e-12pp arithmetic allowance.",
+  "alternative_seeds_orders_rngs_tried": false,
+  "rl_experiments_rerun": false
+}

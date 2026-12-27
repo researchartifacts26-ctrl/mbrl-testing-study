@@ -1,0 +1,85 @@
+{
+  "sources": [
+    {
+      "file": "figure03_reference.csv",
+      "original_file": "RQ1_FR_values.csv",
+      "sha256": "c6838998945c5a2095b66ae259bbdc9c1f5f043bdc0bdf7fe23a6eadd5efbbba",
+      "role": "saved publication display reference"
+    },
+    {
+      "file": "budget_per_run.csv",
+      "original_file": "RQ2_budget_per_run.csv",
+      "sha256": "d53b9c3eeaaddf35e1402fd434a24925b02bc9752e985830e07131bef7557385",
+      "role": "saved per-run observations"
+    },
+    {
+      "file": "figure04_reference.csv",
+      "original_file": "RQ2_budget_results.csv",
+      "sha256": "181136816f8066996998933ecbe4795b128014e9497b37702a627a783f111abb",
+      "role": "saved publication display reference"
+    },
+    {
+      "file": "figure05_reference.csv",
+      "original_file": "RQ3_framework_positions.csv",
+      "sha256": "0b3c9fd9348828268c9ec03c5dcb5e2b08f1caee43fbc65cb26d557866d8a1ad",
+      "role": "saved publication display reference"
+    },
+    {
+      "file": "figure07_reference.csv",
+      "original_file": "RQ7_matched_results.csv",
+      "sha256": "ba901deb575dffaf9f8ded2ba754f62cc394769ef934a529d9b635b7989a30be",
+      "role": "saved publication display reference"
+    },
+    {
+      "original_notebook": "RQ1_Failure_Rates_Publication.ipynb",
+      "sha256": "e6f3f52c18f32afbded6bcbcc00936dafd98375275d00c512285cd3a7ba76fc4",
+      "role": "original scientific plotting code and source observations"
+    },
+    {
+      "original_notebook": "RQ2_Failure_Discovery_Publication.ipynb",
+      "sha256": "d526e75e03a277cc2ebdd8cbfb45a2586df211cf73a6aada30792230a1a7c7fb",
+      "role": "original scientific plotting code and source observations"
+    },
+    {
+      "original_notebook": "RQ3_Framework_Variation_Rectangular.ipynb",
+      "sha256": "91adb9987f94b34860cb2e84983452ff801c176856ec86e1b477e74936f95678",
+      "role": "original scientific plotting code and source observations"
+    },
+    {
+      "original_notebook": "RQ4_computational_cost.ipynb",
+      "sha256": "5c89f514a19b2998782fc13806ca4d9896328a67dd85c678164727bd4a7ee674",
+      "role": "original scientific plotting code and source observations"
+    },
+    {
+      "original_notebook": "RQ5_stability_heatmap.ipynb",
+      "sha256": "96b735ab4e03c1ff89983f5e6e13ba2eba831aa31940e35d28e2f6bb2d785c5c",
+      "role": "original scientific plotting code and source observations"
+    },
+    {
+      "original_notebook": "RQ7_fault_exposure_panels.ipynb",
+      "sha256": "87f402a605e5350bde9ee7b18e069c20439917708545a73aaab4443b71779bc1",
+      "role": "original scientific plotting code and source observations"
+    },
+    {
+      "file": "figure06_cartpole_per_run_reference.csv",
+      "original_notebook": "RQ4_computational_cost.ipynb",
+      "cell": 1,
+      "sha256": "5b47b4ecf7f5d3bb2631127db2151e2bcd469e6dda0080a3bb4d6ba60cd28e9a",
+      "role": "per-run timing observations extracted unchanged from original plotting notebook; comparison target for source-derived timing"
+    },
+    {
+      "file": "figure06_crafter_per_run_reference.csv",
+      "original_notebook": "RQ4_computational_cost.ipynb",
+      "cell": 1,
+      "sha256": "77f5e84c28830084ba6f832eb39d247ec94176bd00cb462f583832d706d739cb",
+      "role": "per-run timing observations extracted unchanged from original plotting notebook; comparison target for source-derived timing"
+    },
+    {
+      "file": "figure07_cartpole_per_run.csv",
+      "original_file": "Cartpole_Matched_S8_3_20261221T221318Z_977e173d.zip/per_run.csv",
+      "sha256": "88dc1d63a8a3fb0b2aa72564e33ce4cc5fc7a61419fbd787093ad3a1046dd185",
+      "role": "saved matched per-run counts; reproduced and hash-validated by original CartPole matched reporting modules"
+    }
+  ],
+  "data_use": "References are validation targets. Numerical plotting inputs are rebuilt from saved observations; only the eleven untraced Figure 3 interval pairs are retained with explicit provenance."
+}

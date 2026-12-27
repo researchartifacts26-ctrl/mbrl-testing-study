@@ -1,0 +1,16 @@
+{
+  "format": "typed_csv_grouped_records_v1",
+  "rows": 5050,
+  "groups": 50,
+  "source_name": "starla_cost_segments.jsonl.gz",
+  "source_sha256": "0611911ca4f0c7f9b07fb039e0acebd014696c67d077037d0d44d7d5f5498c23",
+  "canonical_records_sha256": "8ee0c6daf9c1119735c29c013f2cf9e511d947cc7225cd763f6f36da59c259c3",
+  "shards": [
+    "records_001.csv"
+  ],
+  "encoding": "CSV column labels are JSON key paths. Nonempty data cells contain JSON values. Empty cells mean absent or stored in group constants.",
+  "sha256": {
+    "groups.csv": "da8a6f8a32925918d67ca94763b96f6b0f7f7e3d92fa2a66e75de348c4f51009",
+    "records_001.csv": "2a2e3fe0ca767a6ea389f25900b08dc43eb487054b8d75764aae826ad79c1bf6"
+  }
+}

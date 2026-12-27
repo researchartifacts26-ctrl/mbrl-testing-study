@@ -1,0 +1,626 @@
+{
+  "original_receipt_sha256": "6ebc0317792d9b01a195a5be4998caa1898b3bfb2f9cf189471d274f29dc5e98",
+  "path_normalization": "Absolute review paths use {repo}, {analysis_output} and {review_workspace}; numerical values and original input/output identities are unchanged.",
+  "receipt": {
+    "status": "matched_saved_outputs",
+    "scientific_field_mismatches": 0,
+    "comparisons": [
+      {
+        "file": "tables/T1.csv",
+        "rows": 7,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "tables/T2.csv",
+        "rows": 67,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "tables/T3.csv",
+        "rows": 18,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "tables/T4.csv",
+        "rows": 24,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "tables/T5.csv",
+        "rows": 15,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "tables/S1.csv",
+        "rows": 18,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "tables/S2.csv",
+        "rows": 83,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "tables/S3.csv",
+        "rows": 144,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "tables/S4.csv",
+        "rows": 910,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "tables/S5.csv",
+        "rows": 18,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "tables/S6.csv",
+        "rows": 99,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "tables/S7.csv",
+        "rows": 6,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "tables/S8.csv",
+        "rows": 2,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "tables/S9.csv",
+        "rows": 120,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "tables/S10.csv",
+        "rows": 60,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "tables/S11.csv",
+        "rows": 432,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "tables/S12.csv",
+        "rows": 108,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "tables/S13.csv",
+        "rows": 830,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "tables/S14.csv",
+        "rows": 25,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "tables/S15.csv",
+        "rows": 416,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "tables/S16.csv",
+        "rows": 84,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "tables/S17.csv",
+        "rows": 653,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "tables/S18.csv",
+        "rows": 20,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "tables/S19.csv",
+        "rows": 11,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "tables/S20.csv",
+        "rows": 6,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "tables/S21.csv",
+        "rows": 38,
+        "mismatches": [],
+        "runtime_metadata_differences": [
+          {
+            "row": 3,
+            "field": "value",
+            "saved": "4.4.9",
+            "calculated": "4.4.10"
+          }
+        ]
+      },
+      {
+        "file": "tables/S23.csv",
+        "rows": 90,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "tables/S22.csv",
+        "rows": 28,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "numerical/budget_prefixes.csv",
+        "rows": 840,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "numerical/cost_invocations.csv",
+        "rows": 5549,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "numerical/execution_coverage.csv",
+        "rows": 830,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "numerical/failure_types.csv",
+        "rows": 5557,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "numerical/fault_stages.csv",
+        "rows": 3120,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "numerical/gmbt_guidance.csv",
+        "rows": 60,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "numerical/matched_run_effects.csv",
+        "rows": 910,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "numerical/mdpmorph_decision_summary.csv",
+        "rows": 120,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "numerical/muprl_continuation_binary_comparisons.csv",
+        "rows": 18,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "numerical/muprl_continuation_population_denominators.csv",
+        "rows": 12,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "numerical/native_assessment_framework_summary.csv",
+        "rows": 18,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "numerical/native_assessment_issues.csv",
+        "rows": 0,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "numerical/native_assessment_operational_controls.csv",
+        "rows": 18,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "numerical/native_assessment_reference_crosstabs.csv",
+        "rows": 99,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "numerical/native_assessment_reference_rules.csv",
+        "rows": 6,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "numerical/native_population_outcomes.csv",
+        "rows": 44,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "numerical/native_summary_derived_bindings.csv",
+        "rows": 44,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "numerical/native_summary_direct_bindings.csv",
+        "rows": 1430,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "numerical/native_summary_event_bindings.csv",
+        "rows": 1474,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "numerical/run_metrics.csv",
+        "rows": 830,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "numerical/statistics_aggregates.csv",
+        "rows": 432,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "numerical/statistics_pairwise.csv",
+        "rows": 16,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "numerical/statistics_omnibus.csv",
+        "rows": 24,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "numerical/statistics_efficiency.csv",
+        "rows": 144,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "numerical/statistics_correlations.csv",
+        "rows": 0,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "numerical/statistics_gaps.csv",
+        "rows": 432,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "numerical/native_unique_training_costs.csv",
+        "rows": 104,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "numerical/native_recovery_receipts.csv",
+        "rows": 24,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "numerical/shared_calibration_costs.csv",
+        "rows": 8,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "numerical/native_statistics_verification.csv",
+        "rows": 24,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "numerical/native_population_multiplicity.csv",
+        "rows": 48,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "numerical/fault_stage_summary.csv",
+        "rows": 24,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "figures/F1_MuZero_Lunar_Lander.csv",
+        "rows": 108,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "figures/F2_MuZero_Lunar_Lander.csv",
+        "rows": 24,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "figures/F3_MuZero_Lunar_Lander.csv",
+        "rows": 90,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "figures/SF1_MuZero_Lunar_Lander.csv",
+        "rows": 144,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "figures/SF2_MuZero_Lunar_Lander.csv",
+        "rows": 90,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "figures/SF3_MuZero_Lunar_Lander.csv",
+        "rows": 72,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      },
+      {
+        "file": "figures/SF4_MuZero_Lunar_Lander.csv",
+        "rows": 144,
+        "mismatches": [],
+        "runtime_metadata_differences": []
+      }
+    ],
+    "figure_checks": [
+      {
+        "figure": "F1",
+        "panel": 1,
+        "png_byte_equal": true
+      },
+      {
+        "figure": "F2",
+        "panel": 1,
+        "png_byte_equal": true
+      },
+      {
+        "figure": "F3",
+        "panel": 1,
+        "png_byte_equal": true
+      },
+      {
+        "figure": "SF1",
+        "panel": 1,
+        "png_byte_equal": true
+      },
+      {
+        "figure": "SF1",
+        "panel": 2,
+        "png_byte_equal": true
+      },
+      {
+        "figure": "SF2",
+        "panel": 1,
+        "png_byte_equal": true
+      },
+      {
+        "figure": "SF3",
+        "panel": 1,
+        "png_byte_equal": true
+      },
+      {
+        "figure": "SF4",
+        "panel": 1,
+        "png_byte_equal": true
+      },
+      {
+        "figure": "SF4",
+        "panel": 2,
+        "png_byte_equal": true
+      }
+    ],
+    "complete_statistics_equal": true,
+    "figure_definition_comparison": {
+      "file": "figure_manifest.json",
+      "rows": 7,
+      "mismatches": [],
+      "runtime_metadata_differences": []
+    },
+    "input_run_measurements": 830,
+    "native_pair_origins": [
+      {
+        "framework": "RLMutation",
+        "tester_rep": 1,
+        "path": "native_population_evidence/RLMutation/tester_01_483e4f529bf2e90e.json",
+        "source_sha256": "5bc76084909196b2dca5dfeba7d16ff41d118d9f35bee14acaa6b15a20bdc3a6",
+        "records": 20
+      },
+      {
+        "framework": "RLMutation",
+        "tester_rep": 2,
+        "path": "native_population_evidence/RLMutation/tester_02_ed15564e86794649.json",
+        "source_sha256": "35a05383576f71dd09264e49b1b27e70b42c48305f4f241471e21773444490d1",
+        "records": 40
+      },
+      {
+        "framework": "RLMutation",
+        "tester_rep": 3,
+        "path": "native_population_evidence/RLMutation/tester_03_6aaa891745abd902.json",
+        "source_sha256": "a632a4ba29492bc0deb56dc18650e52095bc00d4767f6c33a061dcab77664bb2",
+        "records": 20
+      },
+      {
+        "framework": "RLMutation",
+        "tester_rep": 4,
+        "path": "native_population_evidence/RLMutation/tester_04_3776ddcd73b55c51.json",
+        "source_sha256": "d30b1ef102c48987a59e0ea29f959f6f07f025209560bf7e53fdfe2ff83ffa79",
+        "records": 20
+      },
+      {
+        "framework": "RLMutation",
+        "tester_rep": 5,
+        "path": "native_population_evidence/RLMutation/tester_05_b9607d58abab923f.json",
+        "source_sha256": "6ae3865077cac938871b1426dc55bf0df163f51eef05afc66b780af89b655581",
+        "records": 20
+      },
+      {
+        "framework": "RLMutation",
+        "tester_rep": 6,
+        "path": "native_population_evidence/RLMutation/tester_06_a3dae3b95efcc5b8.json",
+        "source_sha256": "d77b70f247fe6b3e55983213e70672695dc846429b71d232440d52098cd95e9a",
+        "records": 20
+      },
+      {
+        "framework": "RLMutation",
+        "tester_rep": 7,
+        "path": "native_population_evidence/RLMutation/tester_07_dcb425cefced0b7e.json",
+        "source_sha256": "0f473af8f902fec0d27c2bcc5722d3e2d89af7e4583a0b96c257f4d1eb678ea8",
+        "records": 20
+      },
+      {
+        "framework": "RLMutation",
+        "tester_rep": 8,
+        "path": "native_population_evidence/RLMutation/tester_08_98a5aab3c7f66f2e.json",
+        "source_sha256": "2d825cdb86c8d81adb0ae13b3fd9c3eba91052463d84bf548b840f53cb773a9e",
+        "records": 20
+      },
+      {
+        "framework": "RLMutation",
+        "tester_rep": 9,
+        "path": "native_population_evidence/RLMutation/tester_09_ece81ce6a4be5e0d.json",
+        "source_sha256": "3e04b0a22d7181978f587cee2ee0db9ac80d197c59ddd13be56cd4244088d497",
+        "records": 40
+      },
+      {
+        "framework": "RLMutation",
+        "tester_rep": 10,
+        "path": "native_population_evidence/RLMutation/tester_10_a69efb46a42edf14.json",
+        "source_sha256": "7a5d1bb83ef281d329e18f887567c14f195bff2fd0490174f45cb7763e4e203e",
+        "records": 20
+      },
+      {
+        "framework": "μPRL",
+        "tester_rep": 1,
+        "path": "native_population_evidence/μPRL/tester_01_1ca8fa449f00ac3f.json",
+        "source_sha256": "01adf506a1e0339bba2ae8a8a1434de4e006c5bbd2e91358669e0508f0dddb33",
+        "records": 20
+      },
+      {
+        "framework": "μPRL",
+        "tester_rep": 2,
+        "path": "evidence/units/125883bfb6127f196e0b/native_population_evidence.json",
+        "source_sha256": "0acba4771e0871724d794d036d736437f8dbb2fd400af90ed552142187f08ab2",
+        "records": 20
+      },
+      {
+        "framework": "μPRL",
+        "tester_rep": 3,
+        "path": "native_population_evidence/μPRL/tester_03_86398367b81504bd.json",
+        "source_sha256": "adae00c520c527a4d55b529a35bc6679f9dd9d7002e8da24eceab4fe4712b6bd",
+        "records": 20
+      },
+      {
+        "framework": "μPRL",
+        "tester_rep": 4,
+        "path": "evidence/units/6cf13ab9ea01de2a290d/native_population_evidence.json",
+        "source_sha256": "9de46f368d0d4817b18a5cdd23bc08d03b1acf05fd9ee1b97bd33c791c1a066b",
+        "records": 20
+      },
+      {
+        "framework": "μPRL",
+        "tester_rep": 5,
+        "path": "native_population_evidence/μPRL/tester_05_562537e2fa1d1a81.json",
+        "source_sha256": "cee05b17c0bd12b4d63f688499e23cd2255dda6531c380d7200bacd3ec7584a1",
+        "records": 20
+      },
+      {
+        "framework": "μPRL",
+        "tester_rep": 6,
+        "path": "evidence/units/a58d601e948b1afcfa92/native_population_evidence.json",
+        "source_sha256": "6de8022664e57b188b99362f187083027b12b1ec068afd25ae7110a587538825",
+        "records": 20
+      },
+      {
+        "framework": "μPRL",
+        "tester_rep": 7,
+        "path": "evidence/units/36d3a210d16820cbd4f1/native_population_evidence.json",
+        "source_sha256": "9fb3d7985bdb3a1163400887b98e2087b039e32a085a7e4d505bab15e895ab7e",
+        "records": 20
+      },
+      {
+        "framework": "μPRL",
+        "tester_rep": 8,
+        "path": "native_population_evidence/μPRL/tester_08_90270cf5adc9d116.json",
+        "source_sha256": "3cdac1d754ae8d5acb76f3c1f59e3c5effc4cbed43e0f4929371fb64d14db9fe",
+        "records": 20
+      },
+      {
+        "framework": "μPRL",
+        "tester_rep": 9,
+        "path": "evidence/units/f0daab7262b7e40db4ac/native_population_evidence.json",
+        "source_sha256": "08fd7e4254839bd0864cbb6c7a68542e3f00681386ab80f2e9c5e67c510ebff0",
+        "records": 20
+      },
+      {
+        "framework": "μPRL",
+        "tester_rep": 10,
+        "path": "evidence/units/09e8145d2f751e30346a/native_population_evidence.json",
+        "source_sha256": "2f812fab2e1c4d75941bf30c979ca07f967c0d417c927aa4e8fd2f148a41dfa8",
+        "records": 20
+      }
+    ],
+    "rlmutation_populations_recomputed": 24,
+    "muprl_populations_recomputed": 20,
+    "muprl_suite_comparisons_recomputed": 600,
+    "native_asset_documents_reduced": 327,
+    "native_decision_scope": "Full omitted native decision/assessment datasets are not reconstructed. Native grouped-count inputs retain their saved claim/unit scope; population arithmetic uses hash-bound original training-pair records.",
+    "common_scope": "Original aggregation and tests from saved per-run measurements; no omitted event/trajectory or model replay.",
+    "figure_scope": "Every numeric figure cell is recalculated using the original baseline figure reductions. Captions describe this calculation rather than the old carried-forward amendment procedure.",
+    "new_experiments": false,
+    "original_scientific_sources_modified": false,
+    "final_supplement_and_manuscript_selection": "pending"
+  }
+}

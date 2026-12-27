@@ -1,0 +1,137 @@
+{
+  "original_receipt_sha256": "c9d38831cd3876799a1eb4ee476b394223bbca2588caacf0ea94d778af5ad4f8",
+  "path_normalization": "Absolute review paths use {repo}, {analysis_output} and {review_workspace}; numerical values and original input/output identities are unchanged.",
+  "receipt": {
+    "status": "generated_not_target_compared",
+    "target": "Saved Taxi publication_v1 tables and figure definitions; final supplements and manuscript pending",
+    "publication_tables": 28,
+    "figures": 6,
+    "figure_definitions": "not_compared",
+    "checks": [
+      {
+        "file": "drive_cost_by_hardware_scope.csv",
+        "status": "match",
+        "rows": 497,
+        "byte_equal": true,
+        "mismatches": [],
+        "kind": "reporting_reduction"
+      },
+      {
+        "file": "drive_episode_symptom_summary.csv",
+        "status": "match",
+        "rows": 576,
+        "byte_equal": true,
+        "mismatches": [],
+        "kind": "reporting_reduction"
+      },
+      {
+        "file": "drive_matched_condition_summary.csv",
+        "status": "match",
+        "rows": 90,
+        "byte_equal": true,
+        "mismatches": [],
+        "kind": "reporting_reduction"
+      },
+      {
+        "file": "drive_ttf_by_run.csv",
+        "status": "match",
+        "rows": 1440,
+        "byte_equal": true,
+        "mismatches": [],
+        "kind": "reporting_reduction"
+      },
+      {
+        "file": "fault_observability_summary.csv",
+        "status": "match",
+        "rows": 7,
+        "byte_equal": true,
+        "mismatches": [],
+        "kind": "reporting_reduction"
+      }
+    ],
+    "pdf_png_checks": [],
+    "inference": "match",
+    "ttf": {
+      "status": "completed",
+      "files": [
+        "{analysis_output}/Taxi/publication/reporting_measurements/drive_ttf_by_run.csv"
+      ],
+      "apfd_status": "not_computed_missing_prespecified_per_fault_detection_universe_and_cost_ordering",
+      "ttf_scope": "Saved physical-execution index; heterogeneous native budgets are not a common eighteen-way ranking",
+      "issue_counts": {},
+      "issue_examples": []
+    },
+    "costs": {
+      "status": "completed_with_issues",
+      "raw_rows": 16842,
+      "files": [
+        "{analysis_output}/Taxi/publication/reporting_measurements/drive_cost_by_hardware_scope.csv"
+      ],
+      "scope": "Known measured invocation subtotals, not complete experiment elapsed time",
+      "issue_counts": {},
+      "issue_examples": []
+    },
+    "saved_inputs_unchanged": true,
+    "input_sha256": {
+      "budget_prefixes.csv": "dbaf610db64d13b09579572d7a4266eed3dc1607af631f0396b9e64bee115b2b",
+      "cost_assays.csv": "a19e1d213123d27dab7dc10bb5819daf414d08b2376eded2f5d56d18761018fb",
+      "cost_invocations.csv": "faf7971763bec659c5822ec0f51a1c8f0e55f4f47b026cc04e1200e076d2cb4e",
+      "cost_measurement_gaps.csv": "2571f70ae337268dd9c630062683048478f1008aa19a0016631e07433fb3d3cb",
+      "cost_scope_totals.csv": "ef8267108727450fc80bcfd463187ac746571175034b12a7bf0ae9d3b26e4f46",
+      "current_model_validation_receipts.csv": "104b4b1ba00b69e2be743858abb93829cfac6a42bd8fe60df9e033fa591e46cc",
+      "effectiveness_efficiency_association.csv": "3a457b86e981a4f53995a373e152c04a301184e755381930fbc7814d038ab88f",
+      "effectiveness_efficiency_frontier.csv": "9796c963de49d9a7931ceaf26b15db9ea7fa725532547e04d1a6123598d360f3",
+      "failing_input_complementarity.csv": "f899d91ff66516d2999223d2a5185714efab2edd4a7d66b608efd84e8cc432df",
+      "failure_diversity.csv": "298a7b74a81274485f5dad1305ae2c492e535ee9efe864729779318b7061cf58",
+      "failure_diversity_aggregates.csv": "7677e50fb5e081ed19748d28aca5476b47f5c25f3c96d254096c8c3d804d7508",
+      "fault_catalogue.csv": "fb35f533b390553e9b396db38ad721d01435cfcdcfe412e90de01431da1436f1",
+      "framework_by_task.csv": "65f3c189c7f815bebe0f26ce8211ff44da065bbfc0bca69f918258b8ebc9c4d8",
+      "framework_run_coverage.csv": "69d03738bc39cd0a8cba5d48a55de38965a55c7f136a24acfa2a8dbf9e4e6ee0",
+      "mbrl_detection_by_run.csv": "0bef654752287974511a6abe0b597926a4ad0e64f652208f618a301a6e66bed0",
+      "mbrl_detection_statistics.csv": "86b73cdef4e9f316a0dfb593088bbd7d57dcf158d9aa15e8d6def117dc484574",
+      "mbrl_fault_complementarity.csv": "2b0fd88ad27cc2f2572fa8b9d8940060e9b32895808a1822c6089c2f73a1953b",
+      "muprl_overall.csv": "d05a89f3db051842c6a02dbd3b6ded5731001e26204bb04fdf682167c065b52d",
+      "muprl_selection.csv": "eae8327622aaadd14a3ef0d199eb1a22b5484fee60e52caed618aa1c4ee67cf9",
+      "native_alarm_aggregates.csv": "82971533eaedb791f3b7b2c3992bdb25ad6cdffa99967669f01f121381c75050",
+      "native_alarm_rates_by_run.csv": "3b0d5bb10c73ab5b831d5b3273614bf3127b473888564fae1e49c1a8c94d45af",
+      "native_alarm_validation.csv": "2589d938511b10d3103f6ef84912518f78d669e0ade64e337e4d845cd43289b2",
+      "native_clean_fault_statistics.csv": "083df0e4b8669271bb12267b0b3c08dbdb6fac4d7d4b99352d412d2aed8cb1fe",
+      "native_endpoint_aggregates.csv": "13558a1a79bbf17862e7f0f44a6e7e77b20efc642b61cb85507f025cad04af82",
+      "native_endpoint_applicability.csv": "1e79ca613ac1f2b522e25f01feee032f8601044b72a1723da3a8b5528c1321dd",
+      "native_endpoint_by_run.csv": "f9e7a224cee69af630d7262970c1688a3942546c4d53b0768d58f7a95b500c06",
+      "native_execution_failure_diversity.csv": "d858ef0771b4c7d555ed552e6553d35c9017454d752e5e073e414676c4ac7b89",
+      "pairwise_statistics.csv": "3f4a2aa25c0387157d6225e2d47bda4b28e86e00718007d96860dab06c3d41d3",
+      "population_decisions.csv": "772f88cb1d23837ecccc61e0a324423198574b5cd3be6acb34ee5cc8569e00dc",
+      "run_aggregates.csv": "50bd7b87bbf050bcee43691191f2b2e8f41d6f094dcd80492de0ff7c197ad8a8",
+      "run_metrics.csv": "f8ea6a78329f3fe6b7a752dfa719fe142effcdd00c5c8995a0306daf578b894f",
+      "training_artifact_costs.csv": "b95e6824b74bfa4cce12b943561575c5f053370c87b28d71c74956de49be2b7f",
+      "training_uses.csv": "43f74c303f791eaec3cf8f06d6b875241b218cd2f75b36a8a81f9b0a41512fd0",
+      "validation_receipt_resolution.csv": "6460dd9535a061ba08c2179d8d8cfaba509f8d582cebcdb3df2ae5058d5ed2de",
+      "mdpmorph_native_decision_discrepancies.csv": "134e53e26c7210e9d9e0f89e7ef311f1e44a4a147b93c8309fe4a4b8ffea5fb7",
+      "mdpmorph_raw_pair_audit.csv": "33e595f0ffae3212b04525e5fc943cd37dcff4593020f7507ca9bfeb22a7e8e5",
+      "fault_observability_by_block.csv": "06f72cebedb7e1d552156c26add9db6864e6ce920f8e29d681f2423a0e345614",
+      "fault_observability_summary.csv": "e8b132f40835cb66f354f35a78ca96bf68a806027b1853f253f790e09adb2851",
+      "drive_cost_by_hardware_scope.csv": "c88ded153b8baac14c2f81b452ba9aeb893c25507519dc725cd4b5dc4626db1f",
+      "drive_episode_run_summary.csv": "75e069fb8ce27e034be8482bd7c247cc36d576574ce259c949b815f29eb116a9",
+      "drive_episode_symptom_summary.csv": "585e7b0489fb0fdc45cd20802f4b08b8af40e8040341b847a1c3b285622cf69f",
+      "drive_matched_condition_summary.csv": "01282dba4090051532b1e0098bb95e62bc39b687ccecc3787043d949fcf8acf8",
+      "drive_matched_run_summary.csv": "72d3067162d4482a860b8be7d94ff103ec05657c55004d55347e4de5fa97318d",
+      "drive_native_confusion_by_run.csv": "c0699d129d4e5fc53e3a9ab5dff85e987a1c6671064f67a2a6355ab88a565854",
+      "drive_ttf_by_run.csv": "5cce4a4f9a8afa0b2acdf517986aefb5decbb34e073fa33b876ebed48d1112ab"
+    },
+    "reporting_code_byte_identity": true,
+    "experiments_executed": false,
+    "statistics_summary_source": "Fresh unchanged statistics_audit.py on recalculated CSV tables",
+    "statistics_audit_receipt": "statistics_audit/statistics_audit_summary.json",
+    "statistics_raw_chronology_audited": false,
+    "historical_statistics_summary_used_for_calculation": false,
+    "raw_episode_or_matched_reference_reverified": false,
+    "limits": [
+      "Symptom and matched reductions use saved per-run summaries; the full raw passes were not repeated.",
+      "Fault-observability counts use saved per-block evidence; underlying source/model/census receipts were not rerun.",
+      "Native decision coverage and model/reference receipts retain their saved audit scope.",
+      "Missing historical timers, full raw indexes and native reference validity are not reconstructed.",
+      "Targets are the saved Taxi publication outputs; final supplement/manuscript selection is pending."
+    ]
+  }
+}

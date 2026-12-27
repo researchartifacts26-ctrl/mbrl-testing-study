@@ -1,0 +1,55 @@
+row,column,value,numerator,denominator,status,reason,missing_code,missing_reason_category
+Observed common failure,QD-Testing,100.0,50,50,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,available
+Observed common failure,MDPFuzz,100.0,50,50,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,available
+Observed common failure,CureFuzz,100.0,50,50,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,available
+Observed common failure,Indago,100.0,50,50,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,available
+Observed common failure,GMBT,100.0,50,50,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,available
+Observed common failure,STARLA,0.0,0,50,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,observed_zero
+Observed common failure,NR-RL,0.0,0,10,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,observed_zero
+Observed common failure,pi-Fuzz,0.0,0,50,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,observed_zero
+Observed common failure,SBF,0.0,0,50,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,observed_zero
+Observed common failure,MDPMorph,100.0,50,50,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,available
+Observed common failure,DLBT,0.0,0,50,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,observed_zero
+Observed common failure,AdaStop,0.0,0,50,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,observed_zero
+Observed common failure,CUSUM-RL,0.0,0,10,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,observed_zero
+Observed common failure,F-Oracle,0.0,0,1,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,observed_zero
+Observed common failure,AlphaTest,0.0,0,1,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,observed_zero
+Observed common failure,RLMutation,0.0,0,3,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,observed_zero
+Observed common failure,μPRL,0.0,0,11,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,observed_zero
+Observed common failure,FS,100.0,50,50,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,available
+No failure in eligible sequence,QD-Testing,0.0,0,50,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,observed_zero
+No failure in eligible sequence,MDPFuzz,0.0,0,50,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,observed_zero
+No failure in eligible sequence,CureFuzz,0.0,0,50,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,observed_zero
+No failure in eligible sequence,Indago,0.0,0,50,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,observed_zero
+No failure in eligible sequence,GMBT,0.0,0,50,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,observed_zero
+No failure in eligible sequence,STARLA,0.0,0,50,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,observed_zero
+No failure in eligible sequence,NR-RL,0.0,0,10,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,observed_zero
+No failure in eligible sequence,pi-Fuzz,0.0,0,50,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,observed_zero
+No failure in eligible sequence,SBF,0.0,0,50,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,observed_zero
+No failure in eligible sequence,MDPMorph,0.0,0,50,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,observed_zero
+No failure in eligible sequence,DLBT,0.0,0,50,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,observed_zero
+No failure in eligible sequence,AdaStop,0.0,0,50,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,observed_zero
+No failure in eligible sequence,CUSUM-RL,0.0,0,10,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,observed_zero
+No failure in eligible sequence,F-Oracle,0.0,0,1,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,observed_zero
+No failure in eligible sequence,AlphaTest,0.0,0,1,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,observed_zero
+No failure in eligible sequence,RLMutation,0.0,0,3,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,observed_zero
+No failure in eligible sequence,μPRL,0.0,0,11,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,observed_zero
+No failure in eligible sequence,FS,0.0,0,50,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,observed_zero
+Not common-comparison eligible,QD-Testing,0.0,0,50,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,observed_zero
+Not common-comparison eligible,MDPFuzz,0.0,0,50,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,observed_zero
+Not common-comparison eligible,CureFuzz,0.0,0,50,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,observed_zero
+Not common-comparison eligible,Indago,0.0,0,50,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,observed_zero
+Not common-comparison eligible,GMBT,0.0,0,50,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,observed_zero
+Not common-comparison eligible,STARLA,100.0,50,50,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,available
+Not common-comparison eligible,NR-RL,100.0,10,10,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,available
+Not common-comparison eligible,pi-Fuzz,100.0,50,50,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,available
+Not common-comparison eligible,SBF,100.0,50,50,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,available
+Not common-comparison eligible,MDPMorph,0.0,0,50,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,observed_zero
+Not common-comparison eligible,DLBT,100.0,50,50,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,available
+Not common-comparison eligible,AdaStop,100.0,50,50,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,available
+Not common-comparison eligible,CUSUM-RL,100.0,10,10,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,available
+Not common-comparison eligible,F-Oracle,100.0,1,1,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,available
+Not common-comparison eligible,AlphaTest,100.0,1,1,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,available
+Not common-comparison eligible,RLMutation,100.0,3,3,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,available
+Not common-comparison eligible,μPRL,100.0,11,11,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,available
+Not common-comparison eligible,FS,0.0,0,50,OBSERVED,Unit-store status; committed evaluation counts separately verified for the common candidates,,observed_zero

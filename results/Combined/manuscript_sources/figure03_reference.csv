@@ -1,0 +1,43 @@
+agent,profile,framework,mean_fr,lower,upper,scope
+Dyna-Q,Taxi,QD-Testing,0.00,,,constant
+Dyna-Q,Taxi,Indago,0.00,,,constant
+Dyna-Q,Taxi,MDPFuzz,0.00,,,constant
+Dyna-Q,Taxi,GMBT,0.00,,,constant
+Dyna-Q,Taxi,CureFuzz,0.00,,,constant
+Dyna-Q,FrozenLake,QD-Testing,90.40,84.58,95.28,common
+Dyna-Q,FrozenLake,Indago,98.16,97.48,98.80,common
+Dyna-Q,FrozenLake,MDPFuzz,58.72,43.44,74.70,common
+Dyna-Q,FrozenLake,GMBT,87.44,86.34,88.58,descriptive
+Dyna-Q,FrozenLake,CureFuzz,82.54,80.48,84.56,common
+MuZero,Connect-4,QD-Testing,85.74,84.20,87.34,common
+MuZero,Connect-4,STARLA,87.14,86.12,88.14,common
+MuZero,Connect-4,Indago,86.28,85.74,86.88,common
+MuZero,Connect-4,MDPFuzz,71.96,63.91,80.32,common
+MuZero,Connect-4,GMBT,95.12,94.46,95.64,common
+MuZero,Connect-4,CureFuzz,89.66,87.56,91.90,common
+MuZero,LunarLander,QD-Testing,47.07,44.36,50.23,descriptive
+MuZero,LunarLander,MDPFuzz,17.19,13.09,22.38,descriptive
+MuZero,LunarLander,GMBT,16.22,15.50,17.02,descriptive
+MuZero,LunarLander,CureFuzz,10.60,5.71,17.10,descriptive
+MuZero,LunarLander,MDPMorph,13.17,12.01,14.41,descriptive
+MuZero,CartPole (MCTS),QD-Testing,96.04,94.72,97.30,common
+MuZero,CartPole (MCTS),MDPFuzz,79.64,73.28,85.68,common
+MuZero,CartPole (MCTS),GMBT,91.70,91.06,92.26,common
+MuZero,CartPole (MCTS),CureFuzz,56.28,49.26,63.76,common
+MuZero,CartPole (Policy head),QD-Testing,76.06,70.20,82.12,common
+MuZero,CartPole (Policy head),MDPFuzz,72.92,61.42,84.32,common
+MuZero,CartPole (Policy head),GMBT,79.80,78.64,81.26,common
+MuZero,CartPole (Policy head),CureFuzz,33.88,29.62,38.30,common
+DreamerV3,Crafter,QD-Testing,68.72,63.92,73.18,common
+DreamerV3,Crafter,NR-RL,70.96,69.90,72.08,common
+DreamerV3,Crafter,MDPFuzz,74.42,71.42,77.40,common
+DreamerV3,Crafter,GMBT,70.78,70.14,71.44,common
+DreamerV3,Crafter,CureFuzz,73.42,70.46,76.58,common
+DreamerV3,Crafter,MDPMorph,75.84,74.72,76.96,common
+PETS,Pendulum,QD-Testing,55.44,53.62,56.96,sensitivity
+PETS,Pendulum,Indago,96.54,96.00,97.02,sensitivity
+PETS,Pendulum,MDPFuzz,65.49,43.47,84.47,sensitivity
+PETS,Pendulum,GMBT,28.64,27.20,30.20,sensitivity
+PETS,Pendulum,CureFuzz,15.24,2.64,31.66,sensitivity
+PETS,Pendulum,FS,27.62,26.62,28.62,sensitivity
+PETS,Pendulum,MDPMorph,28.06,25.12,31.16,sensitivity

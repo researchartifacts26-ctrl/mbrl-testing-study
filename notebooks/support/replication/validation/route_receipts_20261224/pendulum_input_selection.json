@@ -1,0 +1,36 @@
+{
+  "original_receipt_sha256": "0d23ec1ae01afee306eb6148f600a206fd1f15960de4a8bb29c9601a6a6af779",
+  "path_normalization": "Absolute review paths use {repo}, {analysis_output} and {review_workspace}; numerical values and original input/output identities are unchanged.",
+  "receipt": {
+    "status": "recorded_input_id_overlap_reproduced",
+    "retained_rows": 174962,
+    "retained_runs": 350,
+    "eligible_comparisons": 264,
+    "excluded_available_comparisons": 16,
+    "publication_rows": 28,
+    "saved_publication_values_equal": true,
+    "source_count_checks_passed": true,
+    "physical_and_recorded_overlap_counts_equal": true,
+    "start_identity_verification": {
+      "status": "all_selected_start_identities_verified",
+      "runs": 350,
+      "eligible_episodes": 174962,
+      "nonempty_history_ids": 0,
+      "input_domains": [
+        "reset_theta_pi_omega1"
+      ],
+      "physical_states_with_multiple_canonical_ids": 0,
+      "physical_key": "Exact float.hex(theta), float.hex(omega) and elapsed_steps; domain/history bookkeeping excluded.",
+      "source_scope": "Authenticated original ordered projection; original raw trajectory arrays are not reverified.",
+      "experiment_execution": false
+    },
+    "original_export_csv_bytes_reconstructed": true,
+    "retained_start_payloads_revalidated": true,
+    "raw_event_chains_revalidated": false,
+    "identity_definition": "The unchanged task.input_identity hashes exact float.hex(theta/omega), elapsed_steps, domain and history_id. Stochastic seeds and execution/condition metadata are excluded. An additional physical-state check excludes domain/history bookkeeping.",
+    "uncertainty": "Equal-weight means and observed ranges across eligible repetitions, as specified for S8.5; no added significance tests or confidence intervals.",
+    "matched_failure_estimation": "not_performed; selected-set overlap is not a matched-outcome experiment",
+    "new_training_or_policy_execution": false,
+    "data_scope": "Original canonical input IDs, exact physical starts and recorded order. Source projected records are read from the main Pendulum CSV transport; complete raw trajectory arrays are outside this identity audit."
+  }
+}

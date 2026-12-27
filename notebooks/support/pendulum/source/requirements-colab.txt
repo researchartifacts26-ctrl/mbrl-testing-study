@@ -1,0 +1,11 @@
+# Tested analysis/tester dependencies. Preserve Colab's GPU-enabled Torch build.
+numpy==2.3.5
+scipy==1.17.0
+pandas==2.2.3
+scikit-learn==1.8.0
+matplotlib==3.10.8
+gymnasium==1.2.2
+aalpy==2.0.0
+nbformat==5.11.1
+# PyTorch >=2.5 must already be available (Colab normally supplies it).
+

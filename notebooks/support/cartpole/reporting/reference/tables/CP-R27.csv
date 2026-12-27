@@ -1,0 +1,14 @@
+Point,"Environment (cart, pole mass)",Adaptation probability,Regression probability,Origin
+0,"[1.0,0.1]",1.000,0.000,verified pretrained baseline
+1,"[2.0,4.0]",0.667,0.000,measured continual adaptation
+2,"[8.0,0.4]",1.000,0.000,measured continual adaptation
+3,"[1.0,0.4]",1.000,0.333,measured continual adaptation
+4,"[2.0,1.6]",0.667,0.000,measured continual adaptation
+5,"[10.0,0.1]",0.333,—,measured continual adaptation
+6,"[10.0,0.25]",0.667,0.000,measured continual adaptation
+7,"[10.0,0.175]",0.333,—,measured continual adaptation
+8,"[10.0,0.2125]",1.000,0.000,measured continual adaptation
+9,"[10.0,0.19374999999999998]",1.000,0.000,measured continual adaptation
+10,"[10.0,0.18437499999999998]",0.667,0.000,measured continual adaptation
+11,"[1.0,4.0]",0.667,0.000,measured continual adaptation
+12,"[1.0,2.0875]",1.000,0.000,measured continual adaptation

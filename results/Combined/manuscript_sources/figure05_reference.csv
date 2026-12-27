@@ -1,0 +1,43 @@
+profile,framework,runs,mean_fr,status,rank,ranked_frameworks
+Taxi,QD-Testing,10,0,tie,,
+Taxi,Indago,10,0,tie,,
+Taxi,MDPFuzz,10,0,tie,,
+Taxi,GMBT,10,0,tie,,
+Taxi,CureFuzz,10,0,tie,,
+FrozenLake,QD-Testing,10,90.0333333333,ranked,2,4
+FrozenLake,Indago,10,98.0666666667,ranked,1,4
+FrozenLake,MDPFuzz,10,64.0333333333,ranked,4,4
+FrozenLake,GMBT,10,86.5333333333,FR only,,
+FrozenLake,CureFuzz,10,83.0333333333,ranked,3,4
+Connect-4,QD-Testing,10,86.0666666667,ranked,5,6
+Connect-4,STARLA,10,87.5,ranked,3,6
+Connect-4,Indago,10,86.9333333333,ranked,4,6
+Connect-4,MDPFuzz,10,72.6333333333,ranked,6,6
+Connect-4,GMBT,10,94.4666666667,ranked,1,6
+Connect-4,CureFuzz,10,89.6333333333,ranked,2,6
+LunarLander,QD-Testing,10,42.2801560758,ranked,1,5
+LunarLander,MDPFuzz,10,16.070122631,ranked,3,5
+LunarLander,GMBT,10,16.8051282051,ranked,2,5
+LunarLander,CureFuzz,10,11.4333333333,ranked,5,5
+LunarLander,MDPMorph,10,13.6715719064,ranked,4,5
+CartPole (MCTS),QD-Testing,10,94.7333333333,ranked,1,4
+CartPole (MCTS),MDPFuzz,10,80.1333333333,ranked,3,4
+CartPole (MCTS),GMBT,10,92.0333333333,ranked,2,4
+CartPole (MCTS),CureFuzz,10,60.1666666667,ranked,4,4
+CartPole (policy head),QD-Testing,10,76.1666666667,ranked,2,4
+CartPole (policy head),MDPFuzz,10,73.0666666667,ranked,3,4
+CartPole (policy head),GMBT,10,80.0666666667,ranked,1,4
+CartPole (policy head),CureFuzz,10,40.2,ranked,4,4
+Crafter,QD-Testing,10,70.6333333333,ranked,6,6
+Crafter,MDPFuzz,10,75.9,ranked,1,6
+Crafter,GMBT,10,70.9666666667,ranked,5,6
+Crafter,CureFuzz,10,74.1666666667,ranked,3,6
+Crafter,MDPMorph,10,75.8666666667,ranked,2,6
+Crafter,NR-RL,10,71.5666666667,ranked,4,6
+Pendulum,QD-Testing,10,51.9333333333,ranked,3,7
+Pendulum,Indago,10,96.7,ranked,1,7
+Pendulum,MDPFuzz,10,60.7666666667,ranked,2,7
+Pendulum,GMBT,10,28.7666666667,ranked,5,7
+Pendulum,CureFuzz,10,15.9333333333,ranked,7,7
+Pendulum,MDPMorph,10,29.2666666667,ranked,4,7
+Pendulum,FS,10,27.4,ranked,6,7

@@ -1,0 +1,3 @@
+opponent,observations,distinct_starts,losses,draws,wins,loss_fraction,nonwin_fraction,scope
+"""random""",30,30,9,0,21,0.3,0.3,"""heldout fixed-start clean-controller panel; no inference beyond this panel"""
+"""tactical""",30,30,28,0,2,0.9333333333333333,0.9333333333333333,"""heldout fixed-start clean-controller panel; no inference beyond this panel"""

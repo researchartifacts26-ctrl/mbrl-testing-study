@@ -1,0 +1,6 @@
+﻿Runtime ID,Device,CPUs,Python,Recorded packages,Receipts
+099be87feda575254b6d698b012799cf9a4a7e1dd01eff7e8c8ed0b8c77f65b1,Tesla T4,8,3.13.16,"{""gymnasium"":""1.2.2"",""numpy"":""2.3.5"",""pandas"":""2.2.3"",""scikit-learn"":""1.8.0"",""scipy"":""1.17.0"",""torch"":""2.14.1+cu130""}",228
+6f0ad24a641a5d7520602258082dbd53d0354ff9ce3fe2cac6babefd819054db,NVIDIA L4,12,3.13.16,"{""gymnasium"":""1.2.2"",""numpy"":""2.3.5"",""pandas"":""2.2.3"",""scikit-learn"":""1.8.0"",""scipy"":""1.17.0"",""torch"":""2.14.1+cu130""}",168
+914fd3379535c77e902b2f24b6d0073af14ab801ba900a07a9e90aeb6c119ee7,Tesla T4,2,3.13.16,"{""gymnasium"":""1.2.2"",""numpy"":""2.3.5"",""pandas"":""2.2.3"",""scikit-learn"":""1.8.0"",""scipy"":""1.17.0"",""torch"":""2.14.1+cu130""}",40
+9b37356e7df81768fd15606f94a9c6492b1dd7bd376061049d695db41e2c0998,NVIDIA A100-SXM4-40GB,12,3.13.16,"{""gymnasium"":""1.2.2"",""numpy"":""2.3.5"",""pandas"":""2.2.3"",""scikit-learn"":""1.8.0"",""scipy"":""1.17.0"",""torch"":""2.14.1+cu130""}",251
+b61ff62b55b15177c856748763d4e054a9197ee403346675674c13b17bb95eca,NVIDIA A100-SXM4-80GB,12,3.13.16,"{""gymnasium"":""1.2.2"",""numpy"":""2.3.5"",""pandas"":""2.2.3"",""scikit-learn"":""1.8.0"",""scipy"":""1.17.0"",""torch"":""2.14.1+cu130""}",340

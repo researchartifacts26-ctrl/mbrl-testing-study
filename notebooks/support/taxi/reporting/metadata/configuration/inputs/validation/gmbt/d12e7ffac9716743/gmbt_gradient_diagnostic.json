@@ -1,0 +1,13 @@
+{
+  "scope": "synthetic_denoiser_diagnostic_only",
+  "policy_executions": 0,
+  "archived_variant": "released_artifact_diffusion_Taxi_detached_guidance",
+  "archived_source_sha256": "8e7b096748d847f64e7c20aaa9faa5a46b4e2088182bfdd54abb8351b7afe50f",
+  "torch_version": "2.14.1+cpu",
+  "numpy_version": "2.4.6",
+  "synthetic_optimizer_updates_per_fit": 8,
+  "archived_changing_novelty_leaves_parameters_bitwise_equal": true,
+  "archived_max_parameter_difference": 0.0,
+  "prototype_selected": false,
+  "scientific_detection_results_recomputed": false
+}

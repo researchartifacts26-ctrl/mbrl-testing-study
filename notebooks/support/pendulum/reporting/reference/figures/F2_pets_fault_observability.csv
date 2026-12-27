@@ -1,0 +1,10 @@
+row,column,value,numerator,denominator,status,reason,missing_code,missing_reason_category
+cem_low_elites,Internal change,100.0,12,12,SAVED_FIXED_PANEL,Independent fixed starts; source-recorded final RNG equality; no new trace replay,,available
+cem_low_elites,Action divergence,100.0,12,12,SAVED_FIXED_PANEL,Independent fixed starts; source-recorded final RNG equality; no new trace replay,,available
+cem_low_elites,Fault fail / clean pass,91.66666666666667,11,12,SAVED_FIXED_PANEL,Independent fixed starts; source-recorded final RNG equality; no new trace replay,,available
+dyn_delta_0p9,Internal change,100.0,12,12,SAVED_FIXED_PANEL,Independent fixed starts; source-recorded final RNG equality; no new trace replay,,available
+dyn_delta_0p9,Action divergence,100.0,12,12,SAVED_FIXED_PANEL,Independent fixed starts; source-recorded final RNG equality; no new trace replay,,available
+dyn_delta_0p9,Fault fail / clean pass,0.0,0,12,SAVED_FIXED_PANEL,Independent fixed starts; source-recorded final RNG equality; no new trace replay,,observed_zero
+member_lock_0,Internal change,100.0,12,12,SAVED_FIXED_PANEL,Independent fixed starts; source-recorded final RNG equality; no new trace replay,,available
+member_lock_0,Action divergence,100.0,12,12,SAVED_FIXED_PANEL,Independent fixed starts; source-recorded final RNG equality; no new trace replay,,available
+member_lock_0,Fault fail / clean pass,0.0,0,12,SAVED_FIXED_PANEL,Independent fixed starts; source-recorded final RNG equality; no new trace replay,,observed_zero

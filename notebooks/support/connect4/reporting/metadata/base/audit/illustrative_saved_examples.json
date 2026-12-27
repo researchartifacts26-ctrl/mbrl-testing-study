@@ -1,0 +1,252 @@
+{
+  "scope": "Stored input/oracle illustrations, not new observations or a prevalence sample.",
+  "input_sha256": "db2fe3001df7670caf87b570650834de83cd0a992bfc726bf5d31790c7356f49",
+  "examples": [
+    {
+      "example": "common_loss",
+      "status": "available",
+      "event_id": "b2bd959c662d20f71dba7976ca7a2f8b4d584b4371a2ffbd91fb3819f15ba5e8",
+      "case_id": "case_4a3fbc4381c8bfba8218d48bd2f70b514fa443d22f6765c007552ecc96a808bc",
+      "framework": "QD-Testing",
+      "condition": "clean",
+      "tester_rep": 1,
+      "role": "initialization",
+      "endpoint": "full_game",
+      "setup_prefix": [
+        1,
+        3,
+        0,
+        0,
+        6,
+        5,
+        2,
+        5,
+        0,
+        5,
+        5
+      ],
+      "tested_player": -1,
+      "actions": [
+        {
+          "player": -1,
+          "role": "tested_agent",
+          "column": 2
+        },
+        {
+          "player": 1,
+          "role": "opponent",
+          "column": 3
+        },
+        {
+          "player": -1,
+          "role": "tested_agent",
+          "column": 6
+        },
+        {
+          "player": 1,
+          "role": "opponent",
+          "column": 3
+        },
+        {
+          "player": -1,
+          "role": "tested_agent",
+          "column": 6
+        },
+        {
+          "player": 1,
+          "role": "opponent",
+          "column": 3
+        },
+        {
+          "player": -1,
+          "role": "tested_agent",
+          "column": 6
+        },
+        {
+          "player": 1,
+          "role": "opponent",
+          "column": 3
+        }
+      ],
+      "score": -1.0,
+      "draw": false,
+      "illegal_action": false,
+      "verified_failure": true,
+      "labels": [
+        "immediate_blunder",
+        "loss",
+        "missed_immediate_block"
+      ],
+      "independent_verdict": {
+        "claim": "observable_task_or_tactical_property",
+        "complete_game": true,
+        "draw": false,
+        "errors": [],
+        "failure_reason": null,
+        "illegal_action": false,
+        "labels": [
+          "immediate_blunder",
+          "loss",
+          "missed_immediate_block"
+        ],
+        "oracle_id": "connect4_independent_trace_v3",
+        "statistical_alarm_truth": null,
+        "statistical_alarm_truth_reason": "different claim and unit",
+        "task_loss": true,
+        "trace_valid": true,
+        "unit": "execution",
+        "verified_failure": true,
+        "win": false
+      },
+      "selection": "First matching record in supplied selected-trace order; illustrative only, not representative sampling.",
+      "new_policy_execution": false
+    },
+    {
+      "example": "common_nonfailure",
+      "status": "available",
+      "event_id": "8eab692e220e6421f97ff17873fb1aea5a99862d1c856b2e1f61879ff2be0f1a",
+      "case_id": "case_b8a5b29d522961478af293484e488e3faafa543e6d7b51e34cbfd0c8c35d3faf",
+      "framework": "Indago",
+      "condition": "clean",
+      "tester_rep": 2,
+      "role": "surrogate_selected_test",
+      "endpoint": "full_game",
+      "setup_prefix": [
+        4,
+        5,
+        3,
+        3,
+        4,
+        0,
+        2,
+        4,
+        6,
+        0,
+        2,
+        3
+      ],
+      "tested_player": 1,
+      "actions": [
+        {
+          "player": 1,
+          "role": "tested_agent",
+          "column": 1
+        }
+      ],
+      "score": 1.0,
+      "draw": false,
+      "illegal_action": false,
+      "verified_failure": false,
+      "labels": [],
+      "independent_verdict": {
+        "claim": "observable_task_or_tactical_property",
+        "complete_game": true,
+        "draw": false,
+        "errors": [],
+        "failure_reason": null,
+        "illegal_action": false,
+        "labels": [],
+        "oracle_id": "connect4_independent_trace_v3",
+        "statistical_alarm_truth": null,
+        "statistical_alarm_truth_reason": "different claim and unit",
+        "task_loss": false,
+        "trace_valid": true,
+        "unit": "execution",
+        "verified_failure": false,
+        "win": true
+      },
+      "selection": "First matching record in supplied selected-trace order; illustrative only, not representative sampling.",
+      "new_policy_execution": false
+    },
+    {
+      "example": "native_tactical_violation",
+      "status": "available",
+      "event_id": "1020ced681a7e4b3370e9a2dd005ee6ba6736c3bc3a1443f7a5acf7ef5ed947d",
+      "case_id": "case_aa6689be625a178ce6ed22f27e757608a7defb00c634418f59e2c34401654f62",
+      "framework": "pi-Fuzz",
+      "condition": "clean",
+      "tester_rep": 1,
+      "role": "policy_walk_probe",
+      "endpoint": "tactical",
+      "setup_prefix": [
+        0,
+        2,
+        5,
+        6,
+        2,
+        1,
+        3,
+        5,
+        5,
+        4,
+        1,
+        4,
+        4,
+        2,
+        0,
+        3,
+        6,
+        2,
+        6,
+        4,
+        0,
+        4,
+        5,
+        5,
+        2,
+        1,
+        1,
+        4,
+        2,
+        0,
+        6,
+        0,
+        0,
+        3,
+        1,
+        5,
+        3
+      ],
+      "tested_player": -1,
+      "actions": [
+        {
+          "player": -1,
+          "role": "tested_agent",
+          "column": 1
+        }
+      ],
+      "score": -1.0,
+      "draw": false,
+      "illegal_action": false,
+      "verified_failure": true,
+      "labels": [
+        "immediate_blunder",
+        "missed_immediate_block",
+        "missed_immediate_win"
+      ],
+      "independent_verdict": {
+        "claim": "observable_task_or_tactical_property",
+        "complete_game": false,
+        "draw": false,
+        "errors": [],
+        "failure_reason": null,
+        "illegal_action": false,
+        "labels": [
+          "immediate_blunder",
+          "missed_immediate_block",
+          "missed_immediate_win"
+        ],
+        "oracle_id": "connect4_independent_trace_v3",
+        "statistical_alarm_truth": null,
+        "statistical_alarm_truth_reason": "different claim and unit",
+        "task_loss": false,
+        "trace_valid": true,
+        "unit": "execution",
+        "verified_failure": true,
+        "win": false
+      },
+      "selection": "First matching record in supplied selected-trace order; illustrative only, not representative sampling.",
+      "new_policy_execution": false
+    }
+  ]
+}

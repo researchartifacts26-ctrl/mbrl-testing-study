@@ -1,0 +1,722 @@
+profile,framework,repetition,budget,episodes,failures,source,fr
+FrozenLake,QD-Testing,1,300,300,264,FrozenLake: discovery_curves_by_run.csv,88.0
+FrozenLake,QD-Testing,1,500,500,434,FrozenLake: discovery_curves_by_run.csv,86.8
+FrozenLake,QD-Testing,2,300,300,198,FrozenLake: discovery_curves_by_run.csv,66.0
+FrozenLake,QD-Testing,2,500,500,348,FrozenLake: discovery_curves_by_run.csv,69.6
+FrozenLake,QD-Testing,3,300,300,268,FrozenLake: discovery_curves_by_run.csv,89.33333333333333
+FrozenLake,QD-Testing,3,500,500,444,FrozenLake: discovery_curves_by_run.csv,88.8
+FrozenLake,QD-Testing,4,300,300,300,FrozenLake: discovery_curves_by_run.csv,100.0
+FrozenLake,QD-Testing,4,500,500,500,FrozenLake: discovery_curves_by_run.csv,100.0
+FrozenLake,QD-Testing,5,300,300,240,FrozenLake: discovery_curves_by_run.csv,80.0
+FrozenLake,QD-Testing,5,500,500,409,FrozenLake: discovery_curves_by_run.csv,81.8
+FrozenLake,QD-Testing,6,300,300,300,FrozenLake: discovery_curves_by_run.csv,100.0
+FrozenLake,QD-Testing,6,500,500,500,FrozenLake: discovery_curves_by_run.csv,100.0
+FrozenLake,QD-Testing,7,300,300,284,FrozenLake: discovery_curves_by_run.csv,94.66666666666667
+FrozenLake,QD-Testing,7,500,500,480,FrozenLake: discovery_curves_by_run.csv,96.0
+FrozenLake,QD-Testing,8,300,300,280,FrozenLake: discovery_curves_by_run.csv,93.33333333333333
+FrozenLake,QD-Testing,8,500,500,462,FrozenLake: discovery_curves_by_run.csv,92.4
+FrozenLake,QD-Testing,9,300,300,277,FrozenLake: discovery_curves_by_run.csv,92.33333333333333
+FrozenLake,QD-Testing,9,500,500,462,FrozenLake: discovery_curves_by_run.csv,92.4
+FrozenLake,QD-Testing,10,300,300,290,FrozenLake: discovery_curves_by_run.csv,96.66666666666667
+FrozenLake,QD-Testing,10,500,500,481,FrozenLake: discovery_curves_by_run.csv,96.2
+FrozenLake,Indago,1,300,300,296,FrozenLake: discovery_curves_by_run.csv,98.66666666666667
+FrozenLake,Indago,1,500,500,494,FrozenLake: discovery_curves_by_run.csv,98.8
+FrozenLake,Indago,2,300,300,291,FrozenLake: discovery_curves_by_run.csv,97.0
+FrozenLake,Indago,2,500,500,481,FrozenLake: discovery_curves_by_run.csv,96.2
+FrozenLake,Indago,3,300,300,295,FrozenLake: discovery_curves_by_run.csv,98.33333333333333
+FrozenLake,Indago,3,500,500,494,FrozenLake: discovery_curves_by_run.csv,98.8
+FrozenLake,Indago,4,300,300,290,FrozenLake: discovery_curves_by_run.csv,96.66666666666667
+FrozenLake,Indago,4,500,500,487,FrozenLake: discovery_curves_by_run.csv,97.4
+FrozenLake,Indago,5,300,300,288,FrozenLake: discovery_curves_by_run.csv,96.0
+FrozenLake,Indago,5,500,500,487,FrozenLake: discovery_curves_by_run.csv,97.4
+FrozenLake,Indago,6,300,300,292,FrozenLake: discovery_curves_by_run.csv,97.33333333333333
+FrozenLake,Indago,6,500,500,485,FrozenLake: discovery_curves_by_run.csv,97.0
+FrozenLake,Indago,7,300,300,298,FrozenLake: discovery_curves_by_run.csv,99.33333333333333
+FrozenLake,Indago,7,500,500,498,FrozenLake: discovery_curves_by_run.csv,99.6
+FrozenLake,Indago,8,300,300,298,FrozenLake: discovery_curves_by_run.csv,99.33333333333333
+FrozenLake,Indago,8,500,500,495,FrozenLake: discovery_curves_by_run.csv,99.0
+FrozenLake,Indago,9,300,300,297,FrozenLake: discovery_curves_by_run.csv,99.0
+FrozenLake,Indago,9,500,500,490,FrozenLake: discovery_curves_by_run.csv,98.0
+FrozenLake,Indago,10,300,300,297,FrozenLake: discovery_curves_by_run.csv,99.0
+FrozenLake,Indago,10,500,500,497,FrozenLake: discovery_curves_by_run.csv,99.4
+FrozenLake,MDPFuzz,1,300,300,186,FrozenLake: discovery_curves_by_run.csv,62.0
+FrozenLake,MDPFuzz,1,500,500,287,FrozenLake: discovery_curves_by_run.csv,57.4
+FrozenLake,MDPFuzz,2,300,300,117,FrozenLake: discovery_curves_by_run.csv,39.0
+FrozenLake,MDPFuzz,2,500,500,172,FrozenLake: discovery_curves_by_run.csv,34.4
+FrozenLake,MDPFuzz,3,300,300,155,FrozenLake: discovery_curves_by_run.csv,51.666666666666664
+FrozenLake,MDPFuzz,3,500,500,211,FrozenLake: discovery_curves_by_run.csv,42.2
+FrozenLake,MDPFuzz,4,300,300,300,FrozenLake: discovery_curves_by_run.csv,100.0
+FrozenLake,MDPFuzz,4,500,500,500,FrozenLake: discovery_curves_by_run.csv,100.0
+FrozenLake,MDPFuzz,5,300,300,208,FrozenLake: discovery_curves_by_run.csv,69.33333333333333
+FrozenLake,MDPFuzz,5,500,500,329,FrozenLake: discovery_curves_by_run.csv,65.8
+FrozenLake,MDPFuzz,6,300,300,300,FrozenLake: discovery_curves_by_run.csv,100.0
+FrozenLake,MDPFuzz,6,500,500,500,FrozenLake: discovery_curves_by_run.csv,100.0
+FrozenLake,MDPFuzz,7,300,300,232,FrozenLake: discovery_curves_by_run.csv,77.33333333333333
+FrozenLake,MDPFuzz,7,500,500,381,FrozenLake: discovery_curves_by_run.csv,76.2
+FrozenLake,MDPFuzz,8,300,300,98,FrozenLake: discovery_curves_by_run.csv,32.666666666666664
+FrozenLake,MDPFuzz,8,500,500,98,FrozenLake: discovery_curves_by_run.csv,19.6
+FrozenLake,MDPFuzz,9,300,300,154,FrozenLake: discovery_curves_by_run.csv,51.333333333333336
+FrozenLake,MDPFuzz,9,500,500,217,FrozenLake: discovery_curves_by_run.csv,43.4
+FrozenLake,MDPFuzz,10,300,300,171,FrozenLake: discovery_curves_by_run.csv,57.0
+FrozenLake,MDPFuzz,10,500,500,241,FrozenLake: discovery_curves_by_run.csv,48.2
+FrozenLake,GMBT,1,300,300,253,FrozenLake: discovery_curves_by_run.csv,84.33333333333333
+FrozenLake,GMBT,1,500,500,427,FrozenLake: discovery_curves_by_run.csv,85.4
+FrozenLake,GMBT,2,300,300,262,FrozenLake: discovery_curves_by_run.csv,87.33333333333333
+FrozenLake,GMBT,2,500,500,433,FrozenLake: discovery_curves_by_run.csv,86.6
+FrozenLake,GMBT,3,300,300,255,FrozenLake: discovery_curves_by_run.csv,85.0
+FrozenLake,GMBT,3,500,500,435,FrozenLake: discovery_curves_by_run.csv,87.0
+FrozenLake,GMBT,4,300,300,253,FrozenLake: discovery_curves_by_run.csv,84.33333333333333
+FrozenLake,GMBT,4,500,500,436,FrozenLake: discovery_curves_by_run.csv,87.2
+FrozenLake,GMBT,5,300,300,248,FrozenLake: discovery_curves_by_run.csv,82.66666666666667
+FrozenLake,GMBT,5,500,500,422,FrozenLake: discovery_curves_by_run.csv,84.4
+FrozenLake,GMBT,6,300,300,264,FrozenLake: discovery_curves_by_run.csv,88.0
+FrozenLake,GMBT,6,500,500,443,FrozenLake: discovery_curves_by_run.csv,88.6
+FrozenLake,GMBT,7,300,300,271,FrozenLake: discovery_curves_by_run.csv,90.33333333333333
+FrozenLake,GMBT,7,500,500,451,FrozenLake: discovery_curves_by_run.csv,90.2
+FrozenLake,GMBT,8,300,300,269,FrozenLake: discovery_curves_by_run.csv,89.66666666666667
+FrozenLake,GMBT,8,500,500,452,FrozenLake: discovery_curves_by_run.csv,90.4
+FrozenLake,GMBT,9,300,300,255,FrozenLake: discovery_curves_by_run.csv,85.0
+FrozenLake,GMBT,9,500,500,434,FrozenLake: discovery_curves_by_run.csv,86.8
+FrozenLake,GMBT,10,300,300,266,FrozenLake: discovery_curves_by_run.csv,88.66666666666667
+FrozenLake,GMBT,10,500,500,439,FrozenLake: discovery_curves_by_run.csv,87.8
+FrozenLake,CureFuzz,1,300,300,239,FrozenLake: discovery_curves_by_run.csv,79.66666666666667
+FrozenLake,CureFuzz,1,500,500,397,FrozenLake: discovery_curves_by_run.csv,79.4
+FrozenLake,CureFuzz,2,300,300,264,FrozenLake: discovery_curves_by_run.csv,88.0
+FrozenLake,CureFuzz,2,500,500,439,FrozenLake: discovery_curves_by_run.csv,87.8
+FrozenLake,CureFuzz,3,300,300,249,FrozenLake: discovery_curves_by_run.csv,83.0
+FrozenLake,CureFuzz,3,500,500,403,FrozenLake: discovery_curves_by_run.csv,80.6
+FrozenLake,CureFuzz,4,300,300,258,FrozenLake: discovery_curves_by_run.csv,86.0
+FrozenLake,CureFuzz,4,500,500,433,FrozenLake: discovery_curves_by_run.csv,86.6
+FrozenLake,CureFuzz,5,300,300,238,FrozenLake: discovery_curves_by_run.csv,79.33333333333333
+FrozenLake,CureFuzz,5,500,500,396,FrozenLake: discovery_curves_by_run.csv,79.2
+FrozenLake,CureFuzz,6,300,300,251,FrozenLake: discovery_curves_by_run.csv,83.66666666666667
+FrozenLake,CureFuzz,6,500,500,417,FrozenLake: discovery_curves_by_run.csv,83.4
+FrozenLake,CureFuzz,7,300,300,253,FrozenLake: discovery_curves_by_run.csv,84.33333333333333
+FrozenLake,CureFuzz,7,500,500,425,FrozenLake: discovery_curves_by_run.csv,85.0
+FrozenLake,CureFuzz,8,300,300,249,FrozenLake: discovery_curves_by_run.csv,83.0
+FrozenLake,CureFuzz,8,500,500,422,FrozenLake: discovery_curves_by_run.csv,84.4
+FrozenLake,CureFuzz,9,300,300,249,FrozenLake: discovery_curves_by_run.csv,83.0
+FrozenLake,CureFuzz,9,500,500,410,FrozenLake: discovery_curves_by_run.csv,82.0
+FrozenLake,CureFuzz,10,300,300,241,FrozenLake: discovery_curves_by_run.csv,80.33333333333333
+FrozenLake,CureFuzz,10,500,500,385,FrozenLake: discovery_curves_by_run.csv,77.0
+CartPole (MCTS),QD-Testing,1,300,300,295,CartPole: discovery_curves.csv.gz,98.33333333333333
+CartPole (MCTS),QD-Testing,1,500,500,494,CartPole: discovery_curves.csv.gz,98.8
+CartPole (MCTS),MDPFuzz,1,300,300,278,CartPole: discovery_curves.csv.gz,92.66666666666667
+CartPole (MCTS),MDPFuzz,1,500,500,456,CartPole: discovery_curves.csv.gz,91.2
+CartPole (MCTS),CureFuzz,1,300,300,156,CartPole: discovery_curves.csv.gz,52.0
+CartPole (MCTS),CureFuzz,1,500,500,227,CartPole: discovery_curves.csv.gz,45.4
+CartPole (MCTS),GMBT,1,300,300,272,CartPole: discovery_curves.csv.gz,90.66666666666667
+CartPole (MCTS),GMBT,1,500,500,455,CartPole: discovery_curves.csv.gz,91.0
+CartPole (MCTS),QD-Testing,2,300,300,276,CartPole: discovery_curves.csv.gz,92.0
+CartPole (MCTS),QD-Testing,2,500,500,461,CartPole: discovery_curves.csv.gz,92.2
+CartPole (MCTS),MDPFuzz,2,300,300,209,CartPole: discovery_curves.csv.gz,69.66666666666667
+CartPole (MCTS),MDPFuzz,2,500,500,362,CartPole: discovery_curves.csv.gz,72.4
+CartPole (MCTS),CureFuzz,2,300,300,177,CartPole: discovery_curves.csv.gz,59.0
+CartPole (MCTS),CureFuzz,2,500,500,284,CartPole: discovery_curves.csv.gz,56.8
+CartPole (MCTS),GMBT,2,300,300,280,CartPole: discovery_curves.csv.gz,93.33333333333333
+CartPole (MCTS),GMBT,2,500,500,462,CartPole: discovery_curves.csv.gz,92.4
+CartPole (MCTS),QD-Testing,3,300,300,276,CartPole: discovery_curves.csv.gz,92.0
+CartPole (MCTS),QD-Testing,3,500,500,468,CartPole: discovery_curves.csv.gz,93.6
+CartPole (MCTS),MDPFuzz,3,300,300,218,CartPole: discovery_curves.csv.gz,72.66666666666667
+CartPole (MCTS),MDPFuzz,3,500,500,365,CartPole: discovery_curves.csv.gz,73.0
+CartPole (MCTS),CureFuzz,3,300,300,140,CartPole: discovery_curves.csv.gz,46.666666666666664
+CartPole (MCTS),CureFuzz,3,500,500,198,CartPole: discovery_curves.csv.gz,39.6
+CartPole (MCTS),GMBT,3,300,300,275,CartPole: discovery_curves.csv.gz,91.66666666666667
+CartPole (MCTS),GMBT,3,500,500,458,CartPole: discovery_curves.csv.gz,91.6
+CartPole (MCTS),QD-Testing,4,300,300,281,CartPole: discovery_curves.csv.gz,93.66666666666667
+CartPole (MCTS),QD-Testing,4,500,500,479,CartPole: discovery_curves.csv.gz,95.8
+CartPole (MCTS),MDPFuzz,4,300,300,288,CartPole: discovery_curves.csv.gz,96.0
+CartPole (MCTS),MDPFuzz,4,500,500,480,CartPole: discovery_curves.csv.gz,96.0
+CartPole (MCTS),CureFuzz,4,300,300,199,CartPole: discovery_curves.csv.gz,66.33333333333333
+CartPole (MCTS),CureFuzz,4,500,500,304,CartPole: discovery_curves.csv.gz,60.8
+CartPole (MCTS),GMBT,4,300,300,272,CartPole: discovery_curves.csv.gz,90.66666666666667
+CartPole (MCTS),GMBT,4,500,500,459,CartPole: discovery_curves.csv.gz,91.8
+CartPole (MCTS),QD-Testing,5,300,300,294,CartPole: discovery_curves.csv.gz,98.0
+CartPole (MCTS),QD-Testing,5,500,500,492,CartPole: discovery_curves.csv.gz,98.4
+CartPole (MCTS),MDPFuzz,5,300,300,254,CartPole: discovery_curves.csv.gz,84.66666666666667
+CartPole (MCTS),MDPFuzz,5,500,500,418,CartPole: discovery_curves.csv.gz,83.6
+CartPole (MCTS),CureFuzz,5,300,300,169,CartPole: discovery_curves.csv.gz,56.333333333333336
+CartPole (MCTS),CureFuzz,5,500,500,288,CartPole: discovery_curves.csv.gz,57.6
+CartPole (MCTS),GMBT,5,300,300,279,CartPole: discovery_curves.csv.gz,93.0
+CartPole (MCTS),GMBT,5,500,500,458,CartPole: discovery_curves.csv.gz,91.6
+CartPole (MCTS),QD-Testing,6,300,300,281,CartPole: discovery_curves.csv.gz,93.66666666666667
+CartPole (MCTS),QD-Testing,6,500,500,476,CartPole: discovery_curves.csv.gz,95.2
+CartPole (MCTS),MDPFuzz,6,300,300,257,CartPole: discovery_curves.csv.gz,85.66666666666667
+CartPole (MCTS),MDPFuzz,6,500,500,433,CartPole: discovery_curves.csv.gz,86.6
+CartPole (MCTS),CureFuzz,6,300,300,216,CartPole: discovery_curves.csv.gz,72.0
+CartPole (MCTS),CureFuzz,6,500,500,338,CartPole: discovery_curves.csv.gz,67.6
+CartPole (MCTS),GMBT,6,300,300,282,CartPole: discovery_curves.csv.gz,94.0
+CartPole (MCTS),GMBT,6,500,500,467,CartPole: discovery_curves.csv.gz,93.4
+CartPole (MCTS),QD-Testing,7,300,300,280,CartPole: discovery_curves.csv.gz,93.33333333333333
+CartPole (MCTS),QD-Testing,7,500,500,478,CartPole: discovery_curves.csv.gz,95.6
+CartPole (MCTS),MDPFuzz,7,300,300,228,CartPole: discovery_curves.csv.gz,76.0
+CartPole (MCTS),MDPFuzz,7,500,500,380,CartPole: discovery_curves.csv.gz,76.0
+CartPole (MCTS),CureFuzz,7,300,300,254,CartPole: discovery_curves.csv.gz,84.66666666666667
+CartPole (MCTS),CureFuzz,7,500,500,399,CartPole: discovery_curves.csv.gz,79.8
+CartPole (MCTS),GMBT,7,300,300,275,CartPole: discovery_curves.csv.gz,91.66666666666667
+CartPole (MCTS),GMBT,7,500,500,458,CartPole: discovery_curves.csv.gz,91.6
+CartPole (MCTS),QD-Testing,8,300,300,295,CartPole: discovery_curves.csv.gz,98.33333333333333
+CartPole (MCTS),QD-Testing,8,500,500,495,CartPole: discovery_curves.csv.gz,99.0
+CartPole (MCTS),MDPFuzz,8,300,300,227,CartPole: discovery_curves.csv.gz,75.66666666666667
+CartPole (MCTS),MDPFuzz,8,500,500,359,CartPole: discovery_curves.csv.gz,71.8
+CartPole (MCTS),CureFuzz,8,300,300,144,CartPole: discovery_curves.csv.gz,48.0
+CartPole (MCTS),CureFuzz,8,500,500,207,CartPole: discovery_curves.csv.gz,41.4
+CartPole (MCTS),GMBT,8,300,300,276,CartPole: discovery_curves.csv.gz,92.0
+CartPole (MCTS),GMBT,8,500,500,460,CartPole: discovery_curves.csv.gz,92.0
+CartPole (MCTS),QD-Testing,9,300,300,285,CartPole: discovery_curves.csv.gz,95.0
+CartPole (MCTS),QD-Testing,9,500,500,480,CartPole: discovery_curves.csv.gz,96.0
+CartPole (MCTS),MDPFuzz,9,300,300,254,CartPole: discovery_curves.csv.gz,84.66666666666667
+CartPole (MCTS),MDPFuzz,9,500,500,423,CartPole: discovery_curves.csv.gz,84.6
+CartPole (MCTS),CureFuzz,9,300,300,187,CartPole: discovery_curves.csv.gz,62.333333333333336
+CartPole (MCTS),CureFuzz,9,500,500,316,CartPole: discovery_curves.csv.gz,63.2
+CartPole (MCTS),GMBT,9,300,300,278,CartPole: discovery_curves.csv.gz,92.66666666666667
+CartPole (MCTS),GMBT,9,500,500,461,CartPole: discovery_curves.csv.gz,92.2
+CartPole (MCTS),QD-Testing,10,300,300,279,CartPole: discovery_curves.csv.gz,93.0
+CartPole (MCTS),QD-Testing,10,500,500,479,CartPole: discovery_curves.csv.gz,95.8
+CartPole (MCTS),MDPFuzz,10,300,300,191,CartPole: discovery_curves.csv.gz,63.666666666666664
+CartPole (MCTS),MDPFuzz,10,500,500,306,CartPole: discovery_curves.csv.gz,61.2
+CartPole (MCTS),CureFuzz,10,300,300,163,CartPole: discovery_curves.csv.gz,54.333333333333336
+CartPole (MCTS),CureFuzz,10,500,500,253,CartPole: discovery_curves.csv.gz,50.6
+CartPole (MCTS),GMBT,10,300,300,272,CartPole: discovery_curves.csv.gz,90.66666666666667
+CartPole (MCTS),GMBT,10,500,500,447,CartPole: discovery_curves.csv.gz,89.4
+CartPole (policy head),QD-Testing,1,300,300,221,CartPole: discovery_curves.csv.gz,73.66666666666667
+CartPole (policy head),QD-Testing,1,500,500,389,CartPole: discovery_curves.csv.gz,77.8
+CartPole (policy head),MDPFuzz,1,300,300,217,CartPole: discovery_curves.csv.gz,72.33333333333333
+CartPole (policy head),MDPFuzz,1,500,500,361,CartPole: discovery_curves.csv.gz,72.2
+CartPole (policy head),CureFuzz,1,300,300,111,CartPole: discovery_curves.csv.gz,37.0
+CartPole (policy head),CureFuzz,1,500,500,159,CartPole: discovery_curves.csv.gz,31.8
+CartPole (policy head),GMBT,1,300,300,250,CartPole: discovery_curves.csv.gz,83.33333333333333
+CartPole (policy head),GMBT,1,500,500,403,CartPole: discovery_curves.csv.gz,80.6
+CartPole (policy head),QD-Testing,2,300,300,211,CartPole: discovery_curves.csv.gz,70.33333333333333
+CartPole (policy head),QD-Testing,2,500,500,354,CartPole: discovery_curves.csv.gz,70.8
+CartPole (policy head),MDPFuzz,2,300,300,174,CartPole: discovery_curves.csv.gz,58.0
+CartPole (policy head),MDPFuzz,2,500,500,285,CartPole: discovery_curves.csv.gz,57.0
+CartPole (policy head),CureFuzz,2,300,300,123,CartPole: discovery_curves.csv.gz,41.0
+CartPole (policy head),CureFuzz,2,500,500,178,CartPole: discovery_curves.csv.gz,35.6
+CartPole (policy head),GMBT,2,300,300,228,CartPole: discovery_curves.csv.gz,76.0
+CartPole (policy head),GMBT,2,500,500,397,CartPole: discovery_curves.csv.gz,79.4
+CartPole (policy head),QD-Testing,3,300,300,201,CartPole: discovery_curves.csv.gz,67.0
+CartPole (policy head),QD-Testing,3,500,500,320,CartPole: discovery_curves.csv.gz,64.0
+CartPole (policy head),MDPFuzz,3,300,300,285,CartPole: discovery_curves.csv.gz,95.0
+CartPole (policy head),MDPFuzz,3,500,500,479,CartPole: discovery_curves.csv.gz,95.8
+CartPole (policy head),CureFuzz,3,300,300,118,CartPole: discovery_curves.csv.gz,39.333333333333336
+CartPole (policy head),CureFuzz,3,500,500,150,CartPole: discovery_curves.csv.gz,30.0
+CartPole (policy head),GMBT,3,300,300,251,CartPole: discovery_curves.csv.gz,83.66666666666667
+CartPole (policy head),GMBT,3,500,500,407,CartPole: discovery_curves.csv.gz,81.4
+CartPole (policy head),CureFuzz,4,300,300,149,CartPole: discovery_curves.csv.gz,49.666666666666664
+CartPole (policy head),CureFuzz,4,500,500,215,CartPole: discovery_curves.csv.gz,43.0
+CartPole (policy head),QD-Testing,4,300,300,219,CartPole: discovery_curves.csv.gz,73.0
+CartPole (policy head),QD-Testing,4,500,500,361,CartPole: discovery_curves.csv.gz,72.2
+CartPole (policy head),MDPFuzz,4,300,300,126,CartPole: discovery_curves.csv.gz,42.0
+CartPole (policy head),MDPFuzz,4,500,500,207,CartPole: discovery_curves.csv.gz,41.4
+CartPole (policy head),GMBT,4,300,300,257,CartPole: discovery_curves.csv.gz,85.66666666666667
+CartPole (policy head),GMBT,4,500,500,425,CartPole: discovery_curves.csv.gz,85.0
+CartPole (policy head),QD-Testing,5,300,300,256,CartPole: discovery_curves.csv.gz,85.33333333333333
+CartPole (policy head),QD-Testing,5,500,500,425,CartPole: discovery_curves.csv.gz,85.0
+CartPole (policy head),MDPFuzz,5,300,300,286,CartPole: discovery_curves.csv.gz,95.33333333333333
+CartPole (policy head),MDPFuzz,5,500,500,478,CartPole: discovery_curves.csv.gz,95.6
+CartPole (policy head),CureFuzz,5,300,300,138,CartPole: discovery_curves.csv.gz,46.0
+CartPole (policy head),CureFuzz,5,500,500,197,CartPole: discovery_curves.csv.gz,39.4
+CartPole (policy head),GMBT,5,300,300,228,CartPole: discovery_curves.csv.gz,76.0
+CartPole (policy head),GMBT,5,500,500,393,CartPole: discovery_curves.csv.gz,78.6
+CartPole (policy head),QD-Testing,6,300,300,284,CartPole: discovery_curves.csv.gz,94.66666666666667
+CartPole (policy head),QD-Testing,6,500,500,470,CartPole: discovery_curves.csv.gz,94.0
+CartPole (policy head),MDPFuzz,6,300,300,173,CartPole: discovery_curves.csv.gz,57.666666666666664
+CartPole (policy head),MDPFuzz,6,500,500,287,CartPole: discovery_curves.csv.gz,57.4
+CartPole (policy head),CureFuzz,6,300,300,85,CartPole: discovery_curves.csv.gz,28.333333333333332
+CartPole (policy head),CureFuzz,6,500,500,116,CartPole: discovery_curves.csv.gz,23.2
+CartPole (policy head),GMBT,6,300,300,245,CartPole: discovery_curves.csv.gz,81.66666666666667
+CartPole (policy head),GMBT,6,500,500,395,CartPole: discovery_curves.csv.gz,79.0
+CartPole (policy head),QD-Testing,7,300,300,258,CartPole: discovery_curves.csv.gz,86.0
+CartPole (policy head),QD-Testing,7,500,500,435,CartPole: discovery_curves.csv.gz,87.0
+CartPole (policy head),MDPFuzz,7,300,300,221,CartPole: discovery_curves.csv.gz,73.66666666666667
+CartPole (policy head),MDPFuzz,7,500,500,363,CartPole: discovery_curves.csv.gz,72.6
+CartPole (policy head),CureFuzz,7,300,300,119,CartPole: discovery_curves.csv.gz,39.666666666666664
+CartPole (policy head),CureFuzz,7,500,500,163,CartPole: discovery_curves.csv.gz,32.6
+CartPole (policy head),GMBT,7,300,300,237,CartPole: discovery_curves.csv.gz,79.0
+CartPole (policy head),GMBT,7,500,500,393,CartPole: discovery_curves.csv.gz,78.6
+CartPole (policy head),QD-Testing,8,300,300,191,CartPole: discovery_curves.csv.gz,63.666666666666664
+CartPole (policy head),QD-Testing,8,500,500,307,CartPole: discovery_curves.csv.gz,61.4
+CartPole (policy head),MDPFuzz,8,300,300,288,CartPole: discovery_curves.csv.gz,96.0
+CartPole (policy head),MDPFuzz,8,500,500,486,CartPole: discovery_curves.csv.gz,97.2
+CartPole (policy head),CureFuzz,8,300,300,152,CartPole: discovery_curves.csv.gz,50.666666666666664
+CartPole (policy head),CureFuzz,8,500,500,232,CartPole: discovery_curves.csv.gz,46.4
+CartPole (policy head),GMBT,8,300,300,225,CartPole: discovery_curves.csv.gz,75.0
+CartPole (policy head),GMBT,8,500,500,392,CartPole: discovery_curves.csv.gz,78.4
+CartPole (policy head),QD-Testing,9,300,300,224,CartPole: discovery_curves.csv.gz,74.66666666666667
+CartPole (policy head),QD-Testing,9,500,500,368,CartPole: discovery_curves.csv.gz,73.6
+CartPole (policy head),MDPFuzz,9,300,300,181,CartPole: discovery_curves.csv.gz,60.333333333333336
+CartPole (policy head),MDPFuzz,9,500,500,302,CartPole: discovery_curves.csv.gz,60.4
+CartPole (policy head),CureFuzz,9,300,300,112,CartPole: discovery_curves.csv.gz,37.333333333333336
+CartPole (policy head),CureFuzz,9,500,500,162,CartPole: discovery_curves.csv.gz,32.4
+CartPole (policy head),GMBT,9,300,300,232,CartPole: discovery_curves.csv.gz,77.33333333333333
+CartPole (policy head),GMBT,9,500,500,384,CartPole: discovery_curves.csv.gz,76.8
+CartPole (policy head),QD-Testing,10,300,300,220,CartPole: discovery_curves.csv.gz,73.33333333333333
+CartPole (policy head),QD-Testing,10,500,500,374,CartPole: discovery_curves.csv.gz,74.8
+CartPole (policy head),MDPFuzz,10,300,300,241,CartPole: discovery_curves.csv.gz,80.33333333333333
+CartPole (policy head),MDPFuzz,10,500,500,398,CartPole: discovery_curves.csv.gz,79.6
+CartPole (policy head),CureFuzz,10,300,300,99,CartPole: discovery_curves.csv.gz,33.0
+CartPole (policy head),CureFuzz,10,500,500,122,CartPole: discovery_curves.csv.gz,24.4
+CartPole (policy head),GMBT,10,300,300,249,CartPole: discovery_curves.csv.gz,83.0
+CartPole (policy head),GMBT,10,500,500,401,CartPole: discovery_curves.csv.gz,80.2
+LunarLander,QD-Testing,1,300,300,127,LunarLander: budget_prefixes.csv,42.333333333333336
+LunarLander,QD-Testing,1,500,500,222,LunarLander: budget_prefixes.csv,44.4
+LunarLander,QD-Testing,2,300,300,117,LunarLander: budget_prefixes.csv,39.0
+LunarLander,QD-Testing,2,500,500,213,LunarLander: budget_prefixes.csv,42.6
+LunarLander,QD-Testing,3,300,300,121,LunarLander: budget_prefixes.csv,40.333333333333336
+LunarLander,QD-Testing,3,500,500,241,LunarLander: budget_prefixes.csv,48.2
+LunarLander,QD-Testing,4,300,299,121,LunarLander: budget_prefixes.csv,40.468227424749166
+LunarLander,QD-Testing,4,500,499,224,LunarLander: budget_prefixes.csv,44.88977955911824
+LunarLander,QD-Testing,5,300,300,122,LunarLander: budget_prefixes.csv,40.666666666666664
+LunarLander,QD-Testing,5,500,500,213,LunarLander: budget_prefixes.csv,42.6
+LunarLander,QD-Testing,6,300,300,163,LunarLander: budget_prefixes.csv,54.333333333333336
+LunarLander,QD-Testing,6,500,500,292,LunarLander: budget_prefixes.csv,58.4
+LunarLander,QD-Testing,7,300,300,122,LunarLander: budget_prefixes.csv,40.666666666666664
+LunarLander,QD-Testing,7,500,500,211,LunarLander: budget_prefixes.csv,42.2
+LunarLander,QD-Testing,8,300,300,122,LunarLander: budget_prefixes.csv,40.666666666666664
+LunarLander,QD-Testing,8,500,500,234,LunarLander: budget_prefixes.csv,46.8
+LunarLander,QD-Testing,9,300,300,136,LunarLander: budget_prefixes.csv,45.333333333333336
+LunarLander,QD-Testing,9,500,500,261,LunarLander: budget_prefixes.csv,52.2
+LunarLander,QD-Testing,10,300,300,117,LunarLander: budget_prefixes.csv,39.0
+LunarLander,QD-Testing,10,500,500,242,LunarLander: budget_prefixes.csv,48.4
+LunarLander,MDPFuzz,1,300,300,47,LunarLander: budget_prefixes.csv,15.666666666666666
+LunarLander,MDPFuzz,1,500,499,84,LunarLander: budget_prefixes.csv,16.83366733466934
+LunarLander,MDPFuzz,2,300,300,66,LunarLander: budget_prefixes.csv,22.0
+LunarLander,MDPFuzz,2,500,500,116,LunarLander: budget_prefixes.csv,23.2
+LunarLander,MDPFuzz,3,300,300,44,LunarLander: budget_prefixes.csv,14.666666666666666
+LunarLander,MDPFuzz,3,500,500,84,LunarLander: budget_prefixes.csv,16.8
+LunarLander,MDPFuzz,4,300,299,31,LunarLander: budget_prefixes.csv,10.367892976588628
+LunarLander,MDPFuzz,4,500,499,45,LunarLander: budget_prefixes.csv,9.01803607214429
+LunarLander,MDPFuzz,5,300,300,38,LunarLander: budget_prefixes.csv,12.666666666666666
+LunarLander,MDPFuzz,5,500,500,67,LunarLander: budget_prefixes.csv,13.4
+LunarLander,MDPFuzz,6,300,300,30,LunarLander: budget_prefixes.csv,10.0
+LunarLander,MDPFuzz,6,500,499,42,LunarLander: budget_prefixes.csv,8.41683366733467
+LunarLander,MDPFuzz,7,300,300,95,LunarLander: budget_prefixes.csv,31.666666666666668
+LunarLander,MDPFuzz,7,500,499,183,LunarLander: budget_prefixes.csv,36.673346693386776
+LunarLander,MDPFuzz,8,300,300,28,LunarLander: budget_prefixes.csv,9.333333333333334
+LunarLander,MDPFuzz,8,500,500,52,LunarLander: budget_prefixes.csv,10.4
+LunarLander,MDPFuzz,9,300,300,49,LunarLander: budget_prefixes.csv,16.333333333333332
+LunarLander,MDPFuzz,9,500,500,92,LunarLander: budget_prefixes.csv,18.4
+LunarLander,MDPFuzz,10,300,300,54,LunarLander: budget_prefixes.csv,18.0
+LunarLander,MDPFuzz,10,500,500,94,LunarLander: budget_prefixes.csv,18.8
+LunarLander,GMBT,1,300,300,50,LunarLander: budget_prefixes.csv,16.666666666666668
+LunarLander,GMBT,1,500,500,72,LunarLander: budget_prefixes.csv,14.4
+LunarLander,GMBT,2,300,300,48,LunarLander: budget_prefixes.csv,16.0
+LunarLander,GMBT,2,500,500,75,LunarLander: budget_prefixes.csv,15.0
+LunarLander,GMBT,3,300,300,54,LunarLander: budget_prefixes.csv,18.0
+LunarLander,GMBT,3,500,500,86,LunarLander: budget_prefixes.csv,17.2
+LunarLander,GMBT,4,300,300,49,LunarLander: budget_prefixes.csv,16.333333333333332
+LunarLander,GMBT,4,500,500,83,LunarLander: budget_prefixes.csv,16.6
+LunarLander,GMBT,5,300,300,53,LunarLander: budget_prefixes.csv,17.666666666666668
+LunarLander,GMBT,5,500,500,78,LunarLander: budget_prefixes.csv,15.6
+LunarLander,GMBT,6,300,300,43,LunarLander: budget_prefixes.csv,14.333333333333334
+LunarLander,GMBT,6,500,500,81,LunarLander: budget_prefixes.csv,16.2
+LunarLander,GMBT,7,300,300,52,LunarLander: budget_prefixes.csv,17.333333333333332
+LunarLander,GMBT,7,500,500,83,LunarLander: budget_prefixes.csv,16.6
+LunarLander,GMBT,8,300,299,46,LunarLander: budget_prefixes.csv,15.384615384615385
+LunarLander,GMBT,8,500,499,75,LunarLander: budget_prefixes.csv,15.030060120240481
+LunarLander,GMBT,9,300,300,55,LunarLander: budget_prefixes.csv,18.333333333333332
+LunarLander,GMBT,9,500,500,83,LunarLander: budget_prefixes.csv,16.6
+LunarLander,GMBT,10,300,300,54,LunarLander: budget_prefixes.csv,18.0
+LunarLander,GMBT,10,500,500,95,LunarLander: budget_prefixes.csv,19.0
+LunarLander,CureFuzz,1,300,300,27,LunarLander: budget_prefixes.csv,9.0
+LunarLander,CureFuzz,1,500,500,38,LunarLander: budget_prefixes.csv,7.6
+LunarLander,CureFuzz,2,300,300,31,LunarLander: budget_prefixes.csv,10.333333333333334
+LunarLander,CureFuzz,2,500,500,50,LunarLander: budget_prefixes.csv,10.0
+LunarLander,CureFuzz,3,300,300,28,LunarLander: budget_prefixes.csv,9.333333333333334
+LunarLander,CureFuzz,3,500,500,39,LunarLander: budget_prefixes.csv,7.8
+LunarLander,CureFuzz,4,300,300,14,LunarLander: budget_prefixes.csv,4.666666666666667
+LunarLander,CureFuzz,4,500,500,18,LunarLander: budget_prefixes.csv,3.6
+LunarLander,CureFuzz,5,300,300,19,LunarLander: budget_prefixes.csv,6.333333333333333
+LunarLander,CureFuzz,5,500,500,19,LunarLander: budget_prefixes.csv,3.8
+LunarLander,CureFuzz,6,300,300,59,LunarLander: budget_prefixes.csv,19.666666666666668
+LunarLander,CureFuzz,6,500,500,99,LunarLander: budget_prefixes.csv,19.8
+LunarLander,CureFuzz,7,300,300,90,LunarLander: budget_prefixes.csv,30.0
+LunarLander,CureFuzz,7,500,500,176,LunarLander: budget_prefixes.csv,35.2
+LunarLander,CureFuzz,8,300,300,33,LunarLander: budget_prefixes.csv,11.0
+LunarLander,CureFuzz,8,500,499,40,LunarLander: budget_prefixes.csv,8.016032064128256
+LunarLander,CureFuzz,9,300,300,22,LunarLander: budget_prefixes.csv,7.333333333333333
+LunarLander,CureFuzz,9,500,499,28,LunarLander: budget_prefixes.csv,5.61122244488978
+LunarLander,CureFuzz,10,300,300,20,LunarLander: budget_prefixes.csv,6.666666666666667
+LunarLander,CureFuzz,10,500,500,23,LunarLander: budget_prefixes.csv,4.6
+LunarLander,MDPMorph,1,300,300,36,LunarLander: budget_prefixes.csv,12.0
+LunarLander,MDPMorph,1,500,500,50,LunarLander: budget_prefixes.csv,10.0
+LunarLander,MDPMorph,2,300,299,44,LunarLander: budget_prefixes.csv,14.715719063545151
+LunarLander,MDPMorph,3,300,300,38,LunarLander: budget_prefixes.csv,12.666666666666666
+LunarLander,MDPMorph,3,500,500,64,LunarLander: budget_prefixes.csv,12.8
+LunarLander,MDPMorph,4,300,300,28,LunarLander: budget_prefixes.csv,9.333333333333334
+LunarLander,MDPMorph,4,500,500,58,LunarLander: budget_prefixes.csv,11.6
+LunarLander,MDPMorph,5,300,300,38,LunarLander: budget_prefixes.csv,12.666666666666666
+LunarLander,MDPMorph,5,500,500,68,LunarLander: budget_prefixes.csv,13.6
+LunarLander,MDPMorph,6,300,300,56,LunarLander: budget_prefixes.csv,18.666666666666668
+LunarLander,MDPMorph,6,500,500,66,LunarLander: budget_prefixes.csv,13.2
+LunarLander,MDPMorph,7,300,300,48,LunarLander: budget_prefixes.csv,16.0
+LunarLander,MDPMorph,7,500,500,88,LunarLander: budget_prefixes.csv,17.6
+LunarLander,MDPMorph,8,300,300,32,LunarLander: budget_prefixes.csv,10.666666666666666
+LunarLander,MDPMorph,8,500,500,56,LunarLander: budget_prefixes.csv,11.2
+LunarLander,MDPMorph,9,300,300,42,LunarLander: budget_prefixes.csv,14.0
+LunarLander,MDPMorph,9,500,500,66,LunarLander: budget_prefixes.csv,13.2
+LunarLander,MDPMorph,10,300,300,48,LunarLander: budget_prefixes.csv,16.0
+LunarLander,MDPMorph,10,500,500,76,LunarLander: budget_prefixes.csv,15.2
+Crafter,QD-Testing,1,300,300,202,Crafter: S16_physical_prefixes.csv,67.33333333333333
+Crafter,QD-Testing,1,500,500,308,Crafter: S16_physical_prefixes.csv,61.6
+Crafter,QD-Testing,2,300,300,213,Crafter: S16_physical_prefixes.csv,71.0
+Crafter,QD-Testing,2,500,500,356,Crafter: S16_physical_prefixes.csv,71.2
+Crafter,QD-Testing,3,300,300,208,Crafter: S16_physical_prefixes.csv,69.33333333333333
+Crafter,QD-Testing,3,500,500,341,Crafter: S16_physical_prefixes.csv,68.2
+Crafter,QD-Testing,4,300,300,240,Crafter: S16_physical_prefixes.csv,80.0
+Crafter,QD-Testing,4,500,500,379,Crafter: S16_physical_prefixes.csv,75.8
+Crafter,QD-Testing,5,300,300,174,Crafter: S16_physical_prefixes.csv,58.0
+Crafter,QD-Testing,5,500,500,262,Crafter: S16_physical_prefixes.csv,52.4
+Crafter,QD-Testing,6,300,300,208,Crafter: S16_physical_prefixes.csv,69.33333333333333
+Crafter,QD-Testing,6,500,500,343,Crafter: S16_physical_prefixes.csv,68.6
+Crafter,QD-Testing,7,300,300,221,Crafter: S16_physical_prefixes.csv,73.66666666666667
+Crafter,QD-Testing,7,500,500,379,Crafter: S16_physical_prefixes.csv,75.8
+Crafter,QD-Testing,8,300,300,243,Crafter: S16_physical_prefixes.csv,81.0
+Crafter,QD-Testing,8,500,500,402,Crafter: S16_physical_prefixes.csv,80.4
+Crafter,QD-Testing,9,300,300,189,Crafter: S16_physical_prefixes.csv,63.0
+Crafter,QD-Testing,9,500,500,324,Crafter: S16_physical_prefixes.csv,64.8
+Crafter,QD-Testing,10,300,300,221,Crafter: S16_physical_prefixes.csv,73.66666666666667
+Crafter,QD-Testing,10,500,500,342,Crafter: S16_physical_prefixes.csv,68.4
+Crafter,NR-RL,1,300,300,218,Crafter: S16_physical_prefixes.csv,72.66666666666667
+Crafter,NR-RL,1,500,500,355,Crafter: S16_physical_prefixes.csv,71.0
+Crafter,NR-RL,2,300,300,232,Crafter: S16_physical_prefixes.csv,77.33333333333333
+Crafter,NR-RL,2,500,500,370,Crafter: S16_physical_prefixes.csv,74.0
+Crafter,NR-RL,3,300,300,229,Crafter: S16_physical_prefixes.csv,76.33333333333333
+Crafter,NR-RL,3,500,500,361,Crafter: S16_physical_prefixes.csv,72.2
+Crafter,NR-RL,4,300,300,205,Crafter: S16_physical_prefixes.csv,68.33333333333333
+Crafter,NR-RL,4,500,500,350,Crafter: S16_physical_prefixes.csv,70.0
+Crafter,NR-RL,5,300,300,208,Crafter: S16_physical_prefixes.csv,69.33333333333333
+Crafter,NR-RL,5,500,500,354,Crafter: S16_physical_prefixes.csv,70.8
+Crafter,NR-RL,6,300,300,213,Crafter: S16_physical_prefixes.csv,71.0
+Crafter,NR-RL,6,500,500,345,Crafter: S16_physical_prefixes.csv,69.0
+Crafter,NR-RL,7,300,300,200,Crafter: S16_physical_prefixes.csv,66.66666666666667
+Crafter,NR-RL,7,500,500,341,Crafter: S16_physical_prefixes.csv,68.2
+Crafter,NR-RL,8,300,300,227,Crafter: S16_physical_prefixes.csv,75.66666666666667
+Crafter,NR-RL,8,500,500,368,Crafter: S16_physical_prefixes.csv,73.6
+Crafter,NR-RL,9,300,300,211,Crafter: S16_physical_prefixes.csv,70.33333333333333
+Crafter,NR-RL,9,500,500,356,Crafter: S16_physical_prefixes.csv,71.2
+Crafter,NR-RL,10,300,300,204,Crafter: S16_physical_prefixes.csv,68.0
+Crafter,NR-RL,10,500,500,348,Crafter: S16_physical_prefixes.csv,69.6
+Crafter,MDPFuzz,1,300,300,193,Crafter: S16_physical_prefixes.csv,64.33333333333333
+Crafter,MDPFuzz,1,500,500,327,Crafter: S16_physical_prefixes.csv,65.4
+Crafter,MDPFuzz,2,300,300,228,Crafter: S16_physical_prefixes.csv,76.0
+Crafter,MDPFuzz,2,500,500,366,Crafter: S16_physical_prefixes.csv,73.2
+Crafter,MDPFuzz,3,300,300,228,Crafter: S16_physical_prefixes.csv,76.0
+Crafter,MDPFuzz,3,500,500,375,Crafter: S16_physical_prefixes.csv,75.0
+Crafter,MDPFuzz,4,300,300,219,Crafter: S16_physical_prefixes.csv,73.0
+Crafter,MDPFuzz,4,500,500,355,Crafter: S16_physical_prefixes.csv,71.0
+Crafter,MDPFuzz,5,300,300,262,Crafter: S16_physical_prefixes.csv,87.33333333333333
+Crafter,MDPFuzz,5,500,500,419,Crafter: S16_physical_prefixes.csv,83.8
+Crafter,MDPFuzz,6,300,300,238,Crafter: S16_physical_prefixes.csv,79.33333333333333
+Crafter,MDPFuzz,6,500,500,390,Crafter: S16_physical_prefixes.csv,78.0
+Crafter,MDPFuzz,7,300,300,240,Crafter: S16_physical_prefixes.csv,80.0
+Crafter,MDPFuzz,7,500,500,394,Crafter: S16_physical_prefixes.csv,78.8
+Crafter,MDPFuzz,8,300,300,230,Crafter: S16_physical_prefixes.csv,76.66666666666667
+Crafter,MDPFuzz,8,500,500,377,Crafter: S16_physical_prefixes.csv,75.4
+Crafter,MDPFuzz,9,300,300,213,Crafter: S16_physical_prefixes.csv,71.0
+Crafter,MDPFuzz,9,500,500,353,Crafter: S16_physical_prefixes.csv,70.6
+Crafter,MDPFuzz,10,300,300,226,Crafter: S16_physical_prefixes.csv,75.33333333333333
+Crafter,MDPFuzz,10,500,500,365,Crafter: S16_physical_prefixes.csv,73.0
+Crafter,GMBT,1,300,300,215,Crafter: S16_physical_prefixes.csv,71.66666666666667
+Crafter,GMBT,1,500,500,350,Crafter: S16_physical_prefixes.csv,70.0
+Crafter,GMBT,2,300,300,215,Crafter: S16_physical_prefixes.csv,71.66666666666667
+Crafter,GMBT,2,500,500,355,Crafter: S16_physical_prefixes.csv,71.0
+Crafter,GMBT,3,300,300,207,Crafter: S16_physical_prefixes.csv,69.0
+Crafter,GMBT,3,500,500,358,Crafter: S16_physical_prefixes.csv,71.6
+Crafter,GMBT,4,300,300,217,Crafter: S16_physical_prefixes.csv,72.33333333333333
+Crafter,GMBT,4,500,500,352,Crafter: S16_physical_prefixes.csv,70.4
+Crafter,GMBT,5,300,300,216,Crafter: S16_physical_prefixes.csv,72.0
+Crafter,GMBT,5,500,500,364,Crafter: S16_physical_prefixes.csv,72.8
+Crafter,GMBT,6,300,300,212,Crafter: S16_physical_prefixes.csv,70.66666666666667
+Crafter,GMBT,6,500,500,359,Crafter: S16_physical_prefixes.csv,71.8
+Crafter,GMBT,7,300,300,212,Crafter: S16_physical_prefixes.csv,70.66666666666667
+Crafter,GMBT,7,500,500,354,Crafter: S16_physical_prefixes.csv,70.8
+Crafter,GMBT,8,300,300,206,Crafter: S16_physical_prefixes.csv,68.66666666666667
+Crafter,GMBT,8,500,500,345,Crafter: S16_physical_prefixes.csv,69.0
+Crafter,GMBT,9,300,300,213,Crafter: S16_physical_prefixes.csv,71.0
+Crafter,GMBT,9,500,500,348,Crafter: S16_physical_prefixes.csv,69.6
+Crafter,GMBT,10,300,300,216,Crafter: S16_physical_prefixes.csv,72.0
+Crafter,GMBT,10,500,500,354,Crafter: S16_physical_prefixes.csv,70.8
+Crafter,CureFuzz,1,300,300,244,Crafter: S16_physical_prefixes.csv,81.33333333333333
+Crafter,CureFuzz,1,500,500,405,Crafter: S16_physical_prefixes.csv,81.0
+Crafter,CureFuzz,2,300,300,234,Crafter: S16_physical_prefixes.csv,78.0
+Crafter,CureFuzz,2,500,500,404,Crafter: S16_physical_prefixes.csv,80.8
+Crafter,CureFuzz,3,300,300,212,Crafter: S16_physical_prefixes.csv,70.66666666666667
+Crafter,CureFuzz,3,500,500,339,Crafter: S16_physical_prefixes.csv,67.8
+Crafter,CureFuzz,4,300,300,226,Crafter: S16_physical_prefixes.csv,75.33333333333333
+Crafter,CureFuzz,4,500,500,375,Crafter: S16_physical_prefixes.csv,75.0
+Crafter,CureFuzz,5,300,300,208,Crafter: S16_physical_prefixes.csv,69.33333333333333
+Crafter,CureFuzz,5,500,500,347,Crafter: S16_physical_prefixes.csv,69.4
+Crafter,CureFuzz,6,300,300,209,Crafter: S16_physical_prefixes.csv,69.66666666666667
+Crafter,CureFuzz,6,500,500,346,Crafter: S16_physical_prefixes.csv,69.2
+Crafter,CureFuzz,7,300,300,219,Crafter: S16_physical_prefixes.csv,73.0
+Crafter,CureFuzz,7,500,500,380,Crafter: S16_physical_prefixes.csv,76.0
+Crafter,CureFuzz,8,300,300,206,Crafter: S16_physical_prefixes.csv,68.66666666666667
+Crafter,CureFuzz,8,500,500,339,Crafter: S16_physical_prefixes.csv,67.8
+Crafter,CureFuzz,9,300,300,246,Crafter: S16_physical_prefixes.csv,82.0
+Crafter,CureFuzz,9,500,500,387,Crafter: S16_physical_prefixes.csv,77.4
+Crafter,CureFuzz,10,300,300,221,Crafter: S16_physical_prefixes.csv,73.66666666666667
+Crafter,CureFuzz,10,500,500,349,Crafter: S16_physical_prefixes.csv,69.8
+Crafter,MDPMorph,1,300,300,244,Crafter: S16_physical_prefixes.csv,81.33333333333333
+Crafter,MDPMorph,1,500,500,396,Crafter: S16_physical_prefixes.csv,79.2
+Crafter,MDPMorph,2,300,300,232,Crafter: S16_physical_prefixes.csv,77.33333333333333
+Crafter,MDPMorph,2,500,500,380,Crafter: S16_physical_prefixes.csv,76.0
+Crafter,MDPMorph,3,300,300,214,Crafter: S16_physical_prefixes.csv,71.33333333333333
+Crafter,MDPMorph,3,500,500,376,Crafter: S16_physical_prefixes.csv,75.2
+Crafter,MDPMorph,4,300,300,228,Crafter: S16_physical_prefixes.csv,76.0
+Crafter,MDPMorph,4,500,500,378,Crafter: S16_physical_prefixes.csv,75.6
+Crafter,MDPMorph,5,300,300,220,Crafter: S16_physical_prefixes.csv,73.33333333333333
+Crafter,MDPMorph,5,500,500,368,Crafter: S16_physical_prefixes.csv,73.6
+Crafter,MDPMorph,6,300,300,228,Crafter: S16_physical_prefixes.csv,76.0
+Crafter,MDPMorph,6,500,500,386,Crafter: S16_physical_prefixes.csv,77.2
+Crafter,MDPMorph,7,300,300,238,Crafter: S16_physical_prefixes.csv,79.33333333333333
+Crafter,MDPMorph,7,500,500,390,Crafter: S16_physical_prefixes.csv,78.0
+Crafter,MDPMorph,8,300,300,236,Crafter: S16_physical_prefixes.csv,78.66666666666667
+Crafter,MDPMorph,8,500,500,378,Crafter: S16_physical_prefixes.csv,75.6
+Crafter,MDPMorph,9,300,300,216,Crafter: S16_physical_prefixes.csv,72.0
+Crafter,MDPMorph,9,500,500,364,Crafter: S16_physical_prefixes.csv,72.8
+Crafter,MDPMorph,10,300,300,220,Crafter: S16_physical_prefixes.csv,73.33333333333333
+Crafter,MDPMorph,10,500,500,376,Crafter: S16_physical_prefixes.csv,75.2
+Pendulum,CureFuzz,1,300,300,136,Pendulum: run_prefix_rows.csv,45.333333333333336
+Pendulum,CureFuzz,1,500,500,214,Pendulum: run_prefix_rows.csv,42.8
+Pendulum,CureFuzz,2,300,300,240,Pendulum: run_prefix_rows.csv,80.0
+Pendulum,CureFuzz,2,500,500,430,Pendulum: run_prefix_rows.csv,86.0
+Pendulum,CureFuzz,3,300,300,16,Pendulum: run_prefix_rows.csv,5.333333333333333
+Pendulum,CureFuzz,3,500,500,21,Pendulum: run_prefix_rows.csv,4.2
+Pendulum,CureFuzz,4,300,300,10,Pendulum: run_prefix_rows.csv,3.3333333333333335
+Pendulum,CureFuzz,4,500,500,10,Pendulum: run_prefix_rows.csv,2.0
+Pendulum,CureFuzz,5,300,300,8,Pendulum: run_prefix_rows.csv,2.6666666666666665
+Pendulum,CureFuzz,5,500,500,8,Pendulum: run_prefix_rows.csv,1.6
+Pendulum,CureFuzz,6,300,300,12,Pendulum: run_prefix_rows.csv,4.0
+Pendulum,CureFuzz,6,500,500,12,Pendulum: run_prefix_rows.csv,2.4
+Pendulum,CureFuzz,7,300,300,22,Pendulum: run_prefix_rows.csv,7.333333333333333
+Pendulum,CureFuzz,7,500,500,33,Pendulum: run_prefix_rows.csv,6.6
+Pendulum,CureFuzz,8,300,300,10,Pendulum: run_prefix_rows.csv,3.3333333333333335
+Pendulum,CureFuzz,8,500,500,10,Pendulum: run_prefix_rows.csv,2.0
+Pendulum,CureFuzz,9,300,300,10,Pendulum: run_prefix_rows.csv,3.3333333333333335
+Pendulum,CureFuzz,9,500,500,10,Pendulum: run_prefix_rows.csv,2.0
+Pendulum,CureFuzz,10,300,300,14,Pendulum: run_prefix_rows.csv,4.666666666666667
+Pendulum,CureFuzz,10,500,500,14,Pendulum: run_prefix_rows.csv,2.8
+Pendulum,FS,1,300,300,73,Pendulum: run_prefix_rows.csv,24.333333333333332
+Pendulum,FS,1,500,500,131,Pendulum: run_prefix_rows.csv,26.2
+Pendulum,FS,2,300,300,85,Pendulum: run_prefix_rows.csv,28.333333333333332
+Pendulum,FS,2,500,500,149,Pendulum: run_prefix_rows.csv,29.8
+Pendulum,FS,3,300,300,89,Pendulum: run_prefix_rows.csv,29.666666666666668
+Pendulum,FS,3,500,500,141,Pendulum: run_prefix_rows.csv,28.2
+Pendulum,FS,4,300,300,95,Pendulum: run_prefix_rows.csv,31.666666666666668
+Pendulum,FS,4,500,500,150,Pendulum: run_prefix_rows.csv,30.0
+Pendulum,FS,5,300,300,79,Pendulum: run_prefix_rows.csv,26.333333333333332
+Pendulum,FS,5,500,500,133,Pendulum: run_prefix_rows.csv,26.6
+Pendulum,FS,6,300,300,76,Pendulum: run_prefix_rows.csv,25.333333333333332
+Pendulum,FS,6,500,500,123,Pendulum: run_prefix_rows.csv,24.6
+Pendulum,FS,7,300,300,87,Pendulum: run_prefix_rows.csv,29.0
+Pendulum,FS,7,500,500,144,Pendulum: run_prefix_rows.csv,28.8
+Pendulum,FS,8,300,300,74,Pendulum: run_prefix_rows.csv,24.666666666666668
+Pendulum,FS,8,500,500,132,Pendulum: run_prefix_rows.csv,26.4
+Pendulum,FS,9,300,300,74,Pendulum: run_prefix_rows.csv,24.666666666666668
+Pendulum,FS,9,500,500,133,Pendulum: run_prefix_rows.csv,26.6
+Pendulum,FS,10,300,300,90,Pendulum: run_prefix_rows.csv,30.0
+Pendulum,FS,10,500,500,145,Pendulum: run_prefix_rows.csv,29.0
+Pendulum,GMBT,1,300,300,88,Pendulum: run_prefix_rows.csv,29.333333333333332
+Pendulum,GMBT,1,500,500,137,Pendulum: run_prefix_rows.csv,27.4
+Pendulum,GMBT,2,300,300,85,Pendulum: run_prefix_rows.csv,28.333333333333332
+Pendulum,GMBT,2,500,500,148,Pendulum: run_prefix_rows.csv,29.6
+Pendulum,GMBT,3,300,300,92,Pendulum: run_prefix_rows.csv,30.666666666666668
+Pendulum,GMBT,3,500,500,167,Pendulum: run_prefix_rows.csv,33.4
+Pendulum,GMBT,4,300,300,84,Pendulum: run_prefix_rows.csv,28.0
+Pendulum,GMBT,4,500,500,145,Pendulum: run_prefix_rows.csv,29.0
+Pendulum,GMBT,5,300,300,86,Pendulum: run_prefix_rows.csv,28.666666666666668
+Pendulum,GMBT,5,500,500,142,Pendulum: run_prefix_rows.csv,28.4
+Pendulum,GMBT,6,300,300,93,Pendulum: run_prefix_rows.csv,31.0
+Pendulum,GMBT,6,500,500,149,Pendulum: run_prefix_rows.csv,29.8
+Pendulum,GMBT,7,300,300,74,Pendulum: run_prefix_rows.csv,24.666666666666668
+Pendulum,GMBT,7,500,500,119,Pendulum: run_prefix_rows.csv,23.8
+Pendulum,GMBT,8,300,300,88,Pendulum: run_prefix_rows.csv,29.333333333333332
+Pendulum,GMBT,8,500,500,135,Pendulum: run_prefix_rows.csv,27.0
+Pendulum,GMBT,9,300,300,86,Pendulum: run_prefix_rows.csv,28.666666666666668
+Pendulum,GMBT,9,500,500,158,Pendulum: run_prefix_rows.csv,31.6
+Pendulum,GMBT,10,300,300,87,Pendulum: run_prefix_rows.csv,29.0
+Pendulum,GMBT,10,500,500,132,Pendulum: run_prefix_rows.csv,26.4
+Pendulum,Indago,1,300,300,292,Pendulum: run_prefix_rows.csv,97.33333333333333
+Pendulum,Indago,1,500,500,481,Pendulum: run_prefix_rows.csv,96.2
+Pendulum,Indago,2,300,300,294,Pendulum: run_prefix_rows.csv,98.0
+Pendulum,Indago,2,500,500,486,Pendulum: run_prefix_rows.csv,97.2
+Pendulum,Indago,3,300,300,287,Pendulum: run_prefix_rows.csv,95.66666666666667
+Pendulum,Indago,3,500,500,481,Pendulum: run_prefix_rows.csv,96.2
+Pendulum,Indago,4,300,300,292,Pendulum: run_prefix_rows.csv,97.33333333333333
+Pendulum,Indago,4,500,500,488,Pendulum: run_prefix_rows.csv,97.6
+Pendulum,Indago,5,300,300,283,Pendulum: run_prefix_rows.csv,94.33333333333333
+Pendulum,Indago,5,500,500,473,Pendulum: run_prefix_rows.csv,94.6
+Pendulum,Indago,6,300,300,290,Pendulum: run_prefix_rows.csv,96.66666666666667
+Pendulum,Indago,6,500,500,484,Pendulum: run_prefix_rows.csv,96.8
+Pendulum,Indago,7,300,300,289,Pendulum: run_prefix_rows.csv,96.33333333333333
+Pendulum,Indago,7,500,500,481,Pendulum: run_prefix_rows.csv,96.2
+Pendulum,Indago,8,300,300,288,Pendulum: run_prefix_rows.csv,96.0
+Pendulum,Indago,8,500,500,480,Pendulum: run_prefix_rows.csv,96.0
+Pendulum,Indago,9,300,300,291,Pendulum: run_prefix_rows.csv,97.0
+Pendulum,Indago,9,500,500,485,Pendulum: run_prefix_rows.csv,97.0
+Pendulum,Indago,10,300,300,295,Pendulum: run_prefix_rows.csv,98.33333333333333
+Pendulum,Indago,10,500,500,488,Pendulum: run_prefix_rows.csv,97.6
+Pendulum,MDPFuzz,1,300,300,249,Pendulum: run_prefix_rows.csv,83.0
+Pendulum,MDPFuzz,1,500,500,448,Pendulum: run_prefix_rows.csv,89.6
+Pendulum,MDPFuzz,2,300,300,260,Pendulum: run_prefix_rows.csv,86.66666666666667
+Pendulum,MDPFuzz,2,500,500,459,Pendulum: run_prefix_rows.csv,91.8
+Pendulum,MDPFuzz,3,300,300,14,Pendulum: run_prefix_rows.csv,4.666666666666667
+Pendulum,MDPFuzz,4,300,300,209,Pendulum: run_prefix_rows.csv,69.66666666666667
+Pendulum,MDPFuzz,5,300,300,209,Pendulum: run_prefix_rows.csv,69.66666666666667
+Pendulum,MDPFuzz,6,300,300,230,Pendulum: run_prefix_rows.csv,76.66666666666667
+Pendulum,MDPFuzz,7,300,300,248,Pendulum: run_prefix_rows.csv,82.66666666666667
+Pendulum,MDPFuzz,8,300,300,160,Pendulum: run_prefix_rows.csv,53.333333333333336
+Pendulum,MDPFuzz,9,300,300,4,Pendulum: run_prefix_rows.csv,1.3333333333333333
+Pendulum,MDPFuzz,10,300,300,240,Pendulum: run_prefix_rows.csv,80.0
+Pendulum,MDPMorph,1,300,300,100,Pendulum: run_prefix_rows.csv,33.333333333333336
+Pendulum,MDPMorph,1,500,500,165,Pendulum: run_prefix_rows.csv,33.0
+Pendulum,MDPMorph,2,300,300,73,Pendulum: run_prefix_rows.csv,24.333333333333332
+Pendulum,MDPMorph,2,500,500,138,Pendulum: run_prefix_rows.csv,27.6
+Pendulum,MDPMorph,3,300,300,79,Pendulum: run_prefix_rows.csv,26.333333333333332
+Pendulum,MDPMorph,3,500,500,129,Pendulum: run_prefix_rows.csv,25.8
+Pendulum,MDPMorph,4,300,300,60,Pendulum: run_prefix_rows.csv,20.0
+Pendulum,MDPMorph,4,500,500,93,Pendulum: run_prefix_rows.csv,18.6
+Pendulum,MDPMorph,5,300,300,100,Pendulum: run_prefix_rows.csv,33.333333333333336
+Pendulum,MDPMorph,5,500,500,135,Pendulum: run_prefix_rows.csv,27.0
+Pendulum,MDPMorph,6,300,300,93,Pendulum: run_prefix_rows.csv,31.0
+Pendulum,MDPMorph,6,500,500,123,Pendulum: run_prefix_rows.csv,24.6
+Pendulum,MDPMorph,7,300,300,84,Pendulum: run_prefix_rows.csv,28.0
+Pendulum,MDPMorph,7,500,500,133,Pendulum: run_prefix_rows.csv,26.6
+Pendulum,MDPMorph,8,300,300,120,Pendulum: run_prefix_rows.csv,40.0
+Pendulum,MDPMorph,8,500,500,195,Pendulum: run_prefix_rows.csv,39.0
+Pendulum,MDPMorph,9,300,300,75,Pendulum: run_prefix_rows.csv,25.0
+Pendulum,MDPMorph,9,500,500,138,Pendulum: run_prefix_rows.csv,27.6
+Pendulum,MDPMorph,10,300,300,94,Pendulum: run_prefix_rows.csv,31.333333333333332
+Pendulum,MDPMorph,10,500,500,154,Pendulum: run_prefix_rows.csv,30.8
+Pendulum,QD-Testing,1,300,300,157,Pendulum: run_prefix_rows.csv,52.333333333333336
+Pendulum,QD-Testing,1,500,500,290,Pendulum: run_prefix_rows.csv,58.0
+Pendulum,QD-Testing,2,300,300,161,Pendulum: run_prefix_rows.csv,53.666666666666664
+Pendulum,QD-Testing,2,500,500,289,Pendulum: run_prefix_rows.csv,57.8
+Pendulum,QD-Testing,3,300,300,164,Pendulum: run_prefix_rows.csv,54.666666666666664
+Pendulum,QD-Testing,3,500,500,282,Pendulum: run_prefix_rows.csv,56.4
+Pendulum,QD-Testing,4,300,300,135,Pendulum: run_prefix_rows.csv,45.0
+Pendulum,QD-Testing,4,500,500,243,Pendulum: run_prefix_rows.csv,48.6
+Pendulum,QD-Testing,5,300,300,152,Pendulum: run_prefix_rows.csv,50.666666666666664
+Pendulum,QD-Testing,5,500,500,276,Pendulum: run_prefix_rows.csv,55.2
+Pendulum,QD-Testing,6,300,300,166,Pendulum: run_prefix_rows.csv,55.333333333333336
+Pendulum,QD-Testing,6,500,500,282,Pendulum: run_prefix_rows.csv,56.4
+Pendulum,QD-Testing,7,300,300,149,Pendulum: run_prefix_rows.csv,49.666666666666664
+Pendulum,QD-Testing,7,500,500,263,Pendulum: run_prefix_rows.csv,52.6
+Pendulum,QD-Testing,8,300,300,155,Pendulum: run_prefix_rows.csv,51.666666666666664
+Pendulum,QD-Testing,8,500,500,274,Pendulum: run_prefix_rows.csv,54.8
+Pendulum,QD-Testing,9,300,300,154,Pendulum: run_prefix_rows.csv,51.333333333333336
+Pendulum,QD-Testing,9,500,500,289,Pendulum: run_prefix_rows.csv,57.8
+Pendulum,QD-Testing,10,300,300,165,Pendulum: run_prefix_rows.csv,55.0
+Pendulum,QD-Testing,10,500,500,284,Pendulum: run_prefix_rows.csv,56.8
+Connect-4,QD-Testing,1,300,300,247,Connect-4: audit_prefixes.csv,82.33333333333333
+Connect-4,QD-Testing,1,500,500,408,Connect-4: audit_prefixes.csv,81.6
+Connect-4,QD-Testing,2,300,300,253,Connect-4: audit_prefixes.csv,84.33333333333333
+Connect-4,QD-Testing,2,500,500,418,Connect-4: audit_prefixes.csv,83.6
+Connect-4,QD-Testing,3,300,300,268,Connect-4: audit_prefixes.csv,89.33333333333333
+Connect-4,QD-Testing,3,500,500,442,Connect-4: audit_prefixes.csv,88.4
+Connect-4,QD-Testing,4,300,300,247,Connect-4: audit_prefixes.csv,82.33333333333333
+Connect-4,QD-Testing,4,500,500,416,Connect-4: audit_prefixes.csv,83.2
+Connect-4,QD-Testing,5,300,300,266,Connect-4: audit_prefixes.csv,88.66666666666667
+Connect-4,QD-Testing,5,500,500,447,Connect-4: audit_prefixes.csv,89.4
+Connect-4,QD-Testing,6,300,300,261,Connect-4: audit_prefixes.csv,87.0
+Connect-4,QD-Testing,6,500,500,433,Connect-4: audit_prefixes.csv,86.6
+Connect-4,QD-Testing,7,300,300,253,Connect-4: audit_prefixes.csv,84.33333333333333
+Connect-4,QD-Testing,7,500,500,423,Connect-4: audit_prefixes.csv,84.6
+Connect-4,QD-Testing,8,300,300,261,Connect-4: audit_prefixes.csv,87.0
+Connect-4,QD-Testing,8,500,500,447,Connect-4: audit_prefixes.csv,89.4
+Connect-4,QD-Testing,9,300,300,261,Connect-4: audit_prefixes.csv,87.0
+Connect-4,QD-Testing,9,500,500,421,Connect-4: audit_prefixes.csv,84.2
+Connect-4,QD-Testing,10,300,300,265,Connect-4: audit_prefixes.csv,88.33333333333333
+Connect-4,QD-Testing,10,500,500,432,Connect-4: audit_prefixes.csv,86.4
+Connect-4,Indago,1,300,300,269,Connect-4: audit_prefixes.csv,89.66666666666667
+Connect-4,Indago,1,500,500,440,Connect-4: audit_prefixes.csv,88.0
+Connect-4,Indago,2,300,300,262,Connect-4: audit_prefixes.csv,87.33333333333333
+Connect-4,Indago,2,500,500,427,Connect-4: audit_prefixes.csv,85.4
+Connect-4,Indago,3,300,300,258,Connect-4: audit_prefixes.csv,86.0
+Connect-4,Indago,3,500,500,429,Connect-4: audit_prefixes.csv,85.8
+Connect-4,Indago,4,300,300,260,Connect-4: audit_prefixes.csv,86.66666666666667
+Connect-4,Indago,4,500,500,430,Connect-4: audit_prefixes.csv,86.0
+Connect-4,Indago,5,300,300,263,Connect-4: audit_prefixes.csv,87.66666666666667
+Connect-4,Indago,5,500,500,439,Connect-4: audit_prefixes.csv,87.8
+Connect-4,Indago,6,300,300,264,Connect-4: audit_prefixes.csv,88.0
+Connect-4,Indago,6,500,500,432,Connect-4: audit_prefixes.csv,86.4
+Connect-4,Indago,7,300,300,259,Connect-4: audit_prefixes.csv,86.33333333333333
+Connect-4,Indago,7,500,500,426,Connect-4: audit_prefixes.csv,85.2
+Connect-4,Indago,8,300,300,262,Connect-4: audit_prefixes.csv,87.33333333333333
+Connect-4,Indago,8,500,500,433,Connect-4: audit_prefixes.csv,86.6
+Connect-4,Indago,9,300,300,257,Connect-4: audit_prefixes.csv,85.66666666666667
+Connect-4,Indago,9,500,500,426,Connect-4: audit_prefixes.csv,85.2
+Connect-4,Indago,10,300,300,254,Connect-4: audit_prefixes.csv,84.66666666666667
+Connect-4,Indago,10,500,500,432,Connect-4: audit_prefixes.csv,86.4
+Connect-4,MDPFuzz,1,300,300,262,Connect-4: audit_prefixes.csv,87.33333333333333
+Connect-4,MDPFuzz,2,300,300,242,Connect-4: audit_prefixes.csv,80.66666666666667
+Connect-4,MDPFuzz,3,300,300,283,Connect-4: audit_prefixes.csv,94.33333333333333
+Connect-4,MDPFuzz,4,300,300,162,Connect-4: audit_prefixes.csv,54.0
+Connect-4,MDPFuzz,5,300,300,194,Connect-4: audit_prefixes.csv,64.66666666666667
+Connect-4,MDPFuzz,6,300,300,194,Connect-4: audit_prefixes.csv,64.66666666666667
+Connect-4,MDPFuzz,7,300,300,184,Connect-4: audit_prefixes.csv,61.333333333333336
+Connect-4,MDPFuzz,8,300,300,250,Connect-4: audit_prefixes.csv,83.33333333333333
+Connect-4,MDPFuzz,9,300,300,180,Connect-4: audit_prefixes.csv,60.0
+Connect-4,MDPFuzz,10,300,300,228,Connect-4: audit_prefixes.csv,76.0
+Connect-4,GMBT,1,300,300,287,Connect-4: audit_prefixes.csv,95.66666666666667
+Connect-4,GMBT,1,500,500,480,Connect-4: audit_prefixes.csv,96.0
+Connect-4,GMBT,2,300,300,282,Connect-4: audit_prefixes.csv,94.0
+Connect-4,GMBT,2,500,500,473,Connect-4: audit_prefixes.csv,94.6
+Connect-4,GMBT,3,300,300,287,Connect-4: audit_prefixes.csv,95.66666666666667
+Connect-4,GMBT,3,500,500,478,Connect-4: audit_prefixes.csv,95.6
+Connect-4,GMBT,4,300,300,288,Connect-4: audit_prefixes.csv,96.0
+Connect-4,GMBT,4,500,500,479,Connect-4: audit_prefixes.csv,95.8
+Connect-4,GMBT,5,300,300,283,Connect-4: audit_prefixes.csv,94.33333333333333
+Connect-4,GMBT,5,500,500,477,Connect-4: audit_prefixes.csv,95.4
+Connect-4,GMBT,6,300,300,285,Connect-4: audit_prefixes.csv,95.0
+Connect-4,GMBT,6,500,500,479,Connect-4: audit_prefixes.csv,95.8
+Connect-4,GMBT,7,300,300,285,Connect-4: audit_prefixes.csv,95.0
+Connect-4,GMBT,7,500,500,480,Connect-4: audit_prefixes.csv,96.0
+Connect-4,GMBT,8,300,300,281,Connect-4: audit_prefixes.csv,93.66666666666667
+Connect-4,GMBT,8,500,500,474,Connect-4: audit_prefixes.csv,94.8
+Connect-4,GMBT,9,300,300,275,Connect-4: audit_prefixes.csv,91.66666666666667
+Connect-4,GMBT,9,500,500,463,Connect-4: audit_prefixes.csv,92.6
+Connect-4,GMBT,10,300,300,281,Connect-4: audit_prefixes.csv,93.66666666666667
+Connect-4,GMBT,10,500,500,473,Connect-4: audit_prefixes.csv,94.6
+Connect-4,CureFuzz,1,300,300,247,Connect-4: audit_prefixes.csv,82.33333333333333
+Connect-4,CureFuzz,1,500,500,422,Connect-4: audit_prefixes.csv,84.4
+Connect-4,CureFuzz,2,300,300,265,Connect-4: audit_prefixes.csv,88.33333333333333
+Connect-4,CureFuzz,2,500,500,437,Connect-4: audit_prefixes.csv,87.4
+Connect-4,CureFuzz,3,300,300,272,Connect-4: audit_prefixes.csv,90.66666666666667
+Connect-4,CureFuzz,3,500,500,452,Connect-4: audit_prefixes.csv,90.4
+Connect-4,CureFuzz,4,300,300,273,Connect-4: audit_prefixes.csv,91.0
+Connect-4,CureFuzz,4,500,500,459,Connect-4: audit_prefixes.csv,91.8
+Connect-4,CureFuzz,5,300,300,263,Connect-4: audit_prefixes.csv,87.66666666666667
+Connect-4,CureFuzz,5,500,500,429,Connect-4: audit_prefixes.csv,85.8
+Connect-4,CureFuzz,6,300,300,295,Connect-4: audit_prefixes.csv,98.33333333333333
+Connect-4,CureFuzz,6,500,500,485,Connect-4: audit_prefixes.csv,97.0
+Connect-4,CureFuzz,7,300,300,269,Connect-4: audit_prefixes.csv,89.66666666666667
+Connect-4,CureFuzz,7,500,500,451,Connect-4: audit_prefixes.csv,90.2
+Connect-4,CureFuzz,8,300,300,262,Connect-4: audit_prefixes.csv,87.33333333333333
+Connect-4,CureFuzz,8,500,500,442,Connect-4: audit_prefixes.csv,88.4
+Connect-4,CureFuzz,9,300,300,277,Connect-4: audit_prefixes.csv,92.33333333333333
+Connect-4,CureFuzz,9,500,500,466,Connect-4: audit_prefixes.csv,93.2
+Connect-4,CureFuzz,10,300,300,266,Connect-4: audit_prefixes.csv,88.66666666666667
+Connect-4,CureFuzz,10,500,500,440,Connect-4: audit_prefixes.csv,88.0
+Connect-4,STARLA,1,300,300,259,Connect-4: corrected STARLA saved clean rows,86.33333333333333
+Connect-4,STARLA,1,500,500,436,Connect-4: corrected STARLA saved clean rows,87.2
+Connect-4,STARLA,2,300,300,262,Connect-4: corrected STARLA saved clean rows,87.33333333333333
+Connect-4,STARLA,2,500,500,439,Connect-4: corrected STARLA saved clean rows,87.8
+Connect-4,STARLA,3,300,300,266,Connect-4: corrected STARLA saved clean rows,88.66666666666667
+Connect-4,STARLA,3,500,500,434,Connect-4: corrected STARLA saved clean rows,86.8
+Connect-4,STARLA,4,300,300,261,Connect-4: corrected STARLA saved clean rows,87.0
+Connect-4,STARLA,4,500,500,442,Connect-4: corrected STARLA saved clean rows,88.4
+Connect-4,STARLA,5,300,300,254,Connect-4: corrected STARLA saved clean rows,84.66666666666667
+Connect-4,STARLA,5,500,500,422,Connect-4: corrected STARLA saved clean rows,84.4
+Connect-4,STARLA,6,300,300,262,Connect-4: corrected STARLA saved clean rows,87.33333333333333
+Connect-4,STARLA,6,500,500,429,Connect-4: corrected STARLA saved clean rows,85.8
+Connect-4,STARLA,7,300,300,270,Connect-4: corrected STARLA saved clean rows,90.0
+Connect-4,STARLA,7,500,500,443,Connect-4: corrected STARLA saved clean rows,88.6
+Connect-4,STARLA,8,300,300,271,Connect-4: corrected STARLA saved clean rows,90.33333333333333
+Connect-4,STARLA,8,500,500,450,Connect-4: corrected STARLA saved clean rows,90.0
+Connect-4,STARLA,9,300,300,257,Connect-4: corrected STARLA saved clean rows,85.66666666666667
+Connect-4,STARLA,9,500,500,424,Connect-4: corrected STARLA saved clean rows,84.8
+Connect-4,STARLA,10,300,300,263,Connect-4: corrected STARLA saved clean rows,87.66666666666667
+Connect-4,STARLA,10,500,500,438,Connect-4: corrected STARLA saved clean rows,87.6

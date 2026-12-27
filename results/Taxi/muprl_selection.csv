@@ -1,0 +1,15 @@
+framework,condition,operator,selected_configuration,selection_uses,candidate_count,eligible_count,complete,status
+μPRL,clean,NEI,,calibration partition only,5,0,True,no_killable_nontrivial_configuration
+μPRL,clean,SDF,,calibration partition only,5,0,True,no_killable_nontrivial_configuration
+μPRL,clean,SMR,,calibration partition only,5,0,True,no_killable_nontrivial_configuration
+μPRL,model_missed_terminal,model_missed_terminal,,calibration partition only,1,0,True,no_killable_nontrivial_configuration
+μPRL,model_premature_terminal,model_premature_terminal,,calibration partition only,1,0,True,no_killable_nontrivial_configuration
+μPRL,model_reward_sign,model_reward_sign,,calibration partition only,1,0,True,no_killable_nontrivial_configuration
+μPRL,model_transition_repeat,model_transition_repeat,,calibration partition only,1,0,True,no_killable_nontrivial_configuration
+μPRL,native_clean,NEI,,calibration partition only,5,0,True,no_killable_nontrivial_configuration
+μPRL,native_clean,SDF,,calibration partition only,5,0,True,no_killable_nontrivial_configuration
+μPRL,native_clean,SMR,,calibration partition only,5,0,True,no_killable_nontrivial_configuration
+μPRL,planner_successor_min,planner_successor_min,,calibration partition only,1,0,True,no_killable_nontrivial_configuration
+μPRL,sham,NEI,,calibration partition only,5,0,True,no_killable_nontrivial_configuration
+μPRL,sham,SDF,,calibration partition only,5,0,True,no_killable_nontrivial_configuration
+μPRL,sham,SMR,,calibration partition only,5,0,True,no_killable_nontrivial_configuration

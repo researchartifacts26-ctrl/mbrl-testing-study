@@ -1,0 +1,29 @@
+id,title,rows,status,data_format,missing_is_zero
+T1,Selected LunarLander subject and evidence coverage,7,export_based_amendment_with_explicit_snapshot_scope,CSV/JSON,False
+T2,LunarLander design and settings,67,export_based_amendment_with_explicit_snapshot_scope,CSV/JSON,False
+T3,"Framework scope, native coverage and comparison eligibility",18,export_based_amendment_with_explicit_snapshot_scope,CSV/JSON,False
+T4,Injected-fault activation and observed effects,24,export_based_amendment_with_explicit_snapshot_scope,CSV/JSON,False
+T5,Measurement and comparison rules,15,export_based_amendment_with_explicit_snapshot_scope,CSV/JSON,False
+S1,"Configured framework mechanisms, settings and fidelity",18,export_based_amendment_with_explicit_snapshot_scope,CSV/JSON,False
+S2,Execution coverage and physical denominators,83,export_based_amendment_with_explicit_snapshot_scope,CSV/JSON,False
+S3,Common task outcomes across runs,144,export_based_amendment_with_explicit_snapshot_scope,CSV/JSON,False
+S4,Matched behavioral fault exposure and inherited failures,910,export_based_amendment_with_explicit_snapshot_scope,CSV/JSON,False
+S5,Native decisions and reference coverage,18,export_based_amendment_with_explicit_snapshot_scope,CSV/JSON,False
+S6,Operational alarm-reference cross-tabulations,99,export_based_amendment_with_explicit_snapshot_scope,CSV/JSON,False
+S7,Native-reference claim definitions and rate eligibility,6,export_based_amendment_with_explicit_snapshot_scope,CSV/JSON,False
+S8,MDPMorph relation selection and limits,2,export_based_amendment_with_explicit_snapshot_scope,CSV/JSON,False
+S9,Recorded MDPMorph decision audit,120,export_based_amendment_with_explicit_snapshot_scope,CSV/JSON,False
+S10,Retained GMBT variant and guidance evidence,60,export_based_amendment_with_explicit_snapshot_scope,CSV/JSON,False
+S11,Statistical reconciliation and verification scope,432,export_based_amendment_with_explicit_snapshot_scope,CSV/JSON,False
+S12,Clean–fault inference coverage and native scope,108,export_based_amendment_with_explicit_snapshot_scope,CSV/JSON,False
+S13,"First-task-failure events, clocks and censoring",830,export_based_amendment_with_explicit_snapshot_scope,CSV/JSON,False
+S14,Recorded computational work and cost intervals,25,export_based_amendment_with_explicit_snapshot_scope,CSV/JSON,False
+S15,Recorded cost gaps,416,export_based_amendment_with_explicit_snapshot_scope,CSV/JSON,False
+S16,Saved budget-prefix observations,84,export_based_amendment_with_explicit_snapshot_scope,CSV/JSON,False
+S17,Observable LunarLander failure types,653,export_based_amendment_with_explicit_snapshot_scope,CSV/JSON,False
+S18,Recorded μPRL population outcomes and limits,20,export_based_amendment_with_explicit_snapshot_scope,CSV/JSON,False
+S19,Unsupported or deferred metrics and sensitivity analyses,11,export_based_amendment_with_explicit_snapshot_scope,CSV/JSON,False
+S20,Provenance and verification scope,6,export_based_amendment_with_explicit_snapshot_scope,CSV/JSON,False
+S21,Recorded experimental and reporting environments,38,export_based_amendment_with_explicit_snapshot_scope,CSV/JSON,False
+S22,Machine-readable result-table inventory and schemas,28,export_based_amendment_with_explicit_snapshot_scope,CSV/JSON,False
+S23,"Subject training, inference/search and seed settings",90,export_based_amendment_with_explicit_snapshot_scope,CSV/JSON,False

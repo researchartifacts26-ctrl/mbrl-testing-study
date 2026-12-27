@@ -1,0 +1,516 @@
+{
+  "date": "2026-12-27",
+  "scope": "Read-only byte comparison of all protected trees, every baseline configuration support file, and N01–N07. No scientific execution or statistical calculation.",
+  "baseline_manifest_sha256": "86487831504031a9a5d9b040b7146d7b9137703e4e7e6526dd9c7d7bbaee99e9",
+  "baseline_manifest_identity_matches_expected_post_lunar": true,
+  "baseline_manifest_mismatches": [],
+  "baseline_manifest_unlisted_scoped_files": [],
+  "protected_trees": {
+    "results": {
+      "baseline_files": 558,
+      "baseline_bytes": 2854614444,
+      "candidate_files": 558,
+      "identical_baseline_files": 558,
+      "missing_paths": [],
+      "changed_files": [],
+      "extra_paths": []
+    },
+    "agents": {
+      "baseline_files": 45,
+      "baseline_bytes": 39566225,
+      "candidate_files": 45,
+      "identical_baseline_files": 45,
+      "missing_paths": [],
+      "changed_files": [],
+      "extra_paths": []
+    },
+    "replication_inputs": {
+      "baseline_files": 2389,
+      "baseline_bytes": 261624697,
+      "candidate_files": 2389,
+      "identical_baseline_files": 2389,
+      "missing_paths": [],
+      "changed_files": [],
+      "extra_paths": []
+    },
+    "data": {
+      "baseline_files": 2,
+      "baseline_bytes": 518780,
+      "candidate_files": 2,
+      "identical_baseline_files": 2,
+      "missing_paths": [],
+      "changed_files": [],
+      "extra_paths": []
+    },
+    "envs": {
+      "baseline_files": 1,
+      "baseline_bytes": 2055,
+      "candidate_files": 1,
+      "identical_baseline_files": 1,
+      "missing_paths": [],
+      "changed_files": [],
+      "extra_paths": []
+    },
+    "Phase_2_TCP": {
+      "baseline_files": 9,
+      "baseline_bytes": 2085553,
+      "candidate_files": 9,
+      "identical_baseline_files": 9,
+      "missing_paths": [],
+      "changed_files": [],
+      "extra_paths": []
+    }
+  },
+  "configuration_support": {
+    "taxi": {
+      "baseline_files": 74,
+      "baseline_bytes": 1156212,
+      "candidate_files": 76,
+      "identical_baseline_files": 74,
+      "missing_paths": [],
+      "changed_files": [],
+      "extra_paths": [
+        "notebooks/support/taxi/reporting/final_matched_rates.py",
+        "notebooks/support/taxi/reporting/r105_protocol.json"
+      ]
+    },
+    "frozenlake": {
+      "baseline_files": 17,
+      "baseline_bytes": 28657173,
+      "candidate_files": 17,
+      "identical_baseline_files": 17,
+      "missing_paths": [],
+      "changed_files": [],
+      "extra_paths": []
+    },
+    "connect4": {
+      "baseline_files": 143,
+      "baseline_bytes": 12759357,
+      "candidate_files": 144,
+      "identical_baseline_files": 143,
+      "missing_paths": [],
+      "changed_files": [],
+      "extra_paths": [
+        "notebooks/support/connect4/reporting/final_intervals.py"
+      ]
+    },
+    "cartpole": {
+      "baseline_files": 208,
+      "baseline_bytes": 20477705,
+      "candidate_files": 208,
+      "identical_baseline_files": 208,
+      "missing_paths": [],
+      "changed_files": [],
+      "extra_paths": []
+    },
+    "lunarlander": {
+      "baseline_files": 231,
+      "baseline_bytes": 31795113,
+      "candidate_files": 232,
+      "identical_baseline_files": 231,
+      "missing_paths": [],
+      "changed_files": [],
+      "extra_paths": [
+        "notebooks/support/lunarlander/reporting/final_intervals.py"
+      ]
+    },
+    "crafter": {
+      "baseline_files": 221,
+      "baseline_bytes": 23753546,
+      "candidate_files": 222,
+      "identical_baseline_files": 221,
+      "missing_paths": [],
+      "changed_files": [],
+      "extra_paths": [
+        "notebooks/support/crafter/reporting/final_intervals.py"
+      ]
+    },
+    "pendulum": {
+      "baseline_files": 311,
+      "baseline_bytes": 28443906,
+      "candidate_files": 312,
+      "identical_baseline_files": 311,
+      "missing_paths": [],
+      "changed_files": [],
+      "extra_paths": [
+        "notebooks/support/pendulum/reporting/final_intervals.py"
+      ]
+    }
+  },
+  "notebooks": [
+    {
+      "path": "notebooks/N01_DynaQ_Taxi.ipynb",
+      "bytes": 13828,
+      "sha256": "5ad7515f506af67d559ae33b4c9cf1b77a3c064c325899caf68e5188192df2b3",
+      "candidate_sha256": "5ad7515f506af67d559ae33b4c9cf1b77a3c064c325899caf68e5188192df2b3",
+      "exact_bytes_unchanged": true,
+      "code_cells_unchanged": true,
+      "code_cells": 8
+    },
+    {
+      "path": "notebooks/N02_DynaQ_FrozenLake.ipynb",
+      "bytes": 13675,
+      "sha256": "a16bebef0e3d91e38c50b149e5ae3f03d63c86c71bf8a1efe3e4fe29b75fcdfe",
+      "candidate_sha256": "a16bebef0e3d91e38c50b149e5ae3f03d63c86c71bf8a1efe3e4fe29b75fcdfe",
+      "exact_bytes_unchanged": true,
+      "code_cells_unchanged": true,
+      "code_cells": 8
+    },
+    {
+      "path": "notebooks/N03_MuZero_Connect4.ipynb",
+      "bytes": 15026,
+      "sha256": "d4352c02c66c3c18501845c39ccf29eb2a7bd42e014af952adf37f094c570a75",
+      "candidate_sha256": "d4352c02c66c3c18501845c39ccf29eb2a7bd42e014af952adf37f094c570a75",
+      "exact_bytes_unchanged": true,
+      "code_cells_unchanged": true,
+      "code_cells": 8
+    },
+    {
+      "path": "notebooks/N04_MuZero_Cartpole.ipynb",
+      "bytes": 8319,
+      "sha256": "50e0a098a57b8ae43ee509b99383041ce82e7fcc154fbda2184033782254fdfe",
+      "candidate_sha256": "50e0a098a57b8ae43ee509b99383041ce82e7fcc154fbda2184033782254fdfe",
+      "exact_bytes_unchanged": true,
+      "code_cells_unchanged": true,
+      "code_cells": 7
+    },
+    {
+      "path": "notebooks/N05_MuZero_LunarLander.ipynb",
+      "bytes": 8823,
+      "sha256": "328a090480effc7cef9ce91bd3b395c9ca7ac07a8ff13b53f2bba8299a546169",
+      "candidate_sha256": "328a090480effc7cef9ce91bd3b395c9ca7ac07a8ff13b53f2bba8299a546169",
+      "exact_bytes_unchanged": true,
+      "code_cells_unchanged": true,
+      "code_cells": 7
+    },
+    {
+      "path": "notebooks/N06_DreamerV3_Crafter.ipynb",
+      "bytes": 9226,
+      "sha256": "c5ac4ab41d13844bbd360fe0b7aed698c24aba8a79e45579aa07c57dfaeead66",
+      "candidate_sha256": "c5ac4ab41d13844bbd360fe0b7aed698c24aba8a79e45579aa07c57dfaeead66",
+      "exact_bytes_unchanged": true,
+      "code_cells_unchanged": true,
+      "code_cells": 6
+    },
+    {
+      "path": "notebooks/N07_PETS_Pendulum.ipynb",
+      "bytes": 7549,
+      "sha256": "1626cf07a25c91d55b202ea478c336eb64f770bfe0e3b9237035d39c801fc369",
+      "candidate_sha256": "1626cf07a25c91d55b202ea478c336eb64f770bfe0e3b9237035d39c801fc369",
+      "exact_bytes_unchanged": true,
+      "code_cells_unchanged": true,
+      "code_cells": 7
+    }
+  ],
+  "symlink_paths": [],
+  "generated_scratch_paths": [],
+  "files_deleted_by_this_check": false,
+  "candidate_global_manifest_refreshed": false,
+  "all_baseline_scoped_files_preserved": true,
+  "protected_trees_exact_file_sets": true,
+  "review_stage": "Protected-tree and original-source preservation verified; final integrated execution is recorded separately in aggregation_final_20261227.json.",
+  "saved_result_files": 558,
+  "saved_result_CSV_files": 519,
+  "existing_upstream_agent_files_preserved": 41,
+  "reviewed_agent_tree_files_preserved": 45,
+  "all_existing_configuration_support_files_preserved": 1205,
+  "new_configuration_support_paths_match_six_expected_additions": true,
+  "N08_code_cells_unchanged": true,
+  "N08_code_cell_count": 4,
+  "aggregation_wrapper_metadata_review": [
+    {
+      "path": "notebooks/support/aggregation/manuscript_figures.py",
+      "baseline_sha256": "d0a8df7c49f796a28ddb562899637b58c968ea4aa1a153f499df04e2b5d98ef1",
+      "candidate_sha256": "e71ae26392906ec4a106489d783ff4a58837a6c79da275ee25e55a106c51b0a3",
+      "AST_unchanged_after_normalizing_reviewed_metadata_only": true,
+      "reviewed_prose_replacements": 2,
+      "reviewed_receipt_status_expression_changes": 1
+    },
+    {
+      "path": "notebooks/support/aggregation/manuscript_tables.py",
+      "baseline_sha256": "53fdc8d56fe80e889e85758717973e33515344f9496fa91410ec0271d7530a12",
+      "candidate_sha256": "671795ddf16a99834ea462aadb88f77f557b655a4f97a76bb288a5a0fb49c131",
+      "AST_unchanged_after_normalizing_reviewed_metadata_only": true,
+      "reviewed_prose_replacements": 1,
+      "reviewed_receipt_status_expression_changes": 0
+    },
+    {
+      "path": "notebooks/support/aggregation/run.py",
+      "baseline_sha256": "9149912c5b8ea0216dbe85834e6cb5486f94369627d4b486d85798afe9f25ae7",
+      "candidate_sha256": "d9909047bd41c60de5bd6df6140932a2e8fcd2b8664eecb29beba1224532e059",
+      "AST_unchanged_after_normalizing_reviewed_metadata_only": true,
+      "reviewed_prose_replacements": 1,
+      "reviewed_receipt_status_expression_changes": 0
+    },
+    {
+      "path": "notebooks/support/aggregation/combined.py",
+      "baseline_sha256": "887637b53c1c1095fafb89579569464481ee40c058b9882ce8ffdd4b81175ea5",
+      "candidate_sha256": "f0abdc89cb8a4cb92b074855cf822c21c43d23e23ab29584d3c770ed8eead3d3",
+      "change": "Accept the current verified FrozenLake receipt status in the existing set.",
+      "exact_baseline_text_after_removing_added_status": true,
+      "scientific_formula_changes": false
+    }
+  ],
+  "all_notebook_output_checks": [
+    {
+      "path": "notebooks/N01_DynaQ_Taxi.ipynb",
+      "saved_outputs": 0,
+      "non_null_execution_counts": 0,
+      "embedded_attachments": 0
+    },
+    {
+      "path": "notebooks/N02_DynaQ_FrozenLake.ipynb",
+      "saved_outputs": 0,
+      "non_null_execution_counts": 0,
+      "embedded_attachments": 0
+    },
+    {
+      "path": "notebooks/N03_MuZero_Connect4.ipynb",
+      "saved_outputs": 0,
+      "non_null_execution_counts": 0,
+      "embedded_attachments": 0
+    },
+    {
+      "path": "notebooks/N04_MuZero_Cartpole.ipynb",
+      "saved_outputs": 0,
+      "non_null_execution_counts": 0,
+      "embedded_attachments": 0
+    },
+    {
+      "path": "notebooks/N05_MuZero_LunarLander.ipynb",
+      "saved_outputs": 0,
+      "non_null_execution_counts": 0,
+      "embedded_attachments": 0
+    },
+    {
+      "path": "notebooks/N06_DreamerV3_Crafter.ipynb",
+      "saved_outputs": 0,
+      "non_null_execution_counts": 0,
+      "embedded_attachments": 0
+    },
+    {
+      "path": "notebooks/N07_PETS_Pendulum.ipynb",
+      "saved_outputs": 0,
+      "non_null_execution_counts": 0,
+      "embedded_attachments": 0
+    },
+    {
+      "path": "notebooks/N08_Aggregation.ipynb",
+      "saved_outputs": 0,
+      "non_null_execution_counts": 0,
+      "embedded_attachments": 0
+    }
+  ],
+  "new_files_review": {
+    "count_at_review": 39,
+    "total_bytes_at_review": 208489,
+    "unexpected_execution_output_directories": [],
+    "obvious_credential_pattern_findings": [],
+    "scope": "Bounded plain-text scan of newly added reporting/protocol and compact verification files; not a claim of comprehensive secret detection.",
+    "largest_new_file": {
+      "path": "notebooks/support/replication/validation/bootstrap_variation_20261227/LunarLander/endpoint_compatibility.csv",
+      "bytes": 16798,
+      "sha256": "f0607de33ac0562b36da964868d8b16f39470f974b97947393fcb098d57e1a33"
+    },
+    "files": [
+      {
+        "path": "notebooks/support/connect4/reporting/final_intervals.py",
+        "bytes": 15342,
+        "sha256": "98dd3312eacccbb384ff63d714cd4b162cf6a6b8d7118e509e51f9d6d3b4521d"
+      },
+      {
+        "path": "notebooks/support/crafter/reporting/final_intervals.py",
+        "bytes": 15088,
+        "sha256": "a5b285abb62806eb23cbfb89ca5695b4adec0dbd3e8b80a633d20b848d2c0400"
+      },
+      {
+        "path": "notebooks/support/lunarlander/reporting/final_intervals.py",
+        "bytes": 14827,
+        "sha256": "35cb9ebe4247b4fd9e05293dd9fa75b4d2f3e1a97c826d7916004164f8b78d21"
+      },
+      {
+        "path": "notebooks/support/pendulum/reporting/final_intervals.py",
+        "bytes": 13216,
+        "sha256": "f049603013d02115ddf2ffffcbf1442f1c0c728393346d043837261b8eb11b8f"
+      },
+      {
+        "path": "notebooks/support/replication/bootstrap_variation.md",
+        "bytes": 8676,
+        "sha256": "0e245a623cd7547cba86219e1a1cc142a8ea077ef8d4eabdcd2b9d9de2f3226e"
+      },
+      {
+        "path": "notebooks/support/replication/validation/bootstrap_variation_20261227/Cartpole/diagnostic_plan.json",
+        "bytes": 2827,
+        "sha256": "75366c3e39f972973aee319dc2e7e67beee4c1e8c369eb7c65dcec0185fb7b02"
+      },
+      {
+        "path": "notebooks/support/replication/validation/bootstrap_variation_20261227/Cartpole/endpoint_compatibility.csv",
+        "bytes": 5177,
+        "sha256": "714780e4247f1cbff33d02e68cb9db5aaa9aea16e0d2ed846174941d58d8cbae"
+      },
+      {
+        "path": "notebooks/support/replication/validation/bootstrap_variation_20261227/Cartpole/independent_review.json",
+        "bytes": 317,
+        "sha256": "ba3b591f19b73e94fe37b8856b21445e00faa9c910325a899d79359a2d309773"
+      },
+      {
+        "path": "notebooks/support/replication/validation/bootstrap_variation_20261227/Cartpole/interval_comparison.csv",
+        "bytes": 4836,
+        "sha256": "dc8dd2306d795a2a4e34635498d9170bad7d7fc12cd4593953370a73f74264e9"
+      },
+      {
+        "path": "notebooks/support/replication/validation/bootstrap_variation_20261227/Cartpole/verification.json",
+        "bytes": 4547,
+        "sha256": "9c48bd9dc33c25bf57afb1c775b3343125f1b45c215c2eaeac7b7dbc2d0cc2c7"
+      },
+      {
+        "path": "notebooks/support/replication/validation/bootstrap_variation_20261227/Connect4/diagnostic_plan.json",
+        "bytes": 1651,
+        "sha256": "9d230038c497671a971f5f21067e2573f8249ed7f8af1559540a9097ee85853f"
+      },
+      {
+        "path": "notebooks/support/replication/validation/bootstrap_variation_20261227/Connect4/endpoint_compatibility.csv",
+        "bytes": 11298,
+        "sha256": "e0cff7053a0b37b5bc56c4983bb9eeab5fb80de432a534eca88347c42ae8300c"
+      },
+      {
+        "path": "notebooks/support/replication/validation/bootstrap_variation_20261227/Connect4/independent_review.json",
+        "bytes": 544,
+        "sha256": "3e569e4ad771292c0765e003a226c14d243237aa07959054367838203629f3c1"
+      },
+      {
+        "path": "notebooks/support/replication/validation/bootstrap_variation_20261227/Connect4/interval_comparison.csv",
+        "bytes": 4281,
+        "sha256": "342e4193b68798a22e5606f876634cd22a78124efd2bf14c49f728de94176fe9"
+      },
+      {
+        "path": "notebooks/support/replication/validation/bootstrap_variation_20261227/Connect4/verification.json",
+        "bytes": 5871,
+        "sha256": "b0d11e56da155abeaf5da736f885261925817518d4d676f2a98c9b88924e5805"
+      },
+      {
+        "path": "notebooks/support/replication/validation/bootstrap_variation_20261227/Crafter/README.md",
+        "bytes": 1601,
+        "sha256": "a887ce26cd6986af05dcbf40813c38fe71063099b751534f32cf8db0181b8497"
+      },
+      {
+        "path": "notebooks/support/replication/validation/bootstrap_variation_20261227/Crafter/diagnostic_plan.json",
+        "bytes": 2816,
+        "sha256": "46108c27eb9a1c85ecaa34007fab7b4f35ba81de20c2ea9d703ddabb4bef5d12"
+      },
+      {
+        "path": "notebooks/support/replication/validation/bootstrap_variation_20261227/Crafter/endpoint_compatibility.csv",
+        "bytes": 13021,
+        "sha256": "0aed724dca6a7b9c9d295aaeb738f11b4f44fa337fa275070ed1ed95af7daa92"
+      },
+      {
+        "path": "notebooks/support/replication/validation/bootstrap_variation_20261227/Crafter/independent_review.json",
+        "bytes": 305,
+        "sha256": "ea20f2f7ce7c95a8eace2279fe124e6f879066de075a7dc81139497b44c9c2dd"
+      },
+      {
+        "path": "notebooks/support/replication/validation/bootstrap_variation_20261227/Crafter/interval_comparison.csv",
+        "bytes": 11137,
+        "sha256": "6846be434772bf2b207b8e740c9709f3c71c5926467b6c68534867ebe2bdba88"
+      },
+      {
+        "path": "notebooks/support/replication/validation/bootstrap_variation_20261227/Crafter/verification.json",
+        "bytes": 2832,
+        "sha256": "cf6da150c0f8d06a23236b741616b551156b87b966dc2df61da8102366cab760"
+      },
+      {
+        "path": "notebooks/support/replication/validation/bootstrap_variation_20261227/LunarLander/diagnostic_plan.json",
+        "bytes": 1404,
+        "sha256": "91c2d2fcda627b46eaed1f099f13d694dd499ed2dc37137df1a37a043556059f"
+      },
+      {
+        "path": "notebooks/support/replication/validation/bootstrap_variation_20261227/LunarLander/endpoint_compatibility.csv",
+        "bytes": 16798,
+        "sha256": "f0607de33ac0562b36da964868d8b16f39470f974b97947393fcb098d57e1a33"
+      },
+      {
+        "path": "notebooks/support/replication/validation/bootstrap_variation_20261227/LunarLander/independent_review.json",
+        "bytes": 305,
+        "sha256": "3f65a386df4542dc4f49e6e38036971ea24857b745f19d00f8ef44a6cb2ce166"
+      },
+      {
+        "path": "notebooks/support/replication/validation/bootstrap_variation_20261227/LunarLander/interval_comparison.csv",
+        "bytes": 5628,
+        "sha256": "da0e91ac27fdfe07b87c4a85735540b205a48db7cdd62c4fc72994d1759e3297"
+      },
+      {
+        "path": "notebooks/support/replication/validation/bootstrap_variation_20261227/LunarLander/verification.json",
+        "bytes": 8283,
+        "sha256": "7925fc6dead0d63dbac8fe04ddf0d4be3d68bcc0dff7b6126c8b3b323fff2d73"
+      },
+      {
+        "path": "notebooks/support/replication/validation/bootstrap_variation_20261227/Pendulum/README.md",
+        "bytes": 1834,
+        "sha256": "ade026ec3c70aceed84d447d8924019d7897157c7312e01db3f307e833cf9747"
+      },
+      {
+        "path": "notebooks/support/replication/validation/bootstrap_variation_20261227/Pendulum/diagnostic_plan.json",
+        "bytes": 1710,
+        "sha256": "00946858ebcb19c26e3a7a150572fde4c651b7f162a55e9d8c70499a294add97"
+      },
+      {
+        "path": "notebooks/support/replication/validation/bootstrap_variation_20261227/Pendulum/endpoint_compatibility.csv",
+        "bytes": 5130,
+        "sha256": "6f153a4ae8af399b8770d5deea6b3b9af2a5d0850b383d14118a38ac4b6bcdff"
+      },
+      {
+        "path": "notebooks/support/replication/validation/bootstrap_variation_20261227/Pendulum/independent_review.json",
+        "bytes": 413,
+        "sha256": "f3f69732f967ee4e2c7236c574ec90a16c898225b6a2dfd708fab41e70a2a3c1"
+      },
+      {
+        "path": "notebooks/support/replication/validation/bootstrap_variation_20261227/Pendulum/interval_comparison.csv",
+        "bytes": 3455,
+        "sha256": "948df16c13619efc62cd4f72611dfdd1450f7a2d692552ae1ded2784271dd5d8"
+      },
+      {
+        "path": "notebooks/support/replication/validation/bootstrap_variation_20261227/Pendulum/verification.json",
+        "bytes": 2646,
+        "sha256": "824118fe014a30214b3a9bd3c878c3de5029273cc2b7e8ec5e7165580698370e"
+      },
+      {
+        "path": "notebooks/support/replication/validation/bootstrap_variation_20261227/Taxi/diagnostic_plan.json",
+        "bytes": 1316,
+        "sha256": "bb4d3a36758d6af39eace41b47fb483c96c94bd765f3adb944270f5b1361efe8"
+      },
+      {
+        "path": "notebooks/support/replication/validation/bootstrap_variation_20261227/Taxi/dlbt_zero_endpoint.json",
+        "bytes": 946,
+        "sha256": "ce56064e36ed16f54cadb1981b38764cfddae309743412061558f9dbabc231d0"
+      },
+      {
+        "path": "notebooks/support/replication/validation/bootstrap_variation_20261227/Taxi/endpoint_compatibility.csv",
+        "bytes": 5745,
+        "sha256": "0ad9e00a0508dcf0a16dd12e039ff9ee133e98b4ef75c26628bd37c23165a159"
+      },
+      {
+        "path": "notebooks/support/replication/validation/bootstrap_variation_20261227/Taxi/independent_review.json",
+        "bytes": 1521,
+        "sha256": "402291b55d1e5c999b274404b277a56bc3286f0d713a8664684b6c36c4d6c700"
+      },
+      {
+        "path": "notebooks/support/replication/validation/bootstrap_variation_20261227/Taxi/verification.json",
+        "bytes": 852,
+        "sha256": "555e33e11cd793943c0fab354cd27e6208332e6de04b53904e571b6d562a3f50"
+      },
+      {
+        "path": "notebooks/support/taxi/reporting/final_matched_rates.py",
+        "bytes": 8406,
+        "sha256": "3ee25e30aeb354436ab5dfde9e8a6542ea8c72a1eec512e10dd7bf16b1de57d9"
+      },
+      {
+        "path": "notebooks/support/taxi/reporting/r105_protocol.json",
+        "bytes": 1887,
+        "sha256": "788a0da3fe27347f28008548e2ba7a998a8ba73fc6d004318a549685a3ecacd4"
+      }
+    ]
+  },
+  "scientific_calculation_bodies_changed_in_existing_wrappers": false,
+  "global_manifest_refreshed_by_this_review": false,
+  "post_review_document_edits": "Clarified CartPole matched-outcome scope and added final integration evidence. Original scientific sources and saved data remain unchanged."
+}

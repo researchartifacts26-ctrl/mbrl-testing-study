@@ -1,0 +1,4 @@
+framework,controller,condition,claim,false_alarms,resolved_structural_negative_decisions,false_alarm_fraction,reference_basis,independent_empirical_truth_reverified,limitation
+AdaStop,declared_mcts25,clean,frozen_subject_return_distribution_difference,0,10,0.0,source-verified identical-controller/checkpoint structural null,False,Operational control result only; not general fault-detection accuracy
+AdaStop,declared_mcts25,sham,frozen_subject_return_distribution_difference,1,10,0.1,source-verified identical-controller/checkpoint structural null,False,Operational control result only; not general fault-detection accuracy
+AdaStop,historical_head,clean,frozen_subject_return_distribution_difference,0,10,0.0,source-verified identical-controller/checkpoint structural null,False,Operational control result only; not general fault-detection accuracy

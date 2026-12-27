@@ -1,0 +1,35 @@
+{
+  "original_receipt_sha256": "65cad0f786683f9929b80352870553cf187923c503f30eac523ce1e03d4dd871",
+  "path_normalization": "Absolute review paths use {repo}, {analysis_output} and {review_workspace}; numerical values and original input/output identities are unchanged.",
+  "receipt": {
+    "status": "matched_final_manuscript_tables_with_source_qualifications",
+    "tables": [
+      3,
+      4,
+      5,
+      8,
+      9,
+      10,
+      11
+    ],
+    "reference_cells_checked": 275,
+    "matching_cells": 275,
+    "mismatched_or_unavailable_cells": 0,
+    "table_rows": {
+      "3": 8,
+      "5": 8,
+      "9": 16,
+      "10": 10,
+      "4": 42,
+      "8": 20,
+      "11": 5
+    },
+    "inference_recomputed": false,
+    "statistical_scope": "Table 3 preserves original recalculated tests and multiplicity families; no new test is introduced.",
+    "new_experiments": false,
+    "table10_adastop_reference_status": "recalculated_from_saved_exhaustive_censuses",
+    "source_limits": [
+      "This route checks selected final manuscript table values. It does not establish unreported raw-trajectory verification or missing final supplement confidence-interval recipes."
+    ]
+  }
+}

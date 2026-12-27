@@ -1,0 +1,98 @@
+{
+  "files": {
+    "report_adapter.py": {
+      "sha256": "1a90de75c5b83955afcc22cc83c3eb5d645ba3efacc2455212d3ed3b0365ad1e",
+      "source": "Public presentation adapter revision; original scientific/reporting sources remain unchanged."
+    },
+    "source/drive_provenance.py": {
+      "sha256": "eb08e9830b300872d23792a5029f9e32d4456892c5ff9ab55d41a335d5dc469c",
+      "source": "work/taxi_reporting/source/drive_provenance.py"
+    },
+    "source/evidence.py": {
+      "sha256": "4bc152ccb76cb2cd4abe083b9b961c29905344b10b14b17e81ad00d02111ab9e",
+      "source": "work/taxi_reporting/source/evidence.py"
+    },
+    "source/generate_figures.py": {
+      "sha256": "438a6845434f551122f083fcf78ca295bdba7741d40ab9fedb6da1e67eeee4ea",
+      "source": "work/taxi_reporting/source/generate_figures.py"
+    },
+    "source/drive_reporting.py": {
+      "sha256": "4e54b240fabf9f3617f039419be70a8f512583440a2d8448cad1d6847005f39a",
+      "source": "work/taxi_reporting/source/drive_reporting.py"
+    },
+    "source/build_tables.py": {
+      "sha256": "6e02ef28247831dcd18d61e209c6ef7325f45a4645df9c719e18a95e047afa70",
+      "source": "work/taxi_reporting/source/build_tables.py"
+    },
+    "metadata/study_registry.json": {
+      "sha256": "c32fd11b932164e1c5113b0b950ae6dacfaff55f121242bcc74fb9ff812c5f1a",
+      "source": "work/taxi_reporting/metadata/study_registry.json"
+    },
+    "metadata/input_layout.json": {
+      "sha256": "c4d3840e734e4a52affdd56c310e103b4d1be9615717ebe724e469b2ae93b572",
+      "source": "work/taxi_reporting/metadata/input_layout.json"
+    },
+    "metadata/identity.json": {
+      "sha256": "85dec2645b6045bb82fd2aa9ab001c358abcc48903d26165657c899b69c41237",
+      "source": "Public presentation adapter revision; original scientific/reporting sources remain unchanged."
+    },
+    "metadata/configuration/protocol/framework_scope.json": {
+      "sha256": "b152c7fd673d094c8ef0b31e430faccfe7409624266cd94d3e7b23721dc59f0f",
+      "source": "work/taxi_reporting/metadata/configuration/protocol/framework_scope.json"
+    },
+    "metadata/configuration/protocol/gmbt_retention_decision.json": {
+      "sha256": "97551348f3b3519bc72c0516e69f5ac90cc394953bc58e28bfaf18991414e37c",
+      "source": "work/taxi_reporting/metadata/configuration/protocol/gmbt_retention_decision.json"
+    },
+    "metadata/configuration/protocol/unified_reporting_contract.json": {
+      "sha256": "078f4e40708b4b3bf0fff5279b0c0001bbc46c14d192398fadf051f583726772",
+      "source": "work/taxi_reporting/metadata/configuration/protocol/unified_reporting_contract.json"
+    },
+    "metadata/configuration/protocol/mdpmorph_scope.json": {
+      "sha256": "e217cdbf73ca6b2ca756dae634e54722d78a986a2050765ba580299fdae342f3",
+      "source": "work/taxi_reporting/metadata/configuration/protocol/mdpmorph_scope.json"
+    },
+    "metadata/configuration/inputs/validation/run_context.json": {
+      "sha256": "cb4fb332d682aaae580570a5ba83564c4ee8e1b5e4936d4c76252a9f202349e4",
+      "source": "work/taxi_reporting/metadata/configuration/inputs/validation/run_context.json"
+    },
+    "metadata/configuration/inputs/revised/tables/muprl_scores.csv": {
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "source": "work/taxi_reporting/metadata/configuration/inputs/revised/tables/muprl_scores.csv"
+    },
+    "metadata/configuration/inputs/validation/gmbt/d12e7ffac9716743/gmbt_gradient_diagnostic.json": {
+      "sha256": "8493ec6dfc1ac969cfaea5cef6170f8fbee4ace088c596f1546ff8f56a8c3708",
+      "source": "work/taxi_reporting/metadata/configuration/inputs/validation/gmbt/d12e7ffac9716743/gmbt_gradient_diagnostic.json"
+    },
+    "metadata/configuration/inputs/validation/provenance/2498fd8abfdc65d6/provenance_summary.json": {
+      "sha256": "b257233b5382835bc2fc45efae23a9c044280256beb665a1713b4979fa1785f3",
+      "source": "work/taxi_reporting/metadata/configuration/inputs/validation/provenance/2498fd8abfdc65d6/provenance_summary.json"
+    },
+    "source/statistics_audit.py": {
+      "sha256": "bc280c52f8bc1abe80e43a4f84a5426f3f1464cc9cfb886580dbfc42ced9183c",
+      "source": "source_extract/taxi_main/Taxi/MBRL_Taxi_Package/mbrl_replication/configurations/dynaq_taxi/source/analysis/statistics_audit.py"
+    },
+    "saved_statistics/statistics_audit_summary.json": {
+      "sha256": "0d8e0762fe0f24cdd435f1f11c10f1a2f703ad76589416a44543e25fa2c27877",
+      "source": "work/taxi_statistics_check/statistics_audit_summary.json",
+      "note": "Retained historical output of the unchanged audit; the current public adapter does not read this file for calculation."
+    },
+    "saved_statistics/statistics_native_inference_summary.csv": {
+      "sha256": "060661ab6854901ea0b38a697f27e0e6476b5f5c4f9c26fec8379d820362d843",
+      "source": "work/taxi_statistics_check/statistics_native_inference_summary.csv",
+      "note": "Retained historical output of the unchanged audit; the current public adapter does not read this file for calculation."
+    },
+    "publication_reference_sha256.json": {
+      "sha256": "dcd4c85927dad977e2dcb6532ea73e012642b6877f0152c140f65184b845d42d",
+      "source": "Computed from original supplied publication CSV/PDF/PNG files and unchanged prepare_figures(configuration) output."
+    },
+    "compare_targets.py": {
+      "sha256": "499faeb67bb56257b184e3b81e957e85e2a2a9ba667d5129235b685375f57283",
+      "source": "New file-hash comparison helper; no scientific calculation."
+    }
+  },
+  "scientific_sources_modified": false,
+  "experiments_executed": false,
+  "fresh_statistics_for_S11_S12": true,
+  "historical_saved_statistics_used_for_calculation": false
+}

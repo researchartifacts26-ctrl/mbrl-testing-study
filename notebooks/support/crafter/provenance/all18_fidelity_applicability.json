@@ -1,0 +1,1568 @@
+[
+  {
+    "framework": "AdaStop",
+    "observed_runs": 40,
+    "conditions": [
+      "clean",
+      "rssm_memory_scale",
+      "rssm_posterior_permute",
+      "sham"
+    ],
+    "status_counts": {
+      "completed": 40
+    },
+    "disposition_class": "executed_declared_variant",
+    "evaluated_mechanism": "Cumulative sequential permutation test with surviving permutation paths and step-down decisions. Two independent episode-score streams compare the clean fixed checkpoint with the selected fixed-condition checkpoint. Ten scores per arm per look, 10,000 permutations, alpha 0.05, at most 500 executions.",
+    "interface_additions": "Crafter undiscounted episode returns and independent reset/agent streams provide the score samples; no paired common-random-number substitution.",
+    "omissions_and_limits": "No population of independently trained RL agents; no algorithm-level training-population claim; nonrejection is not equivalence.",
+    "learning_prerequisite": "No subject learning in this fixed-checkpoint score-distribution variant.",
+    "fidelity_assessment": "Executed statistical mechanism under an explicitly narrower fixed-checkpoint population.",
+    "charged_physical_executions": 10420,
+    "primary_contract_verification_scope": "Current full primary paper Algorithm 3 and sequential-test sections checked for independently trained-policy population versus this fixed-checkpoint adaptation; no proof or exhaustive equivalence certification.",
+    "full_native_equivalence_established": false,
+    "common_eligible_episodes": 0,
+    "common_task_failures": 0,
+    "balanced_common_comparison_eligible": false,
+    "comparison_scope": "Native sequential-comparison outcomes only; not one common-FR denominator or independent training repetitions.",
+    "native_output_unit_from_contract": "independent episode scores conditional on frozen checkpoint",
+    "native_interpretation": "20 of 40 sequential comparisons rejected; conditions and individual comparisons are retained. A rejection is a score-distribution decision, not independently verified fault detection.",
+    "native_fault_detection_accuracy": null,
+    "accuracy_unavailable_reason": "Independent truth matched to each native claim/unit is not supplied; activation and behavioral outcomes are separate.",
+    "frozen_parameters": {
+      "alpha": 0.05,
+      "native_evaluation_cap": 500,
+      "permutations": 10000,
+      "population": "independent_episode_resets_conditional_on_fixed_checkpoints",
+      "score": "undiscounted_episode_return",
+      "score_budget": 500,
+      "scores_per_arm_per_look": 10
+    },
+    "source_references": [
+      {
+        "file": "crafter_revision/native.py",
+        "symbol": "run_adastop",
+        "lines": [
+          206,
+          263
+        ],
+        "sha256": "90192455150a1c6d48d4289210983cabcdbb9ae7f8fec41ab76e04cce41cf4be"
+      },
+      {
+        "file": "crafter_revision/native_stats.py",
+        "symbol": "SequentialPermutation",
+        "lines": [
+          55,
+          153
+        ],
+        "sha256": "e23b189695fd037c832bce8ee95a5044551c4247d41c1aabc542be228591be56"
+      }
+    ],
+    "primary_sources": [
+      {
+        "title": "AdaStop: adaptive statistical testing for sound comparisons of Deep RL agents",
+        "url": "https://arxiv.org/abs/2306.10882",
+        "locations": "§§3.2,4; equations 7–9; Algorithm 3"
+      }
+    ],
+    "underlying_spec_status_is_preexecution": true,
+    "source_package_id": "3a462fce46c94ff29367ad19d4bdeee781f232af1ca54328d30ba7f4ebf8753f"
+  },
+  {
+    "framework": "F-Oracle",
+    "observed_runs": 1,
+    "conditions": [
+      "native"
+    ],
+    "status_counts": {
+      "pending_prerequisite": 1
+    },
+    "disposition_class": "missing_native_artifact_or_unexecuted_learning",
+    "evaluated_mechanism": "Only the native prerequisite gate was observed. Conditional code samples fuzzy reference-state/action policies, changes rewards during real learning, validates ordered learning traces, computes fuzzy compliance and trend, and compares the resulting policy-level verdicts.",
+    "interface_additions": "Image-block features, compact fuzzy state membership and Crafter categorical intended actions; continuation-origin assets and checksummed learning traces are required by this selected realization.",
+    "omissions_and_limits": "No reward-policy learner, compliance trend assay, learned population or bug-classification effectiveness was executed in the current evidence.",
+    "learning_prerequisite": "Requires actual reward-varied learning or exact compatible saved completed receipts with full ordered epoch traces. Frozen evaluation episodes cannot replace learning history.",
+    "fidelity_assessment": "Conditional implementation exists; native effectiveness unavailable because exact assets were not linked and new learning was disabled.",
+    "charged_physical_executions": 0,
+    "primary_contract_verification_scope": "Primary paper identity/abstract and author repository attribution checked. Detailed pipeline contract here comes from the authenticated historical audit and inspected Crafter code, not a new full author-code audit.",
+    "full_native_equivalence_established": false,
+    "common_eligible_episodes": 0,
+    "common_task_failures": 0,
+    "balanced_common_comparison_eligible": false,
+    "comparison_scope": "Applicability and recorded prerequisite cost only; do not assign zero FR or zero native detection.",
+    "native_output_unit_from_contract": "reward-policy training trial/program",
+    "native_interpretation": "One prerequisite anchor is not ten independent trials. The saved gate does not prove that all source archives or the whole Drive lack recoverable assets.",
+    "native_fault_detection_accuracy": null,
+    "accuracy_unavailable_reason": "Independent truth matched to each native claim/unit is not supplied; activation and behavioral outcomes are separate.",
+    "frozen_parameters": {
+      "convergence_tolerance": 0.01,
+      "evaluation_starts": 10,
+      "intended_policies": 10,
+      "native_evaluation_cap": 100,
+      "oracle_threshold": 0.7,
+      "reference_states": 16,
+      "reward_max": 0.0,
+      "reward_min": -1.0,
+      "state_membership_threshold": 0.1,
+      "window": 5
+    },
+    "source_references": [
+      {
+        "file": "crafter_revision/native.py",
+        "symbol": "_fuzzy_policy",
+        "lines": [
+          266,
+          295
+        ],
+        "sha256": "90192455150a1c6d48d4289210983cabcdbb9ae7f8fec41ab76e04cce41cf4be"
+      },
+      {
+        "file": "crafter_revision/native.py",
+        "symbol": "_learning_epochs",
+        "lines": [
+          298,
+          349
+        ],
+        "sha256": "90192455150a1c6d48d4289210983cabcdbb9ae7f8fec41ab76e04cce41cf4be"
+      },
+      {
+        "file": "crafter_revision/native.py",
+        "symbol": "run_foracle",
+        "lines": [
+          352,
+          403
+        ],
+        "sha256": "90192455150a1c6d48d4289210983cabcdbb9ae7f8fec41ab76e04cce41cf4be"
+      },
+      {
+        "file": "crafter_revision/native_backend.py",
+        "symbol": "fuzzy_reward",
+        "lines": [
+          83,
+          95
+        ],
+        "sha256": "537dd05e8095e214d999b45634e0051a75d627abe29599544a2ca6f4d905d9d4"
+      }
+    ],
+    "primary_sources": [
+      {
+        "title": "Fuzzy Logic Guided Reward Function Variation: An Oracle for Testing Reinforcement Learning Programs",
+        "url": "https://arxiv.org/abs/2406.19812",
+        "locations": "§3.1 equations 3–8; Algorithms 1–3"
+      },
+      {
+        "repository": "https://github.com/QixinWangCpsLab/RL-testing-new",
+        "commit": null,
+        "note": "No pinned native-method author-artifact revision is claimed by this unified table; see the paper/code audit."
+      }
+    ],
+    "underlying_spec_status_is_preexecution": true,
+    "source_package_id": "3a462fce46c94ff29367ad19d4bdeee781f232af1ca54328d30ba7f4ebf8753f"
+  },
+  {
+    "framework": "CUSUM-RL",
+    "observed_runs": 1,
+    "conditions": [
+      "native_stationarity"
+    ],
+    "status_counts": {
+      "unsupported": 1
+    },
+    "disposition_class": "implementation_gap",
+    "evaluated_mechanism": "The H250 implementation explicitly returns unsupported before the retained diagnostic adapter. That adapter constructs image/PCA sieve features and linear FQI/TD-influence multiplier statistics, but assigns episode order to the temporal index.",
+    "interface_additions": "Fixed image/PCA representation and categorical action support would require a justified native statistical state representation.",
+    "omissions_and_limits": "Native within-trajectory time-axis correspondence, Markov sufficiency and state/action support were not validated. No stationarity test was executed.",
+    "learning_prerequisite": "Does not inherently require new Dreamer training. An adequate chronological transition dataset is an additional artifact prerequisite, separate from the adapter defect.",
+    "fidelity_assessment": "Known implementation-contract gap; distinguish it from intrinsic native impossibility and from missing data.",
+    "charged_physical_executions": 0,
+    "primary_contract_verification_scope": "Primary paper identity/abstract checked. The unsupported current temporal-axis/state-support gate is directly in authenticated source; full native-statistical assumptions were not re-proved.",
+    "full_native_equivalence_established": false,
+    "common_eligible_episodes": 0,
+    "common_task_failures": 0,
+    "balanced_common_comparison_eligible": false,
+    "comparison_scope": "Applicability and prerequisite cost only; no native stationarity result or common failure-rate denominator.",
+    "native_output_unit_from_contract": "chronological dataset",
+    "native_interpretation": "One unsupported chronological-dataset anchor. A stationary internal-agent fault is not automatically the environment nonstationarity alternative tested by the native method.",
+    "native_fault_detection_accuracy": null,
+    "accuracy_unavailable_reason": "Independent truth matched to each native claim/unit is not supplied; activation and behavioral outcomes are separate.",
+    "frozen_parameters": {
+      "alpha": 0.05,
+      "basis_components": 4,
+      "bootstrap_samples": 2000,
+      "fqi_max_iterations": 500,
+      "fqi_tolerance": 1e-07,
+      "gamma": 0.99,
+      "markov_state_verified": false,
+      "require_unique_optimum": true,
+      "split_fractions": [
+        0.25,
+        0.5,
+        0.75
+      ],
+      "transition_stride": 1
+    },
+    "source_references": [
+      {
+        "file": "crafter_revision/native.py",
+        "symbol": "run_cusum",
+        "lines": [
+          406,
+          525
+        ],
+        "sha256": "90192455150a1c6d48d4289210983cabcdbb9ae7f8fec41ab76e04cce41cf4be"
+      },
+      {
+        "file": "crafter_revision/native_stats.py",
+        "symbol": "linear_cusum",
+        "lines": [
+          474,
+          575
+        ],
+        "sha256": "e23b189695fd037c832bce8ee95a5044551c4247d41c1aabc542be228591be56"
+      },
+      {
+        "file": "crafter_revision/native_readiness_v2.py",
+        "symbol": "native_readiness_report",
+        "lines": [
+          98,
+          202
+        ],
+        "sha256": "acb818ee9a05e71c528fb81559ca17bd418f4a42a4be735413bfa1ac31f7840f"
+      }
+    ],
+    "primary_sources": [
+      {
+        "title": "Testing Stationarity and Change Point Detection in Reinforcement Learning",
+        "url": "https://arxiv.org/abs/2203.01707",
+        "locations": "§§3.1–3.3; FQI and multiplier influence equations"
+      },
+      {
+        "repository": "https://github.com/limengbinggz/CUSUM-RL",
+        "commit": null,
+        "note": "No pinned native-method author-artifact revision is claimed by this unified table; see the paper/code audit."
+      }
+    ],
+    "underlying_spec_status_is_preexecution": true,
+    "source_package_id": "3a462fce46c94ff29367ad19d4bdeee781f232af1ca54328d30ba7f4ebf8753f"
+  },
+  {
+    "framework": "DLBT",
+    "observed_runs": 40,
+    "conditions": [
+      "clean",
+      "rssm_memory_scale",
+      "rssm_posterior_permute",
+      "sham"
+    ],
+    "status_counts": {
+      "completed": 40
+    },
+    "disposition_class": "executed_bounded_variant_with_conditional_support",
+    "evaluated_mechanism": "IOAlergia/AALpy 2.0.0 learns an MDP from actual calibration traces; finite-horizon reachability controllers attempt low-health, low-food and low-drink targets with at most 150 setup actions. Unsupported transitions stop. Eligible post-target policy trials alternate with clean comparisons, with target-wise repeated Fisher decisions and predeclared target budgets.",
+    "interface_additions": "Crafter semantic state bins, raw health/clock handover gates, a bounded finite-horizon controller, complete Bellman-row/controller verification and explicit no-fallback behavior.",
+    "omissions_and_limits": "No unrestricted exact-state native DLBT claim; coarse observation/clock abstraction is not a verified Markov model or calibrated physical reachability probability. Setup misses are excluded from subject-test denominators. Unadjusted repeated Fisher looks are not confirmatory study p-values.",
+    "learning_prerequisite": "Tester MDP fitting only from saved calibration data; no subject retraining.",
+    "fidelity_assessment": "Executed corrected bounded setup variant with sharply limited target support.",
+    "charged_physical_executions": 19920,
+    "primary_contract_verification_scope": "Five saved DLBT/AALpy primary author files locally rehashed against pinned-source receipts; controller, sampling and learning source reviewed. Web repository open unavailable; no new remote commit resolution or full method-equivalence proof.",
+    "full_native_equivalence_established": false,
+    "common_eligible_episodes": 431,
+    "common_task_failures": 429,
+    "balanced_common_comparison_eligible": false,
+    "comparison_scope": "Report separate target/subject-role outcomes and setup yield; 431 common-eligible tested-subject endpoints exist only for memory scaling, so exclude from the six balanced all-condition common-FR rankings.",
+    "native_output_unit_from_contract": "attempted_setup_and_policy_suffix",
+    "native_interpretation": "19,920 setup attempts; 891 binary post-target safety outcomes across both arms (885 failures, 6 passes); 19,029 ineligible attempts. 431 tested-subject common endpoints have 429 common failures. The 105 Fisher looks are repeated dependent looks; 120 target-stop records include targets without usable comparisons. No native efficacy claim follows from a completed run label.",
+    "native_fault_detection_accuracy": null,
+    "accuracy_unavailable_reason": "Independent truth matched to each native claim/unit is not supplied; activation and behavioral outcomes are separate.",
+    "frozen_parameters": {
+      "aalpy_version": "2.0.0",
+      "alpha": 0.05,
+      "comparison_subject": "clean",
+      "controller_version": "crafter_dlbt_finite_horizon_v2",
+      "epsilon": 0.05,
+      "fallback_policy": "stop",
+      "max_runs_per_target": null,
+      "setup_steps": 150,
+      "targets": [
+        "low_health",
+        "low_food",
+        "low_drink"
+      ]
+    },
+    "source_references": [
+      {
+        "file": "crafter_revision/search_models.py",
+        "symbol": "_learn_dlbt",
+        "lines": [
+          569,
+          588
+        ],
+        "sha256": "bbd81a990a8b0567723c809470fbb9913883e2f38af0af205ccab3076c9773b0"
+      },
+      {
+        "file": "crafter_revision/search_models.py",
+        "symbol": "reachability_controller",
+        "lines": [
+          334,
+          378
+        ],
+        "sha256": "bbd81a990a8b0567723c809470fbb9913883e2f38af0af205ccab3076c9773b0"
+      },
+      {
+        "file": "crafter_revision/search_models.py",
+        "symbol": "run_dlbt",
+        "lines": [
+          591,
+          677
+        ],
+        "sha256": "bbd81a990a8b0567723c809470fbb9913883e2f38af0af205ccab3076c9773b0"
+      },
+      {
+        "file": "crafter_revision/runtime.py",
+        "symbol": "RuntimeContext.evaluate",
+        "lines": [
+          220,
+          361
+        ],
+        "sha256": "cd2155e386a55b5cd96553a1395e39c655fa963612c7b26d1155a248d523b8f0"
+      }
+    ],
+    "primary_sources": [
+      {
+        "title": "Differential Safety Testing of Deep RL Agents Enabled by Automata Learning",
+        "locations": "Supplied DLBT.pdf, §§4.1–4.5, Algorithms 1–2",
+        "url": "https://github.com/mtappler/dlbt-smb-rl",
+        "doi": null
+      },
+      {
+        "repository": "https://github.com/mtappler/dlbt-smb-rl",
+        "commit": "7d1a01aa72fed46d83d7ce4d655e1e551b3951c4",
+        "release": null,
+        "note": null
+      },
+      {
+        "repository": "https://github.com/DES-Lab/AALpy",
+        "commit": "da5612c31c0c40a62eb371e0997e3b26f71bdbe0",
+        "release": "2.0.0",
+        "note": "Actual run_Alergia(..., automaton_type=\"mdp\") implementation dependency."
+      }
+    ],
+    "underlying_spec_status_is_preexecution": true,
+    "source_package_id": "3a462fce46c94ff29367ad19d4bdeee781f232af1ca54328d30ba7f4ebf8753f"
+  },
+  {
+    "framework": "QD-Testing",
+    "observed_runs": 40,
+    "conditions": [
+      "clean",
+      "rssm_memory_scale",
+      "rssm_posterior_permute",
+      "sham"
+    ],
+    "status_counts": {
+      "budget_exhausted": 40
+    },
+    "disposition_class": "executed_declared_variant",
+    "evaluated_mechanism": "MAP-Elites archive over terminal health and achievement bins; authentic reset seed and bounded action-prefix mutations; uniform occupied-cell parent selection; replace an incumbent when policy-suffix return is lower. Fifty initialization executions, 10 by 11 descriptor bins.",
+    "interface_additions": "Crafter seed/prefix input codec, two task-specific behavior descriptors, negative return as quality, and death as the native crash label.",
+    "omissions_and_limits": "Descriptor bins measure observable behavior diversity, not distinct underlying defects; no universal reachable-state coverage denominator or literal reproduction of every author benchmark.",
+    "learning_prerequisite": "No subject training or learned tester model; adaptive archive state only.",
+    "fidelity_assessment": "Executed paper-based independent task adaptation with declared representation and oracle.",
+    "charged_physical_executions": 20000,
+    "primary_contract_verification_scope": "Author repository/primary publication identity checked; evaluated MAP-Elites implementation inspected. No newly pinned full author-code diff or complete optimizer-variant equivalence audit.",
+    "full_native_equivalence_established": false,
+    "common_eligible_episodes": 19999,
+    "common_task_failures": 15732,
+    "balanced_common_comparison_eligible": true,
+    "comparison_scope": "Eligible for common-task failure and discovery curves at matched physical budgets; native episode crash outcomes retained separately. Independent unit is tester repetition, not every adaptive case.",
+    "native_output_unit_from_contract": "executed_candidate",
+    "native_interpretation": "15,730 native crash positives among 19,999 binary episode records. Common failure also includes horizon-bounded no-achievement, so its numerator differs.",
+    "native_fault_detection_accuracy": null,
+    "accuracy_unavailable_reason": "Independent truth matched to each native claim/unit is not supplied; activation and behavioral outcomes are separate.",
+    "frozen_parameters": {
+      "descriptor_bins": [
+        10,
+        11
+      ],
+      "initialization_executions": 50
+    },
+    "source_references": [
+      {
+        "file": "crafter_revision/search_basic.py",
+        "symbol": "run_qd",
+        "lines": [
+          109,
+          135
+        ],
+        "sha256": "697661e323f69393b9cd10fb14a3a44570426914c9722a95a3fb4430632aaef4"
+      },
+      {
+        "file": "crafter_revision/_search_common.py",
+        "symbol": "mutate_case",
+        "lines": [
+          52,
+          71
+        ],
+        "sha256": "ef967030b14964317edd02929b342e2373d50952a2690420784a81ae06a6ab5f"
+      }
+    ],
+    "primary_sources": [
+      {
+        "title": "Testing for Fault Diversity in Reinforcement Learning",
+        "locations": "Supplied QD.pdf, §§3–5, Algorithm 1",
+        "url": "https://doi.org/10.1145/3644032.3644458",
+        "doi": "10.1145/3644032.3644458"
+      },
+      {
+        "repository": "https://github.com/QuentinMaz/QD_Based_Testing_RL",
+        "commit": null,
+        "release": null,
+        "note": "Paper-based independent implementation. An author repository commit was not recorded in the available source audit; no pin is invented."
+      }
+    ],
+    "underlying_spec_status_is_preexecution": true,
+    "source_package_id": "3a462fce46c94ff29367ad19d4bdeee781f232af1ca54328d30ba7f4ebf8753f"
+  },
+  {
+    "framework": "STARLA",
+    "observed_runs": 40,
+    "conditions": [
+      "clean",
+      "rssm_memory_scale",
+      "rssm_posterior_permute",
+      "sham"
+    ],
+    "status_counts": {
+      "scientifically_inapplicable": 40
+    },
+    "disposition_class": "unsupported_contract_in_evaluated_profile",
+    "evaluated_mechanism": "The actual gate rejected the selected Dreamer interface before search. Conditional code would use all-action Q-value abstraction, a random-forest failure predictor and multiobjective evolutionary search.",
+    "interface_additions": "Only categorical action-history candidates and a potential Q-vector capability contract are defined; no Q vector is fabricated.",
+    "omissions_and_limits": "Dreamer acting exposes categorical actor probabilities and scalar value, not the required action-value vector. Actor logits/probabilities were not substituted. No STARLA search or native failure population was executed.",
+    "learning_prerequisite": "Conditional tester predictor fitting would be needed; obtaining a newly trained Q head would be a new adaptation outside the evaluated profile.",
+    "fidelity_assessment": "Unsupported source contract in this evaluated subject interface; not a claim of impossibility for all MBRL agents.",
+    "charged_physical_executions": 0,
+    "primary_contract_verification_scope": "Author repository identity checked; current all-action-Q capability gate inspected. Detailed source contract relies on the authenticated recorded audit; no newly executed native search or full author-code equivalence check.",
+    "full_native_equivalence_established": false,
+    "common_eligible_episodes": 0,
+    "common_task_failures": 0,
+    "balanced_common_comparison_eligible": false,
+    "comparison_scope": "Applicability only; no zero efficacy or FR entry.",
+    "native_output_unit_from_contract": "replayed_episode_candidate",
+    "native_interpretation": "Forty gated slots are 40 records of the same interface limitation, not 40 negative experimental trials.",
+    "native_fault_detection_accuracy": null,
+    "accuracy_unavailable_reason": "Independent truth matched to each native claim/unit is not supplied; activation and behavioral outcomes are separate.",
+    "frozen_parameters": {
+      "abstraction_width": 0.5,
+      "crossover_probability": 0.75,
+      "initialization_executions": 50,
+      "mutation_probability": 0.1,
+      "population_size": 30,
+      "trees": 100
+    },
+    "source_references": [
+      {
+        "file": "crafter_revision/search_models.py",
+        "symbol": "_q_buckets",
+        "lines": [
+          681,
+          687
+        ],
+        "sha256": "bbd81a990a8b0567723c809470fbb9913883e2f38af0af205ccab3076c9773b0"
+      },
+      {
+        "file": "crafter_revision/search_models.py",
+        "symbol": "run_starla",
+        "lines": [
+          728,
+          789
+        ],
+        "sha256": "bbd81a990a8b0567723c809470fbb9913883e2f38af0af205ccab3076c9773b0"
+      },
+      {
+        "file": "crafter_revision/dreamer.py",
+        "symbol": "DreamerSubject",
+        "lines": [
+          296,
+          693
+        ],
+        "sha256": "9647ae182ac095d797d7185761de3f4819b4f5ca270a16cae67f3c395be637de"
+      }
+    ],
+    "primary_sources": [
+      {
+        "title": "A Search-Based Testing Approach for Deep Reinforcement Learning Agents",
+        "locations": "Supplied STARLA.pdf, §§IV.C–IV.F",
+        "url": "https://doi.org/10.1109/TSE.2023.3269804",
+        "doi": "10.1109/TSE.2023.3269804"
+      },
+      {
+        "repository": "https://github.com/amirhosseinzlf/STARLA",
+        "commit": "cb6de453e9301647b9ecd61956ea21f4c1d3079c",
+        "release": null,
+        "note": null
+      }
+    ],
+    "underlying_spec_status_is_preexecution": true,
+    "source_package_id": "3a462fce46c94ff29367ad19d4bdeee781f232af1ca54328d30ba7f4ebf8753f"
+  },
+  {
+    "framework": "Indago",
+    "observed_runs": 40,
+    "conditions": [
+      "clean",
+      "rssm_memory_scale",
+      "rssm_posterior_permute",
+      "sham"
+    ],
+    "status_counts": {
+      "pending_prerequisite": 40
+    },
+    "disposition_class": "missing_native_history",
+    "evaluated_mechanism": "The actual runs stopped at the genuine-learning-history prerequisite. Conditional code discards an early chronology fraction, requires both outcome classes, forms configuration-grouped train/validation splits, fits a weighted neural failure predictor, then performs saliency-guided hill climbing.",
+    "interface_additions": "One-hot categorical prefix/world-seed features, grouped split identity and recorded true history labels; bounded 100-epoch predictor and 25-step/10-neighbor search settings.",
+    "omissions_and_limits": "No eligible learning-history dataset, trained failure predictor or native generated test campaign was established. Frozen calibration traces were not relabeled as subject learning.",
+    "learning_prerequisite": "Requires authentic identified learning histories; a verified saved history can satisfy this without retraining the subject. Predictor fitting alone is tester training.",
+    "fidelity_assessment": "Conditionally implemented but native prerequisite not met by supplied linked history.",
+    "charged_physical_executions": 0,
+    "primary_contract_verification_scope": "Author repository training/classifier workflow instructions checked and conditional Crafter predictor code inspected. No new full historical source-tree comparison or native predictor validation.",
+    "full_native_equivalence_established": false,
+    "common_eligible_episodes": 0,
+    "common_task_failures": 0,
+    "balanced_common_comparison_eligible": false,
+    "comparison_scope": "Applicability and recorded prerequisite cost only; unavailable rather than zero FR.",
+    "native_output_unit_from_contract": "selected_configuration",
+    "native_interpretation": "Forty pending slots, zero charged subject executions; chronology, true labels, configuration identity and independent split constraints remain material.",
+    "native_fault_detection_accuracy": null,
+    "accuracy_unavailable_reason": "Independent truth matched to each native claim/unit is not supplied; activation and behavioral outcomes are separate.",
+    "frozen_parameters": {
+      "batch_size": 64,
+      "epochs": 100,
+      "hc_steps": 25,
+      "hidden": 32,
+      "history_discard_fraction": 0.3,
+      "learning_rate": 0.0003,
+      "neighbors": 10
+    },
+    "source_references": [
+      {
+        "file": "crafter_revision/search_models.py",
+        "symbol": "run_indago",
+        "lines": [
+          32,
+          97
+        ],
+        "sha256": "bbd81a990a8b0567723c809470fbb9913883e2f38af0af205ccab3076c9773b0"
+      },
+      {
+        "file": "crafter_revision/search_models.py",
+        "symbol": "_mlp",
+        "lines": [
+          10,
+          16
+        ],
+        "sha256": "bbd81a990a8b0567723c809470fbb9913883e2f38af0af205ccab3076c9773b0"
+      },
+      {
+        "file": "crafter_revision/search_models.py",
+        "symbol": "_group_split",
+        "lines": [
+          18,
+          30
+        ],
+        "sha256": "bbd81a990a8b0567723c809470fbb9913883e2f38af0af205ccab3076c9773b0"
+      }
+    ],
+    "primary_sources": [
+      {
+        "title": "Testing of Deep Reinforcement Learning Agents with Surrogate Models",
+        "locations": "Supplied indago.pdf, §§4.1–4.3, Algorithm 1",
+        "url": "https://doi.org/10.1145/3631970",
+        "doi": "10.1145/3631970"
+      },
+      {
+        "repository": "https://github.com/matteobiagiola/drl-testing-experiments",
+        "commit": "887bca5f26241dbe60cc10f7883fd46fa5d289a0",
+        "release": null,
+        "note": null
+      }
+    ],
+    "underlying_spec_status_is_preexecution": true,
+    "source_package_id": "3a462fce46c94ff29367ad19d4bdeee781f232af1ca54328d30ba7f4ebf8753f"
+  },
+  {
+    "framework": "AlphaTest",
+    "observed_runs": 1,
+    "conditions": [
+      "native"
+    ],
+    "status_counts": {
+      "inconclusive": 1
+    },
+    "disposition_class": "measured_native_precondition_failed",
+    "evaluated_mechanism": "Ten real baseline evaluations were executed; success rate 0.4 failed the frozen 0.8 baseline requirement. Conditional adaptation, exponential multiplier search, binary frontier refinement and regression checks were not reached.",
+    "interface_additions": "Declared control-reliability/action-dropout and reward-scale environment rectangle; bounded continuation trials; no unproved dominance shortcut.",
+    "omissions_and_limits": "No adapted agents, plasticity frontier, adaptation/regression population or interpolation-based effectiveness conclusion. Baseline failure is not evidence that the framework itself cannot work.",
+    "learning_prerequisite": "Would require real continuation learning or exact saved adaptation receipts after the initial baseline precondition; authenticated learner/replay inputs apply to this chosen origin.",
+    "fidelity_assessment": "A genuine native precondition was measured and failed; main pipeline remains inconclusive.",
+    "charged_physical_executions": 10,
+    "primary_contract_verification_scope": "Author repository identity checked; actual baseline index and conditional adaptation code inspected. No adaptation experiment or full new author-code comparison.",
+    "full_native_equivalence_established": false,
+    "common_eligible_episodes": 0,
+    "common_task_failures": 0,
+    "balanced_common_comparison_eligible": false,
+    "comparison_scope": "Report baseline precondition and 10-execution cost; no AlphaTest native effectiveness or common-FR ranking.",
+    "native_output_unit_from_contract": "continuation trial and frontier",
+    "native_interpretation": "One execution anchor, not ten independent tester repetitions. The baseline had 10 eligible native evaluations, mean return 12.31 and success rate 0.4.",
+    "native_fault_detection_accuracy": null,
+    "accuracy_unavailable_reason": "Independent truth matched to each native claim/unit is not supplied; activation and behavioral outcomes are separate.",
+    "frozen_parameters": {
+      "adaptation_restarts": 3,
+      "adaptation_success_threshold": 0.8,
+      "environment_wrapper_profile": "executed_action_dropout_and_reward_scaling",
+      "evaluation_starts": 10,
+      "frontier_epsilon": 0.05,
+      "grid_size": 30,
+      "initial": [
+        1.0,
+        1.0
+      ],
+      "lower": [
+        0.5,
+        1.0
+      ],
+      "max_binary_iterations": 16,
+      "max_search_points": 12,
+      "multiplier_evaluation_starts": 10,
+      "native_evaluation_cap": 1000,
+      "parameter_names": [
+        "control_reliability",
+        "reward_scale"
+      ],
+      "regression_success_threshold": 0.8,
+      "upper": [
+        1.0,
+        2.0
+      ],
+      "use_dominance": false
+    },
+    "source_references": [
+      {
+        "file": "crafter_revision/native.py",
+        "symbol": "run_alphatest",
+        "lines": [
+          624,
+          775
+        ],
+        "sha256": "90192455150a1c6d48d4289210983cabcdbb9ae7f8fec41ab76e04cce41cf4be"
+      },
+      {
+        "file": "crafter_revision/native.py",
+        "symbol": "_environment",
+        "lines": [
+          568,
+          573
+        ],
+        "sha256": "90192455150a1c6d48d4289210983cabcdbb9ae7f8fec41ab76e04cce41cf4be"
+      },
+      {
+        "file": "crafter_revision/native_backend.py",
+        "symbol": "NativeEnvironment",
+        "lines": [
+          151,
+          197
+        ],
+        "sha256": "537dd05e8095e214d999b45634e0051a75d627abe29599544a2ca6f4d905d9d4"
+      }
+    ],
+    "primary_sources": [
+      {
+        "title": "Testing the Plasticity of Reinforcement Learning Based Systems",
+        "url": "https://doi.org/10.1145/3511701",
+        "locations": "Algorithms 1–4; §3.4"
+      },
+      {
+        "repository": "https://github.com/testingautomated-usi/rl-plasticity-experiments",
+        "commit": null,
+        "note": "No pinned native-method author-artifact revision is claimed by this unified table; see the paper/code audit."
+      }
+    ],
+    "underlying_spec_status_is_preexecution": true,
+    "source_package_id": "3a462fce46c94ff29367ad19d4bdeee781f232af1ca54328d30ba7f4ebf8753f"
+  },
+  {
+    "framework": "NR-RL",
+    "observed_runs": 40,
+    "conditions": [
+      "clean",
+      "rssm_memory_scale",
+      "rssm_posterior_permute",
+      "sham"
+    ],
+    "status_counts": {
+      "budget_exhausted": 40
+    },
+    "disposition_class": "executed_operator_subset",
+    "evaluated_mechanism": "Matched control/attack observation pairs using nine heuristic perturbation combinations and capability-gated FGSM/PGD; epsilons 0.025, 0.05 and 0.1, PGD 25 steps. Pair alarm is a negative observed policy-return difference.",
+    "interface_additions": "Image normalization and a differentiable floating observation relaxation for the recurrent categorical policy, preserving matched initial case/history and initial RNG.",
+    "omissions_and_limits": "Continuous additive/MAS action-channel operators are excluded for discrete categorical action IDs. Initial pairing does not guarantee coupled exogenous randomness after trajectories branch. A single observed return decrease is not a population-level robustness or fault-detection proof.",
+    "learning_prerequisite": "No subject learning; white-box derivatives use the saved fixed actor.",
+    "fidelity_assessment": "Executed observation-channel subset with declared image/recurrent-policy adaptation.",
+    "charged_physical_executions": 20000,
+    "primary_contract_verification_scope": "Primary article identity, observation/action attack scope and author-code attribution checked; evaluated attack variants and saved metadata inspected. Direct repository open unavailable; no full revalidation of every source attack formula.",
+    "full_native_equivalence_established": false,
+    "common_eligible_episodes": 20000,
+    "common_task_failures": 16088,
+    "balanced_common_comparison_eligible": true,
+    "comparison_scope": "Common endpoints are available, with both physical members of each pair charged; use pair-native metrics and run-level uncertainty rather than treating pairs as independent agent trainings.",
+    "native_output_unit_from_contract": "matched_attack_control_pair",
+    "native_interpretation": "5,237 of 10,000 attack/control pairs had reduced observed return. Zero baseline return leaves relative-change ratios undefined, not zero.",
+    "native_fault_detection_accuracy": null,
+    "accuracy_unavailable_reason": "Independent truth matched to each native claim/unit is not supplied; activation and behavioral outcomes are separate.",
+    "frozen_parameters": {
+      "epsilon": [
+        0.025,
+        0.05,
+        0.1
+      ],
+      "gradient_methods": [
+        "fgsm",
+        "pgd"
+      ],
+      "pgd_steps": 25
+    },
+    "source_references": [
+      {
+        "file": "crafter_revision/search_oracles.py",
+        "symbol": "run_nr",
+        "lines": [
+          36,
+          71
+        ],
+        "sha256": "db149a7f113fb9bfbb182a1d909c12be03a011c51c4737387731ac5c18645a64"
+      },
+      {
+        "file": "crafter_revision/dreamer.py",
+        "symbol": "DreamerSubject",
+        "lines": [
+          296,
+          693
+        ],
+        "sha256": "9647ae182ac095d797d7185761de3f4819b4f5ca270a16cae67f3c395be637de"
+      }
+    ],
+    "primary_sources": [
+      {
+        "title": "A study of natural robustness of deep reinforcement learning algorithms towards adversarial perturbations",
+        "locations": "AI Open 5(2024),126–141, §3.2 and Figure 1; supplied NR_RL.pdf",
+        "url": "https://doi.org/10.1016/j.aiopen.2024.08.005",
+        "doi": "10.1016/j.aiopen.2024.08.005"
+      },
+      {
+        "repository": "https://github.com/super864/Natural-Robustness-RL",
+        "commit": "e97351595ce3bb324cec4a21d9156ea93ba18184",
+        "release": null,
+        "note": null
+      }
+    ],
+    "underlying_spec_status_is_preexecution": true,
+    "source_package_id": "3a462fce46c94ff29367ad19d4bdeee781f232af1ca54328d30ba7f4ebf8753f"
+  },
+  {
+    "framework": "SBF",
+    "observed_runs": 40,
+    "conditions": [
+      "clean",
+      "rssm_memory_scale",
+      "rssm_posterior_permute",
+      "sham"
+    ],
+    "status_counts": {
+      "budget_exhausted": 36,
+      "inconclusive": 4
+    },
+    "disposition_class": "executed_bounded_search_with_inconclusive_runs",
+    "evaluated_mechanism": "Bounded actual-action DFS finds a successful reference prefix; sampled boundary probes and safety/interval suites follow; action-sequence fuzzing uses coverage, positive reward and negative reward terms. Performance alarms compare a policy execution with a successful reference replay.",
+    "interface_additions": "Authentic reachable action prefixes and physical state/history fingerprints; goal is at least one achievement; declared finite DFS and fuzz budgets; each native comparison charges both physical executions.",
+    "omissions_and_limits": "Bounded DFS failure is not proof of an unreachable goal or bad state. Sampled stochastic witnesses are not universal transition statements. Short goal/termination monitors and setup/reference roles do not supply the common H250 subject endpoint.",
+    "learning_prerequisite": "No subject retraining or surrogate model; adaptive search/reference construction only.",
+    "fidelity_assessment": "Executed bounded paper-based action-sequence adaptation, with four inconclusive DFS runs.",
+    "charged_physical_executions": 18384,
+    "primary_contract_verification_scope": "Official primary proceedings/search record checked; current bounded DFS/reference/safety/fuzz code inspected. Full PDF web open unavailable; detailed contract uses authenticated historical audit, not a new exhaustive author implementation comparison.",
+    "full_native_equivalence_established": false,
+    "common_eligible_episodes": 0,
+    "common_task_failures": 0,
+    "balanced_common_comparison_eligible": false,
+    "comparison_scope": "Native reference/policy and boundary-witness units only; no common-FR denominator despite substantial physical execution.",
+    "native_output_unit_from_contract": "native_transition_and_policy_test",
+    "native_interpretation": "36 budget-exhausted runs and 4 inconclusive runs; 82 of 5,990 reference/policy comparisons alarmed, and 0 of 2,132 boundary probes reported a witness. These are separate native questions.",
+    "native_fault_detection_accuracy": null,
+    "accuracy_unavailable_reason": "Independent truth matched to each native claim/unit is not supplied; activation and behavioral outcomes are separate.",
+    "frozen_parameters": {
+      "boundary_executions": 60,
+      "coverage_weight": 2.0,
+      "crossover_probability": 0.25,
+      "dfs_executions": 100,
+      "fuzz_executions": 60,
+      "fuzz_population": 12,
+      "goal_achievements": 1,
+      "interval": 1,
+      "max_mutation_operations": 100,
+      "mutation_effect_size": 5,
+      "mutation_stop_probability": 0.2,
+      "native_setup_max_steps": null,
+      "negative_reward_weight": 1.0,
+      "performance_prefix_step": 5,
+      "positive_reward_weight": 1.5,
+      "safety_executions": 80,
+      "transition_repetitions": 1
+    },
+    "source_references": [
+      {
+        "file": "crafter_revision/search_oracles.py",
+        "symbol": "run_sbf",
+        "lines": [
+          189,
+          297
+        ],
+        "sha256": "db149a7f113fb9bfbb182a1d909c12be03a011c51c4737387731ac5c18645a64"
+      },
+      {
+        "file": "crafter_revision/search_oracles.py",
+        "symbol": "_sbf_monitor",
+        "lines": [
+          139,
+          149
+        ],
+        "sha256": "db149a7f113fb9bfbb182a1d909c12be03a011c51c4737387731ac5c18645a64"
+      }
+    ],
+    "primary_sources": [
+      {
+        "title": "Search-Based Testing of Reinforcement Learning",
+        "locations": "Supplied SBF.pdf, §§3–6, Algorithms 1–3, full version appendix",
+        "url": "https://doi.org/10.24963/ijcai.2022/72",
+        "doi": "10.24963/ijcai.2022/72"
+      },
+      {
+        "repository": null,
+        "commit": null,
+        "release": null,
+        "note": "Paper-based independent implementation. No corresponding author artifact URL/commit was established in the supplied source audit."
+      }
+    ],
+    "underlying_spec_status_is_preexecution": true,
+    "source_package_id": "3a462fce46c94ff29367ad19d4bdeee781f232af1ca54328d30ba7f4ebf8753f"
+  },
+  {
+    "framework": "MDPFuzz",
+    "observed_runs": 40,
+    "conditions": [
+      "clean",
+      "rssm_memory_scale",
+      "rssm_posterior_permute",
+      "sham"
+    ],
+    "status_counts": {
+      "budget_exhausted": 40
+    },
+    "disposition_class": "executed_declared_variant",
+    "evaluated_mechanism": "Online marginal/joint Gaussian-mixture trajectory coverage, sensitivity-weighted corpus selection, lower-return or low-coverage mutation admission, and real sensitivity probes. Version mdpfuzz_initial_admission_v2 retains valid initialization cases after probes even when their policy rollout crashes; later crashing mutations are recorded but not admitted.",
+    "interface_additions": "Eight semantic trajectory descriptors and reset-seed/categorical-prefix mutations; input distance is a declared codec distance, not a physical-state metric. Lifecycle-changing identities refuse legacy resume.",
+    "omissions_and_limits": "Descriptor density is not complete Markov-state occupancy. Sensitivity probe records are numeric metrics, not additional binary crash verdicts. This is a task adaptation of the stated replication mechanism.",
+    "learning_prerequisite": "Online tester mixture fitting and corpus adaptation; no subject learning.",
+    "fidelity_assessment": "Executed corrected corpus-lifecycle adaptation tied to authenticated source.",
+    "charged_physical_executions": 20000,
+    "primary_contract_verification_scope": "Primary replication repository identity checked and saved pinned mdpfuzz/pool author files rehashed; initial versus later corpus-admission source inspected. No full state-density equivalence proof for the Crafter representation.",
+    "full_native_equivalence_established": false,
+    "common_eligible_episodes": 20000,
+    "common_task_failures": 16448,
+    "balanced_common_comparison_eligible": true,
+    "comparison_scope": "Common endpoints available; charge initialization and sensitivity probes. Native crash denominator excludes numeric probe-only decisions.",
+    "native_output_unit_from_contract": "charged_execution",
+    "native_interpretation": "14,912 crash positives among 18,020 binary generated-case records; 1,980 sensitivity records are nonbinary metrics, not missing crash tests. Common failures are 16,448 of 20,000 physical eligible episodes.",
+    "native_fault_detection_accuracy": null,
+    "accuracy_unavailable_reason": "Independent truth matched to each native claim/unit is not supplied; activation and behavioral outcomes are separate.",
+    "frozen_parameters": {
+      "components": 10,
+      "covariance_floor": 0.001,
+      "gamma": 0.01,
+      "initialization_executions": 60,
+      "tau": 0.01
+    },
+    "source_references": [
+      {
+        "file": "crafter_revision/search_basic.py",
+        "symbol": "run_mdpfuzz",
+        "lines": [
+          146,
+          206
+        ],
+        "sha256": "697661e323f69393b9cd10fb14a3a44570426914c9722a95a3fb4430632aaef4"
+      },
+      {
+        "file": "crafter_revision/search_basic.py",
+        "symbol": "OnlineGaussianMixture",
+        "lines": [
+          13,
+          92
+        ],
+        "sha256": "697661e323f69393b9cd10fb14a3a44570426914c9722a95a3fb4430632aaef4"
+      },
+      {
+        "file": "crafter_revision/search_basic.py",
+        "symbol": "sequence_log_density",
+        "lines": [
+          95,
+          106
+        ],
+        "sha256": "697661e323f69393b9cd10fb14a3a44570426914c9722a95a3fb4430632aaef4"
+      }
+    ],
+    "primary_sources": [
+      {
+        "title": "MDPFuzz: Testing Models Solving Markov Decision Processes",
+        "locations": "Original ISSTA 2022 Algorithms 1–3 and detailed Algorithms 4–5",
+        "url": "https://doi.org/10.1145/3533767.3534388",
+        "doi": "10.1145/3533767.3534388"
+      },
+      {
+        "title": "Policy Testing with MDPFuzz (Replicability Study)",
+        "locations": "Supplied MDPFuzz(2).pdf, §§2.2,4,5",
+        "url": "https://doi.org/10.1145/3650212.3680382",
+        "doi": "10.1145/3650212.3680382"
+      },
+      {
+        "repository": "https://github.com/QuentinMaz/MDPFuzz_Replication",
+        "commit": "68d717101b3a055f513cee309cb8c2290c4e7d03",
+        "release": null,
+        "note": null
+      }
+    ],
+    "underlying_spec_status_is_preexecution": true,
+    "source_package_id": "3a462fce46c94ff29367ad19d4bdeee781f232af1ca54328d30ba7f4ebf8753f"
+  },
+  {
+    "framework": "pi-Fuzz",
+    "observed_runs": 40,
+    "conditions": [
+      "clean",
+      "rssm_memory_scale",
+      "rssm_posterior_permute",
+      "sham"
+    ],
+    "status_counts": {
+      "scientifically_inapplicable": 40
+    },
+    "disposition_class": "unsupported_contract_in_evaluated_profile",
+    "evaluated_mechanism": "The actual runs stopped because no verified nontrivial success-preserving relaxation was supplied. Conditional reachable-walk pool, diversity and relaxation-oracle code was not executed.",
+    "interface_additions": "A complete state/history and matched environment-randomness relaxation interface is required; arbitrary inventory, pixel and prefix mutations are not declared relaxations.",
+    "omissions_and_limits": "No source-justified relaxation proof, native oracle pairs or policy-fault outcomes. The missing relation is not a theorem that no Crafter relaxation can exist.",
+    "learning_prerequisite": "No inherent subject retraining; task-specific relation justification is the unresolved requirement.",
+    "fidelity_assessment": "Unsupported relation contract in the evaluated profile, distinct from an intrinsic framework limitation.",
+    "charged_physical_executions": 0,
+    "primary_contract_verification_scope": "Author repository identity checked and current unproved-relaxation gate inspected. No new Crafter relaxation proof or complete re-derivation of the native theorem.",
+    "full_native_equivalence_established": false,
+    "common_eligible_episodes": 0,
+    "common_task_failures": 0,
+    "balanced_common_comparison_eligible": false,
+    "comparison_scope": "Applicability only; no zero native violation or common FR.",
+    "native_output_unit_from_contract": "relaxation_pair",
+    "native_interpretation": "Forty gated slots and zero physical executions. A wrapper/proxy cannot be counted as native simply because it produces a perturbed input.",
+    "native_fault_detection_accuracy": null,
+    "accuracy_unavailable_reason": "Independent truth matched to each native claim/unit is not supplied; activation and behavioral outcomes are separate.",
+    "frozen_parameters": {
+      "distance_threshold": 0.25,
+      "oracle_trials": 5,
+      "pool_executions": 60,
+      "walk_length": 5
+    },
+    "source_references": [
+      {
+        "file": "crafter_revision/search_oracles.py",
+        "symbol": "run_pi_fuzz",
+        "lines": [
+          300,
+          350
+        ],
+        "sha256": "db149a7f113fb9bfbb182a1d909c12be03a011c51c4737387731ac5c18645a64"
+      }
+    ],
+    "primary_sources": [
+      {
+        "title": "Metamorphic Relations via Relaxations: An Approach to Obtain Oracles for Action-Policy Testing",
+        "locations": "Supplied pi-fuzz.pdf, §§3,6–7, Algorithms 1–2",
+        "url": "https://doi.org/10.1145/3533767.3534392",
+        "doi": "10.1145/3533767.3534392"
+      },
+      {
+        "repository": "https://github.com/Practical-Formal-Methods/pi-fuzz",
+        "commit": "89f597862e9a23fbee18bbcb62d90fbb78310559",
+        "release": null,
+        "note": null
+      }
+    ],
+    "underlying_spec_status_is_preexecution": true,
+    "source_package_id": "3a462fce46c94ff29367ad19d4bdeee781f232af1ca54328d30ba7f4ebf8753f"
+  },
+  {
+    "framework": "GMBT",
+    "observed_runs": 40,
+    "conditions": [
+      "clean",
+      "rssm_memory_scale",
+      "rssm_posterior_permute",
+      "sham"
+    ],
+    "status_counts": {
+      "budget_exhausted": 40
+    },
+    "disposition_class": "executed_corrected_variant",
+    "evaluated_mechanism": "A posterior-mean diffusion generator with a connected score-function novelty correction. Saved sampled reverse paths are fixed, but Gaussian log probabilities are rebuilt through self.mean(path[index], k), which depends on generator parameters; cost times log probability is differentiated. Sixty initial executions, 2,000 initial denoising steps, 50 diffusion steps, 50-case tuning intervals, 20 normal refresh cases and 100 tuning denoising steps.",
+    "interface_additions": "Crafter reset-seed/categorical-prefix codec, eight terminal semantic descriptors and novelty visit counts; square-root alpha-bar forward noising; correction and update schedule are explicit adaptations.",
+    "omissions_and_limits": "Not an unchanged reproduction of the released author artifact, not the detached-guidance implementation from another configuration, and not proof of an unbiased full history-dependent novelty gradient. Production gradient diagnostics and generator tensors are outside this audit; recorded native indexes do not reconstruct gradients.",
+    "learning_prerequisite": "Tester generator fitting only; no subject retraining.",
+    "fidelity_assessment": "Executed corrected score-function variant, identified by all current binary decision summaries as paper_objective_score_function_correction. Static connectivity and fixture-test source do not establish every production gradient norm or guidance benefit.",
+    "charged_physical_executions": 20000,
+    "primary_contract_verification_scope": "Current connected parameter path inspected. Prior attached author-source static audit and archive receipt checked; its commit label was not independently remote-resolved. Current repository identity checked; no production optimizer tensors/gradient diagnostics supplied.",
+    "full_native_equivalence_established": false,
+    "common_eligible_episodes": 19998,
+    "common_task_failures": 16432,
+    "balanced_common_comparison_eligible": true,
+    "comparison_scope": "Common endpoints and native episode-crash counts are available under the corrected-variant label. Causal fault-discovery claims remain subject to separate replay validation.",
+    "native_output_unit_from_contract": "charged_execution",
+    "native_interpretation": "16,429 native crash positives among 19,998 binary records; 16,432 common task failures. The source fixture test checks nonzero gradients/parameter changes, but this read-only audit did not execute it and lacks live update diagnostic files.",
+    "native_fault_detection_accuracy": null,
+    "accuracy_unavailable_reason": "Independent truth matched to each native claim/unit is not supplied; activation and behavioral outcomes are separate.",
+    "frozen_parameters": {
+      "diffusion_steps": 50,
+      "initial_fit_steps": 2000,
+      "initialization_executions": 60,
+      "learning_rate": 0.0003,
+      "normal_refresh": 20,
+      "novelty_lambda": 0.1,
+      "terminal_bins": [
+        9,
+        9,
+        9,
+        9,
+        10,
+        10,
+        22,
+        10
+      ],
+      "tune_fit_steps": 100,
+      "tuning_interval": 50
+    },
+    "source_references": [
+      {
+        "file": "crafter_revision/search_models.py",
+        "symbol": "DiffusionGenerator",
+        "lines": [
+          99,
+          152
+        ],
+        "sha256": "bbd81a990a8b0567723c809470fbb9913883e2f38af0af205ccab3076c9773b0"
+      },
+      {
+        "file": "crafter_revision/search_models.py",
+        "symbol": "run_gmbt",
+        "lines": [
+          154,
+          211
+        ],
+        "sha256": "bbd81a990a8b0567723c809470fbb9913883e2f38af0af205ccab3076c9773b0"
+      },
+      {
+        "file": "tests/test_search_methods.py",
+        "symbol": "NeuralTesterTests.test_diffusion_guidance_has_actual_gradient",
+        "lines": [
+          167,
+          174
+        ],
+        "sha256": "e9a6ffae74e5569a958d20047620b211c4ea514fc21d2a51bfd188645456da13"
+      }
+    ],
+    "primary_sources": [
+      {
+        "title": "Generative Model-Based Testing on Decision-Making Policies",
+        "locations": "Supplied GMBT.pdf, §III, Algorithm 1",
+        "url": "https://doi.org/10.1109/ASE56229.2023.00153",
+        "doi": "10.1109/ASE56229.2023.00153"
+      },
+      {
+        "repository": "https://github.com/lizhuo-1994/mdp_testing",
+        "commit": "db3f74fde1f40fe65d9e52f94f041b42ab2debff",
+        "release": null,
+        "note": "Pinned released artifact audited: detached novelty scalar has no generator gradient. This release implements an explicitly labelled corrected paper-objective score-function estimator."
+      }
+    ],
+    "underlying_spec_status_is_preexecution": true,
+    "source_package_id": "3a462fce46c94ff29367ad19d4bdeee781f232af1ca54328d30ba7f4ebf8753f"
+  },
+  {
+    "framework": "CureFuzz",
+    "observed_runs": 40,
+    "conditions": [
+      "clean",
+      "rssm_memory_scale",
+      "rssm_posterior_permute",
+      "sham"
+    ],
+    "status_counts": {
+      "budget_exhausted": 40
+    },
+    "disposition_class": "executed_declared_variant",
+    "evaluated_mechanism": "Sequential random-network-distillation novelty with fixed target and trained predictor; real terminal-state robustness probes; reward/novelty/robustness seed energy. Version curefuzz_paper_lifecycle_v2 retains valid initial cases after probes; later noncrashing mutations are admitted when novel OR lower return than the selected parent.",
+    "interface_additions": "Eight semantic trajectory descriptors, seed/prefix inputs, terminal Euclidean robustness, persisted selected-parent identity and bounded RND model; lifecycle changes require a new scientific identity.",
+    "omissions_and_limits": "No additional robustness admission threshold or corpus expiry. The declared target is the paper lifecycle, not identical benchmark-specific repository heuristics. Semantic novelty is not a count of distinct defects.",
+    "learning_prerequisite": "Actual tester RND fitting; no subject learning.",
+    "fidelity_assessment": "Executed corrected paper-lifecycle task adaptation with genuine RND updates in the implementation; saved outcome counts alone do not measure the benefit of each energy term.",
+    "charged_physical_executions": 20000,
+    "primary_contract_verification_scope": "Author repository identity and saved pinned benchmark author sources rehashed and selected lifecycle differences inspected; current paper-lifecycle/RND code inspected. No claim of identical benchmark artifact reproduction.",
+    "full_native_equivalence_established": false,
+    "common_eligible_episodes": 19999,
+    "common_task_failures": 16535,
+    "balanced_common_comparison_eligible": true,
+    "comparison_scope": "Common endpoints available, including charged initialization/probe cost; native episode crash and numeric robustness outputs remain separate.",
+    "native_output_unit_from_contract": "charged_execution",
+    "native_interpretation": "16,535 native catastrophic-failure positives among 19,999 binary episode records; 1,979 robustness records are numeric metrics rather than missing or negative alarms.",
+    "native_fault_detection_accuracy": null,
+    "accuracy_unavailable_reason": "Independent truth matched to each native claim/unit is not supplied; activation and behavioral outcomes are separate.",
+    "frozen_parameters": {
+      "alpha": 0.1,
+      "beta": 1.0,
+      "gamma": 1.0,
+      "hidden": 64,
+      "initialization_executions": 60,
+      "l2": 0.0001,
+      "learning_rate": 0.0001,
+      "novelty_threshold": 1.0,
+      "output": 64
+    },
+    "source_references": [
+      {
+        "file": "crafter_revision/search_basic.py",
+        "symbol": "run_curefuzz",
+        "lines": [
+          241,
+          301
+        ],
+        "sha256": "697661e323f69393b9cd10fb14a3a44570426914c9722a95a3fb4430632aaef4"
+      },
+      {
+        "file": "crafter_revision/search_basic.py",
+        "symbol": "RND",
+        "lines": [
+          208,
+          234
+        ],
+        "sha256": "697661e323f69393b9cd10fb14a3a44570426914c9722a95a3fb4430632aaef4"
+      },
+      {
+        "file": "crafter_revision/search_basic.py",
+        "symbol": "log_energy",
+        "lines": [
+          236,
+          239
+        ],
+        "sha256": "697661e323f69393b9cd10fb14a3a44570426914c9722a95a3fb4430632aaef4"
+      }
+    ],
+    "primary_sources": [
+      {
+        "title": "Curiosity-Driven Testing for Sequential Decision-Making Process",
+        "locations": "Supplied CureFuzz.pdf, §§3.1–3.4, Algorithms 1–3, Eq.2",
+        "url": "https://doi.org/10.1145/3597503.3639149",
+        "doi": "10.1145/3597503.3639149"
+      },
+      {
+        "repository": "https://github.com/soarsmu/CureFuzz",
+        "commit": "0b9442cea39ceea4519019bc2d5ed27d378c3d0d",
+        "release": null,
+        "note": null
+      }
+    ],
+    "underlying_spec_status_is_preexecution": true,
+    "source_package_id": "3a462fce46c94ff29367ad19d4bdeee781f232af1ca54328d30ba7f4ebf8753f"
+  },
+  {
+    "framework": "RLMutation",
+    "observed_runs": 1,
+    "conditions": [
+      "native"
+    ],
+    "status_counts": {
+      "pending_prerequisite": 1
+    },
+    "disposition_class": "missing_native_artifact_or_unexecuted_learning",
+    "evaluated_mechanism": "Only the exact-asset/new-learning prerequisite gate was observed. Conditional code prepares real original/mutant learning populations, evaluates them on shared baseline cases, constructs boundary environments, and applies source Gaussian-GLM/effect/power criteria with separately labeled paired sensitivity.",
+    "interface_additions": "Selected RN, M, Ra, R, MTS and MSU transition-ingestion mutations act at the learner boundary while preserving clean physical trace truth. Continuation-origin and learning-block identities are explicit; source-phase learning is required.",
+    "omissions_and_limits": "Other native operators and higher-order mutation are outside the frozen selected profile (higher_order=false). No real original/mutant population, boundary suite or killing result is established. Inference-only weight perturbations do not stand in for training-phase mutations.",
+    "learning_prerequisite": "Requires actual original and source-phase mutant learning or exact compatible completed receipts; continuation requires matching learner, optimizer/replay identity and exposure.",
+    "fidelity_assessment": "Selected conditional native pipeline exists but assets were unlinked and new learning disabled; current result is unavailable, not failed efficacy.",
+    "charged_physical_executions": 0,
+    "primary_contract_verification_scope": "Primary paper identity/abstract checked; selected conditional mutation pipeline/source-phase operators inspected. No full new author-code/operator-equivalence or learned-population validation.",
+    "full_native_equivalence_established": false,
+    "common_eligible_episodes": 0,
+    "common_task_failures": 0,
+    "balanced_common_comparison_eligible": false,
+    "comparison_scope": "Applicability and prerequisite cost only; no mutation score or common FR.",
+    "native_output_unit_from_contract": "independent training population",
+    "native_interpretation": "One anchor, zero physical executions. A snapshot of acting weights does not satisfy a matched mutant-training population.",
+    "native_fault_detection_accuracy": null,
+    "accuracy_unavailable_reason": "Independent truth matched to each native claim/unit is not supplied; activation and behavioral outcomes are separate.",
+    "frozen_parameters": {
+      "alpha": 0.05,
+      "boundary_evaluation_starts": 10,
+      "boundary_initial": [
+        1.0,
+        1.0
+      ],
+      "boundary_lower": [
+        0.5,
+        0.5
+      ],
+      "boundary_precision": 0.05,
+      "boundary_refinement_depth": 1,
+      "boundary_upper": [
+        1.0,
+        2.0
+      ],
+      "effect_threshold": 0.5,
+      "evaluation_starts": 10,
+      "higher_order": false,
+      "maximum_higher_order_pairs": 3,
+      "native_evaluation_cap": 12000,
+      "operators": [
+        {
+          "operator": "RN",
+          "probability": 0.5,
+          "std": 1.0
+        },
+        {
+          "operator": "M",
+          "probability": 0.5
+        },
+        {
+          "operator": "Ra",
+          "probability": 0.5
+        },
+        {
+          "operator": "R",
+          "probability": 0.5
+        },
+        {
+          "operator": "MTS",
+          "probability": 1.0
+        },
+        {
+          "operator": "MSU",
+          "probability": 1.0
+        }
+      ],
+      "primary_killing_rule": "source_Gaussian_GLM_effect_power_with_paired_sensitivity",
+      "source_power_threshold": 0.8
+    },
+    "source_references": [
+      {
+        "file": "crafter_revision/native.py",
+        "symbol": "run_rlmutation",
+        "lines": [
+          829,
+          978
+        ],
+        "sha256": "90192455150a1c6d48d4289210983cabcdbb9ae7f8fec41ab76e04cce41cf4be"
+      },
+      {
+        "file": "crafter_revision/native_backend.py",
+        "symbol": "TransitionMutator",
+        "lines": [
+          98,
+          148
+        ],
+        "sha256": "537dd05e8095e214d999b45634e0051a75d627abe29599544a2ca6f4d905d9d4"
+      },
+      {
+        "file": "crafter_revision/native_backend.py",
+        "symbol": "_operator_configuration",
+        "lines": [
+          200,
+          231
+        ],
+        "sha256": "537dd05e8095e214d999b45634e0051a75d627abe29599544a2ca6f4d905d9d4"
+      }
+    ],
+    "primary_sources": [
+      {
+        "title": "Mutation Testing of Deep Reinforcement Learning Based on Real Faults",
+        "url": "https://arxiv.org/abs/2301.05651",
+        "locations": "ICST 2023; §III; Algorithms 1–2; §IV"
+      },
+      {
+        "repository": "https://github.com/FlowSs/RLMutation",
+        "commit": null,
+        "note": "No pinned native-method author-artifact revision is claimed by this unified table; see the paper/code audit."
+      }
+    ],
+    "underlying_spec_status_is_preexecution": true,
+    "source_package_id": "3a462fce46c94ff29367ad19d4bdeee781f232af1ca54328d30ba7f4ebf8753f"
+  },
+  {
+    "framework": "FS",
+    "observed_runs": 40,
+    "conditions": [
+      "clean",
+      "rssm_memory_scale",
+      "rssm_posterior_permute",
+      "sham"
+    ],
+    "status_counts": {
+      "completed": 40
+    },
+    "disposition_class": "executed_operator_subset",
+    "evaluated_mechanism": "Reachable problem-domain property cases inspect observation domain, actual initial nonterminal evidence, transition observation closure and real actor action domain. Separate Dreamer numerical diagnostics are recorded as extensions.",
+    "interface_additions": "Crafter actual trace evidence and provenance for health/time predicates; frozen categorical actor output checks; explicit clause applicability.",
+    "omissions_and_limits": "Tabular Q initialization, epsilon-greedy sampling and Bellman/BDL tabular TD updates are outside this Dreamer profile. Numerical neural checks do not validate those omitted source clauses or the complete program.",
+    "learning_prerequisite": "No subject learning for evaluated domain clauses; native learning-update clauses were not evaluated.",
+    "fidelity_assessment": "Executed declared formal-property subset with extensions kept separate.",
+    "charged_physical_executions": 1600,
+    "primary_contract_verification_scope": "Current full author-hosted primary PDF equations 19–20 and 27–32 checked against the domain/TD distinction; current property-evidence code inspected. No proof of complete formal correctness.",
+    "full_native_equivalence_established": false,
+    "common_eligible_episodes": 0,
+    "common_task_failures": 0,
+    "balanced_common_comparison_eligible": false,
+    "comparison_scope": "Native property-case violation outcomes only; not common task FR and not a proof of complete formal correctness.",
+    "native_output_unit_from_contract": "property case",
+    "native_interpretation": "0 violations among 1,600 actual property cases; 40 applicability-contract records have no binary alarm by design.",
+    "native_fault_detection_accuracy": null,
+    "accuracy_unavailable_reason": "Independent truth matched to each native claim/unit is not supplied; activation and behavioral outcomes are separate.",
+    "frozen_parameters": {
+      "check_achievement_monotonicity": true,
+      "include_Dreamer_numerical_extension": true,
+      "native_evaluation_cap": 40,
+      "observation_high": 255.0,
+      "observation_low": 0.0,
+      "property_episodes": 40
+    },
+    "source_references": [
+      {
+        "file": "crafter_revision/native.py",
+        "symbol": "run_fs",
+        "lines": [
+          528,
+          565
+        ],
+        "sha256": "90192455150a1c6d48d4289210983cabcdbb9ae7f8fec41ab76e04cce41cf4be"
+      },
+      {
+        "file": "crafter_revision/fs_evidence.py",
+        "symbol": "evaluate_trace",
+        "lines": [
+          79,
+          124
+        ],
+        "sha256": "f8ec52ea450b61814b71e212aa5e43018a11b45b007e49578b647c05e14c36c9"
+      }
+    ],
+    "primary_sources": [
+      {
+        "title": "Formal Specification and Testing for Reinforcement Learning",
+        "url": "https://doi.org/10.1145/3607835",
+        "locations": "§4.3; §5.1 equations 17–21; §5.2 equations 27–32"
+      }
+    ],
+    "underlying_spec_status_is_preexecution": true,
+    "source_package_id": "3a462fce46c94ff29367ad19d4bdeee781f232af1ca54328d30ba7f4ebf8753f"
+  },
+  {
+    "framework": "MDPMorph",
+    "observed_runs": 40,
+    "conditions": [
+      "clean",
+      "rssm_memory_scale",
+      "rssm_posterior_permute",
+      "sham"
+    ],
+    "status_counts": {
+      "budget_exhausted": 40
+    },
+    "disposition_class": "executed_operator_subset",
+    "evaluated_mechanism": "MR4 only: repeat the same complete initial episode/history/RNG case, compare observed eight-feature semantic state trajectories with summed Euclidean distance plus a length penalty, and alarm when distance exceeds the frozen threshold plus numerical tolerance (both zero). Each pair charges two physical executions.",
+    "interface_additions": "Complete recurrent-history/RNG matching and Crafter semantic state projection; the strict zero threshold is explicitly frozen, with no threshold-training manifest in this study.",
+    "omissions_and_limits": "MR1.1/1.2/1.3, MR2, MR3.1/3.2/3.3 and MR5 were not executed. MR5 is reward-sequence consistency in the primary paper and is omitted here; native incompatibility is not established. No new relation or post-result threshold selection is introduced.",
+    "learning_prerequisite": "No subject learning in evaluated MR4; optional threshold calibration code exists but was not used by the frozen threshold_manifest=null configuration.",
+    "fidelity_assessment": "Executed narrow MR4 observed-trajectory repeatability subset; do not label this as all of MDPMorph or MR4/MR5.",
+    "charged_physical_executions": 20000,
+    "primary_contract_verification_scope": "Current full primary PDF MR4/MR5 definitions and assumption/threshold discussion checked; four saved author MR4/MR5 source files rehashed. Current evaluated MR4 semantics and zero-threshold configuration inspected. No claim of every relation/assumption reproduced.",
+    "full_native_equivalence_established": false,
+    "common_eligible_episodes": 20000,
+    "common_task_failures": 16822,
+    "balanced_common_comparison_eligible": true,
+    "comparison_scope": "Both common physical endpoints and native paired violations are available. A consistent failing trajectory can satisfy MR4; pairs are correlated, so use tester-level stability rather than pretending 20,000 independent cases.",
+    "native_output_unit_from_contract": "metamorphic_pair",
+    "native_interpretation": "0 violations among 10,000 MR4 pairs while 16,822 of 20,000 common endpoints failed the task criterion. This is compatible with the relation asking repeatability rather than task success.",
+    "native_fault_detection_accuracy": null,
+    "accuracy_unavailable_reason": "Independent truth matched to each native claim/unit is not supplied; activation and behavioral outcomes are separate.",
+    "frozen_parameters": {
+      "numerical_tolerance": 0.0,
+      "relation": "MR4",
+      "threshold": 0.0,
+      "threshold_manifest": null
+    },
+    "source_references": [
+      {
+        "file": "crafter_revision/search_oracles.py",
+        "symbol": "run_mdpmorph",
+        "lines": [
+          93,
+          126
+        ],
+        "sha256": "db149a7f113fb9bfbb182a1d909c12be03a011c51c4737387731ac5c18645a64"
+      },
+      {
+        "file": "crafter_revision/search_oracles.py",
+        "symbol": "_trajectory_distance",
+        "lines": [
+          74,
+          77
+        ],
+        "sha256": "db149a7f113fb9bfbb182a1d909c12be03a011c51c4737387731ac5c18645a64"
+      },
+      {
+        "file": "tests/test_search_methods.py",
+        "symbol": "SearchTests.test_mdpmorph_exact_repetition",
+        "lines": [
+          116,
+          119
+        ],
+        "sha256": "e9a6ffae74e5569a958d20047620b211c4ea514fc21d2a51bfd188645456da13"
+      }
+    ],
+    "primary_sources": [
+      {
+        "title": "MDPMorph: An MDP-Based Metamorphic Testing Framework for Deep Reinforcement Learning Agents",
+        "locations": "Full ISSRE 2025 paper, MR 4/MR 5; full primary PDF recovered beyond supplied short version",
+        "url": "https://valerio-terragni.github.io/assets/pdf/li-issre-2025.pdf",
+        "doi": "10.1109/ISSRE66568.2025.00028"
+      },
+      {
+        "repository": null,
+        "commit": null,
+        "release": null,
+        "note": "Paper-based MR4 matched complete episode/history/RNG repetition; other Crafter relation premises are not asserted."
+      }
+    ],
+    "underlying_spec_status_is_preexecution": true,
+    "source_package_id": "3a462fce46c94ff29367ad19d4bdeee781f232af1ca54328d30ba7f4ebf8753f"
+  },
+  {
+    "framework": "μPRL",
+    "observed_runs": 1,
+    "conditions": [
+      "native"
+    ],
+    "status_counts": {
+      "pending_prerequisite": 1
+    },
+    "disposition_class": "missing_native_artifact_or_unexecuted_learning",
+    "evaluated_mechanism": "Only the exact-native-asset gate was observed. Conditional code creates actual original/mutant learning blocks, replays recorded training configurations, applies source Fisher killing and triviality filters, selects the nearest eligible mutant configuration, and constructs weak quality-of-control and learned strong-predictor suites.",
+    "interface_additions": "Selected SDF, NEI, SEC, SNU and SPV learner operators map to Dreamer discount horizon, training exposure, entropy regularization and slow-value update schedule/rate; matched original configuration and provenance are required.",
+    "omissions_and_limits": "SNR/SMR and other unevaluated operators are not silently replaced by recurrent inference faults. No native mutant filtering, strong predictor or weak/strong mutation score was executed. One-class predictors or an empty eligible mutant set would be inconclusive, not zero effectiveness.",
+    "learning_prerequisite": "Requires real source-phase original/mutant learning populations or exact compatible completed receipts and actual training-configuration histories; shorter exposure must be an actual matching prefix.",
+    "fidelity_assessment": "Selected conditional pipeline, currently unavailable due to unlinked assets/new-learning gate; no native effectiveness established.",
+    "charged_physical_executions": 0,
+    "primary_contract_verification_scope": "Primary paper identity/abstract checked; selected conditional learner operators, filtering and generator pipeline inspected. No new exhaustive author-code diff or mutation population validation.",
+    "full_native_equivalence_established": false,
+    "common_eligible_episodes": 0,
+    "common_task_failures": 0,
+    "balanced_common_comparison_eligible": false,
+    "comparison_scope": "Applicability and recorded prerequisite cost only; mutation-score denominator unavailable.",
+    "native_output_unit_from_contract": "trained pair/configuration/generator population",
+    "native_interpretation": "One anchor, zero physical executions. Ten planned learning blocks must not be confused with ten executed populations.",
+    "native_fault_detection_accuracy": null,
+    "accuracy_unavailable_reason": "Independent truth matched to each native claim/unit is not supplied; activation and behavioral outcomes are separate.",
+    "frozen_parameters": {
+      "alpha": 0.05,
+      "candidate_configurations": 100,
+      "kill_rate_threshold": 0.5,
+      "native_evaluation_cap": 12000,
+      "operators": [
+        {
+          "operator": "SDF",
+          "value": 0.99
+        },
+        {
+          "operator": "SDF",
+          "value": 0.95
+        },
+        {
+          "fraction": 0.5,
+          "operator": "NEI"
+        },
+        {
+          "operator": "SEC",
+          "value": 0.0
+        },
+        {
+          "operator": "SNU",
+          "value": 10
+        },
+        {
+          "operator": "SPV",
+          "value": 0.1
+        }
+      ],
+      "paired_sensitivity_rule": "exact_mcnemar",
+      "predictor_epochs": 100,
+      "predictor_hidden": 32,
+      "predictor_learning_rate": 0.0003,
+      "primary_pair_rule": "source_fisher",
+      "test_suite_size": 20,
+      "training_replay_cases": 30,
+      "triviality_threshold": 0.9
+    },
+    "source_references": [
+      {
+        "file": "crafter_revision/native.py",
+        "symbol": "run_muprl",
+        "lines": [
+          1169,
+          1347
+        ],
+        "sha256": "90192455150a1c6d48d4289210983cabcdbb9ae7f8fec41ab76e04cce41cf4be"
+      },
+      {
+        "file": "crafter_revision/native.py",
+        "symbol": "_training_cases",
+        "lines": [
+          1111,
+          1133
+        ],
+        "sha256": "90192455150a1c6d48d4289210983cabcdbb9ae7f8fec41ab76e04cce41cf4be"
+      },
+      {
+        "file": "crafter_revision/native_backend.py",
+        "symbol": "_operator_configuration",
+        "lines": [
+          200,
+          231
+        ],
+        "sha256": "537dd05e8095e214d999b45634e0051a75d627abe29599544a2ca6f4d905d9d4"
+      }
+    ],
+    "primary_sources": [
+      {
+        "title": "μPRL: A Mutation Testing Pipeline for Deep Reinforcement Learning Based on Real Faults",
+        "url": "https://arxiv.org/abs/2408.15150",
+        "locations": "Table II; §IV-B; §V-B; equations 1–2"
+      },
+      {
+        "repository": "https://github.com/testingautomated-usi/muPRL",
+        "commit": null,
+        "note": "No pinned native-method author-artifact revision is claimed by this unified table; see the paper/code audit."
+      }
+    ],
+    "underlying_spec_status_is_preexecution": true,
+    "source_package_id": "3a462fce46c94ff29367ad19d4bdeee781f232af1ca54328d30ba7f4ebf8753f"
+  }
+]

@@ -1,0 +1,114 @@
+{
+  "status": "passed",
+  "scope": "Static notebook parsing and offline configuration/job planning; no notebook cells, model, environment or experiment executed.",
+  "original": "/workspace/scratch/17d0b653ca8f/upload/DreamerV3_Crafter_Overnight_v2_H250 (1).ipynb",
+  "candidate": "/workspace/scratch/17d0b653ca8f/outputs/crafter_continue_20261125/DreamerV3_Crafter_Continue_v2_H250.ipynb",
+  "embedded_zip_bytes_identical": true,
+  "source_verification_cell_identical": true,
+  "embedded_zip_sha256": "0d6ee848921d4a28ea1d7271015eba987ee83ab194d2c80d965e85b96d887a5b",
+  "package_id": "3a462fce46c94ff29367ad19d4bdeee781f232af1ca54328d30ba7f4ebf8753f",
+  "verified_manifest_file_count": 74,
+  "source_id": "fc7b9e140c4af2f33b96b5838573af18649b594b0d6e631b4ed3b23f2a924649",
+  "preserved_control_count": 23,
+  "scientific_config_id": "95c89666f54701baba65ca01aed215e1a75d672db007008201c414e560c9a7cd",
+  "same_scientific_configuration": true,
+  "operational_config_differences": [
+    "execution.online_analysis_options",
+    "execution.online_rollup_seconds"
+  ],
+  "same_planned_jobs": true,
+  "planned_job_count": 525,
+  "planned_job_list_sha256": "fb9eb2776b8c7e6f5aa20b4d9afc7cdfebdd428189512384fb46da42c7217383",
+  "saved_model_id_used_for_offline_job_planning": "2ad25f8a211fb12d9bb63be5530dba862673a32357e54c523cb4e1b46f1a9ec1",
+  "repetitions": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "policy_horizon": 250,
+  "physical_evaluation_cap": 500,
+  "study_manifest_boundary": "Identical scientific configuration and source ID imply the same study-manifest definition only if the live verified subject identity is also unchanged; normal live preflight remains required.",
+  "static_path_boundary": "Filesystem existence branches treated as false; backend cache locator and original agent path are operational identity exclusions. No Drive state was read.",
+  "reporting_semantics": {
+    "per_run_publication": "First publish immediately; subsequently at a checkpoint when either threshold is reached, or force=True.",
+    "study_rollup": "900 seconds is a minimum interval at between-job calls, not a background 15-minute guarantee.",
+    "run_close_forces_publication": true,
+    "campaign_end_forces_rollup": true,
+    "durable_execution_commit_logic_unchanged": true,
+    "unexpected_process_disappearance_cannot_force_final_reporting": true
+  },
+  "observational_launcher": {
+    "runner_command_and_popen_unchanged": true,
+    "kernel_model_or_environment_imports": false,
+    "observer_child_operations": [
+      "poll"
+    ],
+    "gpu_query_timeout_seconds": 5,
+    "sample_wait_seconds": 60,
+    "interpretation_limits": [
+      "Process-tree CPU seconds sum currently live processes and can drop when descendants exit.",
+      "Summed process RSS can include shared pages more than once.",
+      "Resource samples are diagnostics; these checks do not measure runtime speedup."
+    ]
+  },
+  "notebook_code_cells_parse": true,
+  "candidate_code_cell_count": 7,
+  "candidate_outputs_cleared": true,
+  "exporter_synthetic_smoke": {
+    "synthetic_fixture_only": true,
+    "actual_experiments_executed": 0,
+    "source_evidence_unchanged_bytes_and_mtime": true,
+    "included_files": 12,
+    "missing_files": 14,
+    "skipped_files": 1,
+    "all_payload_receipt_sha256s_verified": true,
+    "zip_crc_verified": true,
+    "all_selected_expected_fixture_files_present": true,
+    "raw_weights_traces_journals_omitted": true,
+    "external_symlink_skipped": true,
+    "total_source_bytes": 544,
+    "zip_sha256": "7881da88e2fb228ec3ac3f1b791af844b3ea76332b3e7c5056de9fb4a1f4b4b2",
+    "zip_path": "/workspace/scratch/17d0b653ca8f/crafter_followup_20261125/results_review/synthetic_saved_report_fixture/reviews/exports/Crafter_H250_saved_results_20261125T015830Z_f80e4869.zip",
+    "no_experiment_or_model_module_imported": true,
+    "newly_imported_modules": [
+      "_csv",
+      "_datetime",
+      "_uuid",
+      "csv",
+      "datetime",
+      "encodings.cp437",
+      "html",
+      "html.entities",
+      "platform",
+      "uuid"
+    ],
+    "notebook_checks": [
+      {
+        "notebook": "DreamerV3_Crafter_Continue_v2_H250.ipynb",
+        "code_cells_compile": true,
+        "stale_output_count": 0,
+        "embedded_source_cell_byte_equal": true
+      },
+      {
+        "notebook": "Crafter_H250_Read_Saved_Results.ipynb",
+        "code_cells_compile": true,
+        "stale_output_count": 0
+      }
+    ],
+    "helper_sha256": "71118dc776f73e7751db20b5c7121254e79a5cd96ec4d24f5e94eb7130d67b97"
+  },
+  "artifact_hashes": {
+    "Crafter_H250_Progress_and_Continuation.md": "aec6fd54c310c0c520e474e202396019ff1ffb48b96bcfa2ed2d93753d3300d3",
+    "Crafter_H250_Read_Saved_Results.ipynb": "3432a36f8b016867b3b245a2e62a9c9e2e03aae43462a6f506c750e6b1499b81",
+    "DreamerV3_Crafter_Continue_v2_H250.ipynb": "d7da11eb283760f6692b39e6dbcc98da60c8ee01cfc105b676d5cf737db3b49f"
+  },
+  "real_gpu_or_campaign_executed_for_this_release": false,
+  "notebook_schema_validation": "nbformat unavailable; JSON and every code cell compiled separately"
+}

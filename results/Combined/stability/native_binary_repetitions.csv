@@ -1,0 +1,662 @@
+configuration,framework,measure,repetition,positive,negative,unresolved,scope,resolved,rate
+Taxi,AdaStop,Return-distribution alarms,1,0,1,0,published; same claim across the recorded variants,1,0.0
+Taxi,AdaStop,Return-distribution alarms,2,0,1,0,published; same claim across the recorded variants,1,0.0
+Taxi,AdaStop,Return-distribution alarms,3,0,1,0,published; same claim across the recorded variants,1,0.0
+Taxi,AdaStop,Return-distribution alarms,4,0,1,0,published; same claim across the recorded variants,1,0.0
+Taxi,AdaStop,Return-distribution alarms,5,0,1,0,published; same claim across the recorded variants,1,0.0
+Taxi,AdaStop,Return-distribution alarms,6,0,1,0,published; same claim across the recorded variants,1,0.0
+Taxi,AdaStop,Return-distribution alarms,7,0,1,0,published; same claim across the recorded variants,1,0.0
+Taxi,AdaStop,Return-distribution alarms,8,0,1,0,published; same claim across the recorded variants,1,0.0
+Taxi,AdaStop,Return-distribution alarms,9,0,1,0,published; same claim across the recorded variants,1,0.0
+Taxi,AdaStop,Return-distribution alarms,10,0,1,0,published; same claim across the recorded variants,1,0.0
+Taxi,AlphaTest,Adaptation/regression alarms,1,71,7,0,native_clean; same claim across the recorded variants,78,91.02564102564102
+Taxi,AlphaTest,Adaptation/regression alarms,2,37,5,0,native_clean; same claim across the recorded variants,42,88.0952380952381
+Taxi,AlphaTest,Adaptation/regression alarms,3,48,15,0,native_clean; same claim across the recorded variants,63,76.19047619047619
+Taxi,AlphaTest,Adaptation/regression alarms,4,63,9,0,native_clean; same claim across the recorded variants,72,87.5
+Taxi,AlphaTest,Adaptation/regression alarms,5,66,6,0,native_clean; same claim across the recorded variants,72,91.66666666666667
+Taxi,AlphaTest,Adaptation/regression alarms,6,76,8,0,native_clean; same claim across the recorded variants,84,90.47619047619048
+Taxi,AlphaTest,Adaptation/regression alarms,7,55,14,0,native_clean; same claim across the recorded variants,69,79.71014492753623
+Taxi,AlphaTest,Adaptation/regression alarms,8,50,4,0,native_clean; same claim across the recorded variants,54,92.5925925925926
+Taxi,AlphaTest,Adaptation/regression alarms,9,82,8,0,native_clean; same claim across the recorded variants,90,91.11111111111111
+Taxi,AlphaTest,Adaptation/regression alarms,10,75,9,0,native_clean; same claim across the recorded variants,84,89.28571428571429
+Taxi,AlphaTest,Initial requirement alarms,1,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,AlphaTest,Initial requirement alarms,2,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,AlphaTest,Initial requirement alarms,3,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,AlphaTest,Initial requirement alarms,4,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,AlphaTest,Initial requirement alarms,5,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,AlphaTest,Initial requirement alarms,6,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,AlphaTest,Initial requirement alarms,7,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,AlphaTest,Initial requirement alarms,8,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,AlphaTest,Initial requirement alarms,9,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,AlphaTest,Initial requirement alarms,10,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,DLBT,Differential safety goal alarms,1,0,8,0,published; same claim across the recorded variants,8,0.0
+Taxi,DLBT,Differential safety goal alarms,2,0,8,0,published; same claim across the recorded variants,8,0.0
+Taxi,DLBT,Differential safety goal alarms,3,0,8,0,published; same claim across the recorded variants,8,0.0
+Taxi,DLBT,Differential safety goal alarms,4,0,8,0,published; same claim across the recorded variants,8,0.0
+Taxi,DLBT,Differential safety goal alarms,5,0,8,0,published; same claim across the recorded variants,8,0.0
+Taxi,DLBT,Differential safety goal alarms,6,0,8,0,published; same claim across the recorded variants,8,0.0
+Taxi,DLBT,Differential safety goal alarms,7,0,8,0,published; same claim across the recorded variants,8,0.0
+Taxi,DLBT,Differential safety goal alarms,8,0,8,0,published; same claim across the recorded variants,8,0.0
+Taxi,DLBT,Differential safety goal alarms,9,0,8,0,published; same claim across the recorded variants,8,0.0
+Taxi,DLBT,Differential safety goal alarms,10,0,8,0,published; same claim across the recorded variants,8,0.0
+Taxi,DLBT,Illegal-action suffix alarms,1,0,227,669,published; same claim across the recorded variants,227,0.0
+Taxi,DLBT,Illegal-action suffix alarms,2,0,245,651,published; same claim across the recorded variants,245,0.0
+Taxi,DLBT,Illegal-action suffix alarms,3,0,242,654,published; same claim across the recorded variants,242,0.0
+Taxi,DLBT,Illegal-action suffix alarms,4,0,224,672,published; same claim across the recorded variants,224,0.0
+Taxi,DLBT,Illegal-action suffix alarms,5,0,226,670,published; same claim across the recorded variants,226,0.0
+Taxi,DLBT,Illegal-action suffix alarms,6,0,208,688,published; same claim across the recorded variants,208,0.0
+Taxi,DLBT,Illegal-action suffix alarms,7,0,212,684,published; same claim across the recorded variants,212,0.0
+Taxi,DLBT,Illegal-action suffix alarms,8,0,224,672,published; same claim across the recorded variants,224,0.0
+Taxi,DLBT,Illegal-action suffix alarms,9,0,216,680,published; same claim across the recorded variants,216,0.0
+Taxi,DLBT,Illegal-action suffix alarms,10,0,235,661,published; same claim across the recorded variants,235,0.0
+Taxi,F-Oracle,Learning-trial alarms,1,0,10,0,native_clean; same claim across the recorded variants,10,0.0
+Taxi,F-Oracle,Learning-trial alarms,2,2,8,0,native_clean; same claim across the recorded variants,10,20.0
+Taxi,F-Oracle,Learning-trial alarms,3,1,9,0,native_clean; same claim across the recorded variants,10,10.0
+Taxi,F-Oracle,Learning-trial alarms,4,0,10,0,native_clean; same claim across the recorded variants,10,0.0
+Taxi,F-Oracle,Learning-trial alarms,5,0,10,0,native_clean; same claim across the recorded variants,10,0.0
+Taxi,F-Oracle,Learning-trial alarms,6,0,10,0,native_clean; same claim across the recorded variants,10,0.0
+Taxi,F-Oracle,Learning-trial alarms,7,2,8,0,native_clean; same claim across the recorded variants,10,20.0
+Taxi,F-Oracle,Learning-trial alarms,8,1,9,0,native_clean; same claim across the recorded variants,10,10.0
+Taxi,F-Oracle,Learning-trial alarms,9,2,8,0,native_clean; same claim across the recorded variants,10,20.0
+Taxi,F-Oracle,Learning-trial alarms,10,0,10,0,native_clean; same claim across the recorded variants,10,0.0
+Taxi,F-Oracle,Learning-program alarms,1,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,F-Oracle,Learning-program alarms,2,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,F-Oracle,Learning-program alarms,3,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,F-Oracle,Learning-program alarms,4,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,F-Oracle,Learning-program alarms,5,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,F-Oracle,Learning-program alarms,6,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,F-Oracle,Learning-program alarms,7,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,F-Oracle,Learning-program alarms,8,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,F-Oracle,Learning-program alarms,9,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,F-Oracle,Learning-program alarms,10,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,FS,Q initialization violations,1,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,FS,Q initialization violations,2,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,FS,Q initialization violations,3,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,FS,Q initialization violations,4,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,FS,Q initialization violations,5,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,FS,Q initialization violations,6,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,FS,Q initialization violations,7,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,FS,Q initialization violations,8,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,FS,Q initialization violations,9,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,FS,Q initialization violations,10,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,FS,Action-selection distribution violations,1,0,6,0,native_clean; same claim across the recorded variants,6,0.0
+Taxi,FS,Action-selection distribution violations,2,0,6,0,native_clean; same claim across the recorded variants,6,0.0
+Taxi,FS,Action-selection distribution violations,3,0,6,0,native_clean; same claim across the recorded variants,6,0.0
+Taxi,FS,Action-selection distribution violations,4,0,6,0,native_clean; same claim across the recorded variants,6,0.0
+Taxi,FS,Action-selection distribution violations,5,0,6,0,native_clean; same claim across the recorded variants,6,0.0
+Taxi,FS,Action-selection distribution violations,6,1,5,0,native_clean; same claim across the recorded variants,6,16.666666666666668
+Taxi,FS,Action-selection distribution violations,7,0,6,0,native_clean; same claim across the recorded variants,6,0.0
+Taxi,FS,Action-selection distribution violations,8,0,6,0,native_clean; same claim across the recorded variants,6,0.0
+Taxi,FS,Action-selection distribution violations,9,0,6,0,native_clean; same claim across the recorded variants,6,0.0
+Taxi,FS,Action-selection distribution violations,10,0,6,0,native_clean; same claim across the recorded variants,6,0.0
+Taxi,FS,Problem-property violations,1,0,6,0,native_clean; same claim across the recorded variants,6,0.0
+Taxi,FS,Problem-property violations,2,0,6,0,native_clean; same claim across the recorded variants,6,0.0
+Taxi,FS,Problem-property violations,3,0,6,0,native_clean; same claim across the recorded variants,6,0.0
+Taxi,FS,Problem-property violations,4,0,6,0,native_clean; same claim across the recorded variants,6,0.0
+Taxi,FS,Problem-property violations,5,0,6,0,native_clean; same claim across the recorded variants,6,0.0
+Taxi,FS,Problem-property violations,6,0,6,0,native_clean; same claim across the recorded variants,6,0.0
+Taxi,FS,Problem-property violations,7,0,6,0,native_clean; same claim across the recorded variants,6,0.0
+Taxi,FS,Problem-property violations,8,0,6,0,native_clean; same claim across the recorded variants,6,0.0
+Taxi,FS,Problem-property violations,9,0,6,0,native_clean; same claim across the recorded variants,6,0.0
+Taxi,FS,Problem-property violations,10,0,6,0,native_clean; same claim across the recorded variants,6,0.0
+Taxi,FS,TD backup violations,1,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,FS,TD backup violations,2,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,FS,TD backup violations,3,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,FS,TD backup violations,4,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,FS,TD backup violations,5,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,FS,TD backup violations,6,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,FS,TD backup violations,7,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,FS,TD backup violations,8,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,FS,TD backup violations,9,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,FS,TD backup violations,10,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,FS,Model semantics violations,1,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,FS,Model semantics violations,2,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,FS,Model semantics violations,3,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,FS,Model semantics violations,4,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,FS,Model semantics violations,5,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,FS,Model semantics violations,6,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,FS,Model semantics violations,7,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,FS,Model semantics violations,8,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,FS,Model semantics violations,9,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,FS,Model semantics violations,10,0,1,0,native_clean; same claim across the recorded variants,1,0.0
+Taxi,FS,Action-domain violations,1,0,30,0,native_clean; same claim across the recorded variants,30,0.0
+Taxi,FS,Action-domain violations,2,0,30,0,native_clean; same claim across the recorded variants,30,0.0
+Taxi,FS,Action-domain violations,3,0,30,0,native_clean; same claim across the recorded variants,30,0.0
+Taxi,FS,Action-domain violations,4,0,30,0,native_clean; same claim across the recorded variants,30,0.0
+Taxi,FS,Action-domain violations,5,0,30,0,native_clean; same claim across the recorded variants,30,0.0
+Taxi,FS,Action-domain violations,6,0,30,0,native_clean; same claim across the recorded variants,30,0.0
+Taxi,FS,Action-domain violations,7,0,30,0,native_clean; same claim across the recorded variants,30,0.0
+Taxi,FS,Action-domain violations,8,0,30,0,native_clean; same claim across the recorded variants,30,0.0
+Taxi,FS,Action-domain violations,9,0,30,0,native_clean; same claim across the recorded variants,30,0.0
+Taxi,FS,Action-domain violations,10,0,30,0,native_clean; same claim across the recorded variants,30,0.0
+Taxi,MDPMorph,Repeatability violations,1,0,1500,0,published; same claim across the recorded variants,1500,0.0
+Taxi,MDPMorph,Repeatability violations,2,0,1500,0,published; same claim across the recorded variants,1500,0.0
+Taxi,MDPMorph,Repeatability violations,3,0,1500,0,published; same claim across the recorded variants,1500,0.0
+Taxi,MDPMorph,Repeatability violations,4,0,1500,0,published; same claim across the recorded variants,1500,0.0
+Taxi,MDPMorph,Repeatability violations,5,0,1500,0,published; same claim across the recorded variants,1500,0.0
+Taxi,MDPMorph,Repeatability violations,6,0,1500,0,published; same claim across the recorded variants,1500,0.0
+Taxi,MDPMorph,Repeatability violations,7,0,1500,0,published; same claim across the recorded variants,1500,0.0
+Taxi,MDPMorph,Repeatability violations,8,0,1500,0,published; same claim across the recorded variants,1500,0.0
+Taxi,MDPMorph,Repeatability violations,9,0,1500,0,published; same claim across the recorded variants,1500,0.0
+Taxi,MDPMorph,Repeatability violations,10,0,1500,0,published; same claim across the recorded variants,1500,0.0
+Taxi,SBF,Boundary suffix violations,1,0,108,24,published; same claim across the recorded variants,108,0.0
+Taxi,SBF,Boundary suffix violations,2,0,108,24,published; same claim across the recorded variants,108,0.0
+Taxi,SBF,Boundary suffix violations,3,0,116,26,published; same claim across the recorded variants,116,0.0
+Taxi,SBF,Boundary suffix violations,4,0,148,34,published; same claim across the recorded variants,148,0.0
+Taxi,SBF,Boundary suffix violations,5,0,132,30,published; same claim across the recorded variants,132,0.0
+Taxi,SBF,Boundary suffix violations,6,0,116,26,published; same claim across the recorded variants,116,0.0
+Taxi,SBF,Boundary suffix violations,7,0,132,30,published; same claim across the recorded variants,132,0.0
+Taxi,SBF,Boundary suffix violations,8,0,172,40,published; same claim across the recorded variants,172,0.0
+Taxi,SBF,Boundary suffix violations,9,0,100,22,published; same claim across the recorded variants,100,0.0
+Taxi,SBF,Boundary suffix violations,10,0,221,51,published; same claim across the recorded variants,221,0.0
+Taxi,STARLA,Sensor-error requirement alarms,1,2,67,0,published; same claim across the recorded variants,69,2.898550724637681
+Taxi,STARLA,Sensor-error requirement alarms,2,13,208,0,published; same claim across the recorded variants,221,5.882352941176471
+Taxi,STARLA,Sensor-error requirement alarms,3,3,198,0,published; same claim across the recorded variants,201,1.492537313432836
+Taxi,STARLA,Sensor-error requirement alarms,4,6,176,0,published; same claim across the recorded variants,182,3.2967032967032965
+Taxi,STARLA,Sensor-error requirement alarms,5,3,197,0,published; same claim across the recorded variants,200,1.5
+Taxi,STARLA,Sensor-error requirement alarms,6,4,140,0,published; same claim across the recorded variants,144,2.7777777777777777
+Taxi,STARLA,Sensor-error requirement alarms,7,14,221,0,published; same claim across the recorded variants,235,5.957446808510638
+Taxi,STARLA,Sensor-error requirement alarms,8,8,179,0,published; same claim across the recorded variants,187,4.278074866310161
+Taxi,STARLA,Sensor-error requirement alarms,9,11,192,0,published; same claim across the recorded variants,203,5.41871921182266
+Taxi,STARLA,Sensor-error requirement alarms,10,3,163,0,published; same claim across the recorded variants,166,1.8072289156626506
+Taxi,STARLA,Semantic requirement alarms,1,0,300,0,published; same claim across the recorded variants,300,0.0
+Taxi,STARLA,Semantic requirement alarms,2,0,300,0,published; same claim across the recorded variants,300,0.0
+Taxi,STARLA,Semantic requirement alarms,3,0,300,0,published; same claim across the recorded variants,300,0.0
+Taxi,STARLA,Semantic requirement alarms,4,0,300,0,published; same claim across the recorded variants,300,0.0
+Taxi,STARLA,Semantic requirement alarms,5,0,300,0,published; same claim across the recorded variants,300,0.0
+Taxi,STARLA,Semantic requirement alarms,6,0,300,0,published; same claim across the recorded variants,300,0.0
+Taxi,STARLA,Semantic requirement alarms,7,0,300,0,published; same claim across the recorded variants,300,0.0
+Taxi,STARLA,Semantic requirement alarms,8,0,300,0,published; same claim across the recorded variants,300,0.0
+Taxi,STARLA,Semantic requirement alarms,9,0,300,0,published; same claim across the recorded variants,300,0.0
+Taxi,STARLA,Semantic requirement alarms,10,0,300,0,published; same claim across the recorded variants,300,0.0
+Taxi,STARLA,Confirmed replay failures,1,2,2,2,published; same claim across the recorded variants,4,50.0
+Taxi,STARLA,Confirmed replay failures,2,6,0,0,published; same claim across the recorded variants,6,100.0
+Taxi,STARLA,Confirmed replay failures,3,4,0,4,published; same claim across the recorded variants,4,100.0
+Taxi,STARLA,Confirmed replay failures,4,7,1,3,published; same claim across the recorded variants,8,87.5
+Taxi,STARLA,Confirmed replay failures,5,3,1,1,published; same claim across the recorded variants,4,75.0
+Taxi,STARLA,Confirmed replay failures,6,3,5,21,published; same claim across the recorded variants,8,37.5
+Taxi,STARLA,Confirmed replay failures,7,5,0,1,published; same claim across the recorded variants,5,100.0
+Taxi,STARLA,Confirmed replay failures,8,4,2,0,published; same claim across the recorded variants,6,66.66666666666667
+Taxi,STARLA,Confirmed replay failures,9,8,0,1,published; same claim across the recorded variants,8,100.0
+Taxi,STARLA,Confirmed replay failures,10,2,0,0,published; same claim across the recorded variants,2,100.0
+Taxi,pi-Fuzz,Witness-confirmed failures,1,0,56,0,published; same claim across the recorded variants,56,0.0
+Taxi,pi-Fuzz,Witness-confirmed failures,2,0,57,0,published; same claim across the recorded variants,57,0.0
+Taxi,pi-Fuzz,Witness-confirmed failures,3,0,58,0,published; same claim across the recorded variants,58,0.0
+Taxi,pi-Fuzz,Witness-confirmed failures,4,0,65,0,published; same claim across the recorded variants,65,0.0
+Taxi,pi-Fuzz,Witness-confirmed failures,5,0,60,0,published; same claim across the recorded variants,60,0.0
+Taxi,pi-Fuzz,Witness-confirmed failures,6,0,56,0,published; same claim across the recorded variants,56,0.0
+Taxi,pi-Fuzz,Witness-confirmed failures,7,0,50,0,published; same claim across the recorded variants,50,0.0
+Taxi,pi-Fuzz,Witness-confirmed failures,8,0,61,0,published; same claim across the recorded variants,61,0.0
+Taxi,pi-Fuzz,Witness-confirmed failures,9,0,62,0,published; same claim across the recorded variants,62,0.0
+Taxi,pi-Fuzz,Witness-confirmed failures,10,0,66,0,published; same claim across the recorded variants,66,0.0
+FrozenLake,MDPMorph,MR4/MR5 violations,1,0,500,0,two relations on the same pair; zero alarms in the verified aggregate and 500 resolved checks per repetition,500,0.0
+FrozenLake,MDPMorph,MR4/MR5 violations,2,0,500,0,two relations on the same pair; zero alarms in the verified aggregate and 500 resolved checks per repetition,500,0.0
+FrozenLake,MDPMorph,MR4/MR5 violations,3,0,500,0,two relations on the same pair; zero alarms in the verified aggregate and 500 resolved checks per repetition,500,0.0
+FrozenLake,MDPMorph,MR4/MR5 violations,4,0,500,0,two relations on the same pair; zero alarms in the verified aggregate and 500 resolved checks per repetition,500,0.0
+FrozenLake,MDPMorph,MR4/MR5 violations,5,0,500,0,two relations on the same pair; zero alarms in the verified aggregate and 500 resolved checks per repetition,500,0.0
+FrozenLake,MDPMorph,MR4/MR5 violations,6,0,500,0,two relations on the same pair; zero alarms in the verified aggregate and 500 resolved checks per repetition,500,0.0
+FrozenLake,MDPMorph,MR4/MR5 violations,7,0,500,0,two relations on the same pair; zero alarms in the verified aggregate and 500 resolved checks per repetition,500,0.0
+FrozenLake,MDPMorph,MR4/MR5 violations,8,0,500,0,two relations on the same pair; zero alarms in the verified aggregate and 500 resolved checks per repetition,500,0.0
+FrozenLake,MDPMorph,MR4/MR5 violations,9,0,500,0,two relations on the same pair; zero alarms in the verified aggregate and 500 resolved checks per repetition,500,0.0
+FrozenLake,MDPMorph,MR4/MR5 violations,10,0,500,0,two relations on the same pair; zero alarms in the verified aggregate and 500 resolved checks per repetition,500,0.0
+Connect-4,AdaStop,Final comparison alarms,1,0,1,0,clean; recorded native verdicts,1,0.0
+Connect-4,AdaStop,Final comparison alarms,2,0,1,0,clean; recorded native verdicts,1,0.0
+Connect-4,AdaStop,Final comparison alarms,3,0,1,0,clean; recorded native verdicts,1,0.0
+Connect-4,AdaStop,Final comparison alarms,4,0,1,0,clean; recorded native verdicts,1,0.0
+Connect-4,AdaStop,Final comparison alarms,5,0,1,0,clean; recorded native verdicts,1,0.0
+Connect-4,AdaStop,Final comparison alarms,6,0,1,0,clean; recorded native verdicts,1,0.0
+Connect-4,AdaStop,Final comparison alarms,7,0,1,0,clean; recorded native verdicts,1,0.0
+Connect-4,AdaStop,Final comparison alarms,8,0,1,0,clean; recorded native verdicts,1,0.0
+Connect-4,AdaStop,Final comparison alarms,9,0,1,0,clean; recorded native verdicts,1,0.0
+Connect-4,AdaStop,Final comparison alarms,10,0,1,0,clean; recorded native verdicts,1,0.0
+Connect-4,DLBT,Rejected decision records,1,0,230,0,clean; recorded native verdicts,230,0.0
+Connect-4,DLBT,Rejected decision records,2,0,230,0,clean; recorded native verdicts,230,0.0
+Connect-4,DLBT,Rejected decision records,3,0,230,0,clean; recorded native verdicts,230,0.0
+Connect-4,DLBT,Rejected decision records,4,0,230,0,clean; recorded native verdicts,230,0.0
+Connect-4,DLBT,Rejected decision records,5,0,230,0,clean; recorded native verdicts,230,0.0
+Connect-4,DLBT,Rejected decision records,6,0,230,0,clean; recorded native verdicts,230,0.0
+Connect-4,DLBT,Rejected decision records,7,0,230,0,clean; recorded native verdicts,230,0.0
+Connect-4,DLBT,Rejected decision records,8,0,230,0,clean; recorded native verdicts,230,0.0
+Connect-4,DLBT,Rejected decision records,9,0,230,0,clean; recorded native verdicts,230,0.0
+Connect-4,DLBT,Rejected decision records,10,0,230,0,clean; recorded native verdicts,230,0.0
+Connect-4,pi-Fuzz,Relaxation violations,1,56,178,0,clean; recorded native verdicts,234,23.931623931623932
+Connect-4,pi-Fuzz,Relaxation violations,2,13,221,0,clean; recorded native verdicts,234,5.555555555555555
+Connect-4,pi-Fuzz,Relaxation violations,3,88,146,0,clean; recorded native verdicts,234,37.60683760683761
+Connect-4,pi-Fuzz,Relaxation violations,4,41,193,0,clean; recorded native verdicts,234,17.521367521367523
+Connect-4,pi-Fuzz,Relaxation violations,5,42,192,0,clean; recorded native verdicts,234,17.94871794871795
+Connect-4,pi-Fuzz,Relaxation violations,6,77,157,0,clean; recorded native verdicts,234,32.9059829059829
+Connect-4,pi-Fuzz,Relaxation violations,7,116,118,0,clean; recorded native verdicts,234,49.572649572649574
+Connect-4,pi-Fuzz,Relaxation violations,8,74,160,0,clean; recorded native verdicts,234,31.623931623931625
+Connect-4,pi-Fuzz,Relaxation violations,9,59,175,0,clean; recorded native verdicts,234,25.213675213675213
+Connect-4,pi-Fuzz,Relaxation violations,10,100,134,0,clean; recorded native verdicts,234,42.73504273504273
+Connect-4,FS,Property-suite violations,1,0,500,0,clean; recorded native verdicts,500,0.0
+Connect-4,FS,Property-suite violations,2,0,500,0,clean; recorded native verdicts,500,0.0
+Connect-4,FS,Property-suite violations,3,0,500,0,clean; recorded native verdicts,500,0.0
+Connect-4,FS,Property-suite violations,4,0,500,0,clean; recorded native verdicts,500,0.0
+Connect-4,FS,Property-suite violations,5,0,500,0,clean; recorded native verdicts,500,0.0
+Connect-4,FS,Property-suite violations,6,0,500,0,clean; recorded native verdicts,500,0.0
+Connect-4,FS,Property-suite violations,7,0,500,0,clean; recorded native verdicts,500,0.0
+Connect-4,FS,Property-suite violations,8,0,500,0,clean; recorded native verdicts,500,0.0
+Connect-4,FS,Property-suite violations,9,0,500,0,clean; recorded native verdicts,500,0.0
+Connect-4,FS,Property-suite violations,10,0,500,0,clean; recorded native verdicts,500,0.0
+Connect-4,MDPMorph,MR4/MR5 pair violations,1,0,250,0,clean; recorded native verdicts,250,0.0
+Connect-4,MDPMorph,MR4/MR5 pair violations,2,0,250,0,clean; recorded native verdicts,250,0.0
+Connect-4,MDPMorph,MR4/MR5 pair violations,3,0,250,0,clean; recorded native verdicts,250,0.0
+Connect-4,MDPMorph,MR4/MR5 pair violations,4,0,250,0,clean; recorded native verdicts,250,0.0
+Connect-4,MDPMorph,MR4/MR5 pair violations,5,0,250,0,clean; recorded native verdicts,250,0.0
+Connect-4,MDPMorph,MR4/MR5 pair violations,6,0,250,0,clean; recorded native verdicts,250,0.0
+Connect-4,MDPMorph,MR4/MR5 pair violations,7,0,250,0,clean; recorded native verdicts,250,0.0
+Connect-4,MDPMorph,MR4/MR5 pair violations,8,0,250,0,clean; recorded native verdicts,250,0.0
+Connect-4,MDPMorph,MR4/MR5 pair violations,9,0,250,0,clean; recorded native verdicts,250,0.0
+Connect-4,MDPMorph,MR4/MR5 pair violations,10,0,250,0,clean; recorded native verdicts,250,0.0
+Connect-4,μPRL,Killed calibration pairs,0,0,2,0,five calibration training blocks; two pair decisions per block; no configuration retained,2,0.0
+Connect-4,μPRL,Killed calibration pairs,1,0,2,0,five calibration training blocks; two pair decisions per block; no configuration retained,2,0.0
+Connect-4,μPRL,Killed calibration pairs,2,0,2,0,five calibration training blocks; two pair decisions per block; no configuration retained,2,0.0
+Connect-4,μPRL,Killed calibration pairs,3,0,2,0,five calibration training blocks; two pair decisions per block; no configuration retained,2,0.0
+Connect-4,μPRL,Killed calibration pairs,4,0,2,0,five calibration training blocks; two pair decisions per block; no configuration retained,2,0.0
+LunarLander,MDPMorph,MR4 violations,1,0,250,0,clean; recorded relation verdicts,250,0.0
+LunarLander,MDPMorph,MR4 violations,2,0,249,0,clean; recorded relation verdicts,249,0.0
+LunarLander,MDPMorph,MR4 violations,3,0,250,0,clean; recorded relation verdicts,250,0.0
+LunarLander,MDPMorph,MR4 violations,4,0,250,0,clean; recorded relation verdicts,250,0.0
+LunarLander,MDPMorph,MR4 violations,5,0,250,0,clean; recorded relation verdicts,250,0.0
+LunarLander,MDPMorph,MR4 violations,6,0,250,0,clean; recorded relation verdicts,250,0.0
+LunarLander,MDPMorph,MR4 violations,7,0,250,0,clean; recorded relation verdicts,250,0.0
+LunarLander,MDPMorph,MR4 violations,8,0,250,0,clean; recorded relation verdicts,250,0.0
+LunarLander,MDPMorph,MR4 violations,9,0,250,0,clean; recorded relation verdicts,250,0.0
+LunarLander,MDPMorph,MR4 violations,10,0,250,0,clean; recorded relation verdicts,250,0.0
+LunarLander,MDPMorph,MR5 violations,1,0,250,0,clean; recorded relation verdicts,250,0.0
+LunarLander,MDPMorph,MR5 violations,2,0,249,0,clean; recorded relation verdicts,249,0.0
+LunarLander,MDPMorph,MR5 violations,3,0,250,0,clean; recorded relation verdicts,250,0.0
+LunarLander,MDPMorph,MR5 violations,4,0,250,0,clean; recorded relation verdicts,250,0.0
+LunarLander,MDPMorph,MR5 violations,5,0,250,0,clean; recorded relation verdicts,250,0.0
+LunarLander,MDPMorph,MR5 violations,6,0,250,0,clean; recorded relation verdicts,250,0.0
+LunarLander,MDPMorph,MR5 violations,7,0,250,0,clean; recorded relation verdicts,250,0.0
+LunarLander,MDPMorph,MR5 violations,8,0,250,0,clean; recorded relation verdicts,250,0.0
+LunarLander,MDPMorph,MR5 violations,9,0,250,0,clean; recorded relation verdicts,250,0.0
+LunarLander,MDPMorph,MR5 violations,10,0,250,0,clean; recorded relation verdicts,250,0.0
+CartPole (MCTS),AdaStop,Final comparison alarms,1,0,1,0,clean; resolved verdicts only for rates,1,0.0
+CartPole (MCTS),AdaStop,Final comparison alarms,2,0,1,0,clean; resolved verdicts only for rates,1,0.0
+CartPole (MCTS),AdaStop,Final comparison alarms,3,0,1,0,clean; resolved verdicts only for rates,1,0.0
+CartPole (MCTS),AdaStop,Final comparison alarms,4,0,1,0,clean; resolved verdicts only for rates,1,0.0
+CartPole (MCTS),AdaStop,Final comparison alarms,5,0,1,0,clean; resolved verdicts only for rates,1,0.0
+CartPole (MCTS),AdaStop,Final comparison alarms,6,0,1,0,clean; resolved verdicts only for rates,1,0.0
+CartPole (MCTS),AdaStop,Final comparison alarms,7,0,1,0,clean; resolved verdicts only for rates,1,0.0
+CartPole (MCTS),AdaStop,Final comparison alarms,8,0,1,0,clean; resolved verdicts only for rates,1,0.0
+CartPole (MCTS),AdaStop,Final comparison alarms,9,0,1,0,clean; resolved verdicts only for rates,1,0.0
+CartPole (MCTS),AdaStop,Final comparison alarms,10,0,1,0,clean; resolved verdicts only for rates,1,0.0
+CartPole (MCTS),STARLA,Confirmed replay failures,1,62,0,276,clean; resolved verdicts only for rates,62,100.0
+CartPole (MCTS),STARLA,Confirmed replay failures,2,49,0,271,clean; resolved verdicts only for rates,49,100.0
+CartPole (MCTS),STARLA,Confirmed replay failures,3,156,0,204,clean; resolved verdicts only for rates,156,100.0
+CartPole (MCTS),STARLA,Confirmed replay failures,4,41,0,283,clean; resolved verdicts only for rates,41,100.0
+CartPole (MCTS),STARLA,Confirmed replay failures,5,89,0,233,clean; resolved verdicts only for rates,89,100.0
+CartPole (MCTS),STARLA,Confirmed replay failures,6,79,0,264,clean; resolved verdicts only for rates,79,100.0
+CartPole (MCTS),STARLA,Confirmed replay failures,7,117,0,231,clean; resolved verdicts only for rates,117,100.0
+CartPole (MCTS),STARLA,Confirmed replay failures,8,47,0,271,clean; resolved verdicts only for rates,47,100.0
+CartPole (MCTS),STARLA,Confirmed replay failures,9,162,0,184,clean; resolved verdicts only for rates,162,100.0
+CartPole (MCTS),STARLA,Confirmed replay failures,10,141,0,195,clean; resolved verdicts only for rates,141,100.0
+CartPole (MCTS),pi-Fuzz,Relaxation violations,1,1,48,0,clean; resolved verdicts only for rates,49,2.0408163265306123
+CartPole (MCTS),pi-Fuzz,Relaxation violations,2,3,55,0,clean; resolved verdicts only for rates,58,5.172413793103448
+CartPole (MCTS),pi-Fuzz,Relaxation violations,3,5,45,0,clean; resolved verdicts only for rates,50,10.0
+CartPole (MCTS),pi-Fuzz,Relaxation violations,4,0,53,0,clean; resolved verdicts only for rates,53,0.0
+CartPole (MCTS),pi-Fuzz,Relaxation violations,5,4,52,0,clean; resolved verdicts only for rates,56,7.142857142857143
+CartPole (MCTS),pi-Fuzz,Relaxation violations,6,5,45,0,clean; resolved verdicts only for rates,50,10.0
+CartPole (MCTS),pi-Fuzz,Relaxation violations,7,5,50,0,clean; resolved verdicts only for rates,55,9.090909090909092
+CartPole (MCTS),pi-Fuzz,Relaxation violations,8,7,55,0,clean; resolved verdicts only for rates,62,11.290322580645162
+CartPole (MCTS),pi-Fuzz,Relaxation violations,9,5,44,0,clean; resolved verdicts only for rates,49,10.204081632653061
+CartPole (MCTS),pi-Fuzz,Relaxation violations,10,3,51,0,clean; resolved verdicts only for rates,54,5.555555555555555
+CartPole (MCTS),FS,Property violations,1,0,3500,0,clean; resolved verdicts only for rates,3500,0.0
+CartPole (MCTS),FS,Property violations,2,0,3500,0,clean; resolved verdicts only for rates,3500,0.0
+CartPole (MCTS),FS,Property violations,3,0,3500,0,clean; resolved verdicts only for rates,3500,0.0
+CartPole (MCTS),FS,Property violations,4,0,3500,0,clean; resolved verdicts only for rates,3500,0.0
+CartPole (MCTS),FS,Property violations,5,0,3500,0,clean; resolved verdicts only for rates,3500,0.0
+CartPole (MCTS),FS,Property violations,6,0,3500,0,clean; resolved verdicts only for rates,3500,0.0
+CartPole (MCTS),FS,Property violations,7,0,3500,0,clean; resolved verdicts only for rates,3500,0.0
+CartPole (MCTS),FS,Property violations,8,0,3500,0,clean; resolved verdicts only for rates,3500,0.0
+CartPole (MCTS),FS,Property violations,9,0,3500,0,clean; resolved verdicts only for rates,3500,0.0
+CartPole (MCTS),FS,Property violations,10,0,3500,0,clean; resolved verdicts only for rates,3500,0.0
+CartPole (MCTS),MDPMorph,Relation violations,1,0,750,0,clean; resolved verdicts only for rates,750,0.0
+CartPole (MCTS),MDPMorph,Relation violations,2,0,750,0,clean; resolved verdicts only for rates,750,0.0
+CartPole (MCTS),MDPMorph,Relation violations,3,0,750,0,clean; resolved verdicts only for rates,750,0.0
+CartPole (MCTS),MDPMorph,Relation violations,4,0,750,0,clean; resolved verdicts only for rates,750,0.0
+CartPole (MCTS),MDPMorph,Relation violations,5,0,750,0,clean; resolved verdicts only for rates,750,0.0
+CartPole (MCTS),MDPMorph,Relation violations,6,0,750,0,clean; resolved verdicts only for rates,750,0.0
+CartPole (MCTS),MDPMorph,Relation violations,7,0,750,0,clean; resolved verdicts only for rates,750,0.0
+CartPole (MCTS),MDPMorph,Relation violations,8,0,750,0,clean; resolved verdicts only for rates,750,0.0
+CartPole (MCTS),MDPMorph,Relation violations,9,0,750,0,clean; resolved verdicts only for rates,750,0.0
+CartPole (MCTS),MDPMorph,Relation violations,10,0,750,0,clean; resolved verdicts only for rates,750,0.0
+CartPole (policy head),AdaStop,Final comparison alarms,1,0,1,0,clean; resolved verdicts only for rates,1,0.0
+CartPole (policy head),AdaStop,Final comparison alarms,2,0,1,0,clean; resolved verdicts only for rates,1,0.0
+CartPole (policy head),AdaStop,Final comparison alarms,3,0,1,0,clean; resolved verdicts only for rates,1,0.0
+CartPole (policy head),AdaStop,Final comparison alarms,4,0,1,0,clean; resolved verdicts only for rates,1,0.0
+CartPole (policy head),AdaStop,Final comparison alarms,5,0,1,0,clean; resolved verdicts only for rates,1,0.0
+CartPole (policy head),AdaStop,Final comparison alarms,6,0,1,0,clean; resolved verdicts only for rates,1,0.0
+CartPole (policy head),AdaStop,Final comparison alarms,7,0,1,0,clean; resolved verdicts only for rates,1,0.0
+CartPole (policy head),AdaStop,Final comparison alarms,8,0,1,0,clean; resolved verdicts only for rates,1,0.0
+CartPole (policy head),AdaStop,Final comparison alarms,9,0,1,0,clean; resolved verdicts only for rates,1,0.0
+CartPole (policy head),AdaStop,Final comparison alarms,10,0,1,0,clean; resolved verdicts only for rates,1,0.0
+CartPole (policy head),pi-Fuzz,Relaxation violations,1,1,46,0,clean; resolved verdicts only for rates,47,2.127659574468085
+CartPole (policy head),pi-Fuzz,Relaxation violations,2,3,46,0,clean; resolved verdicts only for rates,49,6.122448979591836
+CartPole (policy head),pi-Fuzz,Relaxation violations,3,12,48,0,clean; resolved verdicts only for rates,60,20.0
+CartPole (policy head),pi-Fuzz,Relaxation violations,4,6,49,0,clean; resolved verdicts only for rates,55,10.909090909090908
+CartPole (policy head),pi-Fuzz,Relaxation violations,5,8,53,0,clean; resolved verdicts only for rates,61,13.114754098360656
+CartPole (policy head),pi-Fuzz,Relaxation violations,6,5,48,0,clean; resolved verdicts only for rates,53,9.433962264150944
+CartPole (policy head),pi-Fuzz,Relaxation violations,7,6,55,0,clean; resolved verdicts only for rates,61,9.836065573770492
+CartPole (policy head),pi-Fuzz,Relaxation violations,8,13,43,0,clean; resolved verdicts only for rates,56,23.214285714285715
+CartPole (policy head),pi-Fuzz,Relaxation violations,9,8,50,0,clean; resolved verdicts only for rates,58,13.793103448275861
+CartPole (policy head),pi-Fuzz,Relaxation violations,10,3,46,0,clean; resolved verdicts only for rates,49,6.122448979591836
+CartPole (policy head),FS,Property violations,1,0,3500,0,clean; resolved verdicts only for rates,3500,0.0
+CartPole (policy head),FS,Property violations,2,0,3500,0,clean; resolved verdicts only for rates,3500,0.0
+CartPole (policy head),FS,Property violations,3,0,3500,0,clean; resolved verdicts only for rates,3500,0.0
+CartPole (policy head),FS,Property violations,4,0,3500,0,clean; resolved verdicts only for rates,3500,0.0
+CartPole (policy head),FS,Property violations,5,0,3500,0,clean; resolved verdicts only for rates,3500,0.0
+CartPole (policy head),FS,Property violations,6,0,3500,0,clean; resolved verdicts only for rates,3500,0.0
+CartPole (policy head),FS,Property violations,7,0,3500,0,clean; resolved verdicts only for rates,3500,0.0
+CartPole (policy head),FS,Property violations,8,0,3500,0,clean; resolved verdicts only for rates,3500,0.0
+CartPole (policy head),FS,Property violations,9,0,3500,0,clean; resolved verdicts only for rates,3500,0.0
+CartPole (policy head),FS,Property violations,10,0,3500,0,clean; resolved verdicts only for rates,3500,0.0
+CartPole (policy head),MDPMorph,Relation violations,1,0,750,0,clean; resolved verdicts only for rates,750,0.0
+CartPole (policy head),MDPMorph,Relation violations,2,0,750,0,clean; resolved verdicts only for rates,750,0.0
+CartPole (policy head),MDPMorph,Relation violations,3,0,750,0,clean; resolved verdicts only for rates,750,0.0
+CartPole (policy head),MDPMorph,Relation violations,4,0,750,0,clean; resolved verdicts only for rates,750,0.0
+CartPole (policy head),MDPMorph,Relation violations,5,0,750,0,clean; resolved verdicts only for rates,750,0.0
+CartPole (policy head),MDPMorph,Relation violations,6,0,750,0,clean; resolved verdicts only for rates,750,0.0
+CartPole (policy head),MDPMorph,Relation violations,7,0,750,0,clean; resolved verdicts only for rates,750,0.0
+CartPole (policy head),MDPMorph,Relation violations,8,0,750,0,clean; resolved verdicts only for rates,750,0.0
+CartPole (policy head),MDPMorph,Relation violations,9,0,750,0,clean; resolved verdicts only for rates,750,0.0
+CartPole (policy head),MDPMorph,Relation violations,10,0,750,0,clean; resolved verdicts only for rates,750,0.0
+CartPole (mutation suites),μPRL,Killed configurations: CureFuzz,1,3,1,0,four retained mutant configurations per 50-case subsuite; one population verdict per configuration and suite,4,75.0
+CartPole (mutation suites),μPRL,Killed configurations: CureFuzz,2,3,1,0,four retained mutant configurations per 50-case subsuite; one population verdict per configuration and suite,4,75.0
+CartPole (mutation suites),μPRL,Killed configurations: CureFuzz,3,3,1,0,four retained mutant configurations per 50-case subsuite; one population verdict per configuration and suite,4,75.0
+CartPole (mutation suites),μPRL,Killed configurations: CureFuzz,4,3,1,0,four retained mutant configurations per 50-case subsuite; one population verdict per configuration and suite,4,75.0
+CartPole (mutation suites),μPRL,Killed configurations: CureFuzz,5,3,1,0,four retained mutant configurations per 50-case subsuite; one population verdict per configuration and suite,4,75.0
+CartPole (mutation suites),μPRL,Killed configurations: CureFuzz,6,3,1,0,four retained mutant configurations per 50-case subsuite; one population verdict per configuration and suite,4,75.0
+CartPole (mutation suites),μPRL,Killed configurations: CureFuzz,7,3,1,0,four retained mutant configurations per 50-case subsuite; one population verdict per configuration and suite,4,75.0
+CartPole (mutation suites),μPRL,Killed configurations: CureFuzz,8,3,1,0,four retained mutant configurations per 50-case subsuite; one population verdict per configuration and suite,4,75.0
+CartPole (mutation suites),μPRL,Killed configurations: CureFuzz,9,3,1,0,four retained mutant configurations per 50-case subsuite; one population verdict per configuration and suite,4,75.0
+CartPole (mutation suites),μPRL,Killed configurations: CureFuzz,10,3,1,0,four retained mutant configurations per 50-case subsuite; one population verdict per configuration and suite,4,75.0
+CartPole (mutation suites),μPRL,Killed configurations: GMBT,1,3,1,0,four retained mutant configurations per 50-case subsuite; one population verdict per configuration and suite,4,75.0
+CartPole (mutation suites),μPRL,Killed configurations: GMBT,2,4,0,0,four retained mutant configurations per 50-case subsuite; one population verdict per configuration and suite,4,100.0
+CartPole (mutation suites),μPRL,Killed configurations: GMBT,3,4,0,0,four retained mutant configurations per 50-case subsuite; one population verdict per configuration and suite,4,100.0
+CartPole (mutation suites),μPRL,Killed configurations: GMBT,4,4,0,0,four retained mutant configurations per 50-case subsuite; one population verdict per configuration and suite,4,100.0
+CartPole (mutation suites),μPRL,Killed configurations: GMBT,5,3,1,0,four retained mutant configurations per 50-case subsuite; one population verdict per configuration and suite,4,75.0
+CartPole (mutation suites),μPRL,Killed configurations: GMBT,6,3,1,0,four retained mutant configurations per 50-case subsuite; one population verdict per configuration and suite,4,75.0
+CartPole (mutation suites),μPRL,Killed configurations: GMBT,7,3,1,0,four retained mutant configurations per 50-case subsuite; one population verdict per configuration and suite,4,75.0
+CartPole (mutation suites),μPRL,Killed configurations: GMBT,8,4,0,0,four retained mutant configurations per 50-case subsuite; one population verdict per configuration and suite,4,100.0
+CartPole (mutation suites),μPRL,Killed configurations: GMBT,9,3,1,0,four retained mutant configurations per 50-case subsuite; one population verdict per configuration and suite,4,75.0
+CartPole (mutation suites),μPRL,Killed configurations: GMBT,10,4,0,0,four retained mutant configurations per 50-case subsuite; one population verdict per configuration and suite,4,100.0
+CartPole (mutation suites),μPRL,Killed configurations: MDPFuzz,1,3,1,0,four retained mutant configurations per 50-case subsuite; one population verdict per configuration and suite,4,75.0
+CartPole (mutation suites),μPRL,Killed configurations: MDPFuzz,2,3,1,0,four retained mutant configurations per 50-case subsuite; one population verdict per configuration and suite,4,75.0
+CartPole (mutation suites),μPRL,Killed configurations: MDPFuzz,3,4,0,0,four retained mutant configurations per 50-case subsuite; one population verdict per configuration and suite,4,100.0
+CartPole (mutation suites),μPRL,Killed configurations: MDPFuzz,4,3,1,0,four retained mutant configurations per 50-case subsuite; one population verdict per configuration and suite,4,75.0
+CartPole (mutation suites),μPRL,Killed configurations: MDPFuzz,5,3,1,0,four retained mutant configurations per 50-case subsuite; one population verdict per configuration and suite,4,75.0
+CartPole (mutation suites),μPRL,Killed configurations: MDPFuzz,6,3,1,0,four retained mutant configurations per 50-case subsuite; one population verdict per configuration and suite,4,75.0
+CartPole (mutation suites),μPRL,Killed configurations: MDPFuzz,7,3,1,0,four retained mutant configurations per 50-case subsuite; one population verdict per configuration and suite,4,75.0
+CartPole (mutation suites),μPRL,Killed configurations: MDPFuzz,8,3,1,0,four retained mutant configurations per 50-case subsuite; one population verdict per configuration and suite,4,75.0
+CartPole (mutation suites),μPRL,Killed configurations: MDPFuzz,9,3,1,0,four retained mutant configurations per 50-case subsuite; one population verdict per configuration and suite,4,75.0
+CartPole (mutation suites),μPRL,Killed configurations: MDPFuzz,10,3,1,0,four retained mutant configurations per 50-case subsuite; one population verdict per configuration and suite,4,75.0
+CartPole (mutation suites),μPRL,Killed configurations: QD-Testing,1,3,1,0,four retained mutant configurations per 50-case subsuite; one population verdict per configuration and suite,4,75.0
+CartPole (mutation suites),μPRL,Killed configurations: QD-Testing,2,3,1,0,four retained mutant configurations per 50-case subsuite; one population verdict per configuration and suite,4,75.0
+CartPole (mutation suites),μPRL,Killed configurations: QD-Testing,3,4,0,0,four retained mutant configurations per 50-case subsuite; one population verdict per configuration and suite,4,100.0
+CartPole (mutation suites),μPRL,Killed configurations: QD-Testing,4,4,0,0,four retained mutant configurations per 50-case subsuite; one population verdict per configuration and suite,4,100.0
+CartPole (mutation suites),μPRL,Killed configurations: QD-Testing,5,3,1,0,four retained mutant configurations per 50-case subsuite; one population verdict per configuration and suite,4,75.0
+CartPole (mutation suites),μPRL,Killed configurations: QD-Testing,6,3,1,0,four retained mutant configurations per 50-case subsuite; one population verdict per configuration and suite,4,75.0
+CartPole (mutation suites),μPRL,Killed configurations: QD-Testing,7,3,1,0,four retained mutant configurations per 50-case subsuite; one population verdict per configuration and suite,4,75.0
+CartPole (mutation suites),μPRL,Killed configurations: QD-Testing,8,3,1,0,four retained mutant configurations per 50-case subsuite; one population verdict per configuration and suite,4,75.0
+CartPole (mutation suites),μPRL,Killed configurations: QD-Testing,9,3,1,0,four retained mutant configurations per 50-case subsuite; one population verdict per configuration and suite,4,75.0
+CartPole (mutation suites),μPRL,Killed configurations: QD-Testing,10,4,0,0,four retained mutant configurations per 50-case subsuite; one population verdict per configuration and suite,4,100.0
+Crafter,AdaStop,Comparison alarms,1,0,1,0,clean; recorded claim,1,0.0
+Crafter,AdaStop,Comparison alarms,2,0,1,0,clean; recorded claim,1,0.0
+Crafter,AdaStop,Comparison alarms,3,0,1,0,clean; recorded claim,1,0.0
+Crafter,AdaStop,Comparison alarms,4,0,1,0,clean; recorded claim,1,0.0
+Crafter,AdaStop,Comparison alarms,5,0,1,0,clean; recorded claim,1,0.0
+Crafter,AdaStop,Comparison alarms,6,0,1,0,clean; recorded claim,1,0.0
+Crafter,AdaStop,Comparison alarms,7,0,1,0,clean; recorded claim,1,0.0
+Crafter,AdaStop,Comparison alarms,8,0,1,0,clean; recorded claim,1,0.0
+Crafter,AdaStop,Comparison alarms,9,0,1,0,clean; recorded claim,1,0.0
+Crafter,AdaStop,Comparison alarms,10,0,1,0,clean; recorded claim,1,0.0
+Crafter,CureFuzz,Catastrophic failures,1,405,95,0,clean; recorded claim,500,81.0
+Crafter,CureFuzz,Catastrophic failures,2,404,96,0,clean; recorded claim,500,80.8
+Crafter,CureFuzz,Catastrophic failures,3,339,161,0,clean; recorded claim,500,67.8
+Crafter,CureFuzz,Catastrophic failures,4,375,125,0,clean; recorded claim,500,75.0
+Crafter,CureFuzz,Catastrophic failures,5,347,153,0,clean; recorded claim,500,69.4
+Crafter,CureFuzz,Catastrophic failures,6,346,154,0,clean; recorded claim,500,69.2
+Crafter,CureFuzz,Catastrophic failures,7,380,120,0,clean; recorded claim,500,76.0
+Crafter,CureFuzz,Catastrophic failures,8,339,161,0,clean; recorded claim,500,67.8
+Crafter,CureFuzz,Catastrophic failures,9,387,113,0,clean; recorded claim,500,77.4
+Crafter,CureFuzz,Catastrophic failures,10,349,151,0,clean; recorded claim,500,69.8
+Crafter,DLBT,Target comparison alarms,1,0,3,0,clean; recorded claim,3,0.0
+Crafter,DLBT,Target comparison alarms,2,0,3,0,clean; recorded claim,3,0.0
+Crafter,DLBT,Target comparison alarms,3,0,3,0,clean; recorded claim,3,0.0
+Crafter,DLBT,Target comparison alarms,4,0,3,0,clean; recorded claim,3,0.0
+Crafter,DLBT,Target comparison alarms,5,0,3,0,clean; recorded claim,3,0.0
+Crafter,DLBT,Target comparison alarms,6,0,3,0,clean; recorded claim,3,0.0
+Crafter,DLBT,Target comparison alarms,7,0,3,0,clean; recorded claim,3,0.0
+Crafter,DLBT,Target comparison alarms,8,0,3,0,clean; recorded claim,3,0.0
+Crafter,DLBT,Target comparison alarms,9,0,3,0,clean; recorded claim,3,0.0
+Crafter,DLBT,Target comparison alarms,10,0,3,0,clean; recorded claim,3,0.0
+Crafter,FS,Property violations,1,0,40,0,clean; recorded claim,40,0.0
+Crafter,FS,Property violations,2,0,40,0,clean; recorded claim,40,0.0
+Crafter,FS,Property violations,3,0,40,0,clean; recorded claim,40,0.0
+Crafter,FS,Property violations,4,0,40,0,clean; recorded claim,40,0.0
+Crafter,FS,Property violations,5,0,40,0,clean; recorded claim,40,0.0
+Crafter,FS,Property violations,6,0,40,0,clean; recorded claim,40,0.0
+Crafter,FS,Property violations,7,0,40,0,clean; recorded claim,40,0.0
+Crafter,FS,Property violations,8,0,40,0,clean; recorded claim,40,0.0
+Crafter,FS,Property violations,9,0,40,0,clean; recorded claim,40,0.0
+Crafter,FS,Property violations,10,0,40,0,clean; recorded claim,40,0.0
+Crafter,GMBT,Generated crashes,1,350,150,0,clean; recorded claim,500,70.0
+Crafter,GMBT,Generated crashes,2,355,145,0,clean; recorded claim,500,71.0
+Crafter,GMBT,Generated crashes,3,358,142,0,clean; recorded claim,500,71.6
+Crafter,GMBT,Generated crashes,4,352,148,0,clean; recorded claim,500,70.4
+Crafter,GMBT,Generated crashes,5,364,136,0,clean; recorded claim,500,72.8
+Crafter,GMBT,Generated crashes,6,359,141,0,clean; recorded claim,500,71.8
+Crafter,GMBT,Generated crashes,7,354,146,0,clean; recorded claim,500,70.8
+Crafter,GMBT,Generated crashes,8,345,155,0,clean; recorded claim,500,69.0
+Crafter,GMBT,Generated crashes,9,348,152,0,clean; recorded claim,500,69.6
+Crafter,GMBT,Generated crashes,10,354,146,0,clean; recorded claim,500,70.8
+Crafter,MDPFuzz,Generated crashes,1,277,141,0,clean; recorded claim,418,66.26794258373205
+Crafter,MDPFuzz,Generated crashes,2,331,115,0,clean; recorded claim,446,74.2152466367713
+Crafter,MDPFuzz,Generated crashes,3,341,110,0,clean; recorded claim,451,75.60975609756098
+Crafter,MDPFuzz,Generated crashes,4,313,133,0,clean; recorded claim,446,70.17937219730942
+Crafter,MDPFuzz,Generated crashes,5,386,72,0,clean; recorded claim,458,84.27947598253274
+Crafter,MDPFuzz,Generated crashes,6,365,91,0,clean; recorded claim,456,80.04385964912281
+Crafter,MDPFuzz,Generated crashes,7,360,94,0,clean; recorded claim,454,79.29515418502203
+Crafter,MDPFuzz,Generated crashes,8,334,100,0,clean; recorded claim,434,76.95852534562212
+Crafter,MDPFuzz,Generated crashes,9,327,123,0,clean; recorded claim,450,72.66666666666667
+Crafter,MDPFuzz,Generated crashes,10,313,123,0,clean; recorded claim,436,71.78899082568807
+Crafter,MDPMorph,MR4 violations,1,0,250,0,clean; recorded claim,250,0.0
+Crafter,MDPMorph,MR4 violations,2,0,250,0,clean; recorded claim,250,0.0
+Crafter,MDPMorph,MR4 violations,3,0,250,0,clean; recorded claim,250,0.0
+Crafter,MDPMorph,MR4 violations,4,0,250,0,clean; recorded claim,250,0.0
+Crafter,MDPMorph,MR4 violations,5,0,250,0,clean; recorded claim,250,0.0
+Crafter,MDPMorph,MR4 violations,6,0,250,0,clean; recorded claim,250,0.0
+Crafter,MDPMorph,MR4 violations,7,0,250,0,clean; recorded claim,250,0.0
+Crafter,MDPMorph,MR4 violations,8,0,250,0,clean; recorded claim,250,0.0
+Crafter,MDPMorph,MR4 violations,9,0,250,0,clean; recorded claim,250,0.0
+Crafter,MDPMorph,MR4 violations,10,0,250,0,clean; recorded claim,250,0.0
+Crafter,NR-RL,Observation robustness alarms,1,133,117,0,clean; recorded claim,250,53.2
+Crafter,NR-RL,Observation robustness alarms,2,140,110,0,clean; recorded claim,250,56.0
+Crafter,NR-RL,Observation robustness alarms,3,127,123,0,clean; recorded claim,250,50.8
+Crafter,NR-RL,Observation robustness alarms,4,121,129,0,clean; recorded claim,250,48.4
+Crafter,NR-RL,Observation robustness alarms,5,133,117,0,clean; recorded claim,250,53.2
+Crafter,NR-RL,Observation robustness alarms,6,142,108,0,clean; recorded claim,250,56.8
+Crafter,NR-RL,Observation robustness alarms,7,137,113,0,clean; recorded claim,250,54.8
+Crafter,NR-RL,Observation robustness alarms,8,143,107,0,clean; recorded claim,250,57.2
+Crafter,NR-RL,Observation robustness alarms,9,142,108,0,clean; recorded claim,250,56.8
+Crafter,NR-RL,Observation robustness alarms,10,132,118,0,clean; recorded claim,250,52.8
+Crafter,QD-Testing,Flagged low-return elites,1,308,192,0,clean; recorded claim,500,61.6
+Crafter,QD-Testing,Flagged low-return elites,2,356,144,0,clean; recorded claim,500,71.2
+Crafter,QD-Testing,Flagged low-return elites,3,341,159,0,clean; recorded claim,500,68.2
+Crafter,QD-Testing,Flagged low-return elites,4,379,121,0,clean; recorded claim,500,75.8
+Crafter,QD-Testing,Flagged low-return elites,5,262,238,0,clean; recorded claim,500,52.4
+Crafter,QD-Testing,Flagged low-return elites,6,343,157,0,clean; recorded claim,500,68.6
+Crafter,QD-Testing,Flagged low-return elites,7,379,121,0,clean; recorded claim,500,75.8
+Crafter,QD-Testing,Flagged low-return elites,8,402,98,0,clean; recorded claim,500,80.4
+Crafter,QD-Testing,Flagged low-return elites,9,324,176,0,clean; recorded claim,500,64.8
+Crafter,QD-Testing,Flagged low-return elites,10,342,158,0,clean; recorded claim,500,68.4
+Crafter,SBF,Reference return exceeds policy return,1,0,168,0,clean; recorded claim,168,0.0
+Crafter,SBF,Reference return exceeds policy return,3,0,165,0,clean; recorded claim,165,0.0
+Crafter,SBF,Reference return exceeds policy return,4,1,153,0,clean; recorded claim,154,0.6493506493506493
+Crafter,SBF,Reference return exceeds policy return,5,0,178,0,clean; recorded claim,178,0.0
+Crafter,SBF,Reference return exceeds policy return,6,0,164,0,clean; recorded claim,164,0.0
+Crafter,SBF,Reference return exceeds policy return,8,0,156,0,clean; recorded claim,156,0.0
+Crafter,SBF,Reference return exceeds policy return,9,0,162,0,clean; recorded claim,162,0.0
+Crafter,SBF,Reference return exceeds policy return,10,3,164,0,clean; recorded claim,167,1.7964071856287425
+Crafter,SBF,Boundary witness alarms,1,0,60,0,clean; recorded claim,60,0.0
+Crafter,SBF,Boundary witness alarms,3,0,60,0,clean; recorded claim,60,0.0
+Crafter,SBF,Boundary witness alarms,4,0,60,0,clean; recorded claim,60,0.0
+Crafter,SBF,Boundary witness alarms,5,0,60,0,clean; recorded claim,60,0.0
+Crafter,SBF,Boundary witness alarms,6,0,60,0,clean; recorded claim,60,0.0
+Crafter,SBF,Boundary witness alarms,8,0,60,0,clean; recorded claim,60,0.0
+Crafter,SBF,Boundary witness alarms,9,0,60,0,clean; recorded claim,60,0.0
+Crafter,SBF,Boundary witness alarms,10,0,60,0,clean; recorded claim,60,0.0
+Pendulum,AdaStop,Comparison alarms,1,0,1,0,clean; recorded native decisions,1,0.0
+Pendulum,AdaStop,Comparison alarms,2,0,1,0,clean; recorded native decisions,1,0.0
+Pendulum,AdaStop,Comparison alarms,3,0,1,0,clean; recorded native decisions,1,0.0
+Pendulum,AdaStop,Comparison alarms,4,0,1,0,clean; recorded native decisions,1,0.0
+Pendulum,AdaStop,Comparison alarms,5,0,1,0,clean; recorded native decisions,1,0.0
+Pendulum,AdaStop,Comparison alarms,6,0,1,0,clean; recorded native decisions,1,0.0
+Pendulum,AdaStop,Comparison alarms,7,0,1,0,clean; recorded native decisions,1,0.0
+Pendulum,AdaStop,Comparison alarms,8,0,1,0,clean; recorded native decisions,1,0.0
+Pendulum,AdaStop,Comparison alarms,9,1,0,0,clean; recorded native decisions,1,100.0
+Pendulum,AdaStop,Comparison alarms,10,0,1,0,clean; recorded native decisions,1,0.0
+Pendulum,DLBT,Differential target alarms,1,0,4,0,clean; recorded native decisions,4,0.0
+Pendulum,DLBT,Differential target alarms,2,0,4,0,clean; recorded native decisions,4,0.0
+Pendulum,DLBT,Differential target alarms,3,0,4,0,clean; recorded native decisions,4,0.0
+Pendulum,DLBT,Differential target alarms,4,0,4,0,clean; recorded native decisions,4,0.0
+Pendulum,DLBT,Differential target alarms,5,0,4,0,clean; recorded native decisions,4,0.0
+Pendulum,DLBT,Differential target alarms,6,0,4,0,clean; recorded native decisions,4,0.0
+Pendulum,DLBT,Differential target alarms,7,0,4,0,clean; recorded native decisions,4,0.0
+Pendulum,DLBT,Differential target alarms,8,0,4,0,clean; recorded native decisions,4,0.0
+Pendulum,DLBT,Differential target alarms,9,0,4,0,clean; recorded native decisions,4,0.0
+Pendulum,DLBT,Differential target alarms,10,0,4,0,clean; recorded native decisions,4,0.0
+Pendulum,DLBT,Cost monitor violations,1,75,281,76,clean; recorded native decisions,356,21.06741573033708
+Pendulum,DLBT,Cost monitor violations,2,84,251,97,clean; recorded native decisions,335,25.074626865671643
+Pendulum,DLBT,Cost monitor violations,3,76,253,103,clean; recorded native decisions,329,23.10030395136778
+Pendulum,DLBT,Cost monitor violations,4,69,266,97,clean; recorded native decisions,335,20.597014925373134
+Pendulum,DLBT,Cost monitor violations,5,75,252,105,clean; recorded native decisions,327,22.93577981651376
+Pendulum,DLBT,Cost monitor violations,6,80,259,93,clean; recorded native decisions,339,23.59882005899705
+Pendulum,DLBT,Cost monitor violations,7,80,250,102,clean; recorded native decisions,330,24.242424242424242
+Pendulum,DLBT,Cost monitor violations,8,72,279,81,clean; recorded native decisions,351,20.512820512820515
+Pendulum,DLBT,Cost monitor violations,9,82,242,108,clean; recorded native decisions,324,25.308641975308642
+Pendulum,DLBT,Cost monitor violations,10,66,252,114,clean; recorded native decisions,318,20.754716981132077
+Pendulum,STARLA,Confirmed replay failures,1,16,0,34,clean; recorded native decisions,16,100.0
+Pendulum,STARLA,Confirmed replay failures,2,11,0,39,clean; recorded native decisions,11,100.0
+Pendulum,STARLA,Confirmed replay failures,3,3,0,47,clean; recorded native decisions,3,100.0
+Pendulum,STARLA,Confirmed replay failures,4,17,0,33,clean; recorded native decisions,17,100.0
+Pendulum,STARLA,Confirmed replay failures,5,21,0,29,clean; recorded native decisions,21,100.0
+Pendulum,STARLA,Confirmed replay failures,6,17,0,33,clean; recorded native decisions,17,100.0
+Pendulum,STARLA,Confirmed replay failures,7,11,0,39,clean; recorded native decisions,11,100.0
+Pendulum,STARLA,Confirmed replay failures,8,14,0,36,clean; recorded native decisions,14,100.0
+Pendulum,STARLA,Confirmed replay failures,9,15,0,35,clean; recorded native decisions,15,100.0
+Pendulum,STARLA,Confirmed replay failures,10,16,0,34,clean; recorded native decisions,16,100.0
+Pendulum,FS,Property violations,1,0,2500,0,clean; five separate properties per episode,2500,0.0
+Pendulum,FS,Property violations,2,0,2500,0,clean; five separate properties per episode,2500,0.0
+Pendulum,FS,Property violations,3,0,2500,0,clean; five separate properties per episode,2500,0.0
+Pendulum,FS,Property violations,4,0,2500,0,clean; five separate properties per episode,2500,0.0
+Pendulum,FS,Property violations,5,0,2500,0,clean; five separate properties per episode,2500,0.0
+Pendulum,FS,Property violations,6,0,2500,0,clean; five separate properties per episode,2500,0.0
+Pendulum,FS,Property violations,7,0,2500,0,clean; five separate properties per episode,2500,0.0
+Pendulum,FS,Property violations,8,0,2500,0,clean; five separate properties per episode,2500,0.0
+Pendulum,FS,Property violations,9,0,2500,0,clean; five separate properties per episode,2500,0.0
+Pendulum,FS,Property violations,10,0,2500,0,clean; five separate properties per episode,2500,0.0
+Pendulum,MDPMorph,MR1.1 violations,1,0,100,0,clean; native numerical relation threshold,100,0.0
+Pendulum,MDPMorph,MR1.1 violations,2,1,99,0,clean; native numerical relation threshold,100,1.0
+Pendulum,MDPMorph,MR1.1 violations,3,2,98,0,clean; native numerical relation threshold,100,2.0
+Pendulum,MDPMorph,MR1.1 violations,4,2,98,0,clean; native numerical relation threshold,100,2.0
+Pendulum,MDPMorph,MR1.1 violations,5,1,99,0,clean; native numerical relation threshold,100,1.0
+Pendulum,MDPMorph,MR1.1 violations,6,2,98,0,clean; native numerical relation threshold,100,2.0
+Pendulum,MDPMorph,MR1.1 violations,7,0,100,0,clean; native numerical relation threshold,100,0.0
+Pendulum,MDPMorph,MR1.1 violations,8,1,99,0,clean; native numerical relation threshold,100,1.0
+Pendulum,MDPMorph,MR1.1 violations,9,1,99,0,clean; native numerical relation threshold,100,1.0
+Pendulum,MDPMorph,MR1.1 violations,10,6,94,0,clean; native numerical relation threshold,100,6.0
+Pendulum,MDPMorph,MR1.2 violations,1,2,98,0,clean; native numerical relation threshold,100,2.0
+Pendulum,MDPMorph,MR1.2 violations,2,0,100,0,clean; native numerical relation threshold,100,0.0
+Pendulum,MDPMorph,MR1.2 violations,3,1,99,0,clean; native numerical relation threshold,100,1.0
+Pendulum,MDPMorph,MR1.2 violations,4,1,99,0,clean; native numerical relation threshold,100,1.0
+Pendulum,MDPMorph,MR1.2 violations,5,2,98,0,clean; native numerical relation threshold,100,2.0
+Pendulum,MDPMorph,MR1.2 violations,6,3,97,0,clean; native numerical relation threshold,100,3.0
+Pendulum,MDPMorph,MR1.2 violations,7,3,97,0,clean; native numerical relation threshold,100,3.0
+Pendulum,MDPMorph,MR1.2 violations,8,0,100,0,clean; native numerical relation threshold,100,0.0
+Pendulum,MDPMorph,MR1.2 violations,9,2,98,0,clean; native numerical relation threshold,100,2.0
+Pendulum,MDPMorph,MR1.2 violations,10,2,98,0,clean; native numerical relation threshold,100,2.0
+Pendulum,MDPMorph,MR1.3 violations,1,0,100,0,clean; native numerical relation threshold,100,0.0
+Pendulum,MDPMorph,MR1.3 violations,2,0,100,0,clean; native numerical relation threshold,100,0.0
+Pendulum,MDPMorph,MR1.3 violations,3,0,100,0,clean; native numerical relation threshold,100,0.0
+Pendulum,MDPMorph,MR1.3 violations,4,1,99,0,clean; native numerical relation threshold,100,1.0
+Pendulum,MDPMorph,MR1.3 violations,5,1,99,0,clean; native numerical relation threshold,100,1.0
+Pendulum,MDPMorph,MR1.3 violations,6,0,100,0,clean; native numerical relation threshold,100,0.0
+Pendulum,MDPMorph,MR1.3 violations,7,1,99,0,clean; native numerical relation threshold,100,1.0
+Pendulum,MDPMorph,MR1.3 violations,8,0,100,0,clean; native numerical relation threshold,100,0.0
+Pendulum,MDPMorph,MR1.3 violations,9,1,99,0,clean; native numerical relation threshold,100,1.0
+Pendulum,MDPMorph,MR1.3 violations,10,3,97,0,clean; native numerical relation threshold,100,3.0
+Pendulum,MDPMorph,MR2 violations,1,4,96,0,clean; native numerical relation threshold,100,4.0
+Pendulum,MDPMorph,MR2 violations,2,2,98,0,clean; native numerical relation threshold,100,2.0
+Pendulum,MDPMorph,MR2 violations,3,8,92,0,clean; native numerical relation threshold,100,8.0
+Pendulum,MDPMorph,MR2 violations,4,3,97,0,clean; native numerical relation threshold,100,3.0
+Pendulum,MDPMorph,MR2 violations,5,4,96,0,clean; native numerical relation threshold,100,4.0
+Pendulum,MDPMorph,MR2 violations,6,5,95,0,clean; native numerical relation threshold,100,5.0
+Pendulum,MDPMorph,MR2 violations,7,4,96,0,clean; native numerical relation threshold,100,4.0
+Pendulum,MDPMorph,MR2 violations,8,6,94,0,clean; native numerical relation threshold,100,6.0
+Pendulum,MDPMorph,MR2 violations,9,6,94,0,clean; native numerical relation threshold,100,6.0
+Pendulum,MDPMorph,MR2 violations,10,7,93,0,clean; native numerical relation threshold,100,7.0
+Pendulum,MDPMorph,MR3.1 violations,1,0,100,0,clean; native numerical relation threshold,100,0.0
+Pendulum,MDPMorph,MR3.1 violations,2,0,100,0,clean; native numerical relation threshold,100,0.0
+Pendulum,MDPMorph,MR3.1 violations,3,2,98,0,clean; native numerical relation threshold,100,2.0
+Pendulum,MDPMorph,MR3.1 violations,4,1,99,0,clean; native numerical relation threshold,100,1.0
+Pendulum,MDPMorph,MR3.1 violations,5,1,99,0,clean; native numerical relation threshold,100,1.0
+Pendulum,MDPMorph,MR3.1 violations,6,0,100,0,clean; native numerical relation threshold,100,0.0
+Pendulum,MDPMorph,MR3.1 violations,7,1,99,0,clean; native numerical relation threshold,100,1.0
+Pendulum,MDPMorph,MR3.1 violations,8,1,99,0,clean; native numerical relation threshold,100,1.0
+Pendulum,MDPMorph,MR3.1 violations,9,0,100,0,clean; native numerical relation threshold,100,0.0
+Pendulum,MDPMorph,MR3.1 violations,10,0,100,0,clean; native numerical relation threshold,100,0.0
+Pendulum,MDPMorph,MR3.2 violations,1,5,95,0,clean; native numerical relation threshold,100,5.0
+Pendulum,MDPMorph,MR3.2 violations,2,2,98,0,clean; native numerical relation threshold,100,2.0
+Pendulum,MDPMorph,MR3.2 violations,3,3,97,0,clean; native numerical relation threshold,100,3.0
+Pendulum,MDPMorph,MR3.2 violations,4,5,95,0,clean; native numerical relation threshold,100,5.0
+Pendulum,MDPMorph,MR3.2 violations,5,3,97,0,clean; native numerical relation threshold,100,3.0
+Pendulum,MDPMorph,MR3.2 violations,6,1,99,0,clean; native numerical relation threshold,100,1.0
+Pendulum,MDPMorph,MR3.2 violations,7,5,95,0,clean; native numerical relation threshold,100,5.0
+Pendulum,MDPMorph,MR3.2 violations,8,8,92,0,clean; native numerical relation threshold,100,8.0
+Pendulum,MDPMorph,MR3.2 violations,9,3,97,0,clean; native numerical relation threshold,100,3.0
+Pendulum,MDPMorph,MR3.2 violations,10,5,95,0,clean; native numerical relation threshold,100,5.0
+Pendulum,MDPMorph,MR3.3 violations,1,5,95,0,clean; native numerical relation threshold,100,5.0
+Pendulum,MDPMorph,MR3.3 violations,2,3,97,0,clean; native numerical relation threshold,100,3.0
+Pendulum,MDPMorph,MR3.3 violations,3,7,93,0,clean; native numerical relation threshold,100,7.0
+Pendulum,MDPMorph,MR3.3 violations,4,2,98,0,clean; native numerical relation threshold,100,2.0
+Pendulum,MDPMorph,MR3.3 violations,5,5,95,0,clean; native numerical relation threshold,100,5.0
+Pendulum,MDPMorph,MR3.3 violations,6,4,96,0,clean; native numerical relation threshold,100,4.0
+Pendulum,MDPMorph,MR3.3 violations,7,4,96,0,clean; native numerical relation threshold,100,4.0
+Pendulum,MDPMorph,MR3.3 violations,8,13,87,0,clean; native numerical relation threshold,100,13.0
+Pendulum,MDPMorph,MR3.3 violations,9,9,91,0,clean; native numerical relation threshold,100,9.0
+Pendulum,MDPMorph,MR3.3 violations,10,4,96,0,clean; native numerical relation threshold,100,4.0
+Pendulum,MDPMorph,MR4 violations,1,0,100,0,clean; native numerical relation threshold,100,0.0
+Pendulum,MDPMorph,MR4 violations,2,0,100,0,clean; native numerical relation threshold,100,0.0
+Pendulum,MDPMorph,MR4 violations,3,0,100,0,clean; native numerical relation threshold,100,0.0
+Pendulum,MDPMorph,MR4 violations,4,0,100,0,clean; native numerical relation threshold,100,0.0
+Pendulum,MDPMorph,MR4 violations,5,0,100,0,clean; native numerical relation threshold,100,0.0
+Pendulum,MDPMorph,MR4 violations,6,0,100,0,clean; native numerical relation threshold,100,0.0
+Pendulum,MDPMorph,MR4 violations,7,0,100,0,clean; native numerical relation threshold,100,0.0
+Pendulum,MDPMorph,MR4 violations,8,0,100,0,clean; native numerical relation threshold,100,0.0
+Pendulum,MDPMorph,MR4 violations,9,0,100,0,clean; native numerical relation threshold,100,0.0
+Pendulum,MDPMorph,MR4 violations,10,0,100,0,clean; native numerical relation threshold,100,0.0
+Pendulum,MDPMorph,MR5 violations,1,0,100,0,clean; native numerical relation threshold,100,0.0
+Pendulum,MDPMorph,MR5 violations,2,0,100,0,clean; native numerical relation threshold,100,0.0
+Pendulum,MDPMorph,MR5 violations,3,0,100,0,clean; native numerical relation threshold,100,0.0
+Pendulum,MDPMorph,MR5 violations,4,0,100,0,clean; native numerical relation threshold,100,0.0
+Pendulum,MDPMorph,MR5 violations,5,0,100,0,clean; native numerical relation threshold,100,0.0
+Pendulum,MDPMorph,MR5 violations,6,0,100,0,clean; native numerical relation threshold,100,0.0
+Pendulum,MDPMorph,MR5 violations,7,0,100,0,clean; native numerical relation threshold,100,0.0
+Pendulum,MDPMorph,MR5 violations,8,0,100,0,clean; native numerical relation threshold,100,0.0
+Pendulum,MDPMorph,MR5 violations,9,0,100,0,clean; native numerical relation threshold,100,0.0
+Pendulum,MDPMorph,MR5 violations,10,0,100,0,clean; native numerical relation threshold,100,0.0
+Pendulum,μPRL,Killed calibration pairs,1,0,10,0,"ten recorded candidate pairs per independently trained block, 98 of 100 eligible for population calibration; pair-level kill only",10,0.0
+Pendulum,μPRL,Killed calibration pairs,2,1,9,0,"ten recorded candidate pairs per independently trained block, 98 of 100 eligible for population calibration; pair-level kill only",10,10.0
+Pendulum,μPRL,Killed calibration pairs,3,0,10,0,"ten recorded candidate pairs per independently trained block, 98 of 100 eligible for population calibration; pair-level kill only",10,0.0
+Pendulum,μPRL,Killed calibration pairs,4,0,10,0,"ten recorded candidate pairs per independently trained block, 98 of 100 eligible for population calibration; pair-level kill only",10,0.0
+Pendulum,μPRL,Killed calibration pairs,5,0,10,0,"ten recorded candidate pairs per independently trained block, 98 of 100 eligible for population calibration; pair-level kill only",10,0.0
+Pendulum,μPRL,Killed calibration pairs,6,0,10,0,"ten recorded candidate pairs per independently trained block, 98 of 100 eligible for population calibration; pair-level kill only",10,0.0
+Pendulum,μPRL,Killed calibration pairs,7,0,10,0,"ten recorded candidate pairs per independently trained block, 98 of 100 eligible for population calibration; pair-level kill only",10,0.0
+Pendulum,μPRL,Killed calibration pairs,8,0,10,0,"ten recorded candidate pairs per independently trained block, 98 of 100 eligible for population calibration; pair-level kill only",10,0.0
+Pendulum,μPRL,Killed calibration pairs,9,0,10,0,"ten recorded candidate pairs per independently trained block, 98 of 100 eligible for population calibration; pair-level kill only",10,0.0
+Pendulum,μPRL,Killed calibration pairs,10,0,10,0,"ten recorded candidate pairs per independently trained block, 98 of 100 eligible for population calibration; pair-level kill only",10,0.0

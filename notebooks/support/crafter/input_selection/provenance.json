@@ -1,0 +1,36 @@
+{
+  "source_archive": "Crafter-20261220T114308Z-1-001.zip",
+  "source_archive_sha256": "596dd8ebc8371dbe82e29bcf248fc9c8c897cf15f89bd8211c97e9e07ef6c69d",
+  "original_export_notebook": "RQ7_Account_3_Crafter_LunarLander_CartPole(1).ipynb",
+  "original_export_notebook_sha256": "e2befa209e67f5a341b02305aa287791e4e221b4abbbc9264abf48458f8bec42",
+  "expected_runs_source_sha256": "4bfaf20a18f5bf0d4d824973fbee94c40fd7de9219e9587ddba0996724bb1521",
+  "original_count_function_sha256": "f7b8941c2778ec72232800ee942de2b7d533d3fe4c127ad2ed48fb48f0ac6bc3",
+  "reference_document": "EMSE_Online_Resource_2_S85_verified.tex",
+  "reference_document_sha256": "3eb0761b8372cd4346f818f94c2c2dce377d87fc43230a070cfe653e78a17e65",
+  "reference_table": "tab:selection_crafter",
+  "source_hashes": {
+    "source/_search_common.py": "ef967030b14964317edd02929b342e2373d50952a2690420784a81ae06a6ab5f",
+    "source/oracles.py": "afb465ca09ff428e29a3be7fea483254a1f2338af205ca3d9570b8fee3bbde4e",
+    "source/runtime.py": "cd2155e386a55b5cd96553a1395e39c655fa963612c7b26d1155a248d523b8f0",
+    "source/util.py": "4a98d660f9a61e06ee65f8f691df81d919e45c96b5621ef90d3c637e8e3e21b8"
+  },
+  "data_hashes": {
+    "schema.json": "0f89a837bde2f59135e4b8bb7a1781794cbd72178014bbf846fc642d9a2b54d1",
+    "coverage.csv": "fe5370c37ccfe6888f1c28621b5459a936c058dc93ea9157837e349598e1d8b7",
+    "expected_runs.csv": "6d3acafea1ba8f583695cd7476d74a1da453cb489ba7116b817df7a1ac7a20fb",
+    "input_seed_records.csv": "761799440214d8724964eaa7e939754f0c61359244c4a007c03e155686e16019",
+    "source_episode_files.csv": "7756132172bf6f9e5c898417f8555b863ccb1a94b9d24625e3447910ee98100e"
+  },
+  "calculation_scope": "Canonical input identifiers and actual world seeds from the saved episode CSVs. All exported eligible episode rows were checked against those CSVs. Complete action-prefix payloads are not retained in the episode CSVs.",
+  "reset_payloads_available": false,
+  "new_experiments": false,
+  "episode_csv_export_check": {
+    "rows": 119996,
+    "runs": 240,
+    "source_csv_matches": true,
+    "eligible_comparisons": 176,
+    "max_shared_world_seeds": 1,
+    "max_shared_input_ids": 0
+  },
+  "source_count_check_scope": "Every eligible exported episode matches the original episode CSV on episode ID, canonical case ID, physical index, failure and run labels."
+}

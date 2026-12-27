@@ -1,0 +1,24 @@
+{
+  "source_refs": [
+    "muzero_study/search_methods.py:371-430 (GMBTTester)",
+    "muzero_study/tester_models.py:241-354 (NoveltyDiffusion)"
+  ],
+  "evidence": {
+    "variant_counts": {
+      "GMBT_DDPM_on_policy_score_function_correction_v1": 25000
+    },
+    "guidance_rows": 23400,
+    "positive_gradient_rows": 23396,
+    "zero_gradient_rows": 4,
+    "nonfinite_gradient_rows": 0,
+    "gradient_min": 0.0,
+    "gradient_max": 0.8978615999221802,
+    "estimator_counts": {
+      "on_policy_reverse_chain_likelihood_ratio": 23400
+    },
+    "published_artifact_equivalence": {
+      "False": 25000
+    }
+  },
+  "scope": "Logged gradient norms plus connected source computation; no optimizer replay or proof of published-artifact equivalence."
+}

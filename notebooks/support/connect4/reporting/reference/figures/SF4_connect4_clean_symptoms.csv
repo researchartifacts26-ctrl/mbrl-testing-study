@@ -1,0 +1,73 @@
+row,column,value,numerator,denominator,status,reason,source,missing_code,missing_reason_category
+clean/loss,QD-Testing,85.740000000000009,4287,5000,available,"Labels on failures within common full-game cohort; overlapping symptoms, not root causes",tables/S17.csv,,available
+clean/loss,MDPFuzz,71.963927855711418,3591,4990,available,"Labels on failures within common full-game cohort; overlapping symptoms, not root causes",tables/S17.csv,,available
+clean/loss,CureFuzz,89.659999999999997,4483,5000,available,"Labels on failures within common full-game cohort; overlapping symptoms, not root causes",tables/S17.csv,,available
+clean/loss,Indago,86.280000000000001,4314,5000,available,"Labels on failures within common full-game cohort; overlapping symptoms, not root causes",tables/S17.csv,,available
+clean/loss,GMBT,95.120000000000005,4756,5000,available,"Labels on failures within common full-game cohort; overlapping symptoms, not root causes",tables/S17.csv,,available
+clean/loss,STARLA,87.140000000000001,4357,5000,available_verified_saved_primary_records,"Reviewed primary saved-execution labels, restricted to common failing games; not matched counterparts or fresh trajectory replay.",tables/S17.csv,,available
+clean/loss,NR-RL,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/loss,pi-Fuzz,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/loss,SBF,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/loss,MDPMorph,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/loss,DLBT,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/loss,AdaStop,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/loss,CUSUM-RL,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/loss,F-Oracle,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/loss,AlphaTest,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/loss,RLMutation,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/loss,μPRL,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/loss,FS,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/immediate_blunder,QD-Testing,77.239999999999995,3862,5000,available,"Labels on failures within common full-game cohort; overlapping symptoms, not root causes",tables/S17.csv,,available
+clean/immediate_blunder,MDPFuzz,60.521042084168343,3020,4990,available,"Labels on failures within common full-game cohort; overlapping symptoms, not root causes",tables/S17.csv,,available
+clean/immediate_blunder,CureFuzz,81.560000000000002,4078,5000,available,"Labels on failures within common full-game cohort; overlapping symptoms, not root causes",tables/S17.csv,,available
+clean/immediate_blunder,Indago,69.799999999999997,3490,5000,available,"Labels on failures within common full-game cohort; overlapping symptoms, not root causes",tables/S17.csv,,available
+clean/immediate_blunder,GMBT,91.920000000000002,4596,5000,available,"Labels on failures within common full-game cohort; overlapping symptoms, not root causes",tables/S17.csv,,available
+clean/immediate_blunder,STARLA,73.240000000000009,3662,5000,available_verified_saved_primary_records,"Reviewed primary saved-execution labels, restricted to common failing games; not matched counterparts or fresh trajectory replay.",tables/S17.csv,,available
+clean/immediate_blunder,NR-RL,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/immediate_blunder,pi-Fuzz,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/immediate_blunder,SBF,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/immediate_blunder,MDPMorph,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/immediate_blunder,DLBT,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/immediate_blunder,AdaStop,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/immediate_blunder,CUSUM-RL,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/immediate_blunder,F-Oracle,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/immediate_blunder,AlphaTest,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/immediate_blunder,RLMutation,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/immediate_blunder,μPRL,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/immediate_blunder,FS,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/missed_immediate_block,QD-Testing,72.099999999999994,3605,5000,available,"Labels on failures within common full-game cohort; overlapping symptoms, not root causes",tables/S17.csv,,available
+clean/missed_immediate_block,MDPFuzz,55.23046092184368,2756,4990,available,"Labels on failures within common full-game cohort; overlapping symptoms, not root causes",tables/S17.csv,,available
+clean/missed_immediate_block,CureFuzz,76.5,3825,5000,available,"Labels on failures within common full-game cohort; overlapping symptoms, not root causes",tables/S17.csv,,available
+clean/missed_immediate_block,Indago,65.319999999999993,3266,5000,available,"Labels on failures within common full-game cohort; overlapping symptoms, not root causes",tables/S17.csv,,available
+clean/missed_immediate_block,GMBT,89.560000000000002,4478,5000,available,"Labels on failures within common full-game cohort; overlapping symptoms, not root causes",tables/S17.csv,,available
+clean/missed_immediate_block,STARLA,67.820000000000007,3391,5000,available_verified_saved_primary_records,"Reviewed primary saved-execution labels, restricted to common failing games; not matched counterparts or fresh trajectory replay.",tables/S17.csv,,available
+clean/missed_immediate_block,NR-RL,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/missed_immediate_block,pi-Fuzz,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/missed_immediate_block,SBF,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/missed_immediate_block,MDPMorph,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/missed_immediate_block,DLBT,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/missed_immediate_block,AdaStop,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/missed_immediate_block,CUSUM-RL,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/missed_immediate_block,F-Oracle,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/missed_immediate_block,AlphaTest,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/missed_immediate_block,RLMutation,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/missed_immediate_block,μPRL,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/missed_immediate_block,FS,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/missed_immediate_win,QD-Testing,15.140000000000001,757,5000,available,"Labels on failures within common full-game cohort; overlapping symptoms, not root causes",tables/S17.csv,,available
+clean/missed_immediate_win,MDPFuzz,20.320641282565131,1014,4990,available,"Labels on failures within common full-game cohort; overlapping symptoms, not root causes",tables/S17.csv,,available
+clean/missed_immediate_win,CureFuzz,10.24,512,5000,available,"Labels on failures within common full-game cohort; overlapping symptoms, not root causes",tables/S17.csv,,available
+clean/missed_immediate_win,Indago,9.8599999999999994,493,5000,available,"Labels on failures within common full-game cohort; overlapping symptoms, not root causes",tables/S17.csv,,available
+clean/missed_immediate_win,GMBT,4.3200000000000003,216,5000,available,"Labels on failures within common full-game cohort; overlapping symptoms, not root causes",tables/S17.csv,,available
+clean/missed_immediate_win,STARLA,15.4,770,5000,available_verified_saved_primary_records,"Reviewed primary saved-execution labels, restricted to common failing games; not matched counterparts or fresh trajectory replay.",tables/S17.csv,,available
+clean/missed_immediate_win,NR-RL,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/missed_immediate_win,pi-Fuzz,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/missed_immediate_win,SBF,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/missed_immediate_win,MDPMorph,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/missed_immediate_win,DLBT,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/missed_immediate_win,AdaStop,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/missed_immediate_win,CUSUM-RL,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/missed_immediate_win,F-Oracle,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/missed_immediate_win,AlphaTest,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/missed_immediate_win,RLMutation,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/missed_immediate_win,μPRL,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay
+clean/missed_immediate_win,FS,,,,unavailable,No eligible common cohort,tables/S17.csv,OUT,outside_common_assay

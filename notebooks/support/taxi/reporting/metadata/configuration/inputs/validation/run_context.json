@@ -1,0 +1,42 @@
+{
+  "project": "/content/drive/MyDrive/mbrl-testing-revision",
+  "study": "taxi_complete_v1",
+  "campaign": "/content/drive/MyDrive/mbrl-testing-revision/results/taxi/dynaq/taxi_complete_v1",
+  "tables": "/content/drive/MyDrive/mbrl-testing-revision/statistical_analysis/taxi/taxi_complete_v1/analysis_completed_campaign_v6",
+  "source": "/content/drive/MyDrive/mbrl-testing-revision/statistical_analysis/taxi/taxi_complete_v1/taxi_drive_validation_v1/11d838b0254b1064/verified_source",
+  "audit": "/content/drive/MyDrive/mbrl-testing-revision/statistical_analysis/taxi/taxi_complete_v1/taxi_drive_validation_v1/11d838b0254b1064",
+  "identity": "11d838b0254b1064fd3da26a5f1a4680435c085a45606ee1269bf176d2960495",
+  "code_sha256": "d0e4194aad0c4a5f1ba06b547b519001d46754185607ed394731579d237ebf28",
+  "code_files": {
+    "analysis/drive_figures.py": "668c82a6543dbe72b8de3221f16586187321ea38116d43cd2d94b6951a766ea1",
+    "analysis/drive_provenance.py": "eb08e9830b300872d23792a5029f9e32d4456892c5ff9ab55d41a335d5dc469c",
+    "analysis/drive_raw_audit.py": "ed4589b2aa223d972badc39a3a24ed0e2571fef81eafedea774b4408948bfb42",
+    "analysis/drive_reporting.py": "4e54b240fabf9f3617f039419be70a8f512583440a2d8448cad1d6847005f39a",
+    "analysis/drive_runner.py": "a10cc49d0607662f98b39c328ed125a14b7ca96c14612fc2d031b82df6c6ebeb",
+    "analysis/statistics_audit.py": "bc280c52f8bc1abe80e43a4f84a5426f3f1464cc9cfb886580dbfc42ced9183c",
+    "corrections/gmbt_taxi.py": "6c1a2e16e86a7a3bb309ab415ee00272c0b335feb7e7bc3257dcc9ad862c8240",
+    "corrections/mdpmorph_taxi.py": "2bb45f5d22d6fc78b85e7c9a80f8de82b77b2d785882086af131d8f22051ccdd"
+  },
+  "campaign_sha256": "55b3747a6738b8f4fa79654dcb5d33fcf09c5c33a689f776a824852bc858f65f",
+  "analysis_sha256": "c2b7c18041121ac08168d239aa7757b044eea032e2272c6af0cc72849b326145",
+  "options": {
+    "bootstrap": true
+  },
+  "runtime": {
+    "python": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.2.3",
+      "scipy": "1.16.3",
+      "matplotlib": "3.10.0",
+      "torch": "2.14.1+cpu",
+      "gymnasium": "1.4.0"
+    }
+  },
+  "created_at": "2026-11-19T17:51:38.931286+00:00",
+  "policy_executions_authorized": false,
+  "training_authorized": false,
+  "originals_modified": false,
+  "result_values_embedded_in_package": false
+}

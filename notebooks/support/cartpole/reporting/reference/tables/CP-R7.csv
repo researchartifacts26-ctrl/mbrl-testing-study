@@ -1,0 +1,19 @@
+Framework,Decision / measurement unit,Recorded outcome
+AdaStop,Final sequential comparison,35 differences; 35 non-rejections across 70 jobs.
+F-Oracle,Trials; program suite,3/10 trial alarms; 0/1 suite alarm. The two levels are not interchangeable.
+CUSUM-RL,One chronological dataset,One inconclusive support/fitting result; no binary stationarity verdict.
+DLBT,Final directional goals,11/280 goals detect a difference; 269 inconclusive. All 70 overall jobs are inconclusive.
+QD-Testing,MAP-Elites archive,70 final archive diagnostics; common task FR is reported separately. Occupancy/elites are not distinct defects.
+STARLA,Replayed candidates,"8,569 positive, 29 negative, 8,315 invalid/unresolved. Another 1,810 invalid mutation-prefix records are separate."
+Indago,Prerequisite status,All 30 planned jobs blocked by missing compatible chronological training history; no native outcome.
+AlphaTest,Adaptation points / blocks,12 measured points; 27/36 block-level adaptation successes; 1/27 eligible regressions; one bounded frontier. Not a generic alarm rate.
+NR-RL,Paired robustness profile,"2,160 numeric profile results; no generic binary native alarm is defined."
+SBF,Reference and performance pairs,"70 DFS-reference records; 4,210 numeric performance comparisons. Search/reference results are not correctness proofs."
+MDPFuzz,Corpus/crash diagnostics,70 final corpus measurements; common task FR reported separately. Corpus crashes are not independently identified defects.
+π-Fuzz,Relaxation case,"222/3,670 recorded relaxation alarms. Witness validation is recorded, not independently replayed here."
+GMBT,Guidance fitting,840 fit diagnostics: 70 initial fits and 770 noninitial fits. Noninitial fits record active corrected guidance; no causal benefit of guidance is established.
+CureFuzz,Seed/probe unit,"15,400 numeric seed-with-robustness-probe records; common FR uses physical episodes, not seed records."
+RLMutation,Operator × environment FOM,"21 killed, 12 not killed, 15 inconclusive across 48 units. Source GLM/power rule retained."
+FS,Property verdict,"0/105,000 property alarms; tabular TD-update specification inapplicable. Properties are not whole-policy correctness."
+MDPMorph,Relation verdict,"0/22,500 MR2/MR4/MR5 alarms across 7,500 episode pairs; deterministic agreement is not absence of task failures."
+μPRL,Filtering; suite population,"4/6 retained configurations; 129/160 suite-population kills. Forty numeric mutation scores; 50-case subsuites, not full campaigns."

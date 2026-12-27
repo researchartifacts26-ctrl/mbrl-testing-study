@@ -1,0 +1,71 @@
+{
+  "scope": "Packaging-only metadata preparation; no experiment or model loading",
+  "source_archive": {
+    "name": "PETS_Pendulum_Evidence_Audit_v1_2_20261201T144702Z.zip",
+    "bytes": 131838323,
+    "sha256": "7670c87a84b3918486091f17233578025736e16e183c1cf41b4361596be35edf",
+    "export_manifest_sha256": "a37daf5d18ab7aa90d542cd9c575f7a331b0f9f377b2f88ff649ea503a1384eb"
+  },
+  "original_indexes": [
+    {
+      "owner": "A",
+      "handoff_path_key": "original",
+      "original_path": "/content/drive/MyDrive/mbrl-testing-revision/agents/pets/pendulum/native_learning/training_index.json",
+      "member": "evidence/77f33918589922576464e8ed7d7ab8d800d28bd78609b2354fe5d636436e048a.json",
+      "sha256": "77f33918589922576464e8ed7d7ab8d800d28bd78609b2354fe5d636436e048a",
+      "bytes": 5580325,
+      "index_entries": 244,
+      "selected_manifest_count": 16,
+      "original_index_bytes": true
+    },
+    {
+      "owner": "OLD_C",
+      "handoff_path_key": "old_c",
+      "original_path": "/content/drive/MyDrive/mbrl-testing-revision-pets-rlmutation-guarded-v1/agents/pets/pendulum/native_learning/training_index.json",
+      "member": "evidence/48f627880f1decc8e91a2d6bd6aba0d327ddf5ff732cf100b0d918315fadfcbf.json",
+      "sha256": "48f627880f1decc8e91a2d6bd6aba0d327ddf5ff732cf100b0d918315fadfcbf",
+      "bytes": 2307098,
+      "index_entries": 90,
+      "selected_manifest_count": 83,
+      "original_index_bytes": true
+    }
+  ],
+  "selected_manifests": 99,
+  "lossless_value_checks_passed": 99,
+  "original_index_byte_checks_passed": 2,
+  "original_handoff_pin_matches": 2,
+  "original_verifier_metadata_contract": "Parsed manifest equals pinned native index entry; complete status, learner source, training identity and final binary pointer bindings checked.",
+  "canonical_effective_request_digest_checks_passed": 99,
+  "selected_final_binary_pointer_pairs_checked": 99,
+  "full_runtime_verifier_executed": false,
+  "remaining_verifier_scope": "Actual native checkpoint/inference files and sealed historical execution inputs remain prerequisites; no full resume readiness claimed.",
+  "staged_files": 102,
+  "existing_output_refused": true,
+  "staged_bytes_unchanged_after_refusal": true,
+  "source_files": {
+    "notebooks/N07_PETS_Pendulum.ipynb": {
+      "sha256": "dd7bf3a9e5ae93b9cceea945d30d943cd7994cb87186a74259aff34f12b980ca",
+      "unchanged_from_retained_repository": true
+    },
+    "notebooks/support/pendulum/run.py": {
+      "sha256": "8671d9233ce899c66cd1b2f3e8f8c047dd7f0b699d35dccef7ebeb881333dd64",
+      "unchanged_from_retained_repository": true
+    },
+    "notebooks/support/pendulum/amendments/handoff/pets_c_handoff_assets_v1.py": {
+      "sha256": "eb54527fe6062f9a959d56351a2ffceb99d2941946a1d506aa22ceac68db08b1",
+      "unchanged_from_retained_repository": true
+    }
+  },
+  "helper_sha256": "db227127d77f483e8e8223851e2d2e704326748849df632abe1ddf246a249e92",
+  "scientific_source_modified": false,
+  "experiments_executed": false,
+  "new_learning_executed": false,
+  "original_manifest_bytes_recovered": false,
+  "independent_static_review": {
+    "status": "approved_for_metadata_packaging_scope",
+    "blocking_defects_found": false,
+    "scope": "Code, metadata, source index hashes and original semantic verifier contract reviewed without running the historical runtime.",
+    "limitation": "Remaining native binary files and sealed execution evidence were not verified by this packaging task."
+  },
+  "review_date": "2026-12-25"
+}

@@ -1,0 +1,28 @@
+{
+  "original_receipt_sha256": "66d2d5ca6a35c70a53b2e408bb3948d5b7b53168d1ec01702acaad87a413f2ae",
+  "path_normalization": "Absolute review paths use {repo}, {analysis_output} and {review_workspace}; numerical values and original input/output identities are unchanged.",
+  "receipt": {
+    "status": "generated_with_recorded_interval_limits",
+    "figures": [
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "clean_group_means_recomputed": 42,
+    "original_confidence_intervals_recomputed": 26,
+    "recorded_interval_pairs": 11,
+    "recorded_interval_configurations": [
+      "Crafter",
+      "LunarLander"
+    ],
+    "budget_groups_recomputed": 83,
+    "positions_recomputed": 42,
+    "timing_runs_recomputed": 140,
+    "matched_rate_groups_recomputed": 118,
+    "final_publication_values_match_within_display_precision": true,
+    "experiments_executed": false,
+    "interpretation": "Means, budget endpoints, timing summaries, positions and matched rates are computed from saved observations. Figure 3 retains eleven recorded publication interval pairs for LunarLander and Crafter because their final interval script/seed is unavailable. Other Figure 3 intervals use unchanged original reporting functions. Saved matched-evidence limitations remain applicable; no fresh trace replay is performed."
+  }
+}

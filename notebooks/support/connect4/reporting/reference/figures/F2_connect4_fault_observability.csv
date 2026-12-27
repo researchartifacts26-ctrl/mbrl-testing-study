@@ -1,0 +1,33 @@
+row,column,value,numerator,denominator,status,reason,source,missing_code,missing_reason_category
+sham,"Component
+read",100,24,24,available,heldout fixed panel; not native detector recall,tables/T4_stage_detail.csv,,available
+sham,"Local component
+change",0,0,24,available,heldout fixed panel; not native detector recall,tables/T4_stage_detail.csv,,observed_zero
+sham,"Tested action
+sequence changed",0,0,24,available,heldout fixed panel; not native detector recall,tables/T4_stage_detail.csv,,observed_zero
+sham,"New observable
+failure",0,0,24,available,heldout fixed panel; not native detector recall,tables/T4_stage_detail.csv,,observed_zero
+dynamics_action_shift,"Component
+read",100,24,24,available,heldout fixed panel; not native detector recall,tables/T4_stage_detail.csv,,available
+dynamics_action_shift,"Local component
+change",100,24,24,available,heldout fixed panel; not native detector recall,tables/T4_stage_detail.csv,,available
+dynamics_action_shift,"Tested action
+sequence changed",62.5,15,24,available,heldout fixed panel; not native detector recall,tables/T4_stage_detail.csv,,available
+dynamics_action_shift,"New observable
+failure",8.3333333333333321,2,24,available,heldout fixed panel; not native detector recall,tables/T4_stage_detail.csv,,available
+reward_sign,"Component
+read",100,24,24,available,heldout fixed panel; not native detector recall,tables/T4_stage_detail.csv,,available
+reward_sign,"Local component
+change",100,24,24,available,heldout fixed panel; not native detector recall,tables/T4_stage_detail.csv,,available
+reward_sign,"Tested action
+sequence changed",79.166666666666657,19,24,available,heldout fixed panel; not native detector recall,tables/T4_stage_detail.csv,,available
+reward_sign,"New observable
+failure",12.5,3,24,available,heldout fixed panel; not native detector recall,tables/T4_stage_detail.csv,,available
+backup_player_sign,"Component
+read",100,24,24,available,heldout fixed panel; not native detector recall,tables/T4_stage_detail.csv,,available
+backup_player_sign,"Local component
+change",100,24,24,available,heldout fixed panel; not native detector recall,tables/T4_stage_detail.csv,,available
+backup_player_sign,"Tested action
+sequence changed",62.5,15,24,available,heldout fixed panel; not native detector recall,tables/T4_stage_detail.csv,,available
+backup_player_sign,"New observable
+failure",0,0,24,available,heldout fixed panel; not native detector recall,tables/T4_stage_detail.csv,,observed_zero

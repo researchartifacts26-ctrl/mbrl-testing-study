@@ -1,0 +1,925 @@
+{
+  "original_receipt_sha256": "1bd92c68c0c780d9f3aee88dc2ce52c350c83c72ecb687ad654c320908485304",
+  "path_normalization": "Absolute review paths use {repo}, {analysis_output} and {review_workspace}; numerical values and original input/output identities are unchanged.",
+  "receipt": {
+    "cached_publication_tables_used_as_calculation_inputs": false,
+    "common_candidate_runs": 350,
+    "comparison": {
+      "all_png_bytes_match": true,
+      "csv_files": [
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "additional_pets/P1_CEM_return_severity_data.csv",
+          "rows": 7,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "additional_pets/P2_same_case_threshold_sensitivity_data.csv",
+          "rows": 140,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "additional_pets/P3_native_kill_decisions_data.csv",
+          "rows": 190,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "figures/F1_pets_common_outcomes.csv",
+          "rows": 90,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "figures/F2_pets_fault_observability.csv",
+          "rows": 9,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "figures/F3_pets_selected_matched_exposure.csv",
+          "rows": 54,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "figures/SF1_pets_fault_symptoms.csv",
+          "rows": 18,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "figures/SF2_pets_first_event_status.csv",
+          "rows": 54,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "figures/SF3_pets_timing_coverage.csv",
+          "rows": 54,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "figures/SF4_pets_clean_sham_symptoms.csv",
+          "rows": 36,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/activation_audit.csv",
+          "rows": 1195,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/condition_pooled_return_distributions.csv",
+          "rows": 5,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/condition_pooled_return_histograms.csv",
+          "rows": 110,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/counterfactual_cases.csv",
+          "rows": 4228,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/counterfactual_groups.csv",
+          "rows": 36,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/eligibility_audit.csv",
+          "rows": 636,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/failure_taxonomy.csv",
+          "rows": 2367,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/first_failure_audit.csv",
+          "rows": 610,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/first_failure_physical_rows.csv",
+          "rows": 350,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/framework_condition_summary.csv",
+          "rows": 69,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/gmbt_guidance_condition_summary.csv",
+          "rows": 5,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/gmbt_guidance_runs.csv",
+          "rows": 50,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/gmbt_joint_optimizer_updates.csv",
+          "rows": 350,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/historical_counterfactual_audit.csv",
+          "rows": 359,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/historical_framework_endpoint_decisions.csv",
+          "rows": 18,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/historical_measurement_gaps.csv",
+          "rows": 6,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/historical_metric_readiness.csv",
+          "rows": 8,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/historical_native_population_outcomes.csv",
+          "rows": 2,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/historical_publication_readiness.csv",
+          "rows": 5,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/historical_remaining_publication_gaps.csv",
+          "rows": 6,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/historical_run_failure_rate_intervals.csv",
+          "rows": 35,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/historical_statistical_resolution.csv",
+          "rows": 2,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/historical_status_lineage_audit.csv",
+          "rows": 37,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/independent_fixed_panel.csv",
+          "rows": 5,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/independent_fixed_panel_cases.csv",
+          "rows": 60,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/matched_case_return_effects.csv",
+          "rows": 4228,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/mdpmorph_numeric_thresholds.csv",
+          "rows": 9,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/mdpmorph_relation_run_results.csv",
+          "rows": 450,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/mdpmorph_run_summary.csv",
+          "rows": 50,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/muprl_configuration_calibration.csv",
+          "rows": 10,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/muprl_training_pair_tests.csv",
+          "rows": 100,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/native_claim_condition_summary.csv",
+          "rows": 116,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/native_claim_summary.csv",
+          "rows": 1091,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/native_mutant_calibration.csv",
+          "rows": 10,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/native_operator_eligibility.csv",
+          "rows": 132,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/operator_eligibility.csv",
+          "rows": 20,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/oracle_consistency.csv",
+          "rows": 995,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/prefix_summary_rows.csv",
+          "rows": 175,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/recorded_session_receipts.csv",
+          "rows": 1027,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/recorded_store_costs.csv",
+          "rows": 995,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/return_distribution_groups.csv",
+          "rows": 125,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/return_distributions.csv",
+          "rows": 1195,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/return_histograms.csv",
+          "rows": 2750,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/rlmutation_boundary_environments.csv",
+          "rows": 9,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/rlmutation_boundary_search.csv",
+          "rows": 28,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/rlmutation_first_order_summary.csv",
+          "rows": 10,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/rlmutation_first_order_tests.csv",
+          "rows": 90,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/run_distinctness_rows.csv",
+          "rows": 350,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/run_metrics.csv",
+          "rows": 636,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/run_prefix_rows.csv",
+          "rows": 1750,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/selected_matched_case_summary.csv",
+          "rows": 3,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/threshold_sensitivity_groups.csv",
+          "rows": 366,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/threshold_sensitivity_runs.csv",
+          "rows": 3660,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/timing_audit.csv",
+          "rows": 995,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "full_precision/training_asset_consumer_ledger.csv",
+          "rows": 220,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "native_recomputation/gmbt_guidance_condition_summary.csv",
+          "rows": 5,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "native_recomputation/gmbt_guidance_runs.csv",
+          "rows": 50,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "native_recomputation/gmbt_joint_optimizer_updates.csv",
+          "rows": 350,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "native_recomputation/mdpmorph_numeric_thresholds.csv",
+          "rows": 9,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "native_recomputation/mdpmorph_relation_run_results.csv",
+          "rows": 450,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "native_recomputation/mdpmorph_run_summary.csv",
+          "rows": 50,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "native_recomputation/muprl_configuration_calibration.csv",
+          "rows": 10,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "native_recomputation/muprl_training_pair_tests.csv",
+          "rows": 100,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "native_recomputation/operator_eligibility.csv",
+          "rows": 20,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "native_recomputation/rlmutation_boundary_environments.csv",
+          "rows": 9,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "native_recomputation/rlmutation_boundary_search.csv",
+          "rows": 28,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "native_recomputation/rlmutation_first_order_summary.csv",
+          "rows": 10,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "native_recomputation/rlmutation_first_order_tests.csv",
+          "rows": 90,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "native_score_refits/native_38_held_refits.csv",
+          "rows": 38,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "native_score_refits/native_80_refits.csv",
+          "rows": 80,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "statistics/condition_summary.csv",
+          "rows": 5,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "statistics/hardware_overlap_comparisons.csv",
+          "rows": 342,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "statistics/hardware_overlap_exclusions.csv",
+          "rows": 319,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "statistics/hardware_overlap_strata.csv",
+          "rows": 558,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "statistics/source_only_FR_empirical_intervals.csv",
+          "rows": 35,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "statistics/source_only_sensitivity_comparisons.csv",
+          "rows": 342,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "tables/S1.csv",
+          "rows": 18,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "tables/S10.csv",
+          "rows": 10,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "tables/S11.csv",
+          "rows": 5,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "tables/S12.csv",
+          "rows": 105,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "tables/S13.csv",
+          "rows": 18,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "tables/S14.csv",
+          "rows": 70,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "tables/S15.csv",
+          "rows": 18,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "tables/S16.csv",
+          "rows": 175,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "tables/S17.csv",
+          "rows": 70,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "tables/S18.csv",
+          "rows": 20,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "tables/S19.csv",
+          "rows": 13,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "tables/S2.csv",
+          "rows": 18,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "tables/S20.csv",
+          "rows": 16,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "tables/S21.csv",
+          "rows": 5,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "tables/S22.csv",
+          "rows": 31,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "tables/S23.csv",
+          "rows": 12,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "tables/S3.csv",
+          "rows": 90,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "tables/S4.csv",
+          "rows": 54,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "tables/S5.csv",
+          "rows": 30,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "tables/S6.csv",
+          "rows": 116,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "tables/S7.csv",
+          "rows": 30,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "tables/S8.csv",
+          "rows": 9,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "tables/S9.csv",
+          "rows": 45,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "tables/T1.csv",
+          "rows": 8,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "tables/T2.csv",
+          "rows": 16,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "tables/T3.csv",
+          "rows": 18,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "tables/T4.csv",
+          "rows": 3,
+          "scientific_differences": 0
+        },
+        {
+          "byte_identical": true,
+          "format_or_original_tolerance_differences": 0,
+          "path": "tables/T5.csv",
+          "rows": 8,
+          "scientific_differences": 0
+        }
+      ],
+      "csv_mismatches": [],
+      "figure_definitions": [
+        {
+          "definitions": 7,
+          "equal": true,
+          "path": "figures/figure_manifest.json"
+        },
+        {
+          "definitions": 3,
+          "equal": true,
+          "path": "additional_pets/additional_figure_manifest.json"
+        }
+      ],
+      "missing_csv_targets": [],
+      "png_files": [
+        {
+          "byte_identical": true,
+          "path": "figures/F1_pets_common_outcomes.png"
+        },
+        {
+          "byte_identical": true,
+          "path": "figures/F2_pets_fault_observability.png"
+        },
+        {
+          "byte_identical": true,
+          "path": "figures/F3_pets_selected_matched_exposure.png"
+        },
+        {
+          "byte_identical": true,
+          "path": "figures/SF1_pets_fault_symptoms.png"
+        },
+        {
+          "byte_identical": true,
+          "path": "figures/SF2_pets_first_event_status.png"
+        },
+        {
+          "byte_identical": true,
+          "path": "figures/SF3_pets_timing_coverage.png"
+        },
+        {
+          "byte_identical": true,
+          "path": "figures/SF4_pets_clean_sham_symptoms.png"
+        },
+        {
+          "byte_identical": true,
+          "path": "additional_pets/P1_CEM_return_severity.png"
+        },
+        {
+          "byte_identical": true,
+          "path": "additional_pets/P2_same_case_threshold_sensitivity.png"
+        },
+        {
+          "byte_identical": true,
+          "path": "additional_pets/P3_native_kill_decisions.png"
+        }
+      ],
+      "scientific_targets_match": true
+    },
+    "elapsed": {
+      "common_inference_seconds": 4.957144657000299,
+      "native_normalized_reductions_seconds": 0.7366664539999874,
+      "native_score_refits_seconds": 1.74985659999993,
+      "ordered_record_reductions_seconds": 456.7371270519998,
+      "publication_tables_and_figures_seconds": 33.46140104300002,
+      "target_comparison_seconds": 1.1416609060001974,
+      "total_seconds": 514.9493050269998
+    },
+    "figure_scope": "Current saved Pendulum v2 outputs; final manuscript selection is pending.",
+    "native_scope": {
+      "boundary_arithmetic_checks": 28,
+      "full_native_training_reexecuted": false,
+      "pair_tests": 100,
+      "saved_GLM_arithmetic_checks": 90
+    },
+    "native_score_refits": {
+      "boundary_search_refits_held": 28,
+      "boundary_search_tests_refit": 0,
+      "first_order_refits_held": 10,
+      "first_order_tests_refit": 80,
+      "native_kill_matches": 80,
+      "saved_p_zero_refit_count": 35,
+      "tests_matching_saved": 80,
+      "tests_with_mismatch": 0
+    },
+    "original_scientific_source_hashes_verified": true,
+    "publication_tables": 28,
+    "recalculated_run_rows": 636,
+    "runtime": {
+      "packages": {
+        "Pillow": "13.0.0",
+        "matplotlib": "3.10.8",
+        "numpy": "2.3.5",
+        "reportlab": "4.4.10",
+        "scipy": "1.17.0"
+      },
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "python": "3.12.16"
+    },
+    "saved_projection_scope": "All retained projected events are recalculated; the original omission markers remain. Full trajectories and omitted training assets are not reconstructed.",
+    "source_archive": "PETS_Pendulum_Publication_and_Replication_v2.zip",
+    "source_record_checks": {
+      "all_retained_fields_checked": true,
+      "native_score_episode_crosslinks": 21600,
+      "original_projection_omissions_preserved": true,
+      "raw_physical_trajectories_replayed": false,
+      "record_type_counts": {
+        "episode": 313498,
+        "method_summary": 1002,
+        "native_decision": 206105,
+        "note": 55672
+      },
+      "records": 576277,
+      "stores": 995
+    },
+    "status": "matched_saved_outputs"
+  }
+}

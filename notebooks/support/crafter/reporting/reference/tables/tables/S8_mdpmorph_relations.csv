@@ -1,0 +1,3 @@
+framework,relation,evaluated,claim,threshold,settings,scope,rationale_limit
+MDPMorph,MR4,True,Exact matched-seed/history policy repeatability,0.0,"{""numerical_tolerance"":0.0,""relation"":""MR4"",""threshold"":0.0,""threshold_manifest"":null}",Only the implemented MR4 subset; source repeatability can preserve a bad outcome,"Repeatability is not success, safety, or component-fault detection; no justification for unimplemented relations"
+MDPMorph,other_relations,False,NA,NA,NA,Not evaluated in this Crafter profile,No broader MDPMorph coverage claim

@@ -1,0 +1,2502 @@
+[
+  {
+    "event_id": "b036e38834b772e49bf17d671fac98bae8b4c50de87c7edaa99cecd919ab84c1",
+    "job_id": "42f2948ba4b3bedc1e35ebcdd4d3772c2b64119e0547d74e4790749555ac54b4",
+    "condition": "clean",
+    "tester_rep": 1.0,
+    "control": "stationary",
+    "status": "inconclusive_missing_support_or_FQI",
+    "reason": "At least one predeclared split is not identified; no selected subset p-value is substituted.",
+    "claim": "environment_optimal_Q_stationarity",
+    "native_alarm": null,
+    "p_value": null,
+    "statistic": null,
+    "gamma": 1.0,
+    "basis": "linear_board",
+    "episodes": 250.0,
+    "physical_transitions": 1065.0,
+    "bootstrap_samples_computed": 0.0,
+    "split_diagnostics": [
+      {
+        "after": {
+          "action_counts": [
+            142,
+            194,
+            122,
+            88,
+            73,
+            81,
+            127
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 827,
+          "rank": 293,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            43,
+            49,
+            45,
+            25,
+            15,
+            21,
+            40
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 238,
+          "rank": 210,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 62
+      },
+      {
+        "after": {
+          "action_counts": [
+            98,
+            129,
+            75,
+            55,
+            48,
+            55,
+            96
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 556,
+          "rank": 291,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            87,
+            114,
+            92,
+            58,
+            40,
+            47,
+            71
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 509,
+          "rank": 287,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 125
+      },
+      {
+        "after": {
+          "action_counts": [
+            37,
+            71,
+            32,
+            29,
+            23,
+            27,
+            50
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 269,
+          "rank": 224,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            148,
+            172,
+            135,
+            84,
+            65,
+            75,
+            117
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 796,
+          "rank": 292,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 187
+      }
+    ]
+  },
+  {
+    "event_id": "94032b262f9a78e327f5266000860f716b3e2ccb730a223f02f317e1aa7ef829",
+    "job_id": "42f2948ba4b3bedc1e35ebcdd4d3772c2b64119e0547d74e4790749555ac54b4",
+    "condition": "clean",
+    "tester_rep": 1.0,
+    "control": "opponent_change",
+    "status": "inconclusive_missing_support_or_FQI",
+    "reason": "At least one predeclared split is not identified; no selected subset p-value is substituted.",
+    "claim": "environment_optimal_Q_stationarity",
+    "native_alarm": null,
+    "p_value": null,
+    "statistic": null,
+    "gamma": 1.0,
+    "basis": "linear_board",
+    "episodes": 250.0,
+    "physical_transitions": 1022.0,
+    "bootstrap_samples_computed": 0.0,
+    "split_diagnostics": [
+      {
+        "after": {
+          "action_counts": [
+            134,
+            169,
+            107,
+            78,
+            76,
+            80,
+            115
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 759,
+          "rank": 293,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            46,
+            61,
+            40,
+            32,
+            16,
+            22,
+            46
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 263,
+          "rank": 225,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 62
+      },
+      {
+        "after": {
+          "action_counts": [
+            86,
+            97,
+            67,
+            41,
+            44,
+            53,
+            61
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 449,
+          "rank": 280,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            94,
+            133,
+            80,
+            69,
+            48,
+            49,
+            100
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 573,
+          "rank": 294,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 125
+      },
+      {
+        "after": {
+          "action_counts": [
+            47,
+            62,
+            27,
+            22,
+            22,
+            23,
+            33
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 236,
+          "rank": 205,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            133,
+            168,
+            120,
+            88,
+            70,
+            79,
+            128
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 786,
+          "rank": 294,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 187
+      }
+    ]
+  },
+  {
+    "event_id": "c44721e05bfa7a34a2f8af06709ecd5d1da5778449624fe6eb27b8c79aaada40",
+    "job_id": "109001dbbf31d8e8c7217a4162571f462cd834f33be017e8f1be561fef174144",
+    "condition": "clean",
+    "tester_rep": 2.0,
+    "control": "stationary",
+    "status": "inconclusive_missing_support_or_FQI",
+    "reason": "At least one predeclared split is not identified; no selected subset p-value is substituted.",
+    "claim": "environment_optimal_Q_stationarity",
+    "native_alarm": null,
+    "p_value": null,
+    "statistic": null,
+    "gamma": 1.0,
+    "basis": "linear_board",
+    "episodes": 250.0,
+    "physical_transitions": 1113.0,
+    "bootstrap_samples_computed": 0.0,
+    "split_diagnostics": [
+      {
+        "after": {
+          "action_counts": [
+            166,
+            174,
+            141,
+            84,
+            97,
+            87,
+            113
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 862,
+          "rank": 293,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            58,
+            55,
+            35,
+            28,
+            30,
+            17,
+            28
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 251,
+          "rank": 215,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 62
+      },
+      {
+        "after": {
+          "action_counts": [
+            115,
+            114,
+            89,
+            57,
+            68,
+            48,
+            85
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 576,
+          "rank": 291,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            109,
+            115,
+            87,
+            55,
+            59,
+            56,
+            56
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 537,
+          "rank": 288,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 125
+      },
+      {
+        "after": {
+          "action_counts": [
+            60,
+            58,
+            49,
+            26,
+            36,
+            23,
+            53
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 305,
+          "rank": 247,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            164,
+            171,
+            127,
+            86,
+            91,
+            81,
+            88
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 808,
+          "rank": 292,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 187
+      }
+    ]
+  },
+  {
+    "event_id": "1b5dabdd8f243f876e213ce701ffff110af9c0aa9a46fcf3582e685cc97987f8",
+    "job_id": "109001dbbf31d8e8c7217a4162571f462cd834f33be017e8f1be561fef174144",
+    "condition": "clean",
+    "tester_rep": 2.0,
+    "control": "opponent_change",
+    "status": "inconclusive_missing_support_or_FQI",
+    "reason": "At least one predeclared split is not identified; no selected subset p-value is substituted.",
+    "claim": "environment_optimal_Q_stationarity",
+    "native_alarm": null,
+    "p_value": null,
+    "statistic": null,
+    "gamma": 1.0,
+    "basis": "linear_board",
+    "episodes": 250.0,
+    "physical_transitions": 1054.0,
+    "bootstrap_samples_computed": 0.0,
+    "split_diagnostics": [
+      {
+        "after": {
+          "action_counts": [
+            158,
+            170,
+            100,
+            86,
+            70,
+            71,
+            106
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 761,
+          "rank": 294,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            55,
+            74,
+            42,
+            32,
+            26,
+            28,
+            36
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 293,
+          "rank": 239,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 62
+      },
+      {
+        "after": {
+          "action_counts": [
+            90,
+            113,
+            65,
+            54,
+            43,
+            47,
+            65
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 477,
+          "rank": 285,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            123,
+            131,
+            77,
+            64,
+            53,
+            52,
+            77
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 577,
+          "rank": 292,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 125
+      },
+      {
+        "after": {
+          "action_counts": [
+            52,
+            65,
+            34,
+            29,
+            24,
+            24,
+            29
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 257,
+          "rank": 217,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            161,
+            179,
+            108,
+            89,
+            72,
+            75,
+            113
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 797,
+          "rank": 294,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 187
+      }
+    ]
+  },
+  {
+    "event_id": "990c4f8809a227ca201c5f46ac3fb9e2e78b22495475b7b07dc3f39b1c43b0f3",
+    "job_id": "6cd63539e9f7bb8939faa7825ff8e18341b3bf9a09a5af22532b6bee7238bbff",
+    "condition": "clean",
+    "tester_rep": 3.0,
+    "control": "stationary",
+    "status": "inconclusive_missing_support_or_FQI",
+    "reason": "At least one predeclared split is not identified; no selected subset p-value is substituted.",
+    "claim": "environment_optimal_Q_stationarity",
+    "native_alarm": null,
+    "p_value": null,
+    "statistic": null,
+    "gamma": 1.0,
+    "basis": "linear_board",
+    "episodes": 250.0,
+    "physical_transitions": 1172.0,
+    "bootstrap_samples_computed": 0.0,
+    "split_diagnostics": [
+      {
+        "after": {
+          "action_counts": [
+            163,
+            178,
+            120,
+            104,
+            106,
+            68,
+            137
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 876,
+          "rank": 294,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            60,
+            67,
+            52,
+            29,
+            23,
+            25,
+            40
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 296,
+          "rank": 237,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 62
+      },
+      {
+        "after": {
+          "action_counts": [
+            104,
+            123,
+            92,
+            71,
+            70,
+            43,
+            90
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 593,
+          "rank": 293,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            119,
+            122,
+            80,
+            62,
+            59,
+            50,
+            87
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 579,
+          "rank": 290,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 125
+      },
+      {
+        "after": {
+          "action_counts": [
+            66,
+            64,
+            46,
+            36,
+            31,
+            19,
+            50
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 312,
+          "rank": 245,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            157,
+            181,
+            126,
+            97,
+            98,
+            74,
+            127
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 860,
+          "rank": 294,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 187
+      }
+    ]
+  },
+  {
+    "event_id": "abe93b82d7ad4e47fd83244615007993aa4622efe7d1e1ea54ad3490a64f8669",
+    "job_id": "6cd63539e9f7bb8939faa7825ff8e18341b3bf9a09a5af22532b6bee7238bbff",
+    "condition": "clean",
+    "tester_rep": 3.0,
+    "control": "opponent_change",
+    "status": "inconclusive_missing_support_or_FQI",
+    "reason": "At least one predeclared split is not identified; no selected subset p-value is substituted.",
+    "claim": "environment_optimal_Q_stationarity",
+    "native_alarm": null,
+    "p_value": null,
+    "statistic": null,
+    "gamma": 1.0,
+    "basis": "linear_board",
+    "episodes": 250.0,
+    "physical_transitions": 1011.0,
+    "bootstrap_samples_computed": 0.0,
+    "split_diagnostics": [
+      {
+        "after": {
+          "action_counts": [
+            145,
+            162,
+            114,
+            83,
+            76,
+            63,
+            101
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 744,
+          "rank": 294,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            45,
+            63,
+            36,
+            26,
+            35,
+            24,
+            38
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 267,
+          "rank": 237,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 62
+      },
+      {
+        "after": {
+          "action_counts": [
+            94,
+            109,
+            74,
+            47,
+            37,
+            35,
+            53
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 449,
+          "rank": 277,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            96,
+            116,
+            76,
+            62,
+            74,
+            52,
+            86
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 562,
+          "rank": 291,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 125
+      },
+      {
+        "after": {
+          "action_counts": [
+            47,
+            57,
+            31,
+            22,
+            13,
+            16,
+            24
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 210,
+          "rank": 182,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            143,
+            168,
+            119,
+            87,
+            98,
+            71,
+            115
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 801,
+          "rank": 293,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 187
+      }
+    ]
+  },
+  {
+    "event_id": "06b320eba2f95fd0e1d26b4705b1329d5f73db8b90e02614d9831744b4af2b8f",
+    "job_id": "427d59d142d3379a3f20321d402ef2a6f07c54a5b8c4b5b0de8ae7d7af52d31e",
+    "condition": "clean",
+    "tester_rep": 4.0,
+    "control": "stationary",
+    "status": "inconclusive_missing_support_or_FQI",
+    "reason": "At least one predeclared split is not identified; no selected subset p-value is substituted.",
+    "claim": "environment_optimal_Q_stationarity",
+    "native_alarm": null,
+    "p_value": null,
+    "statistic": null,
+    "gamma": 1.0,
+    "basis": "linear_board",
+    "episodes": 250.0,
+    "physical_transitions": 1264.0,
+    "bootstrap_samples_computed": 0.0,
+    "split_diagnostics": [
+      {
+        "after": {
+          "action_counts": [
+            164,
+            196,
+            161,
+            118,
+            117,
+            80,
+            118
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 954,
+          "rank": 293,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            48,
+            58,
+            54,
+            42,
+            36,
+            25,
+            47
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 310,
+          "rank": 262,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 62
+      },
+      {
+        "after": {
+          "action_counts": [
+            115,
+            116,
+            109,
+            82,
+            87,
+            57,
+            74
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 640,
+          "rank": 291,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            97,
+            138,
+            106,
+            78,
+            66,
+            48,
+            91
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 624,
+          "rank": 286,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 125
+      },
+      {
+        "after": {
+          "action_counts": [
+            60,
+            51,
+            52,
+            37,
+            47,
+            33,
+            35
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 315,
+          "rank": 263,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            152,
+            203,
+            163,
+            123,
+            106,
+            72,
+            130
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 949,
+          "rank": 293,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 187
+      }
+    ]
+  },
+  {
+    "event_id": "9c0b3550bee3f275e6a31fda25a212a9f9e58fd674cd0b541c679f577e090bf3",
+    "job_id": "427d59d142d3379a3f20321d402ef2a6f07c54a5b8c4b5b0de8ae7d7af52d31e",
+    "condition": "clean",
+    "tester_rep": 4.0,
+    "control": "opponent_change",
+    "status": "inconclusive_missing_support_or_FQI",
+    "reason": "At least one predeclared split is not identified; no selected subset p-value is substituted.",
+    "claim": "environment_optimal_Q_stationarity",
+    "native_alarm": null,
+    "p_value": null,
+    "statistic": null,
+    "gamma": 1.0,
+    "basis": "linear_board",
+    "episodes": 250.0,
+    "physical_transitions": 1013.0,
+    "bootstrap_samples_computed": 0.0,
+    "split_diagnostics": [
+      {
+        "after": {
+          "action_counts": [
+            130,
+            169,
+            92,
+            90,
+            86,
+            73,
+            102
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 742,
+          "rank": 292,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            48,
+            63,
+            49,
+            37,
+            25,
+            21,
+            28
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 271,
+          "rank": 222,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 62
+      },
+      {
+        "after": {
+          "action_counts": [
+            80,
+            117,
+            54,
+            50,
+            53,
+            44,
+            64
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 462,
+          "rank": 283,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            98,
+            115,
+            87,
+            77,
+            58,
+            50,
+            66
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 551,
+          "rank": 285,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 125
+      },
+      {
+        "after": {
+          "action_counts": [
+            42,
+            50,
+            28,
+            23,
+            22,
+            21,
+            20
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 206,
+          "rank": 187,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            136,
+            182,
+            113,
+            104,
+            89,
+            73,
+            110
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 807,
+          "rank": 292,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 187
+      }
+    ]
+  },
+  {
+    "event_id": "b4fc4569354a980ef6dd5914d65eed0251df76cf3c5522b3a664527c93c3ce13",
+    "job_id": "65fc2d2238c8b41ce8d7de2ccefbefce36c26eb3541e191684e1d8ded8e28651",
+    "condition": "clean",
+    "tester_rep": 5.0,
+    "control": "stationary",
+    "status": "inconclusive_missing_support_or_FQI",
+    "reason": "At least one predeclared split is not identified; no selected subset p-value is substituted.",
+    "claim": "environment_optimal_Q_stationarity",
+    "native_alarm": null,
+    "p_value": null,
+    "statistic": null,
+    "gamma": 1.0,
+    "basis": "linear_board",
+    "episodes": 250.0,
+    "physical_transitions": 1117.0,
+    "bootstrap_samples_computed": 0.0,
+    "split_diagnostics": [
+      {
+        "after": {
+          "action_counts": [
+            159,
+            170,
+            146,
+            110,
+            95,
+            85,
+            114
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 879,
+          "rank": 294,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            50,
+            37,
+            36,
+            29,
+            27,
+            15,
+            44
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 238,
+          "rank": 216,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 62
+      },
+      {
+        "after": {
+          "action_counts": [
+            104,
+            104,
+            89,
+            74,
+            58,
+            44,
+            77
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 550,
+          "rank": 292,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            105,
+            103,
+            93,
+            65,
+            64,
+            56,
+            81
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 567,
+          "rank": 293,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 125
+      },
+      {
+        "after": {
+          "action_counts": [
+            47,
+            58,
+            45,
+            30,
+            28,
+            28,
+            36
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 272,
+          "rank": 241,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            162,
+            149,
+            137,
+            109,
+            94,
+            72,
+            122
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 845,
+          "rank": 294,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 187
+      }
+    ]
+  },
+  {
+    "event_id": "2c9932b9dae76ec0df8031a0bf920c1ca27299916de5ff5c0034b84146a87f62",
+    "job_id": "65fc2d2238c8b41ce8d7de2ccefbefce36c26eb3541e191684e1d8ded8e28651",
+    "condition": "clean",
+    "tester_rep": 5.0,
+    "control": "opponent_change",
+    "status": "inconclusive_missing_support_or_FQI",
+    "reason": "At least one predeclared split is not identified; no selected subset p-value is substituted.",
+    "claim": "environment_optimal_Q_stationarity",
+    "native_alarm": null,
+    "p_value": null,
+    "statistic": null,
+    "gamma": 1.0,
+    "basis": "linear_board",
+    "episodes": 250.0,
+    "physical_transitions": 1014.0,
+    "bootstrap_samples_computed": 0.0,
+    "split_diagnostics": [
+      {
+        "after": {
+          "action_counts": [
+            130,
+            142,
+            110,
+            92,
+            81,
+            81,
+            120
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 756,
+          "rank": 293,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            44,
+            62,
+            25,
+            36,
+            36,
+            19,
+            36
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 258,
+          "rank": 228,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 62
+      },
+      {
+        "after": {
+          "action_counts": [
+            85,
+            87,
+            74,
+            62,
+            52,
+            47,
+            79
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 486,
+          "rank": 290,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            89,
+            117,
+            61,
+            66,
+            65,
+            53,
+            77
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 528,
+          "rank": 289,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 125
+      },
+      {
+        "after": {
+          "action_counts": [
+            42,
+            42,
+            36,
+            32,
+            27,
+            21,
+            43
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 243,
+          "rank": 228,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            132,
+            162,
+            99,
+            96,
+            90,
+            79,
+            113
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 771,
+          "rank": 292,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 187
+      }
+    ]
+  },
+  {
+    "event_id": "5ccab6a8fc105e73c2ac8843e595e39a9b5e895ea246f6879dba7031464b8eb8",
+    "job_id": "5da9dd264bc8b34165bc6dfdbbd47043965ca708ba96297586002d5f57001981",
+    "condition": "clean",
+    "tester_rep": 6.0,
+    "control": "stationary",
+    "status": "inconclusive_missing_support_or_FQI",
+    "reason": "At least one predeclared split is not identified; no selected subset p-value is substituted.",
+    "claim": "environment_optimal_Q_stationarity",
+    "native_alarm": null,
+    "p_value": null,
+    "statistic": null,
+    "gamma": 1.0,
+    "basis": "linear_board",
+    "episodes": 250.0,
+    "physical_transitions": 1163.0,
+    "bootstrap_samples_computed": 0.0,
+    "split_diagnostics": [
+      {
+        "after": {
+          "action_counts": [
+            147,
+            205,
+            124,
+            91,
+            94,
+            70,
+            120
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 851,
+          "rank": 294,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            58,
+            60,
+            48,
+            36,
+            32,
+            32,
+            46
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 312,
+          "rank": 260,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 62
+      },
+      {
+        "after": {
+          "action_counts": [
+            93,
+            130,
+            90,
+            54,
+            50,
+            50,
+            78
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 545,
+          "rank": 294,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            112,
+            135,
+            82,
+            73,
+            76,
+            52,
+            88
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 618,
+          "rank": 292,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 125
+      },
+      {
+        "after": {
+          "action_counts": [
+            38,
+            62,
+            45,
+            28,
+            30,
+            23,
+            41
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 267,
+          "rank": 241,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            167,
+            203,
+            127,
+            99,
+            96,
+            79,
+            125
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 896,
+          "rank": 294,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 187
+      }
+    ]
+  },
+  {
+    "event_id": "e964a95df509b0b4ddea11f30c30422b20e21f59fbeab8b82e1d2592c9a4cfa1",
+    "job_id": "5da9dd264bc8b34165bc6dfdbbd47043965ca708ba96297586002d5f57001981",
+    "condition": "clean",
+    "tester_rep": 6.0,
+    "control": "opponent_change",
+    "status": "inconclusive_missing_support_or_FQI",
+    "reason": "At least one predeclared split is not identified; no selected subset p-value is substituted.",
+    "claim": "environment_optimal_Q_stationarity",
+    "native_alarm": null,
+    "p_value": null,
+    "statistic": null,
+    "gamma": 1.0,
+    "basis": "linear_board",
+    "episodes": 250.0,
+    "physical_transitions": 1061.0,
+    "bootstrap_samples_computed": 0.0,
+    "split_diagnostics": [
+      {
+        "after": {
+          "action_counts": [
+            135,
+            202,
+            116,
+            76,
+            82,
+            66,
+            84
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 761,
+          "rank": 292,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            42,
+            45,
+            46,
+            41,
+            34,
+            34,
+            58
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 300,
+          "rank": 263,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 62
+      },
+      {
+        "after": {
+          "action_counts": [
+            77,
+            126,
+            72,
+            44,
+            56,
+            36,
+            51
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 462,
+          "rank": 278,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            100,
+            121,
+            90,
+            73,
+            60,
+            64,
+            91
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 599,
+          "rank": 292,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 125
+      },
+      {
+        "after": {
+          "action_counts": [
+            35,
+            55,
+            29,
+            20,
+            32,
+            16,
+            26
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 213,
+          "rank": 195,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            142,
+            192,
+            133,
+            97,
+            84,
+            84,
+            116
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 848,
+          "rank": 293,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 187
+      }
+    ]
+  },
+  {
+    "event_id": "39bd6d4f77a1a77a0939f0431af6c078a64084abba17c8266fbe9ac3c2571c4f",
+    "job_id": "994f3291268dfa3b7afa863099efcb399190c618061399a7356325ee2bf9fa55",
+    "condition": "clean",
+    "tester_rep": 7.0,
+    "control": "stationary",
+    "status": "inconclusive_missing_support_or_FQI",
+    "reason": "At least one predeclared split is not identified; no selected subset p-value is substituted.",
+    "claim": "environment_optimal_Q_stationarity",
+    "native_alarm": null,
+    "p_value": null,
+    "statistic": null,
+    "gamma": 1.0,
+    "basis": "linear_board",
+    "episodes": 250.0,
+    "physical_transitions": 1171.0,
+    "bootstrap_samples_computed": 0.0,
+    "split_diagnostics": [
+      {
+        "after": {
+          "action_counts": [
+            169,
+            185,
+            121,
+            97,
+            86,
+            80,
+            112
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 850,
+          "rank": 293,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            68,
+            63,
+            55,
+            35,
+            33,
+            27,
+            40
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 321,
+          "rank": 250,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 62
+      },
+      {
+        "after": {
+          "action_counts": [
+            124,
+            121,
+            88,
+            65,
+            61,
+            54,
+            79
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 592,
+          "rank": 289,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            113,
+            127,
+            88,
+            67,
+            58,
+            53,
+            73
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 579,
+          "rank": 289,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 125
+      },
+      {
+        "after": {
+          "action_counts": [
+            71,
+            65,
+            47,
+            36,
+            32,
+            25,
+            45
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 321,
+          "rank": 248,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            166,
+            183,
+            129,
+            96,
+            87,
+            82,
+            107
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 850,
+          "rank": 294,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 187
+      }
+    ]
+  },
+  {
+    "event_id": "70dc1ba3496df1a62e11c00cc2541f6e9dc42219e80f8041a1a94a639f6c3fed",
+    "job_id": "994f3291268dfa3b7afa863099efcb399190c618061399a7356325ee2bf9fa55",
+    "condition": "clean",
+    "tester_rep": 7.0,
+    "control": "opponent_change",
+    "status": "inconclusive_missing_support_or_FQI",
+    "reason": "At least one predeclared split is not identified; no selected subset p-value is substituted.",
+    "claim": "environment_optimal_Q_stationarity",
+    "native_alarm": null,
+    "p_value": null,
+    "statistic": null,
+    "gamma": 1.0,
+    "basis": "linear_board",
+    "episodes": 250.0,
+    "physical_transitions": 1037.0,
+    "bootstrap_samples_computed": 0.0,
+    "split_diagnostics": [
+      {
+        "after": {
+          "action_counts": [
+            126,
+            185,
+            106,
+            70,
+            66,
+            58,
+            116
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 727,
+          "rank": 288,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            66,
+            42,
+            46,
+            46,
+            40,
+            24,
+            46
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 310,
+          "rank": 268,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 62
+      },
+      {
+        "after": {
+          "action_counts": [
+            88,
+            120,
+            62,
+            43,
+            40,
+            35,
+            77
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 465,
+          "rank": 275,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            104,
+            107,
+            90,
+            73,
+            66,
+            47,
+            85
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 572,
+          "rank": 293,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 125
+      },
+      {
+        "after": {
+          "action_counts": [
+            54,
+            59,
+            32,
+            26,
+            17,
+            18,
+            36
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 242,
+          "rank": 208,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            138,
+            168,
+            120,
+            90,
+            89,
+            64,
+            126
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 795,
+          "rank": 293,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 187
+      }
+    ]
+  },
+  {
+    "event_id": "6def54cac26135f46ae62ead7488d50c043f67e00bda0e80c86823e78de884fb",
+    "job_id": "8bb898e81b665ff12a3817558873f542a46cffb7657313ea377c4a993dff5701",
+    "condition": "clean",
+    "tester_rep": 8.0,
+    "control": "stationary",
+    "status": "inconclusive_missing_support_or_FQI",
+    "reason": "At least one predeclared split is not identified; no selected subset p-value is substituted.",
+    "claim": "environment_optimal_Q_stationarity",
+    "native_alarm": null,
+    "p_value": null,
+    "statistic": null,
+    "gamma": 1.0,
+    "basis": "linear_board",
+    "episodes": 250.0,
+    "physical_transitions": 1046.0,
+    "bootstrap_samples_computed": 0.0,
+    "split_diagnostics": [
+      {
+        "after": {
+          "action_counts": [
+            148,
+            171,
+            134,
+            98,
+            74,
+            73,
+            92
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 790,
+          "rank": 292,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            54,
+            57,
+            41,
+            36,
+            20,
+            17,
+            31
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 256,
+          "rank": 229,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 62
+      },
+      {
+        "after": {
+          "action_counts": [
+            106,
+            116,
+            88,
+            63,
+            47,
+            41,
+            66
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 527,
+          "rank": 290,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            96,
+            112,
+            87,
+            71,
+            47,
+            49,
+            57
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 519,
+          "rank": 291,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 125
+      },
+      {
+        "after": {
+          "action_counts": [
+            47,
+            58,
+            40,
+            33,
+            25,
+            14,
+            34
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 251,
+          "rank": 224,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            155,
+            170,
+            135,
+            101,
+            69,
+            76,
+            89
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 795,
+          "rank": 293,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 187
+      }
+    ]
+  },
+  {
+    "event_id": "cf694396cbfc9a2fb37700118245b40b0aa4687ba3c32e7e30022c7a6b968f07",
+    "job_id": "8bb898e81b665ff12a3817558873f542a46cffb7657313ea377c4a993dff5701",
+    "condition": "clean",
+    "tester_rep": 8.0,
+    "control": "opponent_change",
+    "status": "inconclusive_missing_support_or_FQI",
+    "reason": "At least one predeclared split is not identified; no selected subset p-value is substituted.",
+    "claim": "environment_optimal_Q_stationarity",
+    "native_alarm": null,
+    "p_value": null,
+    "statistic": null,
+    "gamma": 1.0,
+    "basis": "linear_board",
+    "episodes": 250.0,
+    "physical_transitions": 1129.0,
+    "bootstrap_samples_computed": 0.0,
+    "split_diagnostics": [
+      {
+        "after": {
+          "action_counts": [
+            134,
+            189,
+            136,
+            101,
+            70,
+            80,
+            122
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 832,
+          "rank": 293,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            54,
+            64,
+            50,
+            35,
+            33,
+            25,
+            36
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 297,
+          "rank": 248,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 62
+      },
+      {
+        "after": {
+          "action_counts": [
+            82,
+            120,
+            78,
+            62,
+            47,
+            49,
+            78
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 516,
+          "rank": 290,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            106,
+            133,
+            108,
+            74,
+            56,
+            56,
+            80
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 613,
+          "rank": 286,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 125
+      },
+      {
+        "after": {
+          "action_counts": [
+            45,
+            59,
+            38,
+            31,
+            24,
+            33,
+            34
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 264,
+          "rank": 241,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            143,
+            194,
+            148,
+            105,
+            79,
+            72,
+            124
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 865,
+          "rank": 293,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 187
+      }
+    ]
+  },
+  {
+    "event_id": "4128fca3538976348187622a145dd596a054763e0ab3de5b4d88442b4e2801f3",
+    "job_id": "757e75d96634aba8f40e78f4016ee2c9cb5ee01e9698c636206cdf04071dfe55",
+    "condition": "clean",
+    "tester_rep": 9.0,
+    "control": "stationary",
+    "status": "inconclusive_missing_support_or_FQI",
+    "reason": "At least one predeclared split is not identified; no selected subset p-value is substituted.",
+    "claim": "environment_optimal_Q_stationarity",
+    "native_alarm": null,
+    "p_value": null,
+    "statistic": null,
+    "gamma": 1.0,
+    "basis": "linear_board",
+    "episodes": 250.0,
+    "physical_transitions": 1119.0,
+    "bootstrap_samples_computed": 0.0,
+    "split_diagnostics": [
+      {
+        "after": {
+          "action_counts": [
+            161,
+            192,
+            128,
+            113,
+            85,
+            71,
+            101
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 851,
+          "rank": 293,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            43,
+            53,
+            48,
+            33,
+            29,
+            29,
+            33
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 268,
+          "rank": 232,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 62
+      },
+      {
+        "after": {
+          "action_counts": [
+            116,
+            127,
+            86,
+            77,
+            57,
+            43,
+            65
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 571,
+          "rank": 289,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            88,
+            118,
+            90,
+            69,
+            57,
+            57,
+            69
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 548,
+          "rank": 287,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 125
+      },
+      {
+        "after": {
+          "action_counts": [
+            62,
+            71,
+            32,
+            38,
+            29,
+            24,
+            38
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 294,
+          "rank": 237,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            142,
+            174,
+            144,
+            108,
+            85,
+            76,
+            96
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 825,
+          "rank": 293,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 187
+      }
+    ]
+  },
+  {
+    "event_id": "d06135be5b33c49d86a605be9959d28ce25251ac4f9d682d1155898b7bc7eb2c",
+    "job_id": "757e75d96634aba8f40e78f4016ee2c9cb5ee01e9698c636206cdf04071dfe55",
+    "condition": "clean",
+    "tester_rep": 9.0,
+    "control": "opponent_change",
+    "status": "inconclusive_missing_support_or_FQI",
+    "reason": "At least one predeclared split is not identified; no selected subset p-value is substituted.",
+    "claim": "environment_optimal_Q_stationarity",
+    "native_alarm": null,
+    "p_value": null,
+    "statistic": null,
+    "gamma": 1.0,
+    "basis": "linear_board",
+    "episodes": 250.0,
+    "physical_transitions": 1009.0,
+    "bootstrap_samples_computed": 0.0,
+    "split_diagnostics": [
+      {
+        "after": {
+          "action_counts": [
+            145,
+            149,
+            112,
+            84,
+            73,
+            70,
+            92
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 725,
+          "rank": 294,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            64,
+            54,
+            50,
+            43,
+            27,
+            18,
+            28
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 284,
+          "rank": 231,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 62
+      },
+      {
+        "after": {
+          "action_counts": [
+            94,
+            87,
+            60,
+            56,
+            44,
+            40,
+            55
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 436,
+          "rank": 282,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            115,
+            116,
+            102,
+            71,
+            56,
+            48,
+            65
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 573,
+          "rank": 294,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 125
+      },
+      {
+        "after": {
+          "action_counts": [
+            59,
+            59,
+            28,
+            28,
+            26,
+            17,
+            25
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 242,
+          "rank": 199,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            150,
+            144,
+            134,
+            99,
+            74,
+            71,
+            95
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 767,
+          "rank": 294,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 187
+      }
+    ]
+  },
+  {
+    "event_id": "da4aea2e2043abeacc6ec63883594173888d87226dc7aaf84beebcbb4eafc155",
+    "job_id": "6d747263ca1dcf42b29abfac2d7ad4ab213a0703773bebbbcb325e91eede5008",
+    "condition": "clean",
+    "tester_rep": 10.0,
+    "control": "stationary",
+    "status": "inconclusive_missing_support_or_FQI",
+    "reason": "At least one predeclared split is not identified; no selected subset p-value is substituted.",
+    "claim": "environment_optimal_Q_stationarity",
+    "native_alarm": null,
+    "p_value": null,
+    "statistic": null,
+    "gamma": 1.0,
+    "basis": "linear_board",
+    "episodes": 250.0,
+    "physical_transitions": 1191.0,
+    "bootstrap_samples_computed": 0.0,
+    "split_diagnostics": [
+      {
+        "after": {
+          "action_counts": [
+            176,
+            170,
+            140,
+            100,
+            110,
+            93,
+            144
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 933,
+          "rank": 292,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            41,
+            54,
+            42,
+            33,
+            30,
+            22,
+            36
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 258,
+          "rank": 239,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 62
+      },
+      {
+        "after": {
+          "action_counts": [
+            121,
+            108,
+            101,
+            65,
+            64,
+            63,
+            95
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 617,
+          "rank": 287,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            96,
+            116,
+            81,
+            68,
+            76,
+            52,
+            85
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 574,
+          "rank": 290,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 125
+      },
+      {
+        "after": {
+          "action_counts": [
+            75,
+            53,
+            53,
+            32,
+            33,
+            29,
+            31
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 306,
+          "rank": 242,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            142,
+            171,
+            129,
+            101,
+            107,
+            86,
+            149
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 885,
+          "rank": 291,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 187
+      }
+    ]
+  },
+  {
+    "event_id": "f150fe4a4f94d9dfb288152d0b51967735254ba63c4ca666f104c3b680bdda11",
+    "job_id": "6d747263ca1dcf42b29abfac2d7ad4ab213a0703773bebbbcb325e91eede5008",
+    "condition": "clean",
+    "tester_rep": 10.0,
+    "control": "opponent_change",
+    "status": "inconclusive_missing_support_or_FQI",
+    "reason": "At least one predeclared split is not identified; no selected subset p-value is substituted.",
+    "claim": "environment_optimal_Q_stationarity",
+    "native_alarm": null,
+    "p_value": null,
+    "statistic": null,
+    "gamma": 1.0,
+    "basis": "linear_board",
+    "episodes": 250.0,
+    "physical_transitions": 971.0,
+    "bootstrap_samples_computed": 0.0,
+    "split_diagnostics": [
+      {
+        "after": {
+          "action_counts": [
+            146,
+            142,
+            102,
+            81,
+            76,
+            67,
+            89
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 703,
+          "rank": 290,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            50,
+            46,
+            49,
+            42,
+            29,
+            13,
+            39
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 268,
+          "rank": 241,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 62
+      },
+      {
+        "after": {
+          "action_counts": [
+            95,
+            95,
+            74,
+            58,
+            54,
+            43,
+            69
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 488,
+          "rank": 287,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            101,
+            93,
+            77,
+            65,
+            51,
+            37,
+            59
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 483,
+          "rank": 280,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 125
+      },
+      {
+        "after": {
+          "action_counts": [
+            43,
+            43,
+            36,
+            26,
+            26,
+            27,
+            39
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 240,
+          "rank": 229,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "before": {
+          "action_counts": [
+            153,
+            145,
+            115,
+            97,
+            79,
+            53,
+            89
+          ],
+          "basis_dimension": 301,
+          "identified": false,
+          "observations": 731,
+          "rank": 290,
+          "reason": "singular_or_uncovered_sieve_design"
+        },
+        "split_episode": 187
+      }
+    ]
+  }
+]

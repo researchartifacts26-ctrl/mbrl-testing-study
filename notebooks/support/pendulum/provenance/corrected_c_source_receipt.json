@@ -1,0 +1,48 @@
+{
+  "notebook": "PETS_Pendulum_RLMutation_C_MultiGPU_v2.ipynb",
+  "sha256": "4eb3ee93e6c8d908acd55cda2326f881bebf724acf84be4c6c243631749b47a6",
+  "modules": [
+    {
+      "cell": 5,
+      "path": "pets_parallel.py",
+      "sha256": "41e1fed01cf30cddc9e2746124b67d7a361d0854563dd13b2a52d20743e2d77f",
+      "bytes": 53065
+    },
+    {
+      "cell": 6,
+      "path": "pets_rlmutation_diagnostic.py",
+      "sha256": "10ca2c997c954885961cc812fa485e1c3bf0cf72f620326668e3e7f527dd459d",
+      "bytes": 31652
+    },
+    {
+      "cell": 7,
+      "path": "PETS_RLMutation_Numerical_Check.py",
+      "sha256": "e099003115dd5e64a99f17799313532a6b72db76d53ad97141270736c5255fdf",
+      "bytes": 30119
+    },
+    {
+      "cell": 8,
+      "path": "pets_rl_c_controller.py",
+      "sha256": "6d1c6770c4c89e6cc342c7b8bea994eb635f5d164e755172f7770fe0db674051",
+      "bytes": 9608
+    },
+    {
+      "cell": 9,
+      "path": "pets_rl_c_assets.py",
+      "sha256": "61499f47b9a1d8b99ffcae4537ff7885687ff6f20f0602798a3af7eddf5a6a13",
+      "bytes": 33945
+    },
+    {
+      "cell": 10,
+      "path": "pets_rl_c.py",
+      "sha256": "9e6636f8ec68dfe8cc2a9c3546ea4709420cc533c6c7bfe0ced99162d23faadf",
+      "bytes": 50429
+    },
+    {
+      "cell": 12,
+      "path": "pets_rl_c_multigpu_v2.py",
+      "sha256": "f1507fd29b1f0e504fe89a6b5ade8e15d805ccc71d7aed5afb0e2110305b8232",
+      "bytes": 32667
+    }
+  ]
+}

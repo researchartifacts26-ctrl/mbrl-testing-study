@@ -1,0 +1,291 @@
+{
+  "schema": "pendulum_exact_final_c_missing_inputs_v1",
+  "scope": "Minimum known recorded dependencies for the original final-C sealed-history resume; separate from the broad 337-asset audit catalogue.",
+  "scientific_execution_id": "c09c3d0ae7f9649114a69da5d2ce8d13343db96e5f03f323f632bc6b4a95135d",
+  "saved_csv_analysis_blocked": false,
+  "exact_final_c_runtime_verified": false,
+  "native_selection": {
+    "imported_assets": 99,
+    "A_owned": 16,
+    "OLD_C_owned": 83,
+    "recovered_assets": 1,
+    "missing_binary_files": 199,
+    "exact_file_inventory": "final_c_minimum_native_inputs.csv",
+    "one_imported_safe_export_available": {
+      "file": "diagnostic_evidence/msu_safe_weights.npz",
+      "sha256": "c0c45f630a6bfeee1f5d0aeaa1bde7931b1d862f9d06f4028186954aef4f6079",
+      "bytes": 333901
+    },
+    "selection_rule": "Eleven already-trained physical assets for each of the nine imported blocks, plus the one explicitly recovered MSU asset. prepare_existing forbids substituting newly trained assets during import."
+  },
+  "recovered_msu": {
+    "directory": "/content/drive/MyDrive/mbrl-testing-revision-pets-msu-block10-recovery-v1/production/agents/pets/pendulum/native_learning/99e4af0df285a3cd36d1e45c3e0edc61f7f4768fbebac9473d5cfe11018ab2e4",
+    "checkpoint": {
+      "path": "/content/drive/MyDrive/mbrl-testing-revision-pets-msu-block10-recovery-v1/production/agents/pets/pendulum/native_learning/99e4af0df285a3cd36d1e45c3e0edc61f7f4768fbebac9473d5cfe11018ab2e4/checkpoints/episode_025_5dd7793bab27.pkl",
+      "sha256": "80d6030ea78572ff40b0a0ad6ceedc097e22534ee5612166296f7292df0f58c5"
+    },
+    "inference": {
+      "path": "/content/drive/MyDrive/mbrl-testing-revision-pets-msu-block10-recovery-v1/production/agents/pets/pendulum/native_learning/99e4af0df285a3cd36d1e45c3e0edc61f7f4768fbebac9473d5cfe11018ab2e4/inference/weights_fd0762548b493988b0ec2068af469ce5849a1c9366b42143d868d7f074321434.npz",
+      "sha256": "fd0762548b493988b0ec2068af469ce5849a1c9366b42143d868d7f074321434",
+      "bytes": 334387
+    },
+    "evidence_directory": "/content/drive/MyDrive/mbrl-testing-revision-pets-msu-block10-recovery-v1/production/agents/pets/pendulum/native_learning/99e4af0df285a3cd36d1e45c3e0edc61f7f4768fbebac9473d5cfe11018ab2e4/evidence",
+    "evidence_requirement": "Original commit_manifest.json, its immutable record chunks, and all 25 referenced raw training trace NPZ files. The unchanged completion verifier rechecks these even with an existing asset-reference receipt.",
+    "completion_receipt_available": true,
+    "completion_sha256": "967d88bcd33ad8441fd78e85f34734e8416b3e8dd6ad8ca6d3639989c1d4c82e"
+  },
+  "committed_lineage_units": [
+    {
+      "kind": "imported_corrected_block",
+      "training_block": 1,
+      "directory": "/content/drive/MyDrive/mbrl-testing-revision-pets-rlmutation-guarded-v1/rlmutation_guarded_v1/units/2622350fabb1f4d17d52da6397e8e5c92aa2f882162f968af99ea0c4ed89bc6b",
+      "commit_manifest_sha256": "935c672987710e9694ef1e85dd177686b472d7ad983be38f57d583da81b7df30",
+      "last_commit_sha256": "5266326643642162e8ff1c65756d5e5a0fe3c8b478a2014f1b6f8454ceaed991",
+      "record_chunk_count": 235,
+      "event_count": 235,
+      "missing": "The immutable records/*.json.gz files named by this commit_manifest.json.",
+      "manifest_available": {
+        "archive": "PETS_Pendulum_Evidence_Audit_v1_2_20261201T144702Z.zip",
+        "member": "evidence/935c672987710e9694ef1e85dd177686b472d7ad983be38f57d583da81b7df30.json"
+      },
+      "final_session_available": "/content/drive/MyDrive/mbrl-testing-revision-pets-rlmutation-guarded-v1/rlmutation_guarded_v1/units/2622350fabb1f4d17d52da6397e8e5c92aa2f882162f968af99ea0c4ed89bc6b/sessions/7be6da5c8b5d4acf96f48ea02f3e8cd1.json",
+      "final_session_sha256": "9d07cb1baefb8461402d4ba55b5bdbb066891e6a39205f95d6f9445cdde20d8f",
+      "sealed_full_audit_available": {
+        "archive": "PETS_C_MSU_Handoff_Review_d160fa23ba9f.zip",
+        "member": "foreign_blocks/block_01.json"
+      },
+      "old_raw_episode_traces_needed_for_sealed_resume": false
+    },
+    {
+      "kind": "imported_corrected_block",
+      "training_block": 2,
+      "directory": "/content/drive/MyDrive/mbrl-testing-revision-pets-rlmutation-guarded-v1/rlmutation_guarded_v1/units/717111248be0479cde5327e040c314741dc584d33a7b5668dd06e08d5ff6b52d",
+      "commit_manifest_sha256": "17d10dd23d6355a3cfabfd0ca59dedca49e56ff088256727e4c9a867c1df0ac5",
+      "last_commit_sha256": "a2bcc983b9e5208ffe94107da27c59e4205a4f319300cdebba081449ec231a20",
+      "record_chunk_count": 235,
+      "event_count": 235,
+      "missing": "The immutable records/*.json.gz files named by this commit_manifest.json.",
+      "manifest_available": {
+        "archive": "PETS_Pendulum_Evidence_Audit_v1_2_20261201T144702Z.zip",
+        "member": "evidence/17d10dd23d6355a3cfabfd0ca59dedca49e56ff088256727e4c9a867c1df0ac5.json"
+      },
+      "final_session_available": "/content/drive/MyDrive/mbrl-testing-revision-pets-rlmutation-guarded-v1/rlmutation_guarded_v1/units/717111248be0479cde5327e040c314741dc584d33a7b5668dd06e08d5ff6b52d/sessions/e6a21055f8aa41ffa1f5114051c85c33.json",
+      "final_session_sha256": "e72ed5fa2e25df1b8e654a4181b0540aea2e91418f1f0e7daf1d9d452934f0ba",
+      "sealed_full_audit_available": {
+        "archive": "PETS_C_MSU_Handoff_Review_d160fa23ba9f.zip",
+        "member": "foreign_blocks/block_02.json"
+      },
+      "old_raw_episode_traces_needed_for_sealed_resume": false
+    },
+    {
+      "kind": "imported_corrected_block",
+      "training_block": 3,
+      "directory": "/content/drive/MyDrive/mbrl-testing-revision-pets-rlmutation-guarded-v1/rlmutation_guarded_v1/units/73bae66e45dbd7f12bf03afa907c34a7f40187cd0c1d7bf348e7d5c7e20862c7",
+      "commit_manifest_sha256": "b1ad4c6eb238bc8cb985705437570a0c9c3ee61bd70bfb6ce971de6a458aafa7",
+      "last_commit_sha256": "a255ea1bb94f6e108f7ba340ec26e833322898a41dd56c1efdb9152987f4728b",
+      "record_chunk_count": 235,
+      "event_count": 235,
+      "missing": "The immutable records/*.json.gz files named by this commit_manifest.json.",
+      "manifest_available": {
+        "archive": "PETS_Pendulum_Evidence_Audit_v1_2_20261201T144702Z.zip",
+        "member": "evidence/b1ad4c6eb238bc8cb985705437570a0c9c3ee61bd70bfb6ce971de6a458aafa7.json"
+      },
+      "final_session_available": "/content/drive/MyDrive/mbrl-testing-revision-pets-rlmutation-guarded-v1/rlmutation_guarded_v1/units/73bae66e45dbd7f12bf03afa907c34a7f40187cd0c1d7bf348e7d5c7e20862c7/sessions/19a7da0616134418a6695b66259fea5f.json",
+      "final_session_sha256": "0f2a6c95170bad8522df7f2f52b1afac756e22d904763f23c7832fae1c49b9c6",
+      "sealed_full_audit_available": {
+        "archive": "PETS_C_MSU_Handoff_Review_d160fa23ba9f.zip",
+        "member": "foreign_blocks/block_03.json"
+      },
+      "old_raw_episode_traces_needed_for_sealed_resume": false
+    },
+    {
+      "kind": "imported_corrected_block",
+      "training_block": 4,
+      "directory": "/content/drive/MyDrive/mbrl-testing-revision-pets-rlmutation-guarded-v1/rlmutation_guarded_v1/units/3dc5cb6bc91def589dc721379ec05229839766b4ffa29921a90cd0bb7bfe3992",
+      "commit_manifest_sha256": "4b822a0fc0a35d0340cc40cf884982ef710929d01ba96410b55eab81f7df118e",
+      "last_commit_sha256": "01f0e6439767a8d1a112970c4cc04dff866b9234032ff0198b9655e6afc07306",
+      "record_chunk_count": 235,
+      "event_count": 235,
+      "missing": "The immutable records/*.json.gz files named by this commit_manifest.json.",
+      "manifest_available": {
+        "archive": "PETS_Pendulum_Evidence_Audit_v1_2_20261201T144702Z.zip",
+        "member": "evidence/4b822a0fc0a35d0340cc40cf884982ef710929d01ba96410b55eab81f7df118e.json"
+      },
+      "final_session_available": "/content/drive/MyDrive/mbrl-testing-revision-pets-rlmutation-guarded-v1/rlmutation_guarded_v1/units/3dc5cb6bc91def589dc721379ec05229839766b4ffa29921a90cd0bb7bfe3992/sessions/f27047e0e0b645a99682c329a8cc1ac3.json",
+      "final_session_sha256": "27c680ed405ff613d71eb02d070e7c27fafe57efe0aab621d65452e97ca0821d",
+      "sealed_full_audit_available": {
+        "archive": "PETS_C_MSU_Handoff_Review_d160fa23ba9f.zip",
+        "member": "foreign_blocks/block_04.json"
+      },
+      "old_raw_episode_traces_needed_for_sealed_resume": false
+    },
+    {
+      "kind": "imported_corrected_block",
+      "training_block": 5,
+      "directory": "/content/drive/MyDrive/mbrl-testing-revision-pets-rlmutation-guarded-v1/rlmutation_guarded_v1/units/443100a795e0294164b7e265ef06fe317cdd839ccb1383c0eca44476888d5463",
+      "commit_manifest_sha256": "a7947d5515bb92cd444b96ebaeaf308b90ff27f18366e4a537e200f9acdf72ce",
+      "last_commit_sha256": "1a9c18aab3e982514d3008a409499d67c74676d9bbadaba9e43ddf994fbd2dd0",
+      "record_chunk_count": 235,
+      "event_count": 235,
+      "missing": "The immutable records/*.json.gz files named by this commit_manifest.json.",
+      "manifest_available": {
+        "archive": "PETS_Pendulum_Evidence_Audit_v1_2_20261201T144702Z.zip",
+        "member": "evidence/a7947d5515bb92cd444b96ebaeaf308b90ff27f18366e4a537e200f9acdf72ce.json"
+      },
+      "final_session_available": "/content/drive/MyDrive/mbrl-testing-revision-pets-rlmutation-guarded-v1/rlmutation_guarded_v1/units/443100a795e0294164b7e265ef06fe317cdd839ccb1383c0eca44476888d5463/sessions/88acde5cb6914a81a62595a3a301669d.json",
+      "final_session_sha256": "85af7e07c8ce9f7251b45b9f0274d656ffe4cc774c063536af71eaa7819f208f",
+      "sealed_full_audit_available": {
+        "archive": "PETS_C_MSU_Handoff_Review_d160fa23ba9f.zip",
+        "member": "foreign_blocks/block_05.json"
+      },
+      "old_raw_episode_traces_needed_for_sealed_resume": false
+    },
+    {
+      "kind": "imported_corrected_block",
+      "training_block": 6,
+      "directory": "/content/drive/MyDrive/mbrl-testing-revision-pets-rlmutation-guarded-v1/rlmutation_guarded_v1/units/fbf834bca2f3136e3dce4f97ccf113efd7434e6fc2e84fd259be2ac6d8e8f8ec",
+      "commit_manifest_sha256": "c9c83503df9bf906cec847f6b6702d5a0e2f838609e33aaca36238991633bfdc",
+      "last_commit_sha256": "5e3ea8c5b0dfbe89aaae7a85b81c2ff66916945f3064449cb36f8c79512515a0",
+      "record_chunk_count": 235,
+      "event_count": 235,
+      "missing": "The immutable records/*.json.gz files named by this commit_manifest.json.",
+      "manifest_available": {
+        "archive": "PETS_Pendulum_Evidence_Audit_v1_2_20261201T144702Z.zip",
+        "member": "evidence/c9c83503df9bf906cec847f6b6702d5a0e2f838609e33aaca36238991633bfdc.json"
+      },
+      "final_session_available": "/content/drive/MyDrive/mbrl-testing-revision-pets-rlmutation-guarded-v1/rlmutation_guarded_v1/units/fbf834bca2f3136e3dce4f97ccf113efd7434e6fc2e84fd259be2ac6d8e8f8ec/sessions/ec4e4de0f36b494b822f50c3c4fcab81.json",
+      "final_session_sha256": "d8241bcfce13a476ae950cf1e03372e02763d69f9a94ebc6472372a01000ac37",
+      "sealed_full_audit_available": {
+        "archive": "PETS_C_MSU_Handoff_Review_d160fa23ba9f.zip",
+        "member": "foreign_blocks/block_06.json"
+      },
+      "old_raw_episode_traces_needed_for_sealed_resume": false
+    },
+    {
+      "kind": "imported_corrected_block",
+      "training_block": 7,
+      "directory": "/content/drive/MyDrive/mbrl-testing-revision-pets-rlmutation-guarded-v1/rlmutation_guarded_v1/units/20b2917a9c3c69aae8e1ff172d47e8c29debd64f0fcc48f9a12975bde755e813",
+      "commit_manifest_sha256": "e492d751ebba9478751edcecf6549c9db65df9aeddae13536d1a8150359a4900",
+      "last_commit_sha256": "c006802573ead09dae2864f21d19d1dbffca773ca73903273194331ca3f5a6e7",
+      "record_chunk_count": 235,
+      "event_count": 235,
+      "missing": "The immutable records/*.json.gz files named by this commit_manifest.json.",
+      "manifest_available": {
+        "archive": "PETS_Pendulum_Evidence_Audit_v1_2_20261201T144702Z.zip",
+        "member": "evidence/e492d751ebba9478751edcecf6549c9db65df9aeddae13536d1a8150359a4900.json"
+      },
+      "final_session_available": "/content/drive/MyDrive/mbrl-testing-revision-pets-rlmutation-guarded-v1/rlmutation_guarded_v1/units/20b2917a9c3c69aae8e1ff172d47e8c29debd64f0fcc48f9a12975bde755e813/sessions/46adedc97d19488cbeb138128490388a.json",
+      "final_session_sha256": "ac9bffceb6f56de93342296729f2ecbcd97765a183be8487d6ff4e79a86d6e56",
+      "sealed_full_audit_available": {
+        "archive": "PETS_C_MSU_Handoff_Review_d160fa23ba9f.zip",
+        "member": "foreign_blocks/block_07.json"
+      },
+      "old_raw_episode_traces_needed_for_sealed_resume": false
+    },
+    {
+      "kind": "imported_corrected_block",
+      "training_block": 8,
+      "directory": "/content/drive/MyDrive/mbrl-testing-revision-pets-rlmutation-guarded-v1/rlmutation_guarded_v1/units/11035c58342fbd6fae3056844bdefd1310687934cbc30033223f9fc875146524",
+      "commit_manifest_sha256": "2b60b3c0505f67ea7b30e3b6c0859dae44ec225c237390cdb04aea6932def09b",
+      "last_commit_sha256": "78c820d0ce36f4d09f1e683698a22048348f87ddd6ddee5d23a497adcbef0323",
+      "record_chunk_count": 235,
+      "event_count": 235,
+      "missing": "The immutable records/*.json.gz files named by this commit_manifest.json.",
+      "manifest_available": {
+        "archive": "PETS_Pendulum_Evidence_Audit_v1_2_20261201T144702Z.zip",
+        "member": "evidence/2b60b3c0505f67ea7b30e3b6c0859dae44ec225c237390cdb04aea6932def09b.json"
+      },
+      "final_session_available": "/content/drive/MyDrive/mbrl-testing-revision-pets-rlmutation-guarded-v1/rlmutation_guarded_v1/units/11035c58342fbd6fae3056844bdefd1310687934cbc30033223f9fc875146524/sessions/b2852604987143438828a234de50541b.json",
+      "final_session_sha256": "18666579ac2439f44481e14e057f9870c38ecb0fa455c4743fbc29491a2bcbf4",
+      "sealed_full_audit_available": {
+        "archive": "PETS_C_MSU_Handoff_Review_d160fa23ba9f.zip",
+        "member": "foreign_blocks/block_08.json"
+      },
+      "old_raw_episode_traces_needed_for_sealed_resume": false
+    },
+    {
+      "kind": "imported_corrected_block",
+      "training_block": 9,
+      "directory": "/content/drive/MyDrive/mbrl-testing-revision-pets-rlmutation-guarded-v1/rlmutation_guarded_v1/units/4d52424c1ade463555d68334f3dffd9c61aeb27e18585aafa098b2442217ba17",
+      "commit_manifest_sha256": "7593b284e28d543f51088ded08d99f917dcc443c57a49b544d1338a94ae24ceb",
+      "last_commit_sha256": "9ad7ef0e5339e55b518ac2c3b082a727af662797d62ad1e5bf0ef795589afd75",
+      "record_chunk_count": 235,
+      "event_count": 235,
+      "missing": "The immutable records/*.json.gz files named by this commit_manifest.json.",
+      "manifest_available": {
+        "archive": "PETS_Pendulum_Evidence_Audit_v1_2_20261201T144702Z.zip",
+        "member": "evidence/7593b284e28d543f51088ded08d99f917dcc443c57a49b544d1338a94ae24ceb.json"
+      },
+      "final_session_available": "/content/drive/MyDrive/mbrl-testing-revision-pets-rlmutation-guarded-v1/rlmutation_guarded_v1/units/4d52424c1ade463555d68334f3dffd9c61aeb27e18585aafa098b2442217ba17/sessions/0b5891d4c3fe4e789b85d93bc7cfe4dc.json",
+      "final_session_sha256": "9667736ffdda241ffed052f32be84c272996acc2cd5f63d8b3a2d9ad63165039",
+      "sealed_full_audit_available": {
+        "archive": "PETS_C_MSU_Handoff_Review_d160fa23ba9f.zip",
+        "member": "foreign_blocks/block_09.json"
+      },
+      "old_raw_episode_traces_needed_for_sealed_resume": false
+    },
+    {
+      "kind": "final_handoff_unit",
+      "training_block": 10,
+      "stage": "native_block",
+      "status": "pending_population",
+      "directory": "/content/drive/MyDrive/mbrl-testing-revision-pets-rlmutation-msu-handoff-v1/rlmutation_msu_handoff_v1/units/09c8bd4c92b150492c3e3e5727b81834839466b6fad9bb6ea060043d08f5f012",
+      "commit_manifest_sha256": "2d5d766a990a277108659dd9aefb85c22d7d8e4cbe8cc8f1987e1eb776aab8de",
+      "last_commit_sha256": "8df328643e8882dac2efed87ec96444dd0c3b72ac777714b29c1c5ff3e5c27e4",
+      "record_chunk_count": 236,
+      "event_count": 236,
+      "missing": "The immutable records/*.json.gz files named by this commit_manifest.json. Existing terminal output is reused only after this original chain verifies.",
+      "manifest_available": {
+        "archive": "PETS_Pendulum_Evidence_Audit_v1_2_20261201T144702Z.zip",
+        "member": "evidence/2d5d766a990a277108659dd9aefb85c22d7d8e4cbe8cc8f1987e1eb776aab8de.json"
+      },
+      "final_session_metadata_available": [
+        "/content/drive/MyDrive/mbrl-testing-revision-pets-rlmutation-msu-handoff-v1/rlmutation_msu_handoff_v1/units/09c8bd4c92b150492c3e3e5727b81834839466b6fad9bb6ea060043d08f5f012/sessions/aa91c7b6665f4f26a92d00601119d445.json"
+      ],
+      "raw_episode_traces_needed_for_terminal_chain_reuse": false
+    },
+    {
+      "kind": "final_handoff_unit",
+      "training_block": null,
+      "stage": "native_population",
+      "status": "complete",
+      "directory": "/content/drive/MyDrive/mbrl-testing-revision-pets-rlmutation-msu-handoff-v1/rlmutation_msu_handoff_v1/units/77189e5f1d3217bbfe6ffee798a5ff8d4192816cb5d51125df3e7d338241435b",
+      "commit_manifest_sha256": "4409859dfd509d45834a601c31f304d7fd2551093abb92b897e29816985c8448",
+      "last_commit_sha256": "7a45fd19450018a90cb24387dc7a604f6769a63379576ace36bc662a12ff0da9",
+      "record_chunk_count": 21715,
+      "event_count": 21715,
+      "missing": "The immutable records/*.json.gz files named by this commit_manifest.json. Existing terminal output is reused only after this original chain verifies.",
+      "manifest_available": {
+        "archive": "PETS_Pendulum_Evidence_Audit_v1_2_20261201T144702Z.zip",
+        "member": "evidence/4409859dfd509d45834a601c31f304d7fd2551093abb92b897e29816985c8448.json"
+      },
+      "final_session_metadata_available": [
+        "/content/drive/MyDrive/mbrl-testing-revision-pets-rlmutation-msu-handoff-v1/rlmutation_msu_handoff_v1/units/77189e5f1d3217bbfe6ffee798a5ff8d4192816cb5d51125df3e7d338241435b/sessions/a2524a61c4904a7683d531ea265dfd16.json",
+        "/content/drive/MyDrive/mbrl-testing-revision-pets-rlmutation-msu-handoff-v1/rlmutation_msu_handoff_v1/units/77189e5f1d3217bbfe6ffee798a5ff8d4192816cb5d51125df3e7d338241435b/sessions/8c520cbd21e343d498154d7b2f190428.json",
+        "/content/drive/MyDrive/mbrl-testing-revision-pets-rlmutation-msu-handoff-v1/rlmutation_msu_handoff_v1/units/77189e5f1d3217bbfe6ffee798a5ff8d4192816cb5d51125df3e7d338241435b/sessions/cc44f41981df44c8b619c0b7b0728c1d.json"
+      ],
+      "raw_episode_traces_needed_for_terminal_chain_reuse": false
+    }
+  ],
+  "sealed_native_lineage_receipts": {
+    "old_c_extension": "/content/drive/MyDrive/mbrl-testing-revision-pets-rlmutation-guarded-v1/rlmutation_guarded_v1",
+    "final_c_extension": "/content/drive/MyDrive/mbrl-testing-revision-pets-rlmutation-msu-handoff-v1/rlmutation_msu_handoff_v1",
+    "required_old_full_audits": "For the 99 selected IDs only: old_c_extension/asset_references/{A_or_C}_{training_instance_id}.json and its .sha256.json sidecar.",
+    "required_creation_cost_receipts": "For the 83 selected OLD_C-owned IDs only: old_c_extension/training_invocations/{training_instance_id}/*/invocation.json and existing .sha256.json sidecars referenced by the sealed audit.",
+    "existing_final_reference_receipts": "If restoring the existing final-C tree, retain final_c_extension/asset_references/{A_or_OLD_C_or_RECOVERY}_{training_instance_id}.json and its .sha256.json sidecar; do not regenerate or invent missing seals.",
+    "why_needed": "The source rechecks selected final checkpoint/export bytes and the inherited asset/creation lineage. Without the original sealed full-audit receipts, its existing fallback requires complete native training trees; that larger fallback is not counted as this compact request."
+  },
+  "already_available": [
+    "Retained base ensemble checkpoint, config.json and env_spec.json.",
+    "Original numerical diagnostic report, trace, eight-file inspection snapshot and the known failed-request safe-inference weights; see final_c_diagnostic_closure.json.",
+    "The nine sealed foreign-block audit receipts, final handoff manifest, population identity, saved progress and native source settings.",
+    "All eleven listed unit commit manifests and retained final-session metadata in the audit archive; original raw record chunks are not replaced by projections.",
+    "Native index entries retain per-asset manifest values. Any JSON sidecar reconstructed from those entries must be labeled as a serialization of retained values, not claimed as recovered original bytes."
+  ],
+  "fresh_run_distinction": {
+    "original_A_B_can_generate_new_native_history": true,
+    "same_frozen_base_scientific_source": true,
+    "new_history_can_replace_pinned_final_C_inputs": false,
+    "reason": "The final continuation binds exact old progress, source commit chains, physical asset identities, prior numerical evidence and a fixed successful recovery completion hash. Newly generated history cannot satisfy those historical pins merely by using the same seeds or source. Changing them would change the recorded procedure and has not been done."
+  }
+}

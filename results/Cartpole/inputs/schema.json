@@ -1,0 +1,149 @@
+{
+  "format": "cartpole_typed_csv_objects_v2",
+  "encoding": "Nonempty cells contain JSON values. Empty cells mean an absent key; null, false and zero remain distinct.",
+  "objects": {
+    "export_summary": {
+      "path": "export_summary.csv",
+      "kind": "dict",
+      "rows": 1,
+      "sha256": "59f1e5170d67954737925a128ca177d9b1aee4b0806257d0e15e887e5d8be30c",
+      "canonical_sha256": "bac044928da3f618a35e282537964856e5fc1d485cba0c80408e86d4af1334dc"
+    },
+    "common/jobs": {
+      "path": "common/jobs.csv",
+      "kind": "records",
+      "rows": 740,
+      "sha256": "05eeb2aa136120adfbe8f20b6053f69c2ce088a744a4bea109ad6f5593311214",
+      "canonical_sha256": "af3cb2dbd6c56e2e9f14ca9c28fc84fdf149704e0b7997a2213e813dc7d287ee"
+    },
+    "common/curves": {
+      "path": "common/curves.csv",
+      "kind": "records",
+      "rows": 135800,
+      "sha256": "cd7be0a3ff594a6ab504565149356ef9c3d80ded39f70297c2d508d4e44c2087",
+      "canonical_sha256": "ea06121e62d75193b3836a56afea1a27a87244a744c9a107b0ac69d656f6505a"
+    },
+    "common/types": {
+      "path": "common/types.csv",
+      "kind": "records",
+      "rows": 1120,
+      "sha256": "67248046ac044c35e5b3ff588ca4adebd7b14157559a29b32e047c97c93911b7",
+      "canonical_sha256": "e05f3e42e4f5630e835f37d633c0be8460df800b0541cb9a12143b929105cc9c"
+    },
+    "common/inventories": {
+      "path": "common/inventories.csv",
+      "kind": "records",
+      "rows": 754,
+      "sha256": "8e2ff22ab29c5fe6cc05b979c5e4ec395a77ec432c03ce04a9c03cd681e5afcf",
+      "canonical_sha256": "6e22dbe6e619c3b31d2e6cdb47cd094203d26d3cd45d15c270bca92ff377a8c0"
+    },
+    "common/source_audit": {
+      "path": "common/source_audit.csv",
+      "kind": "dict",
+      "rows": 1,
+      "sha256": "bc69fe293867bc846fe502095ec2961cf8e3134939a6450b5240760ff27fb77f",
+      "canonical_sha256": "775c488ffad283ce5b2b24fbbddb299e23005b2a9907495e5b0b546577574b03"
+    },
+    "panel_records": {
+      "path": "panel_records.csv",
+      "kind": "records",
+      "rows": 280,
+      "sha256": "140cfa3ea9e25b19d3bbc5504803861614947cd70667416415c4489454c1ac2e",
+      "canonical_sha256": "e91b6beb1c142b622af33f2568377ed27563846ea0a27cc383dbc0e74050b875"
+    },
+    "native/raw_records": {
+      "kind": "records",
+      "rows": 209181,
+      "canonical_sha256": "9c9f907cde0de6793f43574a3963571f0a01fedd844e4d8518e24deb072fdea1",
+      "original_unsharded_sha256": "7b51d57e225c6eda3655c6b03c202655af8f4bab07620de421364288ddb0a663",
+      "files": [
+        {
+          "path": "native/raw_records_001.csv",
+          "rows": 37972,
+          "sha256": "a649e99232548d5973f3841a459afe06b3204978129e9852e5322fc6951d9f18"
+        },
+        {
+          "path": "native/raw_records_002.csv",
+          "rows": 37340,
+          "sha256": "b8afeebbd579f3625acb5d6622866e6edb8c54c29d699708134282328f5a297b"
+        },
+        {
+          "path": "native/raw_records_003.csv",
+          "rows": 37062,
+          "sha256": "eb27f5b7f0af3a1f34f3f0d3275e9e2ce4d6b6939ad608b4c75ac963f83d1ace"
+        },
+        {
+          "path": "native/raw_records_004.csv",
+          "rows": 38284,
+          "sha256": "c1823e03c9b2ac1e075eba0a99a7208656047dbee7f3f59fa6bd01f6510c6b65"
+        },
+        {
+          "path": "native/raw_records_005.csv",
+          "rows": 37586,
+          "sha256": "239349833ed19755161ddef00768bf382acb42a6cb9a3a6fed471235216653b9"
+        },
+        {
+          "path": "native/raw_records_006.csv",
+          "rows": 20937,
+          "sha256": "197b14abd01099fa96509ed35d2d64b4799c3127aebb1b979b7f55be1d0723c1"
+        }
+      ]
+    },
+    "native/job_rows": {
+      "path": "native/job_rows.csv",
+      "kind": "records",
+      "rows": 740,
+      "sha256": "0456f01488db4f42dfe4d2f993958619fab14a2949800dd88b29743995811eb1",
+      "canonical_sha256": "db8a02aa47937b6a7ae16c19b871ad8a18ad50e9f1083f1d79d5f61608ac8516"
+    },
+    "native/checks": {
+      "path": "native/checks.csv",
+      "kind": "records",
+      "rows": 740,
+      "sha256": "1e87c76e0d184f35245a98e739bc73e4d1f09ea5136d427344741edc4d8cb6f3",
+      "canonical_sha256": "2a84277df70801787d2377cc0e0b83163f25bf62fc108b336a7b77b85fda213e"
+    },
+    "native/dlbt_goals": {
+      "path": "native/dlbt_goals.csv",
+      "kind": "records",
+      "rows": 280,
+      "sha256": "00c30edf0e5e64c8d00f743ce373e6eb9b7e58e2065b427bcbd0b649c6cbd137",
+      "canonical_sha256": "201f9318197efca7841da1ccafa2ea2a4dd56bc91901709ba1c39e7595b68633"
+    },
+    "native/diagnostics": {
+      "path": "native/diagnostics.csv",
+      "kind": "records",
+      "rows": 740,
+      "sha256": "0a809d88634e0a49f10759fa779ba4899eb845ebf45af7e0340396665ce8d592",
+      "canonical_sha256": "4b0108b69d5debb36cc3fb9278f5c2f2db4dca677444665f4ac5d9543b620889"
+    },
+    "fault/activation": {
+      "path": "fault/activation.csv",
+      "kind": "records",
+      "rows": 740,
+      "sha256": "738d4bfce28438b527c2f77a076b9e573b42cd1263b6c718ad2b4dda05e9309b",
+      "canonical_sha256": "37de3fc5e5391b36be32101092a6e5521b68f0f7c83b6abc46b5228b773d8e96"
+    },
+    "fault/receipts": {
+      "path": "fault/receipts.csv",
+      "kind": "records",
+      "rows": 754,
+      "sha256": "5132768248438e7c5d0cffdf2e2ddeb392f5fa1f9f43e2f32f899488f8593e61",
+      "canonical_sha256": "9667b709434fc491140f8b66b6c25d183c75695f4c87d6f3759cf89de104760d"
+    },
+    "fault/annotation_groups": {
+      "path": "fault/annotation_groups.csv",
+      "kind": "records",
+      "rows": 360,
+      "sha256": "be822b933fb5262147c03d05d068fa73b61ed44ae8bf3394952ef9a26f6ef272",
+      "canonical_sha256": "583177f92b138e1144e2c2ef689b2b744f9f9e642294c47155908224a7da202d"
+    },
+    "native/files": {
+      "path": "native/files.csv",
+      "kind": "records",
+      "rows": 1740,
+      "sha256": "efefe728e5473e921af7df3897a43413abd8606e0e600531f213cb81f6b40a2e",
+      "canonical_sha256": "506bfe120a63e0523dad255c32e11df4f7c3203e0e87ba534baaecb786d6052b"
+    }
+  }
+}

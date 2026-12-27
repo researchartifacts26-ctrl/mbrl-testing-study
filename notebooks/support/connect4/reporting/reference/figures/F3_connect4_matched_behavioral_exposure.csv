@@ -1,0 +1,55 @@
+row,column,value,numerator,denominator,status,reason,matched_pairs,source,missing_code,missing_reason_category
+dynamics_action_shift,QD-Testing,100,10,10,available,Completed common-cohort matched execution summaries; not native recall,5000,tables/S4.csv,,available
+dynamics_action_shift,MDPFuzz,100,10,10,available,Completed common-cohort matched execution summaries; not native recall,4990,tables/S4.csv,,available
+dynamics_action_shift,CureFuzz,100,10,10,available,Completed common-cohort matched execution summaries; not native recall,5000,tables/S4.csv,,available
+dynamics_action_shift,Indago,100,10,10,available,Completed common-cohort matched execution summaries; not native recall,5000,tables/S4.csv,,available
+dynamics_action_shift,GMBT,100,10,10,available,Completed common-cohort matched execution summaries; not native recall,5000,tables/S4.csv,,available
+dynamics_action_shift,STARLA,100,10,10,available_recorded_verdicts,Selector-v2 counterpart classifications recomputed from saved verdicts; no independent paired trajectory replay.,5000,tables/S4.csv,,available
+dynamics_action_shift,NR-RL,,,0,unavailable,No eligible matched common-cohort run,,tables/S4.csv,OUT,outside_common_assay
+dynamics_action_shift,pi-Fuzz,,,0,unavailable,No eligible matched common-cohort run,,tables/S4.csv,OUT,outside_common_assay
+dynamics_action_shift,SBF,,,0,unavailable,No eligible matched common-cohort run,,tables/S4.csv,OUT,outside_common_assay
+dynamics_action_shift,MDPMorph,,,0,unavailable,No eligible matched common-cohort run,,tables/S4.csv,OUT,outside_common_assay
+dynamics_action_shift,DLBT,,,0,unavailable,No eligible matched common-cohort run,,tables/S4.csv,OUT,outside_common_assay
+dynamics_action_shift,AdaStop,,,0,unavailable,No eligible matched common-cohort run,,tables/S4.csv,OUT,outside_common_assay
+dynamics_action_shift,CUSUM-RL,,,0,unavailable,No eligible matched common-cohort run,,tables/S4.csv,NE,no_allocated_or_recorded_jobs
+dynamics_action_shift,F-Oracle,,,0,unavailable,No eligible matched common-cohort run,,tables/S4.csv,NE,no_allocated_or_recorded_jobs
+dynamics_action_shift,AlphaTest,,,0,unavailable,No eligible matched common-cohort run,,tables/S4.csv,NE,no_allocated_or_recorded_jobs
+dynamics_action_shift,RLMutation,,,0,unavailable,No eligible matched common-cohort run,,tables/S4.csv,NE,no_allocated_or_recorded_jobs
+dynamics_action_shift,μPRL,,,0,unavailable,No eligible matched common-cohort run,,tables/S4.csv,NE,no_allocated_or_recorded_jobs
+dynamics_action_shift,FS,,,0,unavailable,No eligible matched common-cohort run,,tables/S4.csv,OUT,outside_common_assay
+reward_sign,QD-Testing,100,10,10,available,Completed common-cohort matched execution summaries; not native recall,5000,tables/S4.csv,,available
+reward_sign,MDPFuzz,100,10,10,available,Completed common-cohort matched execution summaries; not native recall,4990,tables/S4.csv,,available
+reward_sign,CureFuzz,100,10,10,available,Completed common-cohort matched execution summaries; not native recall,5000,tables/S4.csv,,available
+reward_sign,Indago,100,10,10,available,Completed common-cohort matched execution summaries; not native recall,5000,tables/S4.csv,,available
+reward_sign,GMBT,100,10,10,available,Completed common-cohort matched execution summaries; not native recall,5000,tables/S4.csv,,available
+reward_sign,STARLA,100,10,10,available_recorded_verdicts,Selector-v2 counterpart classifications recomputed from saved verdicts; no independent paired trajectory replay.,5000,tables/S4.csv,,available
+reward_sign,NR-RL,,,0,unavailable,No eligible matched common-cohort run,,tables/S4.csv,OUT,outside_common_assay
+reward_sign,pi-Fuzz,,,0,unavailable,No eligible matched common-cohort run,,tables/S4.csv,OUT,outside_common_assay
+reward_sign,SBF,,,0,unavailable,No eligible matched common-cohort run,,tables/S4.csv,OUT,outside_common_assay
+reward_sign,MDPMorph,,,0,unavailable,No eligible matched common-cohort run,,tables/S4.csv,OUT,outside_common_assay
+reward_sign,DLBT,,,0,unavailable,No eligible matched common-cohort run,,tables/S4.csv,OUT,outside_common_assay
+reward_sign,AdaStop,,,0,unavailable,No eligible matched common-cohort run,,tables/S4.csv,OUT,outside_common_assay
+reward_sign,CUSUM-RL,,,0,unavailable,No eligible matched common-cohort run,,tables/S4.csv,NE,no_allocated_or_recorded_jobs
+reward_sign,F-Oracle,,,0,unavailable,No eligible matched common-cohort run,,tables/S4.csv,NE,no_allocated_or_recorded_jobs
+reward_sign,AlphaTest,,,0,unavailable,No eligible matched common-cohort run,,tables/S4.csv,NE,no_allocated_or_recorded_jobs
+reward_sign,RLMutation,,,0,unavailable,No eligible matched common-cohort run,,tables/S4.csv,NE,no_allocated_or_recorded_jobs
+reward_sign,μPRL,,,0,unavailable,No eligible matched common-cohort run,,tables/S4.csv,NE,no_allocated_or_recorded_jobs
+reward_sign,FS,,,0,unavailable,No eligible matched common-cohort run,,tables/S4.csv,OUT,outside_common_assay
+backup_player_sign,QD-Testing,100,10,10,available,Completed common-cohort matched execution summaries; not native recall,5000,tables/S4.csv,,available
+backup_player_sign,MDPFuzz,100,10,10,available,Completed common-cohort matched execution summaries; not native recall,4990,tables/S4.csv,,available
+backup_player_sign,CureFuzz,100,10,10,available,Completed common-cohort matched execution summaries; not native recall,5000,tables/S4.csv,,available
+backup_player_sign,Indago,100,10,10,available,Completed common-cohort matched execution summaries; not native recall,5000,tables/S4.csv,,available
+backup_player_sign,GMBT,100,10,10,available,Completed common-cohort matched execution summaries; not native recall,5000,tables/S4.csv,,available
+backup_player_sign,STARLA,100,10,10,available_recorded_verdicts,Selector-v2 counterpart classifications recomputed from saved verdicts; no independent paired trajectory replay.,5000,tables/S4.csv,,available
+backup_player_sign,NR-RL,,,0,unavailable,No eligible matched common-cohort run,,tables/S4.csv,OUT,outside_common_assay
+backup_player_sign,pi-Fuzz,,,0,unavailable,No eligible matched common-cohort run,,tables/S4.csv,OUT,outside_common_assay
+backup_player_sign,SBF,,,0,unavailable,No eligible matched common-cohort run,,tables/S4.csv,OUT,outside_common_assay
+backup_player_sign,MDPMorph,,,0,unavailable,No eligible matched common-cohort run,,tables/S4.csv,OUT,outside_common_assay
+backup_player_sign,DLBT,,,0,unavailable,No eligible matched common-cohort run,,tables/S4.csv,OUT,outside_common_assay
+backup_player_sign,AdaStop,,,0,unavailable,No eligible matched common-cohort run,,tables/S4.csv,OUT,outside_common_assay
+backup_player_sign,CUSUM-RL,,,0,unavailable,No eligible matched common-cohort run,,tables/S4.csv,NE,no_allocated_or_recorded_jobs
+backup_player_sign,F-Oracle,,,0,unavailable,No eligible matched common-cohort run,,tables/S4.csv,NE,no_allocated_or_recorded_jobs
+backup_player_sign,AlphaTest,,,0,unavailable,No eligible matched common-cohort run,,tables/S4.csv,NE,no_allocated_or_recorded_jobs
+backup_player_sign,RLMutation,,,0,unavailable,No eligible matched common-cohort run,,tables/S4.csv,NE,no_allocated_or_recorded_jobs
+backup_player_sign,μPRL,,,0,unavailable,No eligible matched common-cohort run,,tables/S4.csv,NE,no_allocated_or_recorded_jobs
+backup_player_sign,FS,,,0,unavailable,No eligible matched common-cohort run,,tables/S4.csv,OUT,outside_common_assay

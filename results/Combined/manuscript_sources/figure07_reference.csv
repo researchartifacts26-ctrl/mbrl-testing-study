@@ -1,0 +1,226 @@
+architecture,task,change,framework,status,denominator_type,intervention,runs,denominator,new_failures,existing_failures,unresolved,pooled_new_pct,mean_new_fr,interval
+Dyna-Q,Taxi,Repeated successor,QD-Testing,available,matched pairs,selected fault,10.0,15000.0,0.0,0.0,0.0,0.0,0.0,
+Dyna-Q,Taxi,Repeated successor,STARLA,not in common evaluation,matched pairs,selected fault,,,,,,,,
+Dyna-Q,Taxi,Repeated successor,Indago,available,matched pairs,selected fault,10.0,15000.0,0.0,0.0,0.0,0.0,0.0,
+Dyna-Q,Taxi,Repeated successor,MDPFuzz,available,matched pairs,selected fault,10.0,15000.0,0.0,0.0,0.0,0.0,0.0,
+Dyna-Q,Taxi,Repeated successor,GMBT,available,matched pairs,selected fault,10.0,15000.0,0.0,0.0,0.0,0.0,0.0,
+Dyna-Q,Taxi,Repeated successor,CureFuzz,available,matched pairs,selected fault,10.0,15000.0,0.0,0.0,0.0,0.0,0.0,
+Dyna-Q,Taxi,Repeated successor,MDPMorph,not in common evaluation,matched pairs,selected fault,,,,,,,,
+Dyna-Q,Taxi,Repeated successor,NR-RL,not in common evaluation,matched pairs,selected fault,,,,,,,,
+Dyna-Q,Taxi,Repeated successor,FS,not in common evaluation,matched pairs,selected fault,,,,,,,,
+Dyna-Q,Taxi,Reward sign,QD-Testing,available,matched pairs,selected fault,10.0,15000.0,716.0,0.0,0.0,4.77,4.77,"[1.99, 7.71]"
+Dyna-Q,Taxi,Reward sign,STARLA,not in common evaluation,matched pairs,selected fault,,,,,,,,
+Dyna-Q,Taxi,Reward sign,Indago,available,matched pairs,selected fault,10.0,15000.0,288.0,0.0,0.0,1.92,1.92,"[0.00, 5.76]"
+Dyna-Q,Taxi,Reward sign,MDPFuzz,available,matched pairs,selected fault,10.0,15000.0,1365.0,0.0,0.0,9.1,9.1,"[3.61, 14.81]"
+Dyna-Q,Taxi,Reward sign,GMBT,available,matched pairs,selected fault,10.0,15000.0,194.0,0.0,0.0,1.29,1.29,"[0.35, 2.36]"
+Dyna-Q,Taxi,Reward sign,CureFuzz,available,matched pairs,selected fault,10.0,15000.0,2448.0,0.0,0.0,16.32,16.32,"[7.22, 25.82]"
+Dyna-Q,Taxi,Reward sign,MDPMorph,not in common evaluation,matched pairs,selected fault,,,,,,,,
+Dyna-Q,Taxi,Reward sign,NR-RL,not in common evaluation,matched pairs,selected fault,,,,,,,,
+Dyna-Q,Taxi,Reward sign,FS,not in common evaluation,matched pairs,selected fault,,,,,,,,
+Dyna-Q,Taxi,Premature terminal,QD-Testing,available,matched pairs,selected fault,10.0,15000.0,0.0,0.0,0.0,0.0,0.0,
+Dyna-Q,Taxi,Premature terminal,STARLA,not in common evaluation,matched pairs,selected fault,,,,,,,,
+Dyna-Q,Taxi,Premature terminal,Indago,available,matched pairs,selected fault,10.0,15000.0,0.0,0.0,0.0,0.0,0.0,
+Dyna-Q,Taxi,Premature terminal,MDPFuzz,available,matched pairs,selected fault,10.0,15000.0,0.0,0.0,0.0,0.0,0.0,
+Dyna-Q,Taxi,Premature terminal,GMBT,available,matched pairs,selected fault,10.0,15000.0,0.0,0.0,0.0,0.0,0.0,
+Dyna-Q,Taxi,Premature terminal,CureFuzz,available,matched pairs,selected fault,10.0,15000.0,0.0,0.0,0.0,0.0,0.0,
+Dyna-Q,Taxi,Premature terminal,MDPMorph,not in common evaluation,matched pairs,selected fault,,,,,,,,
+Dyna-Q,Taxi,Premature terminal,NR-RL,not in common evaluation,matched pairs,selected fault,,,,,,,,
+Dyna-Q,Taxi,Premature terminal,FS,not in common evaluation,matched pairs,selected fault,,,,,,,,
+Dyna-Q,Taxi,Missed terminal,QD-Testing,unavailable,matched pairs,selected fault,,,,,,,,
+Dyna-Q,Taxi,Missed terminal,STARLA,not in common evaluation,matched pairs,selected fault,,,,,,,,
+Dyna-Q,Taxi,Missed terminal,Indago,unavailable,matched pairs,selected fault,,,,,,,,
+Dyna-Q,Taxi,Missed terminal,MDPFuzz,unavailable,matched pairs,selected fault,,,,,,,,
+Dyna-Q,Taxi,Missed terminal,GMBT,unavailable,matched pairs,selected fault,,,,,,,,
+Dyna-Q,Taxi,Missed terminal,CureFuzz,unavailable,matched pairs,selected fault,,,,,,,,
+Dyna-Q,Taxi,Missed terminal,MDPMorph,not in common evaluation,matched pairs,selected fault,,,,,,,,
+Dyna-Q,Taxi,Missed terminal,NR-RL,not in common evaluation,matched pairs,selected fault,,,,,,,,
+Dyna-Q,Taxi,Missed terminal,FS,not in common evaluation,matched pairs,selected fault,,,,,,,,
+Dyna-Q,Taxi,Minimum successor value,QD-Testing,available,matched pairs,broad planning change,10.0,15000.0,15000.0,0.0,0.0,100.0,100.0,
+Dyna-Q,Taxi,Minimum successor value,STARLA,not in common evaluation,matched pairs,broad planning change,,,,,,,,
+Dyna-Q,Taxi,Minimum successor value,Indago,available,matched pairs,broad planning change,10.0,15000.0,15000.0,0.0,0.0,100.0,100.0,
+Dyna-Q,Taxi,Minimum successor value,MDPFuzz,available,matched pairs,broad planning change,10.0,15000.0,15000.0,0.0,0.0,100.0,100.0,
+Dyna-Q,Taxi,Minimum successor value,GMBT,available,matched pairs,broad planning change,10.0,15000.0,15000.0,0.0,0.0,100.0,100.0,
+Dyna-Q,Taxi,Minimum successor value,CureFuzz,available,matched pairs,broad planning change,10.0,15000.0,15000.0,0.0,0.0,100.0,100.0,
+Dyna-Q,Taxi,Minimum successor value,MDPMorph,not in common evaluation,matched pairs,broad planning change,,,,,,,,
+Dyna-Q,Taxi,Minimum successor value,NR-RL,not in common evaluation,matched pairs,broad planning change,,,,,,,,
+Dyna-Q,Taxi,Minimum successor value,FS,not in common evaluation,matched pairs,broad planning change,,,,,,,,
+Dyna-Q,FrozenLake,Successor,QD-Testing,available,matched pairs,selected fault,1.0,500.0,0.0,445.0,0.0,0.0,0.0,
+Dyna-Q,FrozenLake,Successor,STARLA,not in common evaluation,matched pairs,selected fault,,,,,,,,
+Dyna-Q,FrozenLake,Successor,Indago,available,matched pairs,selected fault,1.0,500.0,5.0,491.0,0.0,1.0,1.0,
+Dyna-Q,FrozenLake,Successor,MDPFuzz,available,matched pairs,selected fault,1.0,500.0,0.0,287.0,0.0,0.0,0.0,
+Dyna-Q,FrozenLake,Successor,GMBT,unavailable,matched pairs,selected fault,,,,,,,,
+Dyna-Q,FrozenLake,Successor,CureFuzz,unavailable,matched pairs,selected fault,,,,,,,,
+Dyna-Q,FrozenLake,Successor,MDPMorph,not in common evaluation,matched pairs,selected fault,,,,,,,,
+Dyna-Q,FrozenLake,Successor,NR-RL,not in common evaluation,matched pairs,selected fault,,,,,,,,
+Dyna-Q,FrozenLake,Successor,FS,not in common evaluation,matched pairs,selected fault,,,,,,,,
+Dyna-Q,FrozenLake,Reward,QD-Testing,available,matched pairs,selected fault,1.0,500.0,0.0,248.0,0.0,0.0,0.0,
+Dyna-Q,FrozenLake,Reward,STARLA,not in common evaluation,matched pairs,selected fault,,,,,,,,
+Dyna-Q,FrozenLake,Reward,Indago,available,matched pairs,selected fault,1.0,500.0,6.0,489.0,0.0,1.2,1.2,
+Dyna-Q,FrozenLake,Reward,MDPFuzz,available,matched pairs,selected fault,1.0,500.0,0.0,233.0,0.0,0.0,0.0,
+Dyna-Q,FrozenLake,Reward,GMBT,unavailable,matched pairs,selected fault,,,,,,,,
+Dyna-Q,FrozenLake,Reward,CureFuzz,unavailable,matched pairs,selected fault,,,,,,,,
+Dyna-Q,FrozenLake,Reward,MDPMorph,not in common evaluation,matched pairs,selected fault,,,,,,,,
+Dyna-Q,FrozenLake,Reward,NR-RL,not in common evaluation,matched pairs,selected fault,,,,,,,,
+Dyna-Q,FrozenLake,Reward,FS,not in common evaluation,matched pairs,selected fault,,,,,,,,
+Dyna-Q,FrozenLake,Termination,QD-Testing,available,matched pairs,selected fault,1.0,500.0,0.0,437.0,0.0,0.0,0.0,
+Dyna-Q,FrozenLake,Termination,STARLA,not in common evaluation,matched pairs,selected fault,,,,,,,,
+Dyna-Q,FrozenLake,Termination,Indago,available,matched pairs,selected fault,1.0,500.0,3.0,492.0,0.0,0.6,0.6,
+Dyna-Q,FrozenLake,Termination,MDPFuzz,available,matched pairs,selected fault,1.0,500.0,0.0,287.0,0.0,0.0,0.0,
+Dyna-Q,FrozenLake,Termination,GMBT,unavailable,matched pairs,selected fault,,,,,,,,
+Dyna-Q,FrozenLake,Termination,CureFuzz,unavailable,matched pairs,selected fault,,,,,,,,
+Dyna-Q,FrozenLake,Termination,MDPMorph,not in common evaluation,matched pairs,selected fault,,,,,,,,
+Dyna-Q,FrozenLake,Termination,NR-RL,not in common evaluation,matched pairs,selected fault,,,,,,,,
+Dyna-Q,FrozenLake,Termination,FS,not in common evaluation,matched pairs,selected fault,,,,,,,,
+Dyna-Q,FrozenLake,Minimum,QD-Testing,available,matched pairs,broad planning change,1.0,500.0,0.0,268.0,0.0,0.0,0.0,
+Dyna-Q,FrozenLake,Minimum,STARLA,not in common evaluation,matched pairs,broad planning change,,,,,,,,
+Dyna-Q,FrozenLake,Minimum,Indago,available,matched pairs,broad planning change,1.0,500.0,5.0,476.0,0.0,1.0,1.0,
+Dyna-Q,FrozenLake,Minimum,MDPFuzz,available,matched pairs,broad planning change,1.0,500.0,0.0,239.0,0.0,0.0,0.0,
+Dyna-Q,FrozenLake,Minimum,GMBT,unavailable,matched pairs,broad planning change,,,,,,,,
+Dyna-Q,FrozenLake,Minimum,CureFuzz,unavailable,matched pairs,broad planning change,,,,,,,,
+Dyna-Q,FrozenLake,Minimum,MDPMorph,not in common evaluation,matched pairs,broad planning change,,,,,,,,
+Dyna-Q,FrozenLake,Minimum,NR-RL,not in common evaluation,matched pairs,broad planning change,,,,,,,,
+Dyna-Q,FrozenLake,Minimum,FS,not in common evaluation,matched pairs,broad planning change,,,,,,,,
+MuZero,Connect-4,Latent action shift,QD-Testing,available,matched pairs,selected fault,10.0,5000.0,452.0,4232.0,0.0,9.04,9.04,"[7.30, 10.72]"
+MuZero,Connect-4,Latent action shift,STARLA,available,matched pairs,selected fault,10.0,5000.0,383.0,4182.0,0.0,7.66,7.66,"[6.74, 8.82]"
+MuZero,Connect-4,Latent action shift,Indago,available,matched pairs,selected fault,10.0,5000.0,574.0,4138.0,0.0,11.48,11.48,"[10.38, 12.62]"
+MuZero,Connect-4,Latent action shift,MDPFuzz,available,matched pairs,selected fault,10.0,4990.0,564.0,3400.0,0.0,11.3,11.3,"[7.64, 14.63]"
+MuZero,Connect-4,Latent action shift,GMBT,available,matched pairs,selected fault,10.0,5000.0,119.0,4717.0,0.0,2.38,2.38,"[1.90, 2.86]"
+MuZero,Connect-4,Latent action shift,CureFuzz,available,matched pairs,selected fault,10.0,5000.0,392.0,4208.0,0.0,7.84,7.84,"[5.70, 10.04]"
+MuZero,Connect-4,Latent action shift,MDPMorph,not in common evaluation,matched pairs,selected fault,,,,,,,,
+MuZero,Connect-4,Latent action shift,NR-RL,not in common evaluation,matched pairs,selected fault,,,,,,,,
+MuZero,Connect-4,Latent action shift,FS,not in common evaluation,matched pairs,selected fault,,,,,,,,
+MuZero,Connect-4,Reward sign,QD-Testing,available,matched pairs,selected fault,10.0,5000.0,475.0,4233.0,0.0,9.5,9.5,"[8.34, 10.60]"
+MuZero,Connect-4,Reward sign,STARLA,available,matched pairs,selected fault,10.0,5000.0,618.0,3949.0,0.0,12.36,12.36,"[10.98, 13.94]"
+MuZero,Connect-4,Reward sign,Indago,available,matched pairs,selected fault,10.0,5000.0,659.0,4181.0,0.0,13.18,13.18,"[11.96, 14.40]"
+MuZero,Connect-4,Reward sign,MDPFuzz,available,matched pairs,selected fault,10.0,4990.0,695.0,3710.0,0.0,13.93,13.93,"[9.00, 18.90]"
+MuZero,Connect-4,Reward sign,GMBT,available,matched pairs,selected fault,10.0,5000.0,162.0,4679.0,0.0,3.24,3.24,"[2.76, 3.70]"
+MuZero,Connect-4,Reward sign,CureFuzz,available,matched pairs,selected fault,10.0,5000.0,493.0,4223.0,0.0,9.86,9.86,"[8.36, 11.36]"
+MuZero,Connect-4,Reward sign,MDPMorph,not in common evaluation,matched pairs,selected fault,,,,,,,,
+MuZero,Connect-4,Reward sign,NR-RL,not in common evaluation,matched pairs,selected fault,,,,,,,,
+MuZero,Connect-4,Reward sign,FS,not in common evaluation,matched pairs,selected fault,,,,,,,,
+MuZero,Connect-4,Player sign in backup,QD-Testing,available,matched pairs,selected fault,10.0,5000.0,204.0,4179.0,0.0,4.08,4.08,"[3.26, 4.78]"
+MuZero,Connect-4,Player sign in backup,STARLA,available,matched pairs,selected fault,10.0,5000.0,250.0,3915.0,0.0,5.0,5.0,"[3.80, 6.10]"
+MuZero,Connect-4,Player sign in backup,Indago,available,matched pairs,selected fault,10.0,5000.0,233.0,4184.0,0.0,4.66,4.66,"[3.90, 5.40]"
+MuZero,Connect-4,Player sign in backup,MDPFuzz,available,matched pairs,selected fault,10.0,4990.0,344.0,3690.0,0.0,6.89,6.89,"[3.77, 10.56]"
+MuZero,Connect-4,Player sign in backup,GMBT,available,matched pairs,selected fault,10.0,5000.0,75.0,4675.0,0.0,1.5,1.5,"[1.22, 1.78]"
+MuZero,Connect-4,Player sign in backup,CureFuzz,available,matched pairs,selected fault,10.0,5000.0,151.0,4361.0,0.0,3.02,3.02,"[2.46, 3.62]"
+MuZero,Connect-4,Player sign in backup,MDPMorph,not in common evaluation,matched pairs,selected fault,,,,,,,,
+MuZero,Connect-4,Player sign in backup,NR-RL,not in common evaluation,matched pairs,selected fault,,,,,,,,
+MuZero,Connect-4,Player sign in backup,FS,not in common evaluation,matched pairs,selected fault,,,,,,,,
+MuZero,LunarLander,Latent dynamics scaling,QD-Testing,available,matched pairs,selected fault,10.0,5000.0,1551.0,776.0,0.0,31.02,31.02,"[27.80, 34.44]"
+MuZero,LunarLander,Latent dynamics scaling,STARLA,not in common evaluation,matched pairs,selected fault,,,,,,,,
+MuZero,LunarLander,Latent dynamics scaling,Indago,not in common evaluation,matched pairs,selected fault,,,,,,,,
+MuZero,LunarLander,Latent dynamics scaling,MDPFuzz,available,matched pairs,selected fault,10.0,4995.0,968.0,289.0,0.0,19.38,19.38,"[14.01, 24.79]"
+MuZero,LunarLander,Latent dynamics scaling,GMBT,available,matched pairs,selected fault,10.0,4997.0,744.0,305.0,0.0,14.89,14.89,"[14.22, 15.73]"
+MuZero,LunarLander,Latent dynamics scaling,CureFuzz,available,matched pairs,selected fault,10.0,4993.0,500.0,118.0,0.0,10.01,10.02,"[6.65, 15.25]"
+MuZero,LunarLander,Latent dynamics scaling,MDPMorph,available,matched pairs,selected fault,10.0,4992.0,821.0,306.0,0.0,16.45,16.44,"[14.96, 18.02]"
+MuZero,LunarLander,Latent dynamics scaling,NR-RL,not in common evaluation,matched pairs,selected fault,,,,,,,,
+MuZero,LunarLander,Latent dynamics scaling,FS,not in common evaluation,matched pairs,selected fault,,,,,,,,
+MuZero,LunarLander,Reward sign,QD-Testing,available,matched pairs,selected fault,10.0,4996.0,1457.0,1073.0,0.0,29.16,29.17,"[25.77, 32.49]"
+MuZero,LunarLander,Reward sign,STARLA,not in common evaluation,matched pairs,selected fault,,,,,,,,
+MuZero,LunarLander,Reward sign,Indago,not in common evaluation,matched pairs,selected fault,,,,,,,,
+MuZero,LunarLander,Reward sign,MDPFuzz,available,matched pairs,selected fault,10.0,4996.0,1683.0,276.0,0.0,33.69,33.69,"[29.94, 37.38]"
+MuZero,LunarLander,Reward sign,GMBT,available,matched pairs,selected fault,10.0,4995.0,1344.0,402.0,0.0,26.91,26.91,"[26.26, 27.59]"
+MuZero,LunarLander,Reward sign,CureFuzz,available,matched pairs,selected fault,10.0,4998.0,1144.0,256.0,0.0,22.89,22.89,"[18.50, 27.93]"
+MuZero,LunarLander,Reward sign,MDPMorph,available,matched pairs,selected fault,10.0,4992.0,1316.0,352.0,0.0,26.36,26.36,"[24.96, 27.72]"
+MuZero,LunarLander,Reward sign,NR-RL,not in common evaluation,matched pairs,selected fault,,,,,,,,
+MuZero,LunarLander,Reward sign,FS,not in common evaluation,matched pairs,selected fault,,,,,,,,
+MuZero,LunarLander,Zero planning discount,QD-Testing,available,matched pairs,broad planning change,10.0,4997.0,3822.0,1175.0,0.0,76.49,76.49,"[73.14, 80.41]"
+MuZero,LunarLander,Zero planning discount,STARLA,not in common evaluation,matched pairs,broad planning change,,,,,,,,
+MuZero,LunarLander,Zero planning discount,Indago,not in common evaluation,matched pairs,broad planning change,,,,,,,,
+MuZero,LunarLander,Zero planning discount,MDPFuzz,available,matched pairs,broad planning change,10.0,1200.0,1016.0,184.0,0.0,84.67,84.67,"[81.75, 87.42]"
+MuZero,LunarLander,Zero planning discount,GMBT,available,matched pairs,broad planning change,10.0,4997.0,4184.0,813.0,0.0,83.73,83.73,"[82.50, 84.99]"
+MuZero,LunarLander,Zero planning discount,CureFuzz,available,matched pairs,broad planning change,10.0,1200.0,1014.0,186.0,0.0,84.5,84.5,"[81.42, 87.25]"
+MuZero,LunarLander,Zero planning discount,MDPMorph,available,matched pairs,broad planning change,10.0,5000.0,4236.0,764.0,0.0,84.72,84.72,"[83.24, 86.04]"
+MuZero,LunarLander,Zero planning discount,NR-RL,not in common evaluation,matched pairs,broad planning change,,,,,,,,
+MuZero,LunarLander,Zero planning discount,FS,not in common evaluation,matched pairs,broad planning change,,,,,,,,
+MuZero,LunarLander,Value sign,QD-Testing,available,matched pairs,general diagnostic,10.0,5000.0,4278.0,705.0,0.0,85.56,85.56,"[83.76, 87.26]"
+MuZero,LunarLander,Value sign,STARLA,not in common evaluation,matched pairs,general diagnostic,,,,,,,,
+MuZero,LunarLander,Value sign,Indago,not in common evaluation,matched pairs,general diagnostic,,,,,,,,
+MuZero,LunarLander,Value sign,MDPFuzz,available,matched pairs,general diagnostic,10.0,1200.0,1017.0,183.0,0.0,84.75,84.75,"[82.58, 87.08]"
+MuZero,LunarLander,Value sign,GMBT,available,matched pairs,general diagnostic,10.0,4998.0,4236.0,759.0,0.0,84.75,84.75,"[83.87, 85.72]"
+MuZero,LunarLander,Value sign,CureFuzz,available,matched pairs,general diagnostic,10.0,1200.0,1031.0,167.0,0.0,85.92,85.92,"[83.58, 88.00]"
+MuZero,LunarLander,Value sign,MDPMorph,available,matched pairs,general diagnostic,10.0,4998.0,4248.0,736.0,0.0,84.99,84.99,"[83.43, 86.56]"
+MuZero,LunarLander,Value sign,NR-RL,not in common evaluation,matched pairs,general diagnostic,,,,,,,,
+MuZero,LunarLander,Value sign,FS,not in common evaluation,matched pairs,general diagnostic,,,,,,,,
+MuZero,CartPole,Dynamics action swap,QD-Testing,unavailable,eligible injected episodes,selected fault,6.0,5000.0,24.0,2554.0,1647.0,0.48,,
+MuZero,CartPole,Dynamics action swap,STARLA,not in common evaluation,eligible injected episodes,selected fault,,,,,,,,
+MuZero,CartPole,Dynamics action swap,Indago,not in common evaluation,eligible injected episodes,selected fault,,,,,,,,
+MuZero,CartPole,Dynamics action swap,MDPFuzz,available,eligible injected episodes,selected fault,10.0,5000.0,68.0,4223.0,0.0,1.36,1.36,"[0.32, 3.08]"
+MuZero,CartPole,Dynamics action swap,GMBT,available,eligible injected episodes,selected fault,10.0,5000.0,46.0,4044.0,0.0,0.92,0.92,"[0.72, 1.14]"
+MuZero,CartPole,Dynamics action swap,CureFuzz,available,eligible injected episodes,selected fault,10.0,5000.0,51.0,1846.0,0.0,1.02,1.02,"[0.72, 1.34]"
+MuZero,CartPole,Dynamics action swap,MDPMorph,not in common evaluation,eligible injected episodes,selected fault,,,,,,,,
+MuZero,CartPole,Dynamics action swap,NR-RL,not in common evaluation,eligible injected episodes,selected fault,,,,,,,,
+MuZero,CartPole,Dynamics action swap,FS,not in common evaluation,eligible injected episodes,selected fault,,,,,,,,
+MuZero,CartPole,Reward sign,QD-Testing,available,eligible injected episodes,selected fault,10.0,5000.0,16.0,4430.0,0.0,0.32,0.32,"[0.12, 0.56]"
+MuZero,CartPole,Reward sign,STARLA,not in common evaluation,eligible injected episodes,selected fault,,,,,,,,
+MuZero,CartPole,Reward sign,Indago,not in common evaluation,eligible injected episodes,selected fault,,,,,,,,
+MuZero,CartPole,Reward sign,MDPFuzz,available,eligible injected episodes,selected fault,10.0,5000.0,40.0,4144.0,0.0,0.8,0.8,"[0.30, 1.50]"
+MuZero,CartPole,Reward sign,GMBT,available,eligible injected episodes,selected fault,10.0,5000.0,34.0,3960.0,0.0,0.68,0.68,"[0.40, 0.98]"
+MuZero,CartPole,Reward sign,CureFuzz,available,eligible injected episodes,selected fault,10.0,5000.0,74.0,1890.0,0.0,1.48,1.48,"[1.14, 1.80]"
+MuZero,CartPole,Reward sign,MDPMorph,not in common evaluation,eligible injected episodes,selected fault,,,,,,,,
+MuZero,CartPole,Reward sign,NR-RL,not in common evaluation,eligible injected episodes,selected fault,,,,,,,,
+MuZero,CartPole,Reward sign,FS,not in common evaluation,eligible injected episodes,selected fault,,,,,,,,
+MuZero,CartPole,Zero planning discount,QD-Testing,available,eligible injected episodes,broad planning change,10.0,5000.0,3.0,3950.0,0.0,0.06,0.06,"[0.00, 0.14]"
+MuZero,CartPole,Zero planning discount,STARLA,not in common evaluation,eligible injected episodes,broad planning change,,,,,,,,
+MuZero,CartPole,Zero planning discount,Indago,not in common evaluation,eligible injected episodes,broad planning change,,,,,,,,
+MuZero,CartPole,Zero planning discount,MDPFuzz,available,eligible injected episodes,broad planning change,10.0,5000.0,13.0,3929.0,0.0,0.26,0.26,"[0.00, 0.60]"
+MuZero,CartPole,Zero planning discount,GMBT,available,eligible injected episodes,broad planning change,10.0,5000.0,6.0,3915.0,0.0,0.12,0.12,"[0.02, 0.22]"
+MuZero,CartPole,Zero planning discount,CureFuzz,available,eligible injected episodes,broad planning change,10.0,5000.0,7.0,1886.0,0.0,0.14,0.14,"[0.04, 0.26]"
+MuZero,CartPole,Zero planning discount,MDPMorph,not in common evaluation,eligible injected episodes,broad planning change,,,,,,,,
+MuZero,CartPole,Zero planning discount,NR-RL,not in common evaluation,eligible injected episodes,broad planning change,,,,,,,,
+MuZero,CartPole,Zero planning discount,FS,not in common evaluation,eligible injected episodes,broad planning change,,,,,,,,
+MuZero,CartPole,Value sign (general diagnostic),QD-Testing,available,eligible injected episodes,general diagnostic,10.0,5000.0,566.0,4434.0,0.0,11.32,11.32,"[7.00, 16.54]"
+MuZero,CartPole,Value sign (general diagnostic),STARLA,not in common evaluation,eligible injected episodes,general diagnostic,,,,,,,,
+MuZero,CartPole,Value sign (general diagnostic),Indago,not in common evaluation,eligible injected episodes,general diagnostic,,,,,,,,
+MuZero,CartPole,Value sign (general diagnostic),MDPFuzz,available,eligible injected episodes,general diagnostic,10.0,5000.0,968.0,4030.0,0.0,19.36,19.36,"[8.96, 33.48]"
+MuZero,CartPole,Value sign (general diagnostic),GMBT,available,eligible injected episodes,general diagnostic,10.0,5000.0,425.0,4572.0,0.0,8.5,8.5,"[7.54, 9.36]"
+MuZero,CartPole,Value sign (general diagnostic),CureFuzz,available,eligible injected episodes,general diagnostic,10.0,800.0,85.0,715.0,0.0,10.62,10.62,"[7.50, 13.62]"
+MuZero,CartPole,Value sign (general diagnostic),MDPMorph,not in common evaluation,eligible injected episodes,general diagnostic,,,,,,,,
+MuZero,CartPole,Value sign (general diagnostic),NR-RL,not in common evaluation,eligible injected episodes,general diagnostic,,,,,,,,
+MuZero,CartPole,Value sign (general diagnostic),FS,not in common evaluation,eligible injected episodes,general diagnostic,,,,,,,,
+DreamerV3,Crafter,Recurrent memory scaling,QD-Testing,available,matched pairs,selected fault,10.0,210.0,40.0,140.0,0.0,19.05,19.05,"[14.29, 24.30]"
+DreamerV3,Crafter,Recurrent memory scaling,STARLA,not in common evaluation,matched pairs,selected fault,,,,,,,,
+DreamerV3,Crafter,Recurrent memory scaling,Indago,not in common evaluation,matched pairs,selected fault,,,,,,,,
+DreamerV3,Crafter,Recurrent memory scaling,MDPFuzz,available,matched pairs,selected fault,10.0,210.0,40.0,140.0,0.0,19.05,19.05,"[15.24, 22.86]"
+DreamerV3,Crafter,Recurrent memory scaling,GMBT,available,matched pairs,selected fault,10.0,210.0,40.0,140.0,0.0,19.05,19.05,"[14.76, 22.86]"
+DreamerV3,Crafter,Recurrent memory scaling,CureFuzz,available,matched pairs,selected fault,10.0,210.0,39.0,141.0,0.0,18.57,18.57,"[12.86, 24.29]"
+DreamerV3,Crafter,Recurrent memory scaling,MDPMorph,available,matched pairs,selected fault,10.0,210.0,40.0,140.0,0.0,19.05,19.05,"[15.24, 23.33]"
+DreamerV3,Crafter,Recurrent memory scaling,NR-RL,available,matched pairs,selected fault,10.0,200.0,59.0,111.0,0.0,29.5,29.61,"[20.87, 38.87]"
+DreamerV3,Crafter,Recurrent memory scaling,FS,not in common evaluation,matched pairs,selected fault,,,,,,,,
+DreamerV3,Crafter,Posterior category rotation,QD-Testing,available,matched pairs,selected fault,9.0,189.0,35.0,127.0,0.0,18.52,18.52,
+DreamerV3,Crafter,Posterior category rotation,STARLA,not in common evaluation,matched pairs,selected fault,,,,,,,,
+DreamerV3,Crafter,Posterior category rotation,Indago,not in common evaluation,matched pairs,selected fault,,,,,,,,
+DreamerV3,Crafter,Posterior category rotation,MDPFuzz,available,matched pairs,selected fault,10.0,210.0,52.0,128.0,0.0,24.76,24.76,"[17.62, 33.81]"
+DreamerV3,Crafter,Posterior category rotation,GMBT,available,matched pairs,selected fault,9.0,189.0,40.0,122.0,0.0,21.16,21.16,
+DreamerV3,Crafter,Posterior category rotation,CureFuzz,available,matched pairs,selected fault,10.0,210.0,42.0,138.0,0.0,20.0,20.0,"[16.19, 23.81]"
+DreamerV3,Crafter,Posterior category rotation,MDPMorph,available,matched pairs,selected fault,10.0,210.0,48.0,132.0,0.0,22.86,22.86,"[17.62, 29.52]"
+DreamerV3,Crafter,Posterior category rotation,NR-RL,available,matched pairs,selected fault,10.0,203.0,61.0,113.0,0.0,30.05,30.01,"[22.50, 36.55]"
+DreamerV3,Crafter,Posterior category rotation,FS,not in common evaluation,matched pairs,selected fault,,,,,,,,
+PETS,Pendulum,Dynamics increment scaling,QD-Testing,available,matched pairs,selected fault,10.0,120.0,0.0,26.0,0.0,0.0,0.0,
+PETS,Pendulum,Dynamics increment scaling,STARLA,not in common evaluation,matched pairs,selected fault,,,,,,,,
+PETS,Pendulum,Dynamics increment scaling,Indago,available,matched pairs,selected fault,10.0,120.0,0.0,85.0,0.0,0.0,0.0,
+PETS,Pendulum,Dynamics increment scaling,MDPFuzz,available,matched pairs,selected fault,10.0,120.0,0.0,36.0,0.0,0.0,0.0,
+PETS,Pendulum,Dynamics increment scaling,GMBT,available,matched pairs,selected fault,10.0,120.0,0.0,21.0,0.0,0.0,0.0,
+PETS,Pendulum,Dynamics increment scaling,CureFuzz,available,matched pairs,selected fault,10.0,120.0,0.0,28.0,0.0,0.0,0.0,
+PETS,Pendulum,Dynamics increment scaling,MDPMorph,available,matched pairs,selected fault,10.0,120.0,0.0,40.0,0.0,0.0,0.0,
+PETS,Pendulum,Dynamics increment scaling,NR-RL,not in common evaluation,matched pairs,selected fault,,,,,,,,
+PETS,Pendulum,Dynamics increment scaling,FS,available,matched pairs,selected fault,10.0,120.0,0.0,34.0,0.0,0.0,0.0,
+PETS,Pendulum,Fixed ensemble member,QD-Testing,available,matched pairs,selected fault,10.0,120.0,6.0,24.0,0.0,5.0,5.0,"[1.67, 8.33]"
+PETS,Pendulum,Fixed ensemble member,STARLA,not in common evaluation,matched pairs,selected fault,,,,,,,,
+PETS,Pendulum,Fixed ensemble member,Indago,available,matched pairs,selected fault,10.0,120.0,1.0,119.0,0.0,0.83,0.83,"[0.00, 2.50]"
+PETS,Pendulum,Fixed ensemble member,MDPFuzz,available,matched pairs,selected fault,10.0,120.0,2.0,24.0,0.0,1.67,1.67,"[0.00, 5.00]"
+PETS,Pendulum,Fixed ensemble member,GMBT,available,matched pairs,selected fault,10.0,120.0,3.0,28.0,0.0,2.5,2.5,"[0.00, 5.00]"
+PETS,Pendulum,Fixed ensemble member,CureFuzz,available,matched pairs,selected fault,10.0,120.0,2.0,38.0,0.0,1.67,1.67,"[0.00, 5.00]"
+PETS,Pendulum,Fixed ensemble member,MDPMorph,available,matched pairs,selected fault,10.0,120.0,0.0,19.0,0.0,0.0,0.0,
+PETS,Pendulum,Fixed ensemble member,NR-RL,not in common evaluation,matched pairs,selected fault,,,,,,,,
+PETS,Pendulum,Fixed ensemble member,FS,available,matched pairs,selected fault,10.0,120.0,0.0,30.0,0.0,0.0,0.0,
+PETS,Pendulum,Reversed elite ordering,QD-Testing,available,matched pairs,broad planning change,10.0,120.0,77.0,43.0,0.0,64.17,64.17,"[55.00, 71.67]"
+PETS,Pendulum,Reversed elite ordering,STARLA,not in common evaluation,matched pairs,broad planning change,,,,,,,,
+PETS,Pendulum,Reversed elite ordering,Indago,available,matched pairs,broad planning change,10.0,120.0,4.0,116.0,0.0,3.33,3.33,"[0.83, 5.83]"
+PETS,Pendulum,Reversed elite ordering,MDPFuzz,available,matched pairs,broad planning change,10.0,120.0,80.0,40.0,0.0,66.67,66.67,"[55.00, 80.00]"
+PETS,Pendulum,Reversed elite ordering,GMBT,available,matched pairs,broad planning change,10.0,120.0,87.0,33.0,0.0,72.5,72.5,"[68.33, 75.83]"
+PETS,Pendulum,Reversed elite ordering,CureFuzz,available,matched pairs,broad planning change,10.0,120.0,94.0,26.0,0.0,78.33,78.33,"[70.00, 86.67]"
+PETS,Pendulum,Reversed elite ordering,MDPMorph,available,matched pairs,broad planning change,10.0,120.0,97.0,23.0,0.0,80.83,80.83,"[65.00, 94.17]"
+PETS,Pendulum,Reversed elite ordering,NR-RL,not in common evaluation,matched pairs,broad planning change,,,,,,,,
+PETS,Pendulum,Reversed elite ordering,FS,available,matched pairs,broad planning change,10.0,120.0,76.0,44.0,0.0,63.33,63.33,"[60.00, 67.50]"

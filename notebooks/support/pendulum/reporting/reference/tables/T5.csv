@@ -1,0 +1,9 @@
+﻿Metric / claim,Rule,Disposition
+Common FR,Equal-weight run mean; actual 499/500 denominators. Fixed-controller generated-test failure exposure.,Supported descriptive
+Common comparisons,Independent run labels within shared source x single-runtime strata; pair-specific information weights; exact two-sided enumeration; unchanged 342-slot Holm family.,Post-hoc conditional; 0 rejections
+Paired Friedman / Nemenyi / sign-flip,Repetition labels are not matched blocks. Do not impose repeated-measures tests on independent framework streams.,Not applicable to this tester design
+Uncertainty,Sample SD/range retained. Overlap effect CIs withheld for singleton weighted cells. Source-only empirical bootstrap sensitivity is separately labelled.,Not zero uncertainty
+APFD / APFD-time,Independent panel exists but not the required common ordered test-by-distinct-fault matrix.,Not estimable by design
+Efficiency,Committed first-failure counts and attained prefixes; 349 first-failure active clocks have no prior missing tail.,"Scoped, not full end-to-end TTF"
+Native tests,"Preserve each native decision rule and calibration unit, distinct from common FR multiplicity correction.","Algorithm outcomes, not universal accuracy"
+Mutation scores,"No eligible calibrated mutant set means undefined generator score, not zero.",Native eligibility resolved

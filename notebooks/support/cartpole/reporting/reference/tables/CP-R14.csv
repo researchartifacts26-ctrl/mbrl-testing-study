@@ -1,0 +1,9 @@
+Profile,Framework,FR SD (pp),Minimum FR (%),Maximum FR (%)
+MCTS,CureFuzz,12.48,39.60,79.80
+Head,CureFuzz,7.46,23.20,46.40
+MCTS,GMBT,1.03,89.40,93.40
+Head,GMBT,2.24,76.80,85.00
+MCTS,MDPFuzz,10.55,61.20,96.00
+Head,MDPFuzz,19.20,41.40,97.20
+MCTS,QD-Testing,2.20,92.20,99.00
+Head,QD-Testing,10.19,61.40,94.00

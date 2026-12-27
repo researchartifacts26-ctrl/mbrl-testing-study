@@ -1,0 +1,1018 @@
+{
+  "schema_version": 1,
+  "subject": "DreamerV3–Crafter",
+  "protocol": "neural_reuse_v3",
+  "scope": "All eighteen registered methods, their declared adaptations and source-dependent preconditions. This is an implementation/evidence map, not a result table.",
+  "source_tables": [
+    "docs/search_framework_evidence.json",
+    "docs/native_framework_evidence.json"
+  ],
+  "status_rules": [
+    "Code implementation is separate from runtime applicability and actual production verification.",
+    "A missing learning history, learner checkpoint, replay or population is a pending artifact, not scientific inapplicability.",
+    "STARLA lacks the source Q-vector interface in the current acting profile; pi-Fuzz lacks a justified relaxation in this profile, not in every possible Crafter design.",
+    "No reviewer acceptance or completed user-checkpoint experiment is claimed."
+  ],
+  "framework_count": 18,
+  "frameworks": [
+    {
+      "framework": "AdaStop",
+      "mechanism_family": "sequential_score_comparison",
+      "family_label_scope": "descriptive mechanism attribute, not a claim of a universal taxonomy",
+      "implementation_status": "implemented_conditional_score_variant",
+      "current_profile_status": "requires_real_checkpoint_preflight",
+      "entrypoint": "crafter_revision.native.run_adastop",
+      "implementation_files": [
+        "crafter_revision/native.py",
+        "crafter_revision/native_stats.py"
+      ],
+      "native_mechanism": "cumulative sequential permutation with surviving paths and step-down families",
+      "declared_adaptation": "Independent reset score streams compare frozen checkpoints; the source sequential permutation/step-down mechanism is retained. No independently trained algorithm-population claim.",
+      "prerequisites": "none",
+      "supported_condition_profiles": [
+        "clean",
+        "sham",
+        "rssm_memory_scale",
+        "rssm_posterior_permute"
+      ],
+      "native_output_unit": "independent episode scores conditional on frozen checkpoint",
+      "statistical_unit": "independent_score_comparison_trial",
+      "common_endpoint_scope": "Native score-distribution comparison is separate from observed episode task outcomes; no synthetic one-failure encoding.",
+      "subject_learning_requirement": "No subject learning for the declared frozen-checkpoint comparison.",
+      "budget_and_cost_contract": "All actual initializations/probes/follow-ups charged; common cap 500 and report prefix 300 where eligible; native caps/learning and shared calibration separately declared in experimental_protocol.md.",
+      "resumption_contract": "Durable pending request, committed episode ID, adaptive state and RNG; fitted tester/native artifacts reused only by complete scientific identity.",
+      "sources": [
+        {
+          "title": "AdaStop: adaptive statistical testing for sound comparisons of Deep RL agents",
+          "url": "https://arxiv.org/abs/2306.10882",
+          "locations": "§§3.2,4; equations 7–9; Algorithm 3"
+        }
+      ],
+      "limitations": "training-population inference not claimed",
+      "verification_files": [
+        "tests/test_native_methods.py",
+        "tests/test_native_runtime_integration.py"
+      ],
+      "evidence_files": [
+        "docs/native_frameworks.md",
+        "docs/native_framework_evidence.json",
+        "validation/native_tests.log"
+      ],
+      "local_verification_scope": "Source/contract audit and explicitly marked development fixtures; actual author-code backend fixtures use small untrained tensors where documented.",
+      "actual_user_checkpoint_status": "pending_external_saved_subject_preflight",
+      "production_execution_verified": false,
+      "production_evidence_status": "not_executed_in_this_workspace",
+      "reviewer_satisfaction_claimed": false
+    },
+    {
+      "framework": "F-Oracle",
+      "mechanism_family": "learning_compliance",
+      "family_label_scope": "descriptive mechanism attribute, not a claim of a universal taxonomy",
+      "implementation_status": "conditional_implementation",
+      "current_profile_status": "pending_genuine_native_assets_or_explicit_learning_jobs",
+      "entrypoint": "crafter_revision.native.run_foracle",
+      "implementation_files": [
+        "crafter_revision/native.py",
+        "crafter_revision/native_assets.py",
+        "crafter_revision/native_backend.py"
+      ],
+      "native_mechanism": "true reward-policy learning; compact fuzzy membership; compliance/trend",
+      "declared_adaptation": "Actual fuzzy-reward full learning with compact source membership and compliance/trend verdicts; continuation-window origin is explicit and reference support is required.",
+      "prerequisites": "exact native learning or genuine saved reward-variation traces",
+      "supported_condition_profiles": [
+        "native"
+      ],
+      "native_output_unit": "reward-policy training trial/program",
+      "statistical_unit": "reward_policy_learning_trial_and_program",
+      "common_endpoint_scope": "Native program/dataset/population outcomes are not a common task-failure denominator. Optional real task evaluations retain separate subject/role units.",
+      "subject_learning_requirement": "Reuse exact genuine reward-policy traces; otherwise a declared complete learning job is necessary.",
+      "budget_and_cost_contract": "All actual initializations/probes/follow-ups charged; common cap 500 and report prefix 300 where eligible; native caps/learning and shared calibration separately declared in experimental_protocol.md.",
+      "resumption_contract": "Durable pending request, committed episode ID, adaptive state and RNG; fitted tester/native artifacts reused only by complete scientific identity.",
+      "sources": [
+        {
+          "title": "Fuzzy Logic Guided Reward Function Variation: An Oracle for Testing Reinforcement Learning Programs",
+          "url": "https://arxiv.org/abs/2406.19812",
+          "locations": "§3.1 equations 3–8; Algorithms 1–3"
+        },
+        {
+          "repository": "https://github.com/QixinWangCpsLab/RL-testing-new",
+          "commit": null,
+          "note": "No pinned native-method author-artifact revision is claimed by this unified table; see the paper/code audit."
+        }
+      ],
+      "limitations": "continuation-window origin explicitly separate; reference support assessed",
+      "verification_files": [
+        "tests/test_native_methods.py",
+        "tests/test_native_runtime_integration.py"
+      ],
+      "evidence_files": [
+        "docs/native_frameworks.md",
+        "docs/native_framework_evidence.json",
+        "validation/native_tests.log"
+      ],
+      "local_verification_scope": "Source/contract audit and explicitly marked development fixtures; actual author-code backend fixtures use small untrained tensors where documented.",
+      "actual_user_checkpoint_status": "pending_external_saved_subject_preflight",
+      "production_execution_verified": false,
+      "production_evidence_status": "not_executed_in_this_workspace",
+      "reviewer_satisfaction_claimed": false
+    },
+    {
+      "framework": "CUSUM-RL",
+      "mechanism_family": "optimal_Q_stationarity",
+      "family_label_scope": "descriptive mechanism attribute, not a claim of a universal taxonomy",
+      "implementation_status": "conditional_implementation",
+      "current_profile_status": "pending_chronological_data_and_source_assumptions",
+      "entrypoint": "crafter_revision.native.run_cusum",
+      "implementation_files": [
+        "crafter_revision/native.py",
+        "crafter_revision/native_stats.py"
+      ],
+      "native_mechanism": "linear sieve FQI; fitted TD influence; shared multiplier max over splits",
+      "declared_adaptation": "Chronological FQI/sieve/influence/bootstrap implementation exists; image PCA is not established as Markov. Default markov_state_verified=False preserves diagnostic p-values but leaves native alarm null.",
+      "prerequisites": "chronological provenance and independently fitted basis",
+      "supported_condition_profiles": [
+        "native_stationarity"
+      ],
+      "native_output_unit": "chronological dataset",
+      "statistical_unit": "chronological_dataset",
+      "common_endpoint_scope": "Native program/dataset/population outcomes are not a common task-failure denominator. Optional real task evaluations retain separate subject/role units.",
+      "subject_learning_requirement": "No implicit subject learning; needs genuine chronological data and independent basis/support evidence.",
+      "budget_and_cost_contract": "All actual initializations/probes/follow-ups charged; common cap 500 and report prefix 300 where eligible; native caps/learning and shared calibration separately declared in experimental_protocol.md.",
+      "resumption_contract": "Durable pending request, committed episode ID, adaptive state and RNG; fitted tester/native artifacts reused only by complete scientific identity.",
+      "sources": [
+        {
+          "title": "Testing Stationarity and Change Point Detection in Reinforcement Learning",
+          "url": "https://arxiv.org/abs/2203.01707",
+          "locations": "§§3.1–3.3; FQI and multiplier influence equations"
+        },
+        {
+          "repository": "https://github.com/limengbinggz/CUSUM-RL",
+          "commit": null,
+          "note": "No pinned native-method author-artifact revision is claimed by this unified table; see the paper/code audit."
+        }
+      ],
+      "limitations": "Markov representation is not established for pixel PCA; eligible inference guarded",
+      "verification_files": [
+        "tests/test_native_methods.py",
+        "tests/test_native_runtime_integration.py"
+      ],
+      "evidence_files": [
+        "docs/native_frameworks.md",
+        "docs/native_framework_evidence.json",
+        "validation/native_tests.log"
+      ],
+      "local_verification_scope": "Source/contract audit and explicitly marked development fixtures; actual author-code backend fixtures use small untrained tensors where documented.",
+      "actual_user_checkpoint_status": "pending_external_saved_subject_preflight",
+      "production_execution_verified": false,
+      "production_evidence_status": "not_executed_in_this_workspace",
+      "reviewer_satisfaction_claimed": false
+    },
+    {
+      "framework": "DLBT",
+      "mechanism_family": "automata_learning_differential_safety",
+      "family_label_scope": "descriptive mechanism attribute, not a claim of a universal taxonomy",
+      "implementation_status": "implemented_adaptation",
+      "current_profile_status": "requires_real_checkpoint_preflight_and_tester_fit",
+      "entrypoint": "crafter_revision.search_models.run_dlbt",
+      "implementation_files": [
+        "crafter_revision/search_models.py",
+        "crafter_revision/environment.py"
+      ],
+      "native_mechanism": "IOAlergia; reachability setup; suffix safety; alternating native differential Fisher test and target early stopping",
+      "declared_adaptation": "IOAlergia MDP, target reachability controller and target-wise differential Fisher stopping; clean comparator is the default. Only safely reached target handovers can produce policy safety verdicts.",
+      "prerequisites": "Calibration traces; verified resident clean checkpoint serves as matched comparison subject",
+      "supported_condition_profiles": [
+        "clean",
+        "sham",
+        "rssm_memory_scale",
+        "rssm_posterior_permute"
+      ],
+      "native_output_unit": "attempted_setup_and_policy_suffix",
+      "statistical_unit": "independent_tester_trial_conditional_on_fixed_checkpoint",
+      "common_endpoint_scope": "Only actual tested-subject episodes satisfying the common full-horizon/termination contract; setup/probes/controls/native-short-monitor scopes remain explicit.",
+      "subject_learning_requirement": "Fit the tester MDP from identified calibration; no subject retraining.",
+      "budget_and_cost_contract": "All actual initializations/probes/follow-ups charged; common cap 500 and report prefix 300 where eligible; native caps/learning and shared calibration separately declared in experimental_protocol.md.",
+      "resumption_contract": "Durable pending request, committed episode ID, adaptive state and RNG; fitted tester/native artifacts reused only by complete scientific identity.",
+      "sources": [
+        {
+          "title": "Differential Safety Testing of Deep RL Agents Enabled by Automata Learning",
+          "locations": "Supplied DLBT.pdf, §§4.1–4.5, Algorithms 1–2",
+          "url": "https://github.com/mtappler/dlbt-smb-rl",
+          "doi": null
+        },
+        {
+          "repository": "https://github.com/mtappler/dlbt-smb-rl",
+          "commit": "7d1a01aa72fed46d83d7ce4d655e1e551b3951c4",
+          "release": null,
+          "note": null
+        },
+        {
+          "repository": "https://github.com/DES-Lab/AALpy",
+          "commit": "da5612c31c0c40a62eb371e0997e3b26f71bdbe0",
+          "release": "2.0.0",
+          "note": "Actual run_Alergia(..., automaton_type=\"mdp\") implementation dependency."
+        }
+      ],
+      "limitations": "Source repeated Fisher looks are diagnostic; clean/sham are negative controls; comparison-control task outcomes are separate",
+      "verification_files": [
+        "tests/test_search_methods.py",
+        "tests/test_search_runtime_integration.py"
+      ],
+      "evidence_files": [
+        "docs/search_framework_fidelity.md",
+        "docs/search_framework_evidence.json",
+        "validation/search_all_tests.log",
+        "validation/search_runtime_integration_tests.log"
+      ],
+      "local_verification_scope": "Source/contract audit and explicitly marked development fixtures; actual author-code backend fixtures use small untrained tensors where documented.",
+      "actual_user_checkpoint_status": "pending_external_saved_subject_preflight",
+      "production_execution_verified": false,
+      "production_evidence_status": "not_executed_in_this_workspace",
+      "reviewer_satisfaction_claimed": false
+    },
+    {
+      "framework": "QD-Testing",
+      "mechanism_family": "quality_diversity_search",
+      "family_label_scope": "descriptive mechanism attribute, not a claim of a universal taxonomy",
+      "implementation_status": "implemented_adaptation",
+      "current_profile_status": "requires_real_checkpoint_preflight",
+      "entrypoint": "crafter_revision.search_basic.run_qd",
+      "implementation_files": [
+        "crafter_revision/search_basic.py"
+      ],
+      "native_mechanism": "MAP-Elites; low-return quality; behaviour niches",
+      "declared_adaptation": "MAP-Elites over authentic reset/prefix inputs. Declared terminal health/achievement descriptors and negative policy-suffix return are not root-fault classes.",
+      "prerequisites": "valid environment reset/history interface",
+      "supported_condition_profiles": [
+        "clean",
+        "sham",
+        "rssm_memory_scale",
+        "rssm_posterior_permute"
+      ],
+      "native_output_unit": "executed_candidate",
+      "statistical_unit": "independent_tester_trial_conditional_on_fixed_checkpoint",
+      "common_endpoint_scope": "Only actual tested-subject episodes satisfying the common full-horizon/termination contract; setup/probes/controls/native-short-monitor scopes remain explicit.",
+      "subject_learning_requirement": "No subject retraining or neural tester fit.",
+      "budget_and_cost_contract": "All actual initializations/probes/follow-ups charged; common cap 500 and report prefix 300 where eligible; native caps/learning and shared calibration separately declared in experimental_protocol.md.",
+      "resumption_contract": "Durable pending request, committed episode ID, adaptive state and RNG; fitted tester/native artifacts reused only by complete scientific identity.",
+      "sources": [
+        {
+          "title": "Testing for Fault Diversity in Reinforcement Learning",
+          "locations": "Supplied QD.pdf, §§3–5, Algorithm 1",
+          "url": "https://doi.org/10.1145/3644032.3644458",
+          "doi": "10.1145/3644032.3644458"
+        },
+        {
+          "repository": "https://github.com/QuentinMaz/QD_Based_Testing_RL",
+          "commit": null,
+          "release": null,
+          "note": "Paper-based independent implementation. An author repository commit was not recorded in the available source audit; no pin is invented."
+        }
+      ],
+      "limitations": "Declared semantic descriptors, not root-fault classes",
+      "verification_files": [
+        "tests/test_search_methods.py",
+        "tests/test_search_runtime_integration.py"
+      ],
+      "evidence_files": [
+        "docs/search_framework_fidelity.md",
+        "docs/search_framework_evidence.json",
+        "validation/search_all_tests.log",
+        "validation/search_runtime_integration_tests.log",
+        "validation/search_selective_trace_tests.log"
+      ],
+      "local_verification_scope": "Source/contract audit and explicitly marked development fixtures; actual author-code backend fixtures use small untrained tensors where documented.",
+      "actual_user_checkpoint_status": "pending_external_saved_subject_preflight",
+      "production_execution_verified": false,
+      "production_evidence_status": "not_executed_in_this_workspace",
+      "reviewer_satisfaction_claimed": false
+    },
+    {
+      "framework": "STARLA",
+      "mechanism_family": "genetic_episode_search",
+      "family_label_scope": "descriptive mechanism attribute, not a claim of a universal taxonomy",
+      "implementation_status": "conditional_implementation",
+      "current_profile_status": "unsupported_current_acting_profile",
+      "entrypoint": "crafter_revision.search_models.run_starla",
+      "implementation_files": [
+        "crafter_revision/search_models.py"
+      ],
+      "native_mechanism": "Q-value abstraction; forest; MOSA; crossover; consistency replay",
+      "declared_adaptation": "Full conditional Q-bucket/forest/MOSA/crossover/replay pipeline exists. The verified Dreamer acting interface has no per-action Q vector; actor logits and scalar V are not substitutes.",
+      "prerequisites": "actual per-action Q vector (absent in native Dreamer acting)",
+      "supported_condition_profiles": [
+        "clean",
+        "sham",
+        "rssm_memory_scale",
+        "rssm_posterior_permute"
+      ],
+      "native_output_unit": "replayed_episode_candidate",
+      "statistical_unit": "independent_tester_trial_if_source_valid_Q_interface_exists",
+      "common_endpoint_scope": "Only actual tested-subject episodes satisfying the common full-horizon/termination contract; setup/probes/controls/native-short-monitor scopes remain explicit.",
+      "subject_learning_requirement": "No automatic retraining or invented Q head to bypass the unsupported premise.",
+      "budget_and_cost_contract": "All actual initializations/probes/follow-ups charged; common cap 500 and report prefix 300 where eligible; native caps/learning and shared calibration separately declared in experimental_protocol.md.",
+      "resumption_contract": "Durable pending request, committed episode ID, adaptive state and RNG; fitted tester/native artifacts reused only by complete scientific identity.",
+      "sources": [
+        {
+          "title": "A Search-Based Testing Approach for Deep Reinforcement Learning Agents",
+          "locations": "Supplied STARLA.pdf, §§IV.C–IV.F",
+          "url": "https://doi.org/10.1109/TSE.2023.3269804",
+          "doi": "10.1109/TSE.2023.3269804"
+        },
+        {
+          "repository": "https://github.com/amirhosseinzlf/STARLA",
+          "commit": "cb6de453e9301647b9ecd61956ea21f4c1d3079c",
+          "release": null,
+          "note": null
+        }
+      ],
+      "limitations": "Full conditional code exists; scalar V and logits cannot substitute for Q",
+      "verification_files": [
+        "tests/test_search_methods.py",
+        "tests/test_search_runtime_integration.py"
+      ],
+      "evidence_files": [
+        "docs/search_framework_fidelity.md",
+        "docs/search_framework_evidence.json",
+        "validation/search_all_tests.log",
+        "validation/search_runtime_integration_tests.log"
+      ],
+      "local_verification_scope": "Source/contract audit and explicitly marked development fixtures; actual author-code backend fixtures use small untrained tensors where documented.",
+      "actual_user_checkpoint_status": "pending_external_saved_subject_preflight",
+      "production_execution_verified": false,
+      "production_evidence_status": "not_executed_in_this_workspace",
+      "reviewer_satisfaction_claimed": false
+    },
+    {
+      "framework": "Indago",
+      "mechanism_family": "training_history_guided_search",
+      "family_label_scope": "descriptive mechanism attribute, not a claim of a universal taxonomy",
+      "implementation_status": "conditional_implementation",
+      "current_profile_status": "pending_genuine_learning_history",
+      "entrypoint": "crafter_revision.search_models.run_indago",
+      "implementation_files": [
+        "crafter_revision/search_models.py"
+      ],
+      "native_mechanism": "weighted predictor; history filter; failure seeds; saliency HC",
+      "declared_adaptation": "Weighted failure predictor trained on chronologically filtered genuine history, failure seeds and saliency-guided hill climbing. Explicit transfer history is labelled; frozen calibration is not learning history.",
+      "prerequisites": "genuine model-identified learning history with both labels",
+      "supported_condition_profiles": [
+        "clean",
+        "sham",
+        "rssm_memory_scale",
+        "rssm_posterior_permute"
+      ],
+      "native_output_unit": "selected_configuration",
+      "statistical_unit": "independent_tester_trial_conditional_on_fixed_history_and_checkpoint",
+      "common_endpoint_scope": "Only actual tested-subject episodes satisfying the common full-horizon/termination contract; setup/probes/controls/native-short-monitor scopes remain explicit.",
+      "subject_learning_requirement": "Reuse identified history and fit the tester predictor; missing history does not authorize subject retraining.",
+      "budget_and_cost_contract": "All actual initializations/probes/follow-ups charged; common cap 500 and report prefix 300 where eligible; native caps/learning and shared calibration separately declared in experimental_protocol.md.",
+      "resumption_contract": "Durable pending request, committed episode ID, adaptive state and RNG; fitted tester/native artifacts reused only by complete scientific identity.",
+      "sources": [
+        {
+          "title": "Testing of Deep Reinforcement Learning Agents with Surrogate Models",
+          "locations": "Supplied indago.pdf, §§4.1–4.3, Algorithm 1",
+          "url": "https://doi.org/10.1145/3631970",
+          "doi": "10.1145/3631970"
+        },
+        {
+          "repository": "https://github.com/matteobiagiola/drl-testing-experiments",
+          "commit": "887bca5f26241dbe60cc10f7883fd46fa5d289a0",
+          "release": null,
+          "note": null
+        }
+      ],
+      "limitations": "Explicit transfer history must be labelled; frozen calibration is not learning history",
+      "verification_files": [
+        "tests/test_search_methods.py"
+      ],
+      "evidence_files": [
+        "docs/search_framework_fidelity.md",
+        "docs/search_framework_evidence.json",
+        "validation/search_all_tests.log",
+        "validation/search_runtime_integration_tests.log",
+        "validation/indago_final_fidelity_test.log"
+      ],
+      "local_verification_scope": "Source/contract audit and explicitly marked development fixtures; actual author-code backend fixtures use small untrained tensors where documented.",
+      "actual_user_checkpoint_status": "pending_external_saved_subject_preflight",
+      "production_execution_verified": false,
+      "production_evidence_status": "not_executed_in_this_workspace",
+      "reviewer_satisfaction_claimed": false
+    },
+    {
+      "framework": "AlphaTest",
+      "mechanism_family": "continual_adaptation_boundary",
+      "family_label_scope": "descriptive mechanism attribute, not a claim of a universal taxonomy",
+      "implementation_status": "conditional_implementation",
+      "current_profile_status": "pending_genuine_native_assets_or_explicit_learning_jobs",
+      "entrypoint": "crafter_revision.native.run_alphatest",
+      "implementation_files": [
+        "crafter_revision/native.py",
+        "crafter_revision/native_assets.py",
+        "crafter_revision/native_backend.py"
+      ],
+      "native_mechanism": "full continuation; multiplier exponential binary frontier; regression",
+      "declared_adaptation": "Actual continual adaptation, multiplier calibration, exponential/binary frontier, regression and labelled interpolation. Control reliability/reward-scale wrappers are declared adaptations; dominance is disabled.",
+      "prerequisites": "full learner/replay/RNG checkpoint; finite declared exposure",
+      "supported_condition_profiles": [
+        "native"
+      ],
+      "native_output_unit": "continuation trial and frontier",
+      "statistical_unit": "independent_continuation_trial_and_frontier",
+      "common_endpoint_scope": "Native program/dataset/population outcomes are not a common task-failure denominator. Optional real task evaluations retain separate subject/role units.",
+      "subject_learning_requirement": "Reuse exact learned points; otherwise full native continuation under explicit exposure and job cap.",
+      "budget_and_cost_contract": "All actual initializations/probes/follow-ups charged; common cap 500 and report prefix 300 where eligible; native caps/learning and shared calibration separately declared in experimental_protocol.md.",
+      "resumption_contract": "Durable pending request, committed episode ID, adaptive state and RNG; fitted tester/native artifacts reused only by complete scientific identity.",
+      "sources": [
+        {
+          "title": "Testing the Plasticity of Reinforcement Learning Based Systems",
+          "url": "https://doi.org/10.1145/3511701",
+          "locations": "Algorithms 1–4; §3.4"
+        },
+        {
+          "repository": "https://github.com/testingautomated-usi/rl-plasticity-experiments",
+          "commit": null,
+          "note": "No pinned native-method author-artifact revision is claimed by this unified table; see the paper/code audit."
+        }
+      ],
+      "limitations": "baseline capability gate; dominance disabled; interpolated cells are estimates",
+      "verification_files": [
+        "tests/test_native_methods.py",
+        "tests/test_native_runtime_integration.py"
+      ],
+      "evidence_files": [
+        "docs/native_frameworks.md",
+        "docs/native_framework_evidence.json",
+        "validation/native_tests.log"
+      ],
+      "local_verification_scope": "Source/contract audit and explicitly marked development fixtures; actual author-code backend fixtures use small untrained tensors where documented.",
+      "actual_user_checkpoint_status": "pending_external_saved_subject_preflight",
+      "production_execution_verified": false,
+      "production_evidence_status": "not_executed_in_this_workspace",
+      "reviewer_satisfaction_claimed": false
+    },
+    {
+      "framework": "NR-RL",
+      "mechanism_family": "observation_robustness",
+      "family_label_scope": "descriptive mechanism attribute, not a claim of a universal taxonomy",
+      "implementation_status": "implemented_observation_subset_with_declared_gradient_extension",
+      "current_profile_status": "requires_real_checkpoint_preflight_and_gradient_gate",
+      "entrypoint": "crafter_revision.search_oracles.run_nr",
+      "implementation_files": [
+        "crafter_revision/search_oracles.py",
+        "crafter_revision/environment.py",
+        "crafter_revision/dreamer.py"
+      ],
+      "native_mechanism": "native heuristic observation channels; FGSM/PGD extension; controls",
+      "declared_adaptation": "Observation heuristics plus same-carry actor FGSM/PGD extension; PGD fixes the original active-condition modal action. Categorical action MAS/additive operators are unsupported. Equal seeds guarantee only a common prefix after action divergence.",
+      "prerequisites": "same-carry actor gradient for gradient operators",
+      "supported_condition_profiles": [
+        "clean",
+        "sham",
+        "rssm_memory_scale",
+        "rssm_posterior_permute"
+      ],
+      "native_output_unit": "matched_attack_control_pair",
+      "statistical_unit": "independent_tester_trial_of_matched_control_attack_pairs",
+      "common_endpoint_scope": "Only actual tested-subject episodes satisfying the common full-horizon/termination contract; setup/probes/controls/native-short-monitor scopes remain explicit.",
+      "subject_learning_requirement": "No subject retraining; gradient uses the actual restored actor.",
+      "budget_and_cost_contract": "All actual initializations/probes/follow-ups charged; common cap 500 and report prefix 300 where eligible; native caps/learning and shared calibration separately declared in experimental_protocol.md.",
+      "resumption_contract": "Durable pending request, committed episode ID, adaptive state and RNG; fitted tester/native artifacts reused only by complete scientific identity.",
+      "sources": [
+        {
+          "title": "A study of natural robustness of deep reinforcement learning algorithms towards adversarial perturbations",
+          "locations": "AI Open 5(2024),126–141, §3.2 and Figure 1; supplied NR_RL.pdf",
+          "url": "https://doi.org/10.1016/j.aiopen.2024.08.005",
+          "doi": "10.1016/j.aiopen.2024.08.005"
+        },
+        {
+          "repository": "https://github.com/super864/Natural-Robustness-RL",
+          "commit": "e97351595ce3bb324cec4a21d9156ea93ba18184",
+          "release": null,
+          "note": null
+        }
+      ],
+      "limitations": "Categorical action-space MAS/additive operators unsupported",
+      "verification_files": [
+        "tests/test_search_methods.py",
+        "validation/run_backend_source_checks.py"
+      ],
+      "evidence_files": [
+        "docs/search_framework_fidelity.md",
+        "docs/search_framework_evidence.json",
+        "validation/search_all_tests.log",
+        "validation/search_runtime_integration_tests.log"
+      ],
+      "local_verification_scope": "Source/contract audit and explicitly marked development fixtures; actual author-code backend fixtures use small untrained tensors where documented.",
+      "actual_user_checkpoint_status": "pending_external_saved_subject_preflight",
+      "production_execution_verified": false,
+      "production_evidence_status": "not_executed_in_this_workspace",
+      "reviewer_satisfaction_claimed": false
+    },
+    {
+      "framework": "SBF",
+      "mechanism_family": "state_based_fuzzing",
+      "family_label_scope": "descriptive mechanism attribute, not a claim of a universal taxonomy",
+      "implementation_status": "conditional_implementation",
+      "current_profile_status": "requires_real_checkpoint_and_successful_reference_witness",
+      "entrypoint": "crafter_revision.search_oracles.run_sbf",
+      "implementation_files": [
+        "crafter_revision/search_oracles.py",
+        "crafter_revision/environment.py"
+      ],
+      "native_mechanism": "DFS; boundary suites; 3-term genetic search; fresh reference-policy comparisons",
+      "declared_adaptation": "Bounded authentic DFS, sampled boundaries, safety suites and three-term genetic/performance tests. No successful reference means inconclusive. Setup-terminal goals/deaths do not count as policy witnesses; short native monitor runs are outside common horizon endpoints.",
+      "prerequisites": "successful reference and actual full history/state fingerprints",
+      "supported_condition_profiles": [
+        "clean",
+        "sham",
+        "rssm_memory_scale",
+        "rssm_posterior_permute"
+      ],
+      "native_output_unit": "native_transition_and_policy_test",
+      "statistical_unit": "independent_tester_trial_with_native_transition_and_policy_tests",
+      "common_endpoint_scope": "Only actual tested-subject episodes satisfying the common full-horizon/termination contract; setup/probes/controls/native-short-monitor scopes remain explicit.",
+      "subject_learning_requirement": "No subject retraining. Controlled setup and every native probe consume physical execution/step budget.",
+      "budget_and_cost_contract": "All actual initializations/probes/follow-ups charged; common cap 500 and report prefix 300 where eligible; native caps/learning and shared calibration separately declared in experimental_protocol.md.",
+      "resumption_contract": "Durable pending request, committed episode ID, adaptive state and RNG; fitted tester/native artifacts reused only by complete scientific identity.",
+      "sources": [
+        {
+          "title": "Search-Based Testing of Reinforcement Learning",
+          "locations": "Supplied SBF.pdf, §§3–6, Algorithms 1–3, full version appendix",
+          "url": "https://doi.org/10.24963/ijcai.2022/72",
+          "doi": "10.24963/ijcai.2022/72"
+        },
+        {
+          "repository": null,
+          "commit": null,
+          "release": null,
+          "note": "Paper-based independent implementation. No corresponding author artifact URL/commit was established in the supplied source audit."
+        }
+      ],
+      "limitations": "Budget-limited unsuccessful DFS is inconclusive; sampled conditional boundaries",
+      "verification_files": [
+        "tests/test_search_methods.py",
+        "tests/test_search_runtime_integration.py"
+      ],
+      "evidence_files": [
+        "docs/search_framework_fidelity.md",
+        "docs/search_framework_evidence.json",
+        "validation/search_all_tests.log",
+        "validation/search_runtime_integration_tests.log"
+      ],
+      "local_verification_scope": "Source/contract audit and explicitly marked development fixtures; actual author-code backend fixtures use small untrained tensors where documented.",
+      "actual_user_checkpoint_status": "pending_external_saved_subject_preflight",
+      "production_execution_verified": false,
+      "production_evidence_status": "not_executed_in_this_workspace",
+      "reviewer_satisfaction_claimed": false
+    },
+    {
+      "framework": "MDPFuzz",
+      "mechanism_family": "sensitivity_density_fuzzing",
+      "family_label_scope": "descriptive mechanism attribute, not a claim of a universal taxonomy",
+      "implementation_status": "implemented_adaptation",
+      "current_profile_status": "requires_real_checkpoint_and_valid_probed_corpus",
+      "entrypoint": "crafter_revision.search_basic.run_mdpfuzz",
+      "implementation_files": [
+        "crafter_revision/search_basic.py"
+      ],
+      "native_mechanism": "online GMM sequence density; actual sensitivity; guided corpus",
+      "declared_adaptation": "Prospective mdpfuzz_initial_admission_v2 adaptation: valid initial cases are retained after real sensitivity probes even if their policy rollout dies. Later crashing mutations are recorded but not admitted. Online marginal/joint GMM coverage, lower-return guidance, and sensitivity-weighted corpus selection remain explicit task adaptations.",
+      "prerequisites": "Recorded physical-state descriptor trajectories and valid initial cases with completed sensitivity probes; a later rollout death does not invalidate an initial seed.",
+      "supported_condition_profiles": [
+        "clean",
+        "sham",
+        "rssm_memory_scale",
+        "rssm_posterior_permute"
+      ],
+      "native_output_unit": "charged_execution",
+      "statistical_unit": "independent_tester_trial_conditional_on_fixed_checkpoint",
+      "common_endpoint_scope": "Only actual tested-subject episodes satisfying the common full-horizon/termination contract; setup/probes/controls/native-short-monitor scopes remain explicit.",
+      "subject_learning_requirement": "Online tester-density updates only; no subject retraining.",
+      "budget_and_cost_contract": "All actual initializations/probes/follow-ups charged; common cap 500 and report prefix 300 where eligible; native caps/learning and shared calibration separately declared in experimental_protocol.md.",
+      "resumption_contract": "Durable pending request, committed episode ID, adaptive state and RNG; fitted tester/native artifacts reused only by complete scientific identity.",
+      "sources": [
+        {
+          "title": "MDPFuzz: Testing Models Solving Markov Decision Processes",
+          "locations": "Original ISSTA 2022 Algorithms 1–3 and detailed Algorithms 4–5",
+          "url": "https://doi.org/10.1145/3533767.3534388",
+          "doi": "10.1145/3533767.3534388"
+        },
+        {
+          "title": "Policy Testing with MDPFuzz (Replicability Study)",
+          "locations": "Supplied MDPFuzz(2).pdf, §§2.2,4,5",
+          "url": "https://doi.org/10.1145/3650212.3680382",
+          "doi": "10.1145/3650212.3680382"
+        },
+        {
+          "repository": "https://github.com/QuentinMaz/MDPFuzz_Replication",
+          "commit": "68d717101b3a055f513cee309cb8c2290c4e7d03",
+          "release": null,
+          "note": null
+        }
+      ],
+      "limitations": "Eight recorded physical-state descriptors are a declared abstraction, not full-state occupancy or an established Markov state. Categorical prefix edits and their edit-distance proxy are not physical state distance. Native crash is observed death; low achievement and temporal symptoms remain separate. All initialization/probe executions are charged; no subject retraining. Corrected initial admission requires a new run identity; legacy adaptive state is rejected. An uncompleted probe at the cap remains pending.",
+      "verification_files": [
+        "tests/test_search_methods.py",
+        "tests/test_search_runtime_integration.py",
+        "tests/test_lifecycle_v2.py"
+      ],
+      "evidence_files": [
+        "docs/search_framework_fidelity.md",
+        "docs/search_framework_evidence.json",
+        "validation/search_all_tests.log",
+        "validation/search_runtime_integration_tests.log",
+        "validation/search_selective_trace_tests.log"
+      ],
+      "local_verification_scope": "Source/contract audit and explicitly marked development fixtures; actual author-code backend fixtures use small untrained tensors where documented.",
+      "actual_user_checkpoint_status": "pending_external_saved_subject_preflight",
+      "production_execution_verified": false,
+      "production_evidence_status": "not_executed_in_this_workspace",
+      "reviewer_satisfaction_claimed": false,
+      "lifecycle_schema": "mdpfuzz_initial_admission_v2"
+    },
+    {
+      "framework": "pi-Fuzz",
+      "mechanism_family": "relaxation_based_metamorphic_avoidability",
+      "family_label_scope": "descriptive mechanism attribute, not a claim of a universal taxonomy",
+      "implementation_status": "conditional_implementation",
+      "current_profile_status": "unsupported_current_profile_without_justified_relaxation",
+      "entrypoint": "crafter_revision.search_oracles.run_pi_fuzz",
+      "implementation_files": [
+        "crafter_revision/search_oracles.py"
+      ],
+      "native_mechanism": "reachable walks; diversity; proved relaxation oracle",
+      "declared_adaptation": "Reachable random walks, diversity pool and relaxation oracle are conditional on a proved nontrivial success-preserving Crafter operator. None is supplied; arbitrary inventory or image changes are not accepted as such a proof. This is not universal impossibility.",
+      "prerequisites": "source-justified nontrivial Crafter relaxation (not supplied)",
+      "supported_condition_profiles": [
+        "clean",
+        "sham",
+        "rssm_memory_scale",
+        "rssm_posterior_permute"
+      ],
+      "native_output_unit": "relaxation_pair",
+      "statistical_unit": "independent_tester_trial_of_justified_relaxation_pairs",
+      "common_endpoint_scope": "Only actual tested-subject episodes satisfying the common full-horizon/termination contract; setup/probes/controls/native-short-monitor scopes remain explicit.",
+      "subject_learning_requirement": "No implicit subject learning or invented relaxation to obtain a result.",
+      "budget_and_cost_contract": "All actual initializations/probes/follow-ups charged; common cap 500 and report prefix 300 where eligible; native caps/learning and shared calibration separately declared in experimental_protocol.md.",
+      "resumption_contract": "Durable pending request, committed episode ID, adaptive state and RNG; fitted tester/native artifacts reused only by complete scientific identity.",
+      "sources": [
+        {
+          "title": "Metamorphic Relations via Relaxations: An Approach to Obtain Oracles for Action-Policy Testing",
+          "locations": "Supplied pi-fuzz.pdf, §§3,6–7, Algorithms 1–2",
+          "url": "https://doi.org/10.1145/3533767.3534392",
+          "doi": "10.1145/3533767.3534392"
+        },
+        {
+          "repository": "https://github.com/Practical-Formal-Methods/pi-fuzz",
+          "commit": "89f597862e9a23fbee18bbcb62d90fbb78310559",
+          "release": null,
+          "note": null
+        }
+      ],
+      "limitations": "No invented success-preserving relation",
+      "verification_files": [
+        "tests/test_search_methods.py",
+        "tests/test_search_runtime_integration.py"
+      ],
+      "evidence_files": [
+        "docs/search_framework_fidelity.md",
+        "docs/search_framework_evidence.json",
+        "validation/search_all_tests.log",
+        "validation/search_runtime_integration_tests.log"
+      ],
+      "local_verification_scope": "Source/contract audit and explicitly marked development fixtures; actual author-code backend fixtures use small untrained tensors where documented.",
+      "actual_user_checkpoint_status": "pending_external_saved_subject_preflight",
+      "production_execution_verified": false,
+      "production_evidence_status": "not_executed_in_this_workspace",
+      "reviewer_satisfaction_claimed": false
+    },
+    {
+      "framework": "GMBT",
+      "mechanism_family": "generative_diffusion_search",
+      "family_label_scope": "descriptive mechanism attribute, not a claim of a universal taxonomy",
+      "implementation_status": "implemented_corrected_paper_objective_variant",
+      "current_profile_status": "requires_real_checkpoint_and_diffusion_fit",
+      "entrypoint": "crafter_revision.search_models.run_gmbt",
+      "implementation_files": [
+        "crafter_revision/search_models.py"
+      ],
+      "native_mechanism": "diffusion; terminal novelty; connected score-function correction",
+      "declared_adaptation": "Real reverse diffusion plus terminal-grid novelty. Corrected sqrt(alpha_bar) forward mean and connected score-function novelty gradient are explicitly different from the released detached scalar. Nonzero gradient does not prove better fault discovery.",
+      "prerequisites": "valid discrete encoding; fitted CPU generator",
+      "supported_condition_profiles": [
+        "clean",
+        "sham",
+        "rssm_memory_scale",
+        "rssm_posterior_permute"
+      ],
+      "native_output_unit": "charged_execution",
+      "statistical_unit": "independent_tester_trial_conditional_on_fixed_checkpoint",
+      "common_endpoint_scope": "Only actual tested-subject episodes satisfying the common full-horizon/termination contract; setup/probes/controls/native-short-monitor scopes remain explicit.",
+      "subject_learning_requirement": "Fit and periodically refine the CPU tester generator; preserve optimizer/path artifacts; no subject retraining.",
+      "budget_and_cost_contract": "All actual initializations/probes/follow-ups charged; common cap 500 and report prefix 300 where eligible; native caps/learning and shared calibration separately declared in experimental_protocol.md.",
+      "resumption_contract": "Durable pending request, committed episode ID, adaptive state and RNG; fitted tester/native artifacts reused only by complete scientific identity.",
+      "sources": [
+        {
+          "title": "Generative Model-Based Testing on Decision-Making Policies",
+          "locations": "Supplied GMBT.pdf, §III, Algorithm 1",
+          "url": "https://doi.org/10.1109/ASE56229.2023.00153",
+          "doi": "10.1109/ASE56229.2023.00153"
+        },
+        {
+          "repository": "https://github.com/lizhuo-1994/mdp_testing",
+          "commit": "db3f74fde1f40fe65d9e52f94f041b42ab2debff",
+          "release": null,
+          "note": "Pinned released artifact audited: detached novelty scalar has no generator gradient. This release implements an explicitly labelled corrected paper-objective score-function estimator."
+        }
+      ],
+      "limitations": "Released artifact detached gradient is not copied as effective guidance",
+      "verification_files": [
+        "tests/test_search_methods.py",
+        "tests/test_search_runtime_integration.py"
+      ],
+      "evidence_files": [
+        "docs/search_framework_fidelity.md",
+        "docs/search_framework_evidence.json",
+        "validation/search_all_tests.log",
+        "validation/search_runtime_integration_tests.log"
+      ],
+      "local_verification_scope": "Source/contract audit and explicitly marked development fixtures; actual author-code backend fixtures use small untrained tensors where documented.",
+      "actual_user_checkpoint_status": "pending_external_saved_subject_preflight",
+      "production_execution_verified": false,
+      "production_evidence_status": "not_executed_in_this_workspace",
+      "reviewer_satisfaction_claimed": false
+    },
+    {
+      "framework": "CureFuzz",
+      "mechanism_family": "curiosity_guided_fuzzing",
+      "family_label_scope": "descriptive mechanism attribute, not a claim of a universal taxonomy",
+      "implementation_status": "implemented_adaptation",
+      "current_profile_status": "requires_real_checkpoint_and_valid_probed_corpus",
+      "entrypoint": "crafter_revision.search_basic.run_curefuzz",
+      "implementation_files": [
+        "crafter_revision/search_basic.py"
+      ],
+      "native_mechanism": "RND; sequential updates; robustness probes; three-term energy",
+      "declared_adaptation": "Prospective curefuzz_paper_lifecycle_v2 adaptation: valid initial cases are retained after real robustness probes even when their policy rollout dies. Later noncrashing mutations are admitted by novelty above threshold OR lower policy return than the selected parent. Robustness contributes to energy, without an extra admission threshold or corpus expiry. Selected-parent metadata survives resume.",
+      "prerequisites": "Recorded physical-state descriptor trajectories and valid initial cases with completed robustness probes; a later rollout death does not invalidate an initial seed.",
+      "supported_condition_profiles": [
+        "clean",
+        "sham",
+        "rssm_memory_scale",
+        "rssm_posterior_permute"
+      ],
+      "native_output_unit": "charged_execution",
+      "statistical_unit": "independent_tester_trial_conditional_on_fixed_checkpoint",
+      "common_endpoint_scope": "Only actual tested-subject episodes satisfying the common full-horizon/termination contract; setup/probes/controls/native-short-monitor scopes remain explicit.",
+      "subject_learning_requirement": "Fit/update the CPU RND predictor and save its optimizer; no subject retraining.",
+      "budget_and_cost_contract": "All actual initializations/probes/follow-ups charged; common cap 500 and report prefix 300 where eligible; native caps/learning and shared calibration separately declared in experimental_protocol.md.",
+      "resumption_contract": "Durable pending request, committed episode ID, adaptive state and RNG; fitted tester/native artifacts reused only by complete scientific identity.",
+      "sources": [
+        {
+          "title": "Curiosity-Driven Testing for Sequential Decision-Making Process",
+          "locations": "Supplied CureFuzz.pdf, §§3.1–3.4, Algorithms 1–3, Eq.2",
+          "url": "https://doi.org/10.1145/3597503.3639149",
+          "doi": "10.1145/3597503.3639149"
+        },
+        {
+          "repository": "https://github.com/soarsmu/CureFuzz",
+          "commit": "0b9442cea39ceea4519019bc2d5ed27d378c3d0d",
+          "release": null,
+          "note": null
+        }
+      ],
+      "limitations": "Eight recorded physical-state descriptors are a declared abstraction, not full-state occupancy or an established Markov state. Categorical prefix edits and their edit-distance proxy are not physical state distance. Native crash is observed death; low achievement and temporal symptoms remain separate. All initialization/probe executions are charged; no subject retraining. Paper Algorithm 2/Section 3.4 target, not exact equivalence with every author benchmark script; some scripts additionally use robustness admission thresholds and benchmark-specific corpus counters/crash conditions. Terminal Euclidean descriptor distance is the declared robustness measure. New run identity required; legacy adaptive state rejected.",
+      "verification_files": [
+        "tests/test_search_methods.py",
+        "tests/test_search_runtime_integration.py",
+        "tests/test_lifecycle_v2.py"
+      ],
+      "evidence_files": [
+        "docs/search_framework_fidelity.md",
+        "docs/search_framework_evidence.json",
+        "validation/search_all_tests.log",
+        "validation/search_runtime_integration_tests.log",
+        "validation/search_selective_trace_tests.log"
+      ],
+      "local_verification_scope": "Source/contract audit and explicitly marked development fixtures; actual author-code backend fixtures use small untrained tensors where documented.",
+      "actual_user_checkpoint_status": "pending_external_saved_subject_preflight",
+      "production_execution_verified": false,
+      "production_evidence_status": "not_executed_in_this_workspace",
+      "reviewer_satisfaction_claimed": false,
+      "lifecycle_schema": "curefuzz_paper_lifecycle_v2"
+    },
+    {
+      "framework": "RLMutation",
+      "mechanism_family": "learning_program_mutation",
+      "family_label_scope": "descriptive mechanism attribute, not a claim of a universal taxonomy",
+      "implementation_status": "conditional_selected_operator_implementation",
+      "current_profile_status": "pending_genuine_matched_original_mutant_populations",
+      "entrypoint": "crafter_revision.native.run_rlmutation",
+      "implementation_files": [
+        "crafter_revision/native.py",
+        "crafter_revision/native_stats.py",
+        "crafter_revision/native_assets.py",
+        "crafter_revision/native_backend.py"
+      ],
+      "native_mechanism": "source-phase FOM learner populations; boundaries; native killing; optional HOM",
+      "declared_adaptation": "Source-phase FOM learner mutations RN/M/Ra/R/MTS/MSU, boundaries, native kill diagnostics and optional actual HOM. Other operators are outside this selected profile, not universally inapplicable. Continuation mutants are not full-training mutants.",
+      "prerequisites": "genuine matched originals/mutants and traces",
+      "supported_condition_profiles": [
+        "native"
+      ],
+      "native_output_unit": "independent training population",
+      "statistical_unit": "independent_training_block_and_population_verdict",
+      "common_endpoint_scope": "Native program/dataset/population outcomes are not a common task-failure denominator. Optional real task evaluations retain separate subject/role units.",
+      "subject_learning_requirement": "Reuse exact originals/mutants; otherwise genuine independent native learner jobs with complete provenance/exposure.",
+      "budget_and_cost_contract": "All actual initializations/probes/follow-ups charged; common cap 500 and report prefix 300 where eligible; native caps/learning and shared calibration separately declared in experimental_protocol.md.",
+      "resumption_contract": "Durable pending request, committed episode ID, adaptive state and RNG; fitted tester/native artifacts reused only by complete scientific identity.",
+      "sources": [
+        {
+          "title": "Mutation Testing of Deep Reinforcement Learning Based on Real Faults",
+          "url": "https://arxiv.org/abs/2301.05651",
+          "locations": "ICST 2023; §III; Algorithms 1–2; §IV"
+        },
+        {
+          "repository": "https://github.com/FlowSs/RLMutation",
+          "commit": null,
+          "note": "No pinned native-method author-artifact revision is claimed by this unified table; see the paper/code audit."
+        }
+      ],
+      "limitations": "source GLM/effect/power and paired sensitivity separate; unsupported transforms explicit",
+      "verification_files": [
+        "tests/test_native_methods.py",
+        "tests/test_native_runtime_integration.py",
+        "tests/test_backend_contract.py"
+      ],
+      "evidence_files": [
+        "docs/native_frameworks.md",
+        "docs/native_framework_evidence.json",
+        "validation/native_tests.log"
+      ],
+      "local_verification_scope": "Source/contract audit and explicitly marked development fixtures; actual author-code backend fixtures use small untrained tensors where documented.",
+      "actual_user_checkpoint_status": "pending_external_saved_subject_preflight",
+      "production_execution_verified": false,
+      "production_evidence_status": "not_executed_in_this_workspace",
+      "reviewer_satisfaction_claimed": false
+    },
+    {
+      "framework": "FS",
+      "mechanism_family": "formal_property_testing",
+      "family_label_scope": "descriptive mechanism attribute, not a claim of a universal taxonomy",
+      "implementation_status": "implemented_source_property_subset_with_named_extensions",
+      "current_profile_status": "requires_real_checkpoint_preflight",
+      "entrypoint": "crafter_revision.native.run_fs",
+      "implementation_files": [
+        "crafter_revision/native.py"
+      ],
+      "native_mechanism": "generic formal problem domain properties; actual reachable witnesses",
+      "declared_adaptation": "Actual reachable witnesses for source problem-domain, observation, initial-state, closure and action clauses. Q-table/epsilon-greedy/BDL clauses are inapplicable; neural numerical checks are named extensions.",
+      "prerequisites": "verified actual policy/environment traces",
+      "supported_condition_profiles": [
+        "clean",
+        "sham",
+        "rssm_memory_scale",
+        "rssm_posterior_permute"
+      ],
+      "native_output_unit": "property case",
+      "statistical_unit": "independent_property_test_suite_conditional_on_fixed_checkpoint",
+      "common_endpoint_scope": "Native property verdicts remain distinct from real full-horizon task episodes; an alarm is never a fabricated episode failure.",
+      "subject_learning_requirement": "No subject retraining for the supported property profile.",
+      "budget_and_cost_contract": "All actual initializations/probes/follow-ups charged; common cap 500 and report prefix 300 where eligible; native caps/learning and shared calibration separately declared in experimental_protocol.md.",
+      "resumption_contract": "Durable pending request, committed episode ID, adaptive state and RNG; fitted tester/native artifacts reused only by complete scientific identity.",
+      "sources": [
+        {
+          "title": "Formal Specification and Testing for Reinforcement Learning",
+          "url": "https://doi.org/10.1145/3607835",
+          "locations": "§4.3; §5.1 equations 17–21; §5.2 equations 27–32"
+        }
+      ],
+      "limitations": "tabular Q/epsilon-greedy/BDL clauses inapplicable; numerical neural checks declared extensions",
+      "verification_files": [
+        "tests/test_native_methods.py",
+        "tests/test_native_runtime_integration.py"
+      ],
+      "evidence_files": [
+        "docs/native_frameworks.md",
+        "docs/native_framework_evidence.json",
+        "validation/native_tests.log"
+      ],
+      "local_verification_scope": "Source/contract audit and explicitly marked development fixtures; actual author-code backend fixtures use small untrained tensors where documented.",
+      "actual_user_checkpoint_status": "pending_external_saved_subject_preflight",
+      "production_execution_verified": false,
+      "production_evidence_status": "not_executed_in_this_workspace",
+      "reviewer_satisfaction_claimed": false
+    },
+    {
+      "framework": "MDPMorph",
+      "mechanism_family": "metamorphic_testing",
+      "family_label_scope": "descriptive mechanism attribute, not a claim of a universal taxonomy",
+      "implementation_status": "implemented_MR4_subset",
+      "current_profile_status": "requires_real_checkpoint_and_exact_history_replay",
+      "entrypoint": "crafter_revision.search_oracles.run_mdpmorph",
+      "implementation_files": [
+        "crafter_revision/search_oracles.py"
+      ],
+      "native_mechanism": "MR4 exact matched episode repeatability; optional threshold fit",
+      "declared_adaptation": "MR4 matched complete initialization/history/RNG repeatability. Other relation premises are not established; a consistently wrong deterministic policy may pass. Any fitted threshold requires independent labels.",
+      "prerequisites": "matched state/history/RNG; independent labels if threshold fitted",
+      "supported_condition_profiles": [
+        "clean",
+        "sham",
+        "rssm_memory_scale",
+        "rssm_posterior_permute"
+      ],
+      "native_output_unit": "metamorphic_pair",
+      "statistical_unit": "independent_tester_trial_of_metamorphic_pairs",
+      "common_endpoint_scope": "Only actual tested-subject episodes satisfying the common full-horizon/termination contract; setup/probes/controls/native-short-monitor scopes remain explicit.",
+      "subject_learning_requirement": "No subject retraining; optional independently labelled threshold fit only.",
+      "budget_and_cost_contract": "All actual initializations/probes/follow-ups charged; common cap 500 and report prefix 300 where eligible; native caps/learning and shared calibration separately declared in experimental_protocol.md.",
+      "resumption_contract": "Durable pending request, committed episode ID, adaptive state and RNG; fitted tester/native artifacts reused only by complete scientific identity.",
+      "sources": [
+        {
+          "title": "MDPMorph: An MDP-Based Metamorphic Testing Framework for Deep Reinforcement Learning Agents",
+          "locations": "Full ISSRE 2025 paper, MR 4/MR 5; full primary PDF recovered beyond supplied short version",
+          "url": "https://valerio-terragni.github.io/assets/pdf/li-issre-2025.pdf",
+          "doi": "10.1109/ISSRE66568.2025.00028"
+        },
+        {
+          "repository": null,
+          "commit": null,
+          "release": null,
+          "note": "Paper-based MR4 matched complete episode/history/RNG repetition; other Crafter relation premises are not asserted."
+        }
+      ],
+      "limitations": "Other MR theorem premises not established; consistently wrong deterministic policies may pass",
+      "verification_files": [
+        "tests/test_search_methods.py"
+      ],
+      "evidence_files": [
+        "docs/search_framework_fidelity.md",
+        "docs/search_framework_evidence.json",
+        "validation/search_all_tests.log",
+        "validation/search_runtime_integration_tests.log"
+      ],
+      "local_verification_scope": "Source/contract audit and explicitly marked development fixtures; actual author-code backend fixtures use small untrained tensors where documented.",
+      "actual_user_checkpoint_status": "pending_external_saved_subject_preflight",
+      "production_execution_verified": false,
+      "production_evidence_status": "not_executed_in_this_workspace",
+      "reviewer_satisfaction_claimed": false
+    },
+    {
+      "framework": "μPRL",
+      "mechanism_family": "mutation_adequacy",
+      "family_label_scope": "descriptive mechanism attribute, not a claim of a universal taxonomy",
+      "implementation_status": "conditional_selected_operator_implementation",
+      "current_profile_status": "pending_original_configurations_and_matched_native_populations",
+      "entrypoint": "crafter_revision.native.run_muprl",
+      "implementation_files": [
+        "crafter_revision/native.py",
+        "crafter_revision/native_stats.py",
+        "crafter_revision/native_assets.py",
+        "crafter_revision/native_backend.py"
+      ],
+      "native_mechanism": "source Fisher; filters; nearest mutant; weak QOC; fitted strong generator",
+      "declared_adaptation": "Source Fisher/filter/closest mutant/weak QOC/real strong predictor pipeline using selected SDF/NEI/SEC/SNU/SPV learner sites. SNR/SMR targets are not substituted; other profile omissions are explicit. One-class predictors remain inconclusive.",
+      "prerequisites": "actual original training configurations and full native mutations",
+      "supported_condition_profiles": [
+        "native"
+      ],
+      "native_output_unit": "trained pair/configuration/generator population",
+      "statistical_unit": "independent_training_block_configuration_and_generator_population",
+      "common_endpoint_scope": "Native program/dataset/population outcomes are not a common task-failure denominator. Optional real task evaluations retain separate subject/role units.",
+      "subject_learning_requirement": "Reuse exact populations/history; otherwise genuine native learner jobs plus a fitted tester predictor.",
+      "budget_and_cost_contract": "All actual initializations/probes/follow-ups charged; common cap 500 and report prefix 300 where eligible; native caps/learning and shared calibration separately declared in experimental_protocol.md.",
+      "resumption_contract": "Durable pending request, committed episode ID, adaptive state and RNG; fitted tester/native artifacts reused only by complete scientific identity.",
+      "sources": [
+        {
+          "title": "μPRL: A Mutation Testing Pipeline for Deep Reinforcement Learning Based on Real Faults",
+          "url": "https://arxiv.org/abs/2408.15150",
+          "locations": "Table II; §IV-B; §V-B; equations 1–2"
+        },
+        {
+          "repository": "https://github.com/testingautomated-usi/muPRL",
+          "commit": null,
+          "note": "No pinned native-method author-artifact revision is claimed by this unified table; see the paper/code audit."
+        }
+      ],
+      "limitations": "one-class predictors remain inconclusive; no semantic distance on seed integers",
+      "verification_files": [
+        "tests/test_native_methods.py",
+        "tests/test_native_runtime_integration.py",
+        "tests/test_backend_contract.py"
+      ],
+      "evidence_files": [
+        "docs/native_frameworks.md",
+        "docs/native_framework_evidence.json",
+        "validation/native_tests.log"
+      ],
+      "local_verification_scope": "Source/contract audit and explicitly marked development fixtures; actual author-code backend fixtures use small untrained tensors where documented.",
+      "actual_user_checkpoint_status": "pending_external_saved_subject_preflight",
+      "production_execution_verified": false,
+      "production_evidence_status": "not_executed_in_this_workspace",
+      "reviewer_satisfaction_claimed": false
+    }
+  ],
+  "prospective_v2_supersession": "MDPFuzz/CureFuzz initial-admission and CureFuzz paper-lifecycle descriptions below supersede the earlier noncrashing-initial-corpus gate. Prior validation logs remain historical; new checks are tests/test_lifecycle_v2.py. No production equivalence or effectiveness is established by fixture tests."
+}

@@ -1,0 +1,173 @@
+{
+  "schema": "foracle_native_asset_static_evidence_v1",
+  "method": "ZIP byte hashes and JSON metadata reads; primitive-only interpretation of checkpoint spec pickle opcodes stopped before network; saved counters and replay bindings inspected as opcode literals. No pickle deserialization or torch loads.",
+  "archive": {
+    "filename": "74bb151f3fcddaf0f78ab46410544fe57b8efa6b1fab0b47e17979d2c65ca897-20261205T222405Z-1-001.zip",
+    "bytes": 436012,
+    "sha256": "85ffb8036796c01943b013007b9f26a941ef816f7953c48e47ffcb2ae0370aec",
+    "member_count": 10
+  },
+  "asset_id": "74bb151f3fcddaf0f78ab46410544fe57b8efa6b1fab0b47e17979d2c65ca897",
+  "members": [
+    {
+      "path": "74bb151f3fcddaf0f78ab46410544fe57b8efa6b1fab0b47e17979d2c65ca897/checkpoint_000001.pt",
+      "bytes": 121963,
+      "sha256": "45d710cc9e84a29708203b52030b6f80cbb4f71c4f86b1b237fd1ab678968ea0"
+    },
+    {
+      "path": "74bb151f3fcddaf0f78ab46410544fe57b8efa6b1fab0b47e17979d2c65ca897/checkpoint_000002.pt",
+      "bytes": 191589,
+      "sha256": "7c219cf5ac4a280fcd09196511bfbaea475b81cd36f67b1c55d13df28da49750"
+    },
+    {
+      "path": "74bb151f3fcddaf0f78ab46410544fe57b8efa6b1fab0b47e17979d2c65ca897/checkpoint_000003.pt",
+      "bytes": 191589,
+      "sha256": "6fc5051dca55ebdc54b7feb79544d32e2cedc00f752f37ea3b078bdc4775b59b"
+    },
+    {
+      "path": "74bb151f3fcddaf0f78ab46410544fe57b8efa6b1fab0b47e17979d2c65ca897/commit.json",
+      "bytes": 545,
+      "sha256": "6f51ae50b4cd7990c6fdd7d6f4f2e4d86c7b52afd5762c696bf03189fdd2b519"
+    },
+    {
+      "path": "74bb151f3fcddaf0f78ab46410544fe57b8efa6b1fab0b47e17979d2c65ca897/commit_000001.json",
+      "bytes": 417,
+      "sha256": "60280f553b4215d10cb4df66040b7957962ce7aa383333ebefc84e0314a724b7"
+    },
+    {
+      "path": "74bb151f3fcddaf0f78ab46410544fe57b8efa6b1fab0b47e17979d2c65ca897/commit_000002.json",
+      "bytes": 553,
+      "sha256": "5e59ac5c5333c5583137482ee61097ccf75cb0f187fdae56e99b62f176b89156"
+    },
+    {
+      "path": "74bb151f3fcddaf0f78ab46410544fe57b8efa6b1fab0b47e17979d2c65ca897/commit_000003.json",
+      "bytes": 562,
+      "sha256": "6622dae75e438cc5829d7857b8d476af0f2f1607355ef6de9e93494e3a5189b3"
+    },
+    {
+      "path": "74bb151f3fcddaf0f78ab46410544fe57b8efa6b1fab0b47e17979d2c65ca897/episode_boundaries.json",
+      "bytes": 156,
+      "sha256": "5868c4777757e62c4a8d89f032d9efb4730a7d045fabf015d8e953619e2b192b"
+    },
+    {
+      "path": "74bb151f3fcddaf0f78ab46410544fe57b8efa6b1fab0b47e17979d2c65ca897/selfplay_000000.json",
+      "bytes": 105,
+      "sha256": "8db8c50c8aa3667143db8f3bf415beb1b3cbdd226450a1daafe7308631b9c493"
+    },
+    {
+      "path": "74bb151f3fcddaf0f78ab46410544fe57b8efa6b1fab0b47e17979d2c65ca897/selfplay_000000.pt",
+      "bytes": 400221,
+      "sha256": "bd63d99287e560b3c6e9562f061376dac4ef8d37ced6e2b455370f3f085275cc"
+    }
+  ],
+  "checkpoint_000003_spec": {
+    "learner_version": "muzero_synchronous_continuation_v1",
+    "subject_id": "muzero_lunarlander_2a58726bd07b30d05b1d",
+    "subject_identity": "2a58726bd07b30d05b1d93aa7b270055c7262888e242340f11fe87dabcd3079c",
+    "origin_checkpoint": "e35caa344e5128ff087e7c4c65e6a202a4f9a3f5f57ddc24aa3f9f55a027e3db",
+    "source_identity": "3441c9468e206c6f0abff269951fbb7dc522b00ef69e9de080a46fb6f98ea0c6",
+    "learning": {
+      "scope": "continuation_window",
+      "training_episodes": 10,
+      "updates_per_episode": 10,
+      "batch_size": 16,
+      "unroll_steps": 5,
+      "td_steps": 10,
+      "replay_capacity_episodes": 100,
+      "learning_rate": 0.0005,
+      "optimizer": "Adam",
+      "weight_decay": 0.0001,
+      "value_loss_weight": 0.25,
+      "gradient_scale": 0.5,
+      "max_grad_norm": 10.0,
+      "training_temperature": 1.0,
+      "root_exploration_noise": true,
+      "checkpoint_updates": 10,
+      "origin": "verified_pretrained_weights_fresh_optimizer_fresh_replay",
+      "source_note": "MuZero recurrent loss; finite synchronous continuation adaptation, not historical from-start reproduction"
+    },
+    "training_seed": 1067358926,
+    "environment": {},
+    "mutations": [],
+    "reward_policy": {
+      "reference_states": [
+        [-0.3104960024356842, 0.9643863439559937, -0.008698633871972561, -0.18218711018562317, -0.143980473279953, 0.026838913559913635, 0.0, 0.0],
+        [0.15734834969043732, 0.0025422072503715754, -0.16123966872692108, -0.1585685759782791, 0.035497382283210754, -0.6919893026351929, 1.0, 1.0],
+        [1.0014894008636475, 0.8682217597961426, 0.565062940120697, -0.1952202022075653, 0.31700730323791504, 0.10262399911880493, 0.0, 0.0],
+        [0.17410191893577576, 0.013804874382913113, -0.07331063598394394, -0.2177828848361969, 0.11678407341241837, 0.025160720571875572, 0.0, 0.0],
+        [0.17322015762329102, 0.010127243585884571, -0.07042886316776276, -0.16214720904827118, 0.09920263290405273, -0.35157880187034607, 0.0, 1.0],
+        [0.30334949493408203, 1.1130759716033936, 0.8809789419174194, -0.23491619527339935, -0.07355950772762299, 0.06292776763439178, 0.0, 0.0]
+      ],
+      "scales": [1.0, 1.0, 2.0, 2.0, 3.141592653589793, 2.0, 1.0, 1.0],
+      "intended_actions": [1, 2, 0, 2, 1, 3],
+      "state_threshold": 0.1,
+      "reward_scale": 1.0,
+      "compliance_definition": "Algorithm_2_state_membership_selection; Eq9 ambiguity disclosed"
+    },
+    "training_stream": {
+      "episode_seed_derivation": "sha256(training_seed,episode_index)",
+      "matched_prefix": "original/mutant share reset and search seeds; policy-dependent trajectories may diverge"
+    },
+    "claim_scope": "continuation_window",
+    "training_instance_id": "74bb151f3fcddaf0f78ab46410544fe57b8efa6b1fab0b47e17979d2c65ca897"
+  },
+  "spec_canonical_sha256": "161b957b0825ea7f2919454a321dd640f9600f0075e0105ca3b52e77bdf09485",
+  "spec_excluding_training_instance_id_sha256": "74bb151f3fcddaf0f78ab46410544fe57b8efa6b1fab0b47e17979d2c65ca897",
+  "original_commit_000031": {
+    "checkpoint": "checkpoint_000031.pt",
+    "checkpoint_sha256": "5b96a5222996b9a79b0245050328c57a6746806b04e31d983be9911fcec8a074",
+    "episodes": 10,
+    "observed_seconds_lower_bound": 350.73098677699454,
+    "phase": "complete",
+    "previous_commit": {
+      "checkpoint": "checkpoint_000030.pt",
+      "checkpoint_sha256": "3badecb62ebd4bdfb51e2d791d4ff82a6bd25cf23b5ea4e865054667057e7da5",
+      "sequence": 30
+    },
+    "schema": "native_training_commit_v1",
+    "sequence": 31,
+    "timing_incomplete": false,
+    "training_instance_id": "74bb151f3fcddaf0f78ab46410544fe57b8efa6b1fab0b47e17979d2c65ca897",
+    "updates": 100
+  },
+  "surviving_commit_000003": {
+    "checkpoint": "checkpoint_000003.pt",
+    "checkpoint_sha256": "6fc5051dca55ebdc54b7feb79544d32e2cedc00f752f37ea3b078bdc4775b59b",
+    "episodes": 1,
+    "observed_seconds_lower_bound": 55.133653015000164,
+    "phase": "episode_and_updates_committed",
+    "previous_commit": {
+      "checkpoint": "checkpoint_000002.pt",
+      "checkpoint_sha256": "7c219cf5ac4a280fcd09196511bfbaea475b81cd36f67b1c55d13df28da49750",
+      "sequence": 2
+    },
+    "schema": "native_training_commit_v1",
+    "sequence": 3,
+    "timing_incomplete": false,
+    "training_instance_id": "74bb151f3fcddaf0f78ab46410544fe57b8efa6b1fab0b47e17979d2c65ca897",
+    "updates": 10
+  },
+  "checkpoint_000003_saved_counters": {
+    "episodes": 1,
+    "updates": 10,
+    "episode_updates_done": 10
+  },
+  "replay_reference": {
+    "file": "selfplay_000000.pt",
+    "sha256": "bd63d99287e560b3c6e9562f061376dac4ef8d37ced6e2b455370f3f085275cc"
+  },
+  "episode_boundaries": {
+    "1": {
+      "checkpoint": "checkpoint_000003.pt",
+      "checkpoint_sha256": "6fc5051dca55ebdc54b7feb79544d32e2cedc00f752f37ea3b078bdc4775b59b",
+      "episodes": 1,
+      "updates": 10
+    }
+  },
+  "interpretation": {
+    "completion_referenced_checkpoint_present": false,
+    "surviving_boundary_is_candidate_only": true,
+    "continuation_requires_source_runtime_and_downstream_evidence_validation": true,
+    "authorizes_promotion_or_experiment_execution": false
+  }
+}

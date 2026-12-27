@@ -1,0 +1,91 @@
+row,column,value,status,reason,numerator,denominator,complete_runs,source,aggregation,missing_code,missing_reason_category
+clean,QD-Testing,85.739999999999995,available,Complete compatible tester runs,4287,5000,10,tables/S3.csv,unweighted mean of complete tester-run FR,,available
+clean,MDPFuzz,71.963927855711432,available,Complete compatible tester runs,3591,4990,10,tables/S3.csv,unweighted mean of complete tester-run FR,,available
+clean,CureFuzz,89.660000000000011,available,Complete compatible tester runs,4483,5000,10,tables/S3.csv,unweighted mean of complete tester-run FR,,available
+clean,Indago,86.280000000000001,available,Complete compatible tester runs,4314,5000,10,tables/S3.csv,unweighted mean of complete tester-run FR,,available
+clean,GMBT,95.119999999999976,available,Complete compatible tester runs,4756,5000,10,tables/S3.csv,unweighted mean of complete tester-run FR,,available
+clean,STARLA,87.140000000000001,available,"Completed selector-v2 runs; saved summary/ordered fitness reconciliation, not fresh raw-trace replay.",4357,5000,10,tables/S3.csv,unweighted mean of complete tester-run FR,,available
+clean,NR-RL,,unavailable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,OUT,outside_common_assay
+clean,pi-Fuzz,,unavailable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,OUT,outside_common_assay
+clean,SBF,,unavailable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,OUT,outside_common_assay
+clean,MDPMorph,,unavailable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,OUT,outside_common_assay
+clean,DLBT,,unavailable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,OUT,outside_common_assay
+clean,AdaStop,,unavailable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,OUT,outside_common_assay
+clean,CUSUM-RL,,unavailable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,OUT,outside_common_assay
+clean,F-Oracle,,unavailable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,OUT,outside_common_assay
+clean,AlphaTest,,unavailable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,OUT,outside_common_assay
+clean,RLMutation,,unavailable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,OUT,outside_common_assay
+clean,μPRL,,unavailable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,OUT,outside_common_assay
+clean,FS,,unavailable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,OUT,outside_common_assay
+sham,QD-Testing,87.819999999999993,available,Complete compatible tester runs,4391,5000,10,tables/S3.csv,unweighted mean of complete tester-run FR,,available
+sham,MDPFuzz,64.749498997996,available,Complete compatible tester runs,3231,4990,10,tables/S3.csv,unweighted mean of complete tester-run FR,,available
+sham,CureFuzz,89.540000000000006,available,Complete compatible tester runs,4477,5000,10,tables/S3.csv,unweighted mean of complete tester-run FR,,available
+sham,Indago,84.960000000000008,available,Complete compatible tester runs,4248,5000,10,tables/S3.csv,unweighted mean of complete tester-run FR,,available
+sham,GMBT,94.61999999999999,available,Complete compatible tester runs,4731,5000,10,tables/S3.csv,unweighted mean of complete tester-run FR,,available
+sham,STARLA,83.539999999999992,available,"Completed selector-v2 runs; saved summary/ordered fitness reconciliation, not fresh raw-trace replay.",4177,5000,10,tables/S3.csv,unweighted mean of complete tester-run FR,,available
+sham,NR-RL,,unavailable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,OUT,outside_common_assay
+sham,pi-Fuzz,,unavailable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,OUT,outside_common_assay
+sham,SBF,,unavailable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,OUT,outside_common_assay
+sham,MDPMorph,,unavailable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,OUT,outside_common_assay
+sham,DLBT,,unavailable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,OUT,outside_common_assay
+sham,AdaStop,,unavailable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,OUT,outside_common_assay
+sham,CUSUM-RL,,not_applicable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,NE,no_allocated_or_recorded_jobs
+sham,F-Oracle,,not_applicable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,NE,no_allocated_or_recorded_jobs
+sham,AlphaTest,,not_applicable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,NE,no_allocated_or_recorded_jobs
+sham,RLMutation,,not_applicable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,NE,no_allocated_or_recorded_jobs
+sham,μPRL,,not_applicable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,NE,no_allocated_or_recorded_jobs
+sham,FS,,unavailable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,OUT,outside_common_assay
+dynamics_action_shift,QD-Testing,93.680000000000007,available,Complete compatible tester runs,4684,5000,10,tables/S3.csv,unweighted mean of complete tester-run FR,,available
+dynamics_action_shift,MDPFuzz,79.438877755511029,available,Complete compatible tester runs,3964,4990,10,tables/S3.csv,unweighted mean of complete tester-run FR,,available
+dynamics_action_shift,CureFuzz,92,available,Complete compatible tester runs,4600,5000,10,tables/S3.csv,unweighted mean of complete tester-run FR,,available
+dynamics_action_shift,Indago,94.239999999999995,available,Complete compatible tester runs,4712,5000,10,tables/S3.csv,unweighted mean of complete tester-run FR,,available
+dynamics_action_shift,GMBT,96.719999999999999,available,Complete compatible tester runs,4836,5000,10,tables/S3.csv,unweighted mean of complete tester-run FR,,available
+dynamics_action_shift,STARLA,91.299999999999997,available,"Completed selector-v2 runs; saved summary/ordered fitness reconciliation, not fresh raw-trace replay.",4565,5000,10,tables/S3.csv,unweighted mean of complete tester-run FR,,available
+dynamics_action_shift,NR-RL,,unavailable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,OUT,outside_common_assay
+dynamics_action_shift,pi-Fuzz,,unavailable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,OUT,outside_common_assay
+dynamics_action_shift,SBF,,unavailable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,OUT,outside_common_assay
+dynamics_action_shift,MDPMorph,,unavailable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,OUT,outside_common_assay
+dynamics_action_shift,DLBT,,unavailable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,OUT,outside_common_assay
+dynamics_action_shift,AdaStop,,unavailable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,OUT,outside_common_assay
+dynamics_action_shift,CUSUM-RL,,not_applicable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,NE,no_allocated_or_recorded_jobs
+dynamics_action_shift,F-Oracle,,not_applicable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,NE,no_allocated_or_recorded_jobs
+dynamics_action_shift,AlphaTest,,not_applicable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,NE,no_allocated_or_recorded_jobs
+dynamics_action_shift,RLMutation,,not_applicable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,NE,no_allocated_or_recorded_jobs
+dynamics_action_shift,μPRL,,not_applicable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,NE,no_allocated_or_recorded_jobs
+dynamics_action_shift,FS,,unavailable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,OUT,outside_common_assay
+reward_sign,QD-Testing,94.159999999999997,available,Complete compatible tester runs,4708,5000,10,tables/S3.csv,unweighted mean of complete tester-run FR,,available
+reward_sign,MDPFuzz,88.276553106212432,available,Complete compatible tester runs,4405,4990,10,tables/S3.csv,unweighted mean of complete tester-run FR,,available
+reward_sign,CureFuzz,94.320000000000007,available,Complete compatible tester runs,4716,5000,10,tables/S3.csv,unweighted mean of complete tester-run FR,,available
+reward_sign,Indago,96.799999999999997,available,Complete compatible tester runs,4840,5000,10,tables/S3.csv,unweighted mean of complete tester-run FR,,available
+reward_sign,GMBT,96.820000000000007,available,Complete compatible tester runs,4841,5000,10,tables/S3.csv,unweighted mean of complete tester-run FR,,available
+reward_sign,STARLA,91.340000000000003,available,"Completed selector-v2 runs; saved summary/ordered fitness reconciliation, not fresh raw-trace replay.",4567,5000,10,tables/S3.csv,unweighted mean of complete tester-run FR,,available
+reward_sign,NR-RL,,unavailable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,OUT,outside_common_assay
+reward_sign,pi-Fuzz,,unavailable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,OUT,outside_common_assay
+reward_sign,SBF,,unavailable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,OUT,outside_common_assay
+reward_sign,MDPMorph,,unavailable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,OUT,outside_common_assay
+reward_sign,DLBT,,unavailable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,OUT,outside_common_assay
+reward_sign,AdaStop,,unavailable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,OUT,outside_common_assay
+reward_sign,CUSUM-RL,,not_applicable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,NE,no_allocated_or_recorded_jobs
+reward_sign,F-Oracle,,not_applicable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,NE,no_allocated_or_recorded_jobs
+reward_sign,AlphaTest,,not_applicable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,NE,no_allocated_or_recorded_jobs
+reward_sign,RLMutation,,not_applicable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,NE,no_allocated_or_recorded_jobs
+reward_sign,μPRL,,not_applicable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,NE,no_allocated_or_recorded_jobs
+reward_sign,FS,,unavailable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,OUT,outside_common_assay
+backup_player_sign,QD-Testing,87.660000000000011,available,Complete compatible tester runs,4383,5000,10,tables/S3.csv,unweighted mean of complete tester-run FR,,available
+backup_player_sign,MDPFuzz,80.841683366733477,available,Complete compatible tester runs,4034,4990,10,tables/S3.csv,unweighted mean of complete tester-run FR,,available
+backup_player_sign,CureFuzz,90.240000000000009,available,Complete compatible tester runs,4512,5000,10,tables/S3.csv,unweighted mean of complete tester-run FR,,available
+backup_player_sign,Indago,88.340000000000003,available,Complete compatible tester runs,4417,5000,10,tables/S3.csv,unweighted mean of complete tester-run FR,,available
+backup_player_sign,GMBT,95,available,Complete compatible tester runs,4750,5000,10,tables/S3.csv,unweighted mean of complete tester-run FR,,available
+backup_player_sign,STARLA,83.299999999999997,available,"Completed selector-v2 runs; saved summary/ordered fitness reconciliation, not fresh raw-trace replay.",4165,5000,10,tables/S3.csv,unweighted mean of complete tester-run FR,,available
+backup_player_sign,NR-RL,,unavailable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,OUT,outside_common_assay
+backup_player_sign,pi-Fuzz,,unavailable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,OUT,outside_common_assay
+backup_player_sign,SBF,,unavailable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,OUT,outside_common_assay
+backup_player_sign,MDPMorph,,unavailable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,OUT,outside_common_assay
+backup_player_sign,DLBT,,unavailable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,OUT,outside_common_assay
+backup_player_sign,AdaStop,,unavailable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,OUT,outside_common_assay
+backup_player_sign,CUSUM-RL,,not_applicable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,NE,no_allocated_or_recorded_jobs
+backup_player_sign,F-Oracle,,not_applicable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,NE,no_allocated_or_recorded_jobs
+backup_player_sign,AlphaTest,,not_applicable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,NE,no_allocated_or_recorded_jobs
+backup_player_sign,RLMutation,,not_applicable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,NE,no_allocated_or_recorded_jobs
+backup_player_sign,μPRL,,not_applicable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,NE,no_allocated_or_recorded_jobs
+backup_player_sign,FS,,unavailable,Native role/endpoint/population does not enter this common cohort,,,0,tables/S3.csv,unweighted mean of complete tester-run FR,OUT,outside_common_assay

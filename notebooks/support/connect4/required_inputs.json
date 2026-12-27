@@ -1,0 +1,82 @@
+{
+  "checkpoint": {
+    "source_path": "recovered_training/connect_results/2025-07-23--18-28-26/model.checkpoint.zip",
+    "bytes": 8869658,
+    "sha256": "e48f4b7f43cda6e3795612fcc139910134cd4aad2bb5b82b78e701e9c2349fba",
+    "status": "not_in_retrieved_storage_or_public_repository"
+  },
+  "starla_calibration": [
+    {
+      "condition": "backup_player_sign",
+      "manifest_available": "calibration_metadata/starla_calibration/backup_player_sign/manifest.json",
+      "manifest_sha256": "aa724b2d7c4e15d85ff64410414358abcda14c08aefbb5a934633e5e1c94dd91",
+      "required_plan": "starla_calibration/backup_player_sign/plan.json",
+      "plan_canonical_sha256": "965344e3b0d4cb53ac45abaadceae19eb32c17618f20b48afcfd61aeea1cb659",
+      "required_game_records": "starla_calibration/backup_player_sign/games/game_0000.json through game_0255.json",
+      "records": 256,
+      "records_canonical_sha256": "5045b78cdf0931d3ce46eeffad07efd9c5964bf1b9aff14843b05b4369d6df08",
+      "per_record_bytes_and_sha256": "calibration_metadata/starla_calibration/backup_player_sign/manifest.json records field",
+      "status": "plan_and_game_payloads_missing"
+    },
+    {
+      "condition": "clean",
+      "manifest_available": "calibration_metadata/starla_calibration/clean/manifest.json",
+      "manifest_sha256": "9e6f1ac19bed81d1b40c88947b1291b9993a07d3c5ae829ede2b604dd4215d42",
+      "required_plan": "starla_calibration/clean/plan.json",
+      "plan_canonical_sha256": "3f6dc3115a0bde1d3ea711c92e1c5e2b50838e7e443a9136fc37f05d5212bbad",
+      "required_game_records": "starla_calibration/clean/games/game_0000.json through game_0255.json",
+      "records": 256,
+      "records_canonical_sha256": "65dd11a9f93d7a8f66852ebd8d1511d7d3f9bf030f96ce8e915586a0de1f9685",
+      "per_record_bytes_and_sha256": "calibration_metadata/starla_calibration/clean/manifest.json records field",
+      "status": "plan_and_game_payloads_missing"
+    },
+    {
+      "condition": "dynamics_action_shift",
+      "manifest_available": "calibration_metadata/starla_calibration/dynamics_action_shift/manifest.json",
+      "manifest_sha256": "9f2d52a9e1cbc613957aa9296afd035332399aeca3859fef187f1e6ad38237b5",
+      "required_plan": "starla_calibration/dynamics_action_shift/plan.json",
+      "plan_canonical_sha256": "3d1ed56dd0efc65ab7ecdb35ee66c1b54980424b150701ab8941bf67e614d17a",
+      "required_game_records": "starla_calibration/dynamics_action_shift/games/game_0000.json through game_0255.json",
+      "records": 256,
+      "records_canonical_sha256": "315e9deb228f4c0cd7ca3021f57b334b617ad6ba38380667e26e2bc39d5f15db",
+      "per_record_bytes_and_sha256": "calibration_metadata/starla_calibration/dynamics_action_shift/manifest.json records field",
+      "status": "plan_and_game_payloads_missing"
+    },
+    {
+      "condition": "reward_sign",
+      "manifest_available": "calibration_metadata/starla_calibration/reward_sign/manifest.json",
+      "manifest_sha256": "7885f4cbe5771eefcc2ef89bc6949537e9fc9aa765ab122ca407094724999f95",
+      "required_plan": "starla_calibration/reward_sign/plan.json",
+      "plan_canonical_sha256": "1510ac425b5e7f0cfadc651280947490563f53a675e97afdba4dbc1892aec29f",
+      "required_game_records": "starla_calibration/reward_sign/games/game_0000.json through game_0255.json",
+      "records": 256,
+      "records_canonical_sha256": "ee34843093065ba681fae40f05bc5c3495c29f717a867481db0aef2ece4d73a5",
+      "per_record_bytes_and_sha256": "calibration_metadata/starla_calibration/reward_sign/manifest.json records field",
+      "status": "plan_and_game_payloads_missing"
+    },
+    {
+      "condition": "sham",
+      "manifest_available": "calibration_metadata/starla_calibration/sham/manifest.json",
+      "manifest_sha256": "ee5bc3a6f5c0157bc7729a43a6a71e733e6a9109336add1e3e8bafec28641f2b",
+      "required_plan": "starla_calibration/sham/plan.json",
+      "plan_canonical_sha256": "6ade0fa5939f93f2b2871c5aa3c24dbfe2a284c236a86f813bf0bacff44d0d5e",
+      "required_game_records": "starla_calibration/sham/games/game_0000.json through game_0255.json",
+      "records": 256,
+      "records_canonical_sha256": "1ace91efa6c972f8cf24ff7c99369846a432d0a801c481bbca7b5d1635133efb",
+      "per_record_bytes_and_sha256": "calibration_metadata/starla_calibration/sham/manifest.json records field",
+      "status": "plan_and_game_payloads_missing"
+    }
+  ],
+  "indago": {
+    "path": "/content/drive/MyDrive/mbrl-testing-revision/muzero_connect4/muzero_connect4_recovered64_20250723_182826_v1/native_prerequisites/native_preparation_de1564a0e6f8cb0c6d3e7bd38161072c55dd7c0708bc2b8dd86658ae33f1f7d9/indago_reference_corpus.jsonl",
+    "lineage": {
+      "consumer_subject_id": "subject_1085f2e350fe1b75cbf5ac4de6bf6516f91056b8bc04cbea2acc7d051a88a4ee",
+      "initialization_subject_id": "subject_1085f2e350fe1b75cbf5ac4de6bf6516f91056b8bc04cbea2acc7d051a88a4ee",
+      "learned_subject_id": "subject_124e27cec53a9090b5d08fec4dc320dea6791e1c7076dfc62c1c22256e196f07",
+      "training_instance_id": "training_461460ce647e583339dc16df4925f2f01cf5c81694a526eeb0239a1ab5b8edea"
+    },
+    "status": "corpus_and_complete_preparation_not_in_retrieved_exports",
+    "generation": "Original tools/prepare_native_prerequisites.py can produce a new fixed 256-update preparation; this is fresh learning and is not substituted for the recorded corpus."
+  },
+  "saved_analysis": "Available CSV evidence can be analysed without these experimental execution inputs."
+}

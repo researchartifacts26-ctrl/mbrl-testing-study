@@ -1,0 +1,5 @@
+condition,probe_unit,component_read,local_component_change,tested_action_sequence_change,new_observable_failure
+sham,fixed-panel start/seed pair,24/24,0/24,0/24,0/24
+dynamics_action_shift,fixed-panel start/seed pair,24/24,24/24,15/24,2/24
+reward_sign,fixed-panel start/seed pair,24/24,24/24,19/24,3/24
+backup_player_sign,fixed-panel start/seed pair,24/24,24/24,15/24,0/24

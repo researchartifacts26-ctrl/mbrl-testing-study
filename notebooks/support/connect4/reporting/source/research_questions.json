@@ -1,0 +1,109 @@
+{
+  "schema": "connect4_seven_rq_reporting_contract_v1",
+  "revision_date": "2026-11-21",
+  "question_wording_source": "User-supplied updated seven research questions",
+  "reporting_configuration": "muzero_connect_four",
+  "scope_statements": [
+    "All seven questions concern the implementations and procedures actually evaluated. They do not establish unchanged upstream equivalence.",
+    "This package supplies the MuZero-Connect Four contribution. Cross-configuration synthesis requires separately verified evidence from the other selected agent-task configurations.",
+    "The seven questions do not add a model-free RL comparison, new framework adaptations, policy executions or experiments.",
+    "Connect Four retains the evaluated GMBT score-function correction variant, not Taxi's detached-guidance implementation. Active logged gradients do not establish upstream-artifact equivalence or published-method performance.",
+    "MDPMorph is restricted to the evaluated MR4/MR5 same-start, same-seed repeatability subset. The omitted relations are not silently classified as inapplicable, and repeatability does not establish task correctness.",
+    "Later verified results and reporting amendments must retain their own provenance. Superseded observations and earlier statistical families must not be silently merged with replacement observations.",
+    "The seven RQs are an updated reporting structure, not a claim of prospective preregistration. Their wording does not change the recorded execution protocol."
+  ],
+  "status_rules": {
+    "zero": "A measured zero requires an applicable endpoint, an evaluable unit and a stated valid denominator.",
+    "unavailable": "The quantity cannot be obtained from the available evidence or lacks a required measurement.",
+    "not_applicable": "The quantity does not apply to the declared method, role, endpoint or cohort.",
+    "inconclusive": "The attempted procedure did not yield a conclusive decision under its stated prerequisites.",
+    "unverified": "A recorded claim or value has not been independently established at the required verification level.",
+    "invalid": "The recorded quantity fails an identified eligibility or validity condition and is not used for the affected inference."
+  },
+  "questions": [
+    {
+      "id": "RQ1",
+      "title": "Failure exposure",
+      "question": "How effective are existing RL testing frameworks at exposing observable failures in MBRL agents?",
+      "evidence": ["F1", "S3", "S5", "S6", "S7"],
+      "interpretation_boundaries": [
+        "Report common-task failures separately from framework-native alarms. An alarm is not automatically a correctly detected fault.",
+        "Common-task results use complete eligible policy games; derived-learning, reference-policy and other native roles retain their own units.",
+        "The compatible common-endpoint cohort is not an eighteen-way ranking. A missing common measure is not evidence that a framework executed no tests or observed no native outcome.",
+        "A Connect Four loss is an observable task outcome, not by itself proof of an implementation defect."
+      ]
+    },
+    {
+      "id": "RQ2",
+      "title": "Failure-discovery efficiency",
+      "question": "How efficiently do the frameworks expose failures in terms of executed test cases and, where comparable, elapsed time?",
+      "evidence": ["S13", "S16", "SF2"],
+      "interpretation_boundaries": [
+        "RQ2 concerns failure discovery as testing progresses; RQ4 concerns computational costs, including recorded setup, generation, execution and analysis costs.",
+        "Use actual charged execution indices and eligible recorded clocks, not the allocated cap as a fabricated observed denominator.",
+        "Applicable no-failure runs are right-censored; an inapplicable endpoint or missing clock is unavailable, not a censored failure at the budget boundary.",
+        "Fixed prefixes of one committed execution stream are not independent repetitions. Elapsed-time comparisons require compatible recorded timing scopes and hardware."
+      ]
+    },
+    {
+      "id": "RQ3",
+      "title": "Variation across configurations",
+      "question": "How do framework effectiveness and efficiency vary across the selected MBRL agent–task configurations?",
+      "evidence": ["T1", "T2", "T3", "S21", "S23"],
+      "interpretation_boundaries": [
+        "Compare the tested agent-task configurations. Do not attribute differences solely to the MBRL algorithm.",
+        "This is one configuration contribution; it does not independently answer the cross-configuration question.",
+        "Align endpoint, cohort, budget unit, repetition unit and timing eligibility before combining configuration panels. Taxi settings and results are not copied into Connect Four."
+      ]
+    },
+    {
+      "id": "RQ4",
+      "title": "Computational cost",
+      "question": "What are the computational costs of applying existing RL testing frameworks to MBRL agents?",
+      "evidence": ["S14", "S15", "SF3", "S21"],
+      "interpretation_boundaries": [
+        "Report recorded setup, generation, execution and analysis scopes with coverage, native-learning and shared-asset accounting where available.",
+        "Exclusive component sums, parent invocation times and parallel or nested scopes must not be added twice or treated as calendar makespan.",
+        "Missing intervals, historical training and unobserved tails remain unavailable; they are not zero cost.",
+        "Timing completeness is not proof of equal hardware or operating conditions and cannot support an uncontrolled speed ranking."
+      ]
+    },
+    {
+      "id": "RQ5",
+      "title": "Stability",
+      "question": "How stable are the testing results across repeated trials?",
+      "evidence": ["S2", "S3", "S11", "S12", "S13"],
+      "interpretation_boundaries": [
+        "Report per-run variation, sample standard deviations, support sizes and recorded uncertainty availability; do not use significance-test rejection counts as a stability measure.",
+        "Repeated tester runs conditional on one frozen subject and shared assets do not become independent trained-agent replications.",
+        "A missing or degenerate interval is not zero uncertainty. Non-rejection does not establish equivalence or general absence of variation.",
+        "Do not pool superseded STARLA initialization trials and corrected selector trials as repeated observations of one unchanged procedure."
+      ]
+    },
+    {
+      "id": "RQ6",
+      "title": "Failure diversity",
+      "question": "Which types of observable failures do the frameworks expose, and how does failure diversity vary across frameworks?",
+      "evidence": ["S17", "SF1", "SF4"],
+      "interpretation_boundaries": [
+        "Measure observable failure types, not the number of distinct underlying defects.",
+        "Loss, illegal action and trace-derived symptom labels have stated definitions and can overlap; their counts need not sum to the number of failing games.",
+        "Failure rate, number of observed labels, exact distinct failing cases and behavioral-group coverage are different quantities.",
+        "A high failure rate or a novelty score alone does not establish high failure diversity. Native-only roles are not silently pooled with the common full-game cohort."
+      ]
+    },
+    {
+      "id": "RQ7",
+      "title": "MBRL-specific faults",
+      "question": "To what extent do the frameworks expose the observable consequences of selected injected MBRL-specific faults?",
+      "evidence": ["T4", "F2", "F3", "S4", "S5", "S6", "S7"],
+      "interpretation_boundaries": [
+        "Verify fault activation and component-level effects before interpreting the absence of an alarm or behavioral failure.",
+        "Distinguish injection identity, component exercise, local component effect, changed tested actions and newly failing games. These scopes are not a universal strict detection funnel.",
+        "Matched behavioral exposure means a faulty execution fails while its matched clean counterpart passes. It is not automatically native-alarm recall.",
+        "A zero in the fixed held-out panel does not prove the fault has no effect under framework-specific interventions. An injected fault is not automatically a positive case for every native target.",
+        "Raw-pair and reusable-asset provenance limits remain explicit even where saved outcomes and reporting calculations reconcile."
+      ]
+    }
+  ]
+}

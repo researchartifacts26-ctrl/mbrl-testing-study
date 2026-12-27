@@ -1,0 +1,12 @@
+{
+  "reference_document": "EMSE_Online_Resource_2_S85_verified.tex",
+  "reference_document_sha256": "3eb0761b8372cd4346f818f94c2c2dce377d87fc43230a070cfe653e78a17e65",
+  "reference_table": "tab:variation",
+  "reference_sha256": "c5129a0818ff25e62513f48ac5f02192b922f268afaa52fd6716e38a04d564bc",
+  "reference_status": "Final author-provided Online Resource 2, Table R55, page 29. Reference values are used only for comparison.",
+  "analysis_scope": "Observed minimum and maximum of clean common mean task failure rates across six non-Taxi configurations; descriptive only. FrozenLake GMBT is retained as descriptive.",
+  "inference": "No new confidence intervals, hypothesis tests, pooled episode proportions or cross-configuration causal claims.",
+  "lunarlander_scope": "All ten observed clean fixed-subject runs and their actual eligible denominators. Complete-run inferential and head-complete sensitivity cohorts remain separate original outputs.",
+  "source_document": "supplementary/Online_Resource_2_Detailed_Results.pdf",
+  "source_document_sha256": "dc204dd90eb5c032b076b3a92e7ba20a134a3c225f1e2cc76609e0c545c386bd"
+}

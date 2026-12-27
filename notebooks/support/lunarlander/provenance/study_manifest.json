@@ -1,0 +1,710 @@
+{
+  "protocol": "neural_reuse_v3",
+  "scientific_config": {
+    "analysis": {
+      "alpha": 0.05,
+      "bootstrap_resamples": 2000,
+      "minimum_valid_runs": 2,
+      "paired_comparisons": false,
+      "require_ten_for_final": true
+    },
+    "base_seed": 20261112,
+    "conditions": [
+      "clean",
+      "sham",
+      "dynamics_latent_scale",
+      "reward_sign",
+      "value_sign",
+      "planner_discount_zero"
+    ],
+    "cpu_threads": 1,
+    "episode_budget": 500,
+    "framework_settings": {},
+    "frameworks": [
+      "AdaStop",
+      "F-Oracle",
+      "CUSUM-RL",
+      "DLBT",
+      "QD-Testing",
+      "STARLA",
+      "Indago",
+      "AlphaTest",
+      "NR-RL",
+      "SBF",
+      "MDPFuzz",
+      "pi-Fuzz",
+      "GMBT",
+      "CureFuzz",
+      "RLMutation",
+      "FS",
+      "MDPMorph",
+      "μPRL"
+    ],
+    "horizon": 1000,
+    "native": {
+      "batch_size": 16,
+      "checkpoint_every_updates": 10,
+      "episodes_per_job": 10,
+      "first_block": 1,
+      "learning_scope": "continuation_window",
+      "native_budget_requires_profile_review": true,
+      "td_steps": 10,
+      "training_blocks": 10,
+      "unroll_steps": 5,
+      "updates_per_job": 100
+    },
+    "oracle": {
+      "common_failure": "crash_or_out_of_bounds",
+      "horizon_is_failure": false,
+      "legacy_reward_unit": "Game.step reward; scale verified at preflight",
+      "legacy_threshold": 50.0,
+      "low_return_is_separate_diagnostic": true,
+      "version": "lunar_terminal_v1"
+    },
+    "prefixes": [
+      300,
+      500
+    ],
+    "protocol": "neural_reuse_v3",
+    "source_relative": "muzero/lunalander",
+    "study_id": "muzero_lunarlander_reconstructed_0825bd_v1",
+    "subject": {
+      "checkpoint_sha256": "e35caa344e5128ff087e7c4c65e6a202a4f9a3f5f57ddc24aa3f9f55a027e3db",
+      "effective_config": {
+        "action_space": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "discount": 0.999,
+        "encoding_size": 10,
+        "fc_dynamics_layers": [
+          64
+        ],
+        "fc_policy_layers": [
+          64
+        ],
+        "fc_representation_layers": [],
+        "fc_reward_layers": [
+          64
+        ],
+        "fc_value_layers": [
+          64
+        ],
+        "network": "fullyconnected",
+        "num_simulations": 50,
+        "observation_shape": [
+          1,
+          1,
+          8
+        ],
+        "pb_c_base": 19652,
+        "pb_c_init": 1.25,
+        "players": [
+          0
+        ],
+        "root_dirichlet_alpha": 0.25,
+        "root_exploration_fraction": 0.25,
+        "stacked_observations": 0,
+        "support_size": 10
+      },
+      "environment_manifest": {
+        "action_mapping": [
+          "noop",
+          "left_orientation_engine",
+          "main_engine",
+          "right_orientation_engine"
+        ],
+        "box2d_version": "2.3.10",
+        "game_source_sha256": "5ce3a640afef27922a969ead1254807595a1765abd1034b973fa76ad0896807c",
+        "gym_version": "0.23.1",
+        "outer_wrappers": [
+          "DeterministicLunarLander"
+        ],
+        "raw_class": "DeterministicLunarLander",
+        "raw_observation_shape": [
+          8
+        ],
+        "reward_scale": 0.3333333333333333,
+        "wind_enabled": false
+      },
+      "reconstruction_rationale": "Prospective evaluation of the existing saved MuZero checkpoint, requiring a match to the recorded public-artifact SHA-256, using the pinned bundled source, configuration and environment candidate. The original historical source/configuration/environment remain unverified. Results use this separate reconstruction identity.",
+      "source_commit": "0825bd544fc172a2e2dcc96d43711123222c4a2f",
+      "subject_identity_mode": "reconstructed_declared"
+    },
+    "task": "muzero_lunarlander",
+    "tester_repetitions": 10,
+    "validation": {
+      "matched_clean_for_all_fault_episodes": true,
+      "max_extra_executions_per_unit": 500,
+      "seed_namespace": "paired_counterfactual"
+    }
+  },
+  "source": {
+    "files": {
+      "src/lunar_revision/__init__.py": "0dd366b38cd4afdb2754fdd45a3200d1162db8bcf2b31bf97109ccd462acc95c",
+      "src/lunar_revision/analysis.py": "b976e2507cbad26abc984f4ea20e1e990183b1990758ede34ae2500cbec59013",
+      "src/lunar_revision/campaign.py": "1a368c0c3c52583c7151ba65840904f720ad2f1f3cfcfa822dd72f763fccfd95",
+      "src/lunar_revision/config.py": "7dc4552a8d71291789d16bdd0486c6644b1baf7836f4ca86fe0ee6f7cea71eca",
+      "src/lunar_revision/context.py": "adfb4cec529a76145f40f383bd3d4670d7d7b1e120ad17d5608392f0306a4b52",
+      "src/lunar_revision/environment.py": "b14e7529e0b7d64ee018cc26a640a764d00b2451db055800c9f36119a4bd1ba0",
+      "src/lunar_revision/io.py": "650ba13334ba1fa07fe1a9137b1190cfb783119dad26fa4b09a183986472f235",
+      "src/lunar_revision/native_frameworks.py": "e935c244f17a27fcb9114ddaee0009bc8236985d209608794a0b0efc031f2b8e",
+      "src/lunar_revision/native_learning.py": "397bb974cbc267b51ce332aa8b2f34d9d0335a92bed996866b8ce10db2a898ca",
+      "src/lunar_revision/native_statistics.py": "3d8ea26c8ee893c74f430e18f2a0abb903fd4a4dfc1d6470df759b4564728823",
+      "src/lunar_revision/persistence.py": "191f903a09cafa21b7af4cfe1be419697784c791186ecbef554f26af57503af9",
+      "src/lunar_revision/progress.py": "43cd82ebfa6719c4c2b9f40611f46c4bc8718980c5facb5ae9673d98f9da0d42",
+      "src/lunar_revision/provenance.py": "bd47a86b6d8d1e5e18d2114449c6481a5283ac827b56cb5abf3284874af1017a",
+      "src/lunar_revision/search_frameworks.py": "88941906124adb989f3d7a60220c302e3555838d3716a6c2b8354778698f6daa",
+      "src/lunar_revision/search_support.py": "34504314f342d96a3fc59406fa0d25e7d00f54226088f969c64c3458ca22c62d",
+      "src/lunar_revision/subject.py": "39d5b22dd7d9061788d697a9a3267778255f2d8e9127e9d9d8a4edb073c043f5",
+      "src/lunar_revision/visual_style.py": "9db9f8aadba1c94475e486280f974c221285f37ae94b09dd301fe147b7a338d0",
+      "vendor/muzero_general_0825bd/SOURCE_MANIFEST.json": "489b4a9b47149d2f0b3e1f926159119b48931df05d6da71e068f8ff000773c9d",
+      "vendor/muzero_general_0825bd/games/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "vendor/muzero_general_0825bd/games/abstract_game.py": "b33830eacf6b6e91646e6b72d9ba79abc2daaf58f61e18fae849ef7e380456bd",
+      "vendor/muzero_general_0825bd/games/lunarlander.py": "5ce3a640afef27922a969ead1254807595a1765abd1034b973fa76ad0896807c",
+      "vendor/muzero_general_0825bd/models.py": "649188948d72b9b0a83016cc3048992cfd614482a53f0737619e0bfbaed2d0d4",
+      "vendor/muzero_general_0825bd/self_play.py": "7b8779c94cba140ebcbc9101f1ad45ae9249842f0d540e43153c42abd6750c3b"
+    },
+    "source_id": "88e8e479f53a4cc19ea9cc7d75390ffbba9e9a9027632ea5c825d4cab741aa37"
+  },
+  "study_fingerprint": "0d08f21e541a70e8942633790ec92ee87bd4b046c513e68ccb12114d88f03358",
+  "study_id": "muzero_lunarlander_reconstructed_0825bd_v1",
+  "subject": {
+    "actual_environment_validation": "verified_reset_and_one_step",
+    "checkpoint": {
+      "matches_observed_public_inventory": true,
+      "reused": false,
+      "serialization": {
+        "bytes": 100079,
+        "filename": "model.checkpoint",
+        "format": "torch_zip",
+        "members": 78
+      },
+      "source_sha256": "e35caa344e5128ff087e7c4c65e6a202a4f9a3f5f57ddc24aa3f9f55a027e3db",
+      "source_signature": {
+        "bytes": 100079,
+        "mtime_ns": 1770419487000000000,
+        "path": "/content/drive/.shortcut-targets-by-id/1Jj8D9JYDEDDZmhm_-zF2UgkVyRgr_9mz/mbrl-testing-frameworks-empirical-study/agents/muzero/lunalander/model.checkpoint"
+      },
+      "staged_path": "/content/mbrl_testing_revision/muzero_lunarlander/parallel/session_20261112T011322Z_93e272ea/parent/restored/artifacts/checkpoint_e35caa344e5128ff087e.checkpoint",
+      "staged_sha256": "e35caa344e5128ff087e7c4c65e6a202a4f9a3f5f57ddc24aa3f9f55a027e3db"
+    },
+    "checkpoint_keys": [
+      "episode_length",
+      "lr",
+      "mean_value",
+      "muzero_reward",
+      "num_played_games",
+      "num_played_steps",
+      "num_reanalysed_games",
+      "opponent_reward",
+      "optimizer_state",
+      "policy_loss",
+      "reward_loss",
+      "terminate",
+      "total_loss",
+      "total_reward",
+      "training_step",
+      "value_loss",
+      "weights"
+    ],
+    "cold_load_seconds": 0.5477961900000139,
+    "controller": {
+      "config": {
+        "action_space": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "blocks": 2,
+        "channels": 16,
+        "discount": 0.999,
+        "downsample": false,
+        "encoding_size": 10,
+        "fc_dynamics_layers": [
+          64
+        ],
+        "fc_policy_layers": [
+          64
+        ],
+        "fc_representation_layers": [],
+        "fc_reward_layers": [
+          64
+        ],
+        "fc_value_layers": [
+          64
+        ],
+        "network": "fullyconnected",
+        "num_simulations": 50,
+        "observation_shape": [
+          1,
+          1,
+          8
+        ],
+        "pb_c_base": 19652,
+        "pb_c_init": 1.25,
+        "players": [
+          0
+        ],
+        "reduced_channels_policy": 16,
+        "reduced_channels_reward": 16,
+        "reduced_channels_value": 16,
+        "resnet_fc_policy_layers": [],
+        "resnet_fc_reward_layers": [],
+        "resnet_fc_value_layers": [],
+        "root_dirichlet_alpha": 0.25,
+        "root_exploration_fraction": 0.25,
+        "stacked_observations": 0,
+        "support_size": 10
+      },
+      "harness_horizon": 1000,
+      "policy_rng": "isolated_MT19937_explicit_episode_seed",
+      "root_exploration_noise": false,
+      "selection_temperature": 0.0,
+      "source_id": "3441c9468e206c6f0abff269951fbb7dc522b00ef69e9de080a46fb6f98ea0c6"
+    },
+    "controller_id": "d82ff083d05241bc11320bf050117f940f9dd39f4739e59dbb84c46960d35bee",
+    "device": "cpu",
+    "device_placement": {
+      "checkpoint_keys_preserved": true,
+      "policy": "single_device_direct_dataparallel",
+      "retained_wrapper_count": 5,
+      "scope": "Engineering execution metadata, not recovered historical training configuration"
+    },
+    "environment_preflight": {
+      "case_seed": 972001,
+      "development_physical_steps": 1,
+      "environment_manifest": {
+        "action_mapping": [
+          "noop",
+          "left_orientation_engine",
+          "main_engine",
+          "right_orientation_engine"
+        ],
+        "box2d_version": "2.3.10",
+        "game_class": "Game",
+        "game_source_sha256": "5ce3a640afef27922a969ead1254807595a1765abd1034b973fa76ad0896807c",
+        "gym_version": "0.23.1",
+        "horizon_owner": "experiment_harness",
+        "numpy_version": "2.4.6",
+        "observation_fields": [
+          "x",
+          "y",
+          "vx",
+          "vy",
+          "angle",
+          "angular_velocity",
+          "left_leg_contact",
+          "right_leg_contact"
+        ],
+        "outer_wrappers": [
+          "DeterministicLunarLander"
+        ],
+        "raw_class": "DeterministicLunarLander",
+        "raw_observation_shape": [
+          8
+        ],
+        "reward_scale": 0.3333333333333333,
+        "source_environment": "recovered_Game_wrapper",
+        "spec_id": null,
+        "turbulence_power": null,
+        "wind_enabled": false,
+        "wind_power": null
+      },
+      "probe": {
+        "action": 0,
+        "done": false,
+        "observation": [
+          [
+            [
+              -0.00842275656759739,
+              1.41237211227417,
+              -0.4259878695011139,
+              0.019409891217947006,
+              0.009661076590418816,
+              0.09550078213214874,
+              0.0,
+              0.0
+            ]
+          ]
+        ],
+        "physical": {
+          "game_over": false,
+          "gravity": [
+            0.0,
+            -10.0
+          ],
+          "helipad": [
+            8.0,
+            12.0,
+            3.3333333333333335
+          ],
+          "lander": {
+            "angle": 0.009661076590418816,
+            "angular_velocity": 0.23875196278095245,
+            "awake": true,
+            "ground_contact": false,
+            "position": [
+              9.915772438049316,
+              13.34914779663086
+            ],
+            "velocity": [
+              -2.129939317703247,
+              0.1455741822719574
+            ]
+          },
+          "legs": [
+            {
+              "angle": 0.49703630805015564,
+              "angular_velocity": -0.05893011763691902,
+              "awake": true,
+              "ground_contact": false,
+              "position": [
+                10.78786563873291,
+                13.139629364013672
+              ],
+              "velocity": [
+                -2.1180386543273926,
+                0.09428529441356659
+              ]
+            },
+            {
+              "angle": -0.47511741518974304,
+              "angular_velocity": 0.5349751710891724,
+              "awake": true,
+              "ground_contact": false,
+              "position": [
+                9.048480987548828,
+                13.120566368103027
+              ],
+              "velocity": [
+                -1.988438606262207,
+                -0.319569855928421
+              ]
+            }
+          ],
+          "previous_shaping": -184.84881951375914,
+          "restorable_full_physics_state": false
+        },
+        "raw_reward": -0.27199701068627746,
+        "wrapped_reward": -0.09066567022875915
+      },
+      "production_repetition": false,
+      "reset_evidence": {
+        "case": {
+          "intervention": {},
+          "parameters": {},
+          "seed": 972001
+        },
+        "episode_boundary_only": true,
+        "initial_force": [
+          {
+            "applied": -527.560630786739,
+            "axis": "initial_force_x",
+            "overridden": false,
+            "source_draw": -527.560630786739
+          },
+          {
+            "applied": 133.43586235942576,
+            "axis": "initial_force_y",
+            "overridden": false,
+            "source_draw": 133.43586235942576
+          }
+        ],
+        "observation": [
+          [
+            [
+              -0.004211139865219593,
+              1.4119348526000977,
+              -0.42656415700912476,
+              0.045089107006788254,
+              0.0048865070566535,
+              0.09662322700023651,
+              0.0,
+              0.0
+            ]
+          ]
+        ],
+        "physical": {
+          "game_over": false,
+          "gravity": [
+            0.0,
+            -10.0
+          ],
+          "helipad": [
+            8.0,
+            12.0,
+            3.3333333333333335
+          ],
+          "lander": {
+            "angle": 0.0048865070566535,
+            "angular_velocity": 0.24155806005001068,
+            "awake": true,
+            "ground_contact": false,
+            "position": [
+              9.95788860321045,
+              13.346232414245605
+            ],
+            "velocity": [
+              -2.1328208446502686,
+              0.33816829323768616
+            ]
+          },
+          "legs": [
+            {
+              "angle": 0.498215913772583,
+              "angular_velocity": 0.24155831336975098,
+              "awake": true,
+              "ground_contact": false,
+              "position": [
+                10.830228805541992,
+                13.13774299621582
+              ],
+              "velocity": [
+                -1.9555470943450928,
+                0.4917619824409485
+              ]
+            },
+            {
+              "angle": -0.48581650853157043,
+              "angular_velocity": 0.24155130982398987,
+              "awake": true,
+              "ground_contact": false,
+              "position": [
+                9.088196754455566,
+                13.126943588256836
+              ],
+              "velocity": [
+                -1.9555469751358032,
+                0.18457446992397308
+              ]
+            }
+          ],
+          "previous_shaping": -184.57682250307286,
+          "restorable_full_physics_state": false
+        },
+        "reset_id": "d3948d3d936367fef21a555856a27faa51bebcc1f726eaebf4fe295411f8582b",
+        "rng_after": {
+          "kind": "PCG64",
+          "state": {
+            "bit_generator": "PCG64",
+            "has_uint32": 0,
+            "state": {
+              "inc": 101616800699507608053952111989005255171,
+              "state": 314612173006226915561970755350065046281
+            },
+            "uinteger": 0
+          }
+        },
+        "rng_before": {
+          "kind": "PCG64",
+          "state": {
+            "bit_generator": "PCG64",
+            "has_uint32": 0,
+            "state": {
+              "inc": 101616800699507608053952111989005255171,
+              "state": 174721403700133153825796464081385753423
+            },
+            "uinteger": 0
+          }
+        }
+      },
+      "semantic_limit": "runtime identity and reset/step API, not a reconstruction of missing historical version evidence",
+      "status": "verified_reset_and_one_step"
+    },
+    "full_effective_config": {
+      "PER": true,
+      "PER_alpha": 0.5,
+      "action_space": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "batch_size": 64,
+      "blocks": 2,
+      "channels": 16,
+      "checkpoint_interval": 10,
+      "discount": 0.999,
+      "downsample": false,
+      "encoding_size": 10,
+      "fc_dynamics_layers": [
+        64
+      ],
+      "fc_policy_layers": [
+        64
+      ],
+      "fc_representation_layers": [],
+      "fc_reward_layers": [
+        64
+      ],
+      "fc_value_layers": [
+        64
+      ],
+      "lr_decay_rate": 1,
+      "lr_decay_steps": 1000,
+      "lr_init": 0.005,
+      "max_moves": 700,
+      "max_num_gpus": null,
+      "momentum": 0.9,
+      "muzero_player": 0,
+      "network": "fullyconnected",
+      "num_simulations": 50,
+      "num_unroll_steps": 10,
+      "num_workers": 1,
+      "observation_shape": [
+        1,
+        1,
+        8
+      ],
+      "opponent": null,
+      "optimizer": "Adam",
+      "pb_c_base": 19652,
+      "pb_c_init": 1.25,
+      "players": [
+        0
+      ],
+      "ratio": null,
+      "reanalyse_on_gpu": false,
+      "reduced_channels_policy": 16,
+      "reduced_channels_reward": 16,
+      "reduced_channels_value": 16,
+      "replay_buffer_size": 2000,
+      "resnet_fc_policy_layers": [],
+      "resnet_fc_reward_layers": [],
+      "resnet_fc_value_layers": [],
+      "root_dirichlet_alpha": 0.25,
+      "root_exploration_fraction": 0.25,
+      "save_model": true,
+      "seed": 0,
+      "self_play_delay": 0,
+      "selfplay_on_gpu": false,
+      "stacked_observations": 0,
+      "support_size": 10,
+      "td_steps": 30,
+      "temperature_threshold": null,
+      "train_on_gpu": true,
+      "training_delay": 0,
+      "training_steps": 200000,
+      "use_last_model_value": true,
+      "value_loss_weight": 1,
+      "weight_decay": 0.0001
+    },
+    "historical_verified": false,
+    "identity": {
+      "checkpoint_sha256": "e35caa344e5128ff087e7c4c65e6a202a4f9a3f5f57ddc24aa3f9f55a027e3db",
+      "config": {
+        "action_space": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "blocks": 2,
+        "channels": 16,
+        "discount": 0.999,
+        "downsample": false,
+        "encoding_size": 10,
+        "fc_dynamics_layers": [
+          64
+        ],
+        "fc_policy_layers": [
+          64
+        ],
+        "fc_representation_layers": [],
+        "fc_reward_layers": [
+          64
+        ],
+        "fc_value_layers": [
+          64
+        ],
+        "network": "fullyconnected",
+        "num_simulations": 50,
+        "observation_shape": [
+          1,
+          1,
+          8
+        ],
+        "pb_c_base": 19652,
+        "pb_c_init": 1.25,
+        "players": [
+          0
+        ],
+        "reduced_channels_policy": 16,
+        "reduced_channels_reward": 16,
+        "reduced_channels_value": 16,
+        "resnet_fc_policy_layers": [],
+        "resnet_fc_reward_layers": [],
+        "resnet_fc_value_layers": [],
+        "root_dirichlet_alpha": 0.25,
+        "root_exploration_fraction": 0.25,
+        "stacked_observations": 0,
+        "support_size": 10
+      },
+      "environment": {
+        "action_mapping": [
+          "noop",
+          "left_orientation_engine",
+          "main_engine",
+          "right_orientation_engine"
+        ],
+        "box2d_version": "2.3.10",
+        "game_class": "Game",
+        "game_source_sha256": "5ce3a640afef27922a969ead1254807595a1765abd1034b973fa76ad0896807c",
+        "gym_version": "0.23.1",
+        "horizon_owner": "experiment_harness",
+        "numpy_version": "2.4.6",
+        "observation_fields": [
+          "x",
+          "y",
+          "vx",
+          "vy",
+          "angle",
+          "angular_velocity",
+          "left_leg_contact",
+          "right_leg_contact"
+        ],
+        "outer_wrappers": [
+          "DeterministicLunarLander"
+        ],
+        "raw_class": "DeterministicLunarLander",
+        "raw_observation_shape": [
+          8
+        ],
+        "reward_scale": 0.3333333333333333,
+        "source_environment": "recovered_Game_wrapper",
+        "spec_id": null,
+        "turbulence_power": null,
+        "wind_enabled": false,
+        "wind_power": null
+      },
+      "identity_mode": "reconstructed_declared",
+      "source_id": "3441c9468e206c6f0abff269951fbb7dc522b00ef69e9de080a46fb6f98ea0c6"
+    },
+    "inference_only_load": true,
+    "optimizer_or_replay_required_for_inference": false,
+    "precision": "float32",
+    "reconstruction_rationale": "Prospective evaluation of the existing saved MuZero checkpoint, requiring a match to the recorded public-artifact SHA-256, using the pinned bundled source, configuration and environment candidate. The original historical source/configuration/environment remain unverified. Results use this separate reconstruction identity.",
+    "source": {
+      "commit": "0825bd544fc172a2e2dcc96d43711123222c4a2f",
+      "files": {
+        "games/abstract_game.py": "b33830eacf6b6e91646e6b72d9ba79abc2daaf58f61e18fae849ef7e380456bd",
+        "games/lunarlander.py": "5ce3a640afef27922a969ead1254807595a1765abd1034b973fa76ad0896807c",
+        "models.py": "649188948d72b9b0a83016cc3048992cfd614482a53f0737619e0bfbaed2d0d4",
+        "self_play.py": "7b8779c94cba140ebcbc9101f1ad45ae9249842f0d540e43153c42abd6750c3b"
+      },
+      "path": "/content/mbrl_testing_revision/packages/d8144a8064f89023/MuZero_LunarLander_Complete/vendor/muzero_general_0825bd",
+      "reconstruction_candidate": true,
+      "source_id": "3441c9468e206c6f0abff269951fbb7dc522b00ef69e9de080a46fb6f98ea0c6"
+    },
+    "subject_id": "muzero_lunarlander_2a58726bd07b30d05b1d",
+    "torch_version": "2.14.1+cu130",
+    "training_step_if_saved": 799999,
+    "weights_strictly_loaded": true
+  },
+  "subject_id": "muzero_lunarlander_2a58726bd07b30d05b1d",
+  "task": "muzero_lunarlander"
+}

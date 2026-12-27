@@ -1,0 +1,22 @@
+{
+  "review_date": "2026-12-24",
+  "status": "reporting_profile_verified",
+  "runtime": {
+    "python": "3.12.16",
+    "packages": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scipy": "1.17.0",
+      "matplotlib": "3.10.8",
+      "reportlab": "4.4.10",
+      "Pillow": "13.0.0",
+      "pyparsing": "3.3.2",
+      "fonttools": "4.61.1",
+      "contourpy": "1.3.3",
+      "kiwisolver": "1.4.9",
+      "pypdf": "6.21.4"
+    }
+  },
+  "requirements_sha256": "6d243ed51714c31c4b0b2b50ac94beb3b7fa7f8710e6bd910a811ab0da2fe470",
+  "scope": "Exact pinned analysis versions checked by the delivered runner; no RL training or evaluation was invoked."
+}

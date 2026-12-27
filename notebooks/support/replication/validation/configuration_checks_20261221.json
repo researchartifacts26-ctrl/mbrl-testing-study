@@ -1,0 +1,566 @@
+{
+  "schema": "configuration_source_and_bounded_checks_v1",
+  "review_date": "2026-12-21",
+  "scope": "Consolidation of existing authoritative preparation and saved-analysis receipts. No new experiments, training, statistical runs or record replays were performed to create this summary.",
+  "count_semantics": "Counts refer to the labelled checks; overlapping source/release/suite counts are not additive. Bounded checks do not certify full campaigns, GPU equivalence or historical timing.",
+  "evidence_receipt_note": "Receipt names and SHA-256 values identify the existing preparation records from which these fields were copied. Package paths are separately identified and repository-root-relative.",
+  "public_repository_reference": {
+    "url": "https://github.com/researchartifacts26-ctrl/mbrl-testing-study",
+    "commit": "2dd72d9f841dec46299aaf9c41742ce9e2aa35b4",
+    "asset_history_search": {
+      "advertised_remote_refs": [
+        {
+          "ref": "refs/heads/master",
+          "commit": "2dd72d9f841dec46299aaf9c41742ce9e2aa35b4"
+        }
+      ],
+      "reachable_commits": 11,
+      "older_connect4_asset_objects_different_from_current_tree": [],
+      "exact_named_checkpoint_or_cache_path_occurrences": [],
+      "candidate_blobs_fetched": 0,
+      "head_unchanged": true,
+      "conclusion": "The advertised public master history contains no recorded 64-channel Connect4 checkpoint or Crafter acting-cache assets. Every historical agents/muzero/connect4 asset uses the same blob identity as the previously audited current tree; the Crafter-named historical agent paths are notebooks, not checkpoint/cache payloads.",
+      "limit": "Covers the one publicly advertised branch and its complete 11-commit history at retrieval time. Unadvertised/deleted remote objects and external linked storage are outside this Git inventory.",
+      "receipt_sha256": "593aa0925c84634e5f3e19f6247843e46e87fc74c7238fefe04b881d030f1d6a"
+    }
+  },
+  "configurations": [
+    {
+      "configuration": "Taxi",
+      "source_integrity": {
+        "executed_source_files_byte_equal": 32,
+        "recorded_correction_modules_byte_equal": 9,
+        "source_manifest_notebook_and_configuration_equal": true
+      },
+      "bounded_checks": {
+        "source_and_checkpoint_checks": "passed",
+        "environment_smoke": "passed",
+        "prepare_and_execution_wrapper_checks": "passed",
+        "framework_imports_and_defaults": "passed",
+        "scientific_episodes_or_training_executed": false,
+        "finite_test_count": "No numeric fixture total is asserted by this summary."
+      },
+      "validation_runtime": {
+        "python": "3.12.16",
+        "torch": "2.7.1+cpu",
+        "scope": "Local CPU source/import/preparation checks; not historical wall-time or full campaign reproduction."
+      },
+      "saved_analysis": {
+        "status": "match",
+        "publication_table_csvs": 28,
+        "figure_data_csvs": 8,
+        "rendered_files": 12,
+        "data_and_definitions_match": true,
+        "rendered_files_match": true,
+        "statistics": "Original statistical recalculation and a fresh unchanged statistical audit over retained CSV inputs."
+      },
+      "execution_and_raw_evidence_limits": [
+        "Public Q table matches the recorded subject.",
+        "Four original raw event indexes and the omitted cost_components.csv component-cost ledger are unavailable. Aggregate cost calculations and statistics remain reproducible; original raw chronology, clean trajectories and component-level raw-cost rederivation are not reverified."
+      ],
+      "package_paths": {
+        "notebook": "notebooks/N01_DynaQ_Taxi.ipynb",
+        "source_manifest": "notebooks/support/taxi/source_manifest.json",
+        "reporting_entrypoint": "notebooks/support/taxi/reporting/report_adapter.py",
+        "saved_results": "results/Taxi",
+        "framework_scope": "notebooks/support/replication/fidelity/Taxi_framework_scope.csv",
+        "additional": [
+          "notebooks/support/taxi/requirements.txt"
+        ]
+      },
+      "source_manifest_sha256": "8aeeba2f933e4442550276ffdde94c15ff24e044ea7107515adb3e7aa66a1973",
+      "evidence_receipts": [
+        {
+          "receipt_name": "taxi_notebook_validation.json",
+          "sha256": "bd4886e456a24d3567b71179443e9ead2c9b391bce23b81aa18da867c9d6c9be"
+        },
+        {
+          "receipt_name": "validation.json",
+          "sha256": "0f793b65af1e7797a8b40f867965f1a5fd6e18d422e713609d1777a39377b2bd"
+        },
+        {
+          "receipt_name": "target_comparison.json",
+          "sha256": "192ee3cfa81d9314b2176f07bdbd5ec04904d666d43a04f6c79e89960ff20b4b"
+        }
+      ]
+    },
+    {
+      "configuration": "FrozenLake",
+      "source_integrity": {
+        "release_files_verified": 379,
+        "scientific_modules_unchanged": 41,
+        "optional_helpers_equal_to_latest_notebook": 10,
+        "source_archive_sha256": "9eb9e72f644ffd8fc84ead3acdd4afc65c23c5dd4537b4c19652333ce26441e5"
+      },
+      "bounded_checks": {
+        "original_finite_tests_passed": 199,
+        "original_summary": "199 passed in 103.43s (0:01:43)",
+        "executed_stages": [
+          "prepare",
+          "preflight",
+          "validate"
+        ],
+        "independent_validation": "exact finite-horizon model calculation; no framework unit execution",
+        "production_units_started": 0,
+        "new_primary_training_episodes": 0
+      },
+      "validation_runtime": {
+        "python_major_minor": [
+          3,
+          12
+        ],
+        "torch": "2.7.1+cpu",
+        "scope": "Local CPU fixtures, preparation and exact finite-horizon model validation; optional historical acceleration profile gate was not executed."
+      },
+      "saved_analysis": {
+        "status": "match",
+        "scope": "Saved muPRL final stage only",
+        "final_blocks": 20,
+        "native_population_outcomes": 2,
+        "whole_campaign_results": "pending"
+      },
+      "execution_and_raw_evidence_limits": [
+        "Revised slippery 8x8 learner states are retained in the source archive; the public 4x4 learner is not selected.",
+        "Final full-campaign results and final publication targets remain pending."
+      ],
+      "package_paths": {
+        "notebook": "notebooks/N02_DynaQ_FrozenLake.ipynb",
+        "source_manifest": "notebooks/support/frozenlake/source_manifest.json",
+        "reporting_entrypoint": "notebooks/support/frozenlake/reporting/status.py",
+        "saved_results": "results/FrozenLake",
+        "framework_scope": "notebooks/support/replication/fidelity/FrozenLake_framework_scope.csv",
+        "additional": [
+          "notebooks/support/frozenlake/DynaQ_FrozenLake_Source.zip",
+          "notebooks/support/frozenlake/reporting/analysis_contract.json",
+          "notebooks/support/frozenlake/reporting/pending/route.json"
+        ]
+      },
+      "source_manifest_sha256": "1a33f9c81a2966cda5f285292384638ef504e1276357f9a745e6648c68007ed2",
+      "evidence_receipts": [
+        {
+          "receipt_name": "frozenlake_notebook_validation.json",
+          "sha256": "f43ccbe05520e6b4a4ce95b8fd95f3f601ca4b0c3301186191a77ec25f88b0af"
+        },
+        {
+          "receipt_name": "validation.json",
+          "sha256": "c0fd4ff5b7e446ef28af5e3453aae9ff61b3e6362ae6070f0a1602786574164e"
+        }
+      ]
+    },
+    {
+      "configuration": "Connect4",
+      "source_integrity": {
+        "base_scientific_files_byte_equal": 19,
+        "final_starla_files_byte_equal": 30,
+        "original_reporting_source_entries_unchanged": 17
+      },
+      "bounded_checks": {
+        "original_selector_tests_passed": 130,
+        "original_native_verifier_tests_passed": 112,
+        "original_native_verifier_tests_skipped": 0,
+        "subject_inference_success_verified": false,
+        "framework_experiments_executed": false,
+        "primary_training_executed": false
+      },
+      "validation_runtime": {
+        "python": "3.12.16",
+        "torch": "2.7.1+cpu",
+        "historical_gpu_runtime_recreated": false,
+        "scope": "Finite CPU fixtures and expected missing-subject rejection; original recorded package availability was checked separately."
+      },
+      "saved_analysis": {
+        "status": "matched_saved_outputs_after_csv_backed_presentation_refresh",
+        "table_csvs_checked": 45,
+        "figure_data_csvs_checked": 7,
+        "scientific_field_mismatches": 0,
+        "figure_definitions_match": true,
+        "png_files_byte_equal": true,
+        "full_raw_revalidation": false
+      },
+      "execution_and_raw_evidence_limits": [
+        "Exact recorded 64-channel checkpoint, five recorded STARLA calibration corpora and complete native-preparation inputs are missing. The public 96-channel model is not a replacement.",
+        "Corrected STARLA selected-input/seed/order evidence is verified; original clean trajectory bytes were not replayed."
+      ],
+      "package_paths": {
+        "notebook": "notebooks/N03_MuZero_Connect4.ipynb",
+        "source_manifest": "notebooks/support/connect4/source_manifest.json",
+        "reporting_entrypoint": "notebooks/support/connect4/reporting/adapter.py",
+        "saved_results": "results/Connect4",
+        "framework_scope": "notebooks/support/replication/fidelity/Connect4_framework_scope.csv",
+        "additional": [
+          "notebooks/support/connect4/required_inputs.json",
+          "notebooks/support/connect4/requirements-recorded.txt"
+        ]
+      },
+      "source_manifest_sha256": "97ce1403f6b4c11fda138a343ad0ed2d83fe5709cad8490212386d485bd4d944",
+      "evidence_receipts": [
+        {
+          "receipt_name": "connect4_notebook_validation.json",
+          "sha256": "053aa5ee0d66b16587ada26b3256ed2a2de53499b12063bfff5dd16dc15520fa"
+        },
+        {
+          "receipt_name": "connect4_presentation_validation.json",
+          "sha256": "3ee0a775cf59e7987a1b93d989c45b20a7da73f2b69d4403830edc1b43457416"
+        },
+        {
+          "receipt_name": "validation.json",
+          "sha256": "9ca7c7654474aea6bb0ec58f1b71ac3df8b488874371f1b29a88a6ff21b8f337"
+        }
+      ]
+    },
+    {
+      "configuration": "Cartpole",
+      "source_integrity": {
+        "executed_source_files_byte_equal": 25,
+        "release_files_byte_equal": 51,
+        "scientific_source_id": "ae2330972d0f30c60028d05b043bbffd4e57bf8baed187e9c984ae153b8f7fbf",
+        "public_checkpoint_matches": true
+      },
+      "bounded_checks": {
+        "original_finite_tests": {
+          "passed": 39,
+          "skipped": 1,
+          "failed": 0,
+          "skipped_reason": "Real CUDA unavailable"
+        },
+        "preflight_component_checks": 12,
+        "maximum_steps_per_preflight_component": 1,
+        "production_tester_jobs_executed": 0,
+        "native_learning_started": false
+      },
+      "validation_runtime": {
+        "python": "3.12.16",
+        "torch": "2.7.1+cpu",
+        "historical_python313_environment_recreated": false,
+        "scope": "Local CPU bounded retained-checkpoint checks; real CUDA fixture skipped."
+      },
+      "saved_analysis": {
+        "status": "matched_saved_outputs",
+        "csv_targets": 80,
+        "scientific_field_mismatches": 0,
+        "native_arithmetic_checks": 20156,
+        "native_arithmetic_mismatches": 0,
+        "figure_checks": 5,
+        "png_byte_differences": 0
+      },
+      "execution_and_raw_evidence_limits": [
+        "Base checkpoint and unchanged fresh serial native procedure are available. Historical parallel timing, native binaries and interrupted resume state remain separate.",
+        "The targeted 58595-reference matched-fault audit remains halted; no verified matched-failure rate is inferred."
+      ],
+      "package_paths": {
+        "notebook": "notebooks/N04_MuZero_Cartpole.ipynb",
+        "source_manifest": "notebooks/support/cartpole/source_manifest.json",
+        "reporting_entrypoint": "notebooks/support/cartpole/reporting/adapter.py",
+        "saved_results": "results/Cartpole",
+        "framework_scope": "notebooks/support/replication/fidelity/Cartpole_framework_scope.csv",
+        "additional": [
+          "notebooks/support/cartpole/provenance/parallel_execution_scope.json",
+          "notebooks/support/cartpole/requirements-recorded.txt"
+        ]
+      },
+      "source_manifest_sha256": "371662b30269cf314eaa376ef50bdf486a836187dd81c2634d511494c6f7da17",
+      "evidence_receipts": [
+        {
+          "receipt_name": "cartpole_notebook_validation.json",
+          "sha256": "64b5c7b2f88388c678171118bc8c5da50add7ff727e1c7fd997a17b1fe36e9e7"
+        },
+        {
+          "receipt_name": "validation.json",
+          "sha256": "8705c50c00be5704cfd3a74c56181fb097113ea570443b3db92f5774f46872da"
+        },
+        {
+          "receipt_name": "replication_validation.json",
+          "sha256": "19d5b89f2f867a828c4a72cd45287c95a4baaedde1f926550096b3d301dd0789"
+        }
+      ]
+    },
+    {
+      "configuration": "LunarLander",
+      "source_integrity": {
+        "scientific_entries_equal_across_three_archives": 23,
+        "release_files_hash_verified": 44,
+        "source_id": "88e8e479f53a4cc19ea9cc7d75390ffbba9e9a9027632ea5c825d4cab741aa37",
+        "checkpoint_sha256": "e35caa344e5128ff087e7c4c65e6a202a4f9a3f5f57ddc24aa3f9f55a027e3db"
+      },
+      "bounded_checks": {
+        "original_finite_tests": {
+          "passed": 40,
+          "failed": 0,
+          "skipped": 0
+        },
+        "original_muprl_guard_tests": {
+          "passed": 31,
+          "failed": 0,
+          "skipped": 0
+        },
+        "preflight_physical_attempts": 6,
+        "preflight_environment_steps": 1,
+        "fixed_input_adapter_comparisons_matched": 50,
+        "fixed_input_adapter_comparisons_total": 50,
+        "production_units_executed": 0,
+        "native_learning_started": false
+      },
+      "validation_runtime": {
+        "python": "3.12.16",
+        "torch": "2.7.1+cpu",
+        "historical_python313_cuda_runtime_recreated": false,
+        "scope": "Observed fixed-input parity in the recorded local CPU validation runtime; no universal or cross-device equivalence claim."
+      },
+      "saved_analysis": {
+        "status": "matched_saved_outputs",
+        "csv_targets": 67,
+        "scientific_field_mismatches": 0,
+        "figure_panels_checked": 9,
+        "complete_statistics_equal": true
+      },
+      "execution_and_raw_evidence_limits": [
+        "Checkpoint is verified under the recorded reconstructed evaluation subject; original historical training provenance is not established.",
+        "Five historical native binary files are missing for exact muPRL amendment replay. Full omitted native decision/assessment files and physical reset payloads are not reconstructed."
+      ],
+      "package_paths": {
+        "notebook": "notebooks/N05_MuZero_LunarLander.ipynb",
+        "source_manifest": "notebooks/support/lunarlander/source_manifest.json",
+        "reporting_entrypoint": "notebooks/support/lunarlander/reporting/adapter.py",
+        "saved_results": "results/LunarLander",
+        "framework_scope": "notebooks/support/replication/fidelity/LunarLander_framework_scope.csv",
+        "additional": [
+          "notebooks/support/lunarlander/requirements-recorded.txt",
+          "notebooks/support/lunarlander/amendments"
+        ]
+      },
+      "source_manifest_sha256": "eec18fdf25a4406339ac989fd6ca0b22e3ecf1ce615bc89e8989ee5442023bcf",
+      "evidence_receipts": [
+        {
+          "receipt_name": "lunarlander_notebook_validation.json",
+          "sha256": "6abab2bc95a09e107985a0a7a6ef8db49532140ccdd69cf55055b4029daa6aba"
+        },
+        {
+          "receipt_name": "validation.json",
+          "sha256": "99a3dbe7dab1e9f84b28451252ae2ed262db46064cd7bc9bdc1d9783640c10ed"
+        }
+      ]
+    },
+    {
+      "configuration": "Crafter",
+      "source_integrity": {
+        "source_release_entries_equal_to_evaluated_reporting_snapshot": 74,
+        "source_id": "fc7b9e140c4af2f33b96b5838573af18649b594b0d6e631b4ed3b23f2a924649",
+        "scientific_config_id": "95c89666f54701baba65ca01aed215e1a75d672db007008201c414e560c9a7cd",
+        "original_observational_launcher_byte_equal": true
+      },
+      "bounded_checks": {
+        "original_finite_tests": {
+          "passed": 80,
+          "failed": 0,
+          "skipped": 0
+        },
+        "synthetic_cache_binding_checks_passed": 4,
+        "cache_binding_checks_are_synthetic": true,
+        "real_checkpoint_loaded": false,
+        "real_environment_steps": 0,
+        "production_jobs_executed": 0,
+        "native_training_started": false
+      },
+      "validation_runtime": {
+        "python": "3.12.16",
+        "jax": "0.4.33",
+        "jaxlib": "0.4.33",
+        "device": "CPU",
+        "historical_gpu_runtime_recreated": false,
+        "scope": "Source and finite synthetic/cache-contract checks only; live actor validation requires exact files and NVIDIA runtime."
+      },
+      "saved_analysis": {
+        "status": "matched_saved_outputs",
+        "csv_targets": 85,
+        "scientific_field_mismatches": 0,
+        "figure_checks": 11,
+        "original_collection_files_verified_at_export": 4490,
+        "reconstructed_original_files": 3490,
+        "derived_measurement_files": 1
+      },
+      "execution_and_raw_evidence_limits": [
+        "Five exact acting-cache/metadata files are unavailable. Public model tensor equivalence has not been established.",
+        "H250 and native-learning-disabled gates are retained. Saved array-comparison reductions and input-ID overlap do not constitute new raw replay or full action-prefix reconstruction."
+      ],
+      "package_paths": {
+        "notebook": "notebooks/N06_DreamerV3_Crafter.ipynb",
+        "source_manifest": "notebooks/support/crafter/source_manifest.json",
+        "reporting_entrypoint": "notebooks/support/crafter/reporting/adapter.py",
+        "saved_results": "results/Crafter",
+        "framework_scope": "notebooks/support/replication/fidelity/Crafter_framework_scope.csv",
+        "additional": [
+          "notebooks/support/crafter/provenance/required_subject_assets.json",
+          "notebooks/support/crafter/provenance/recorded_effective_config.json"
+        ]
+      },
+      "source_manifest_sha256": "7196b78999b1b66726f04a71f7e674c6c5258e332bf2fbfbaf0173d4bd0c5ca7",
+      "evidence_receipts": [
+        {
+          "receipt_name": "crafter_notebook_validation.json",
+          "sha256": "ff4a7210866476a571ccb2a00b187409f3c980dfa20a2f7e5616dfc98547ce1c"
+        },
+        {
+          "receipt_name": "validation.json",
+          "sha256": "be944c99b06fc6bb7ed093a62543d52374ed227dfe16db350168f9929ca5c03c"
+        }
+      ]
+    },
+    {
+      "configuration": "Pendulum",
+      "source_integrity": {
+        "base_scientific_modules_byte_equal": 21,
+        "final_corrected_execution_modules_byte_equal": 11,
+        "source_id": "31dfafdf8f6ce79f6adce9ce49d54d63d9b90607ec333664d1b9c0268d2c4f83",
+        "final_corrected_execution_id": "c09c3d0ae7f9649114a69da5d2ce8d13343db96e5f03f323f632bc6b4a95135d",
+        "retained_subject_bytes_verified": true
+      },
+      "bounded_checks": {
+        "original_tests_passed": 247,
+        "test_scope": "Original finite synthetic checkpoint/controller, persistence, ownership, lineage, recovery and launcher checks. Real scientific modules unchanged. CPU checks do not establish GPU trace equivalence or historical timing.",
+        "production_model_inference": false,
+        "environment_execution": false,
+        "training": false,
+        "full_campaign": false
+      },
+      "validation_runtime": {
+        "python": "3.12.16",
+        "torch": "2.7.1+cpu",
+        "recorded_runtime_recreated": false,
+        "scope": "Original finite synthetic checkpoint/controller, persistence, ownership, recovery and launcher checks; no GPU trace-equivalence claim."
+      },
+      "saved_analysis": {
+        "status": "matched_saved_outputs",
+        "scientific_targets_match": true,
+        "all_png_bytes_match": true,
+        "publication_tables": 28,
+        "ordered_records": 576277,
+        "stores": 995,
+        "native_addendum": {
+          "first_order_origin_refits": 10,
+          "boundary_search_refits": 28,
+          "tests_matching_saved": 38,
+          "tests_with_mismatch": 0,
+          "field_mismatches": 0,
+          "native_kill_matches": 38
+        },
+        "native_addendum_scope": "Separate recovered-vector refits using the unchanged original function; historical v2 target scope is retained."
+      },
+      "execution_and_raw_evidence_limits": [
+        "Public deterministic subject/configuration are verified; production inference was not rerun in these checks.",
+        "Exact corrected historical continuation requires 100 selected native assets, including 199 missing binary payloads, committed journals, seals and recovered training evidence. Fresh A/B history cannot replace the pinned inputs.",
+        "Retained projected records and start payloads are verified at their declared scope; omitted raw physical trajectories are not replayed."
+      ],
+      "package_paths": {
+        "notebook": "notebooks/N07_PETS_Pendulum.ipynb",
+        "source_manifest": "notebooks/support/pendulum/source_manifest.json",
+        "reporting_entrypoint": "notebooks/support/pendulum/reporting/adapter.py",
+        "saved_results": "results/Pendulum",
+        "framework_scope": "notebooks/support/replication/fidelity/Pendulum_framework_scope.csv",
+        "additional": [
+          "notebooks/support/pendulum/provenance/required_resume_assets.json",
+          "notebooks/support/pendulum/provenance/final_c_minimum_native_inputs.csv",
+          "notebooks/support/pendulum/requirements.txt"
+        ]
+      },
+      "source_manifest_sha256": "fbf250ae55d1f6979e15f053fc2b2bcaa3995fae602d235632c60bbd7a26a6fc",
+      "evidence_receipts": [
+        {
+          "receipt_name": "pendulum_notebook_validation.json",
+          "sha256": "27ece0066a55022279340627e3bd51fbafcf5e1b95e3d9a788311ff27d626dc0"
+        },
+        {
+          "receipt_name": "validation.json",
+          "sha256": "527a8232e07577dc62c5ceaa04bfa573249938b3488de056eeed7bdbb15c9358"
+        },
+        {
+          "receipt_name": "validation.json",
+          "sha256": "50ecf59264e26ed6f492767153ec4907ce3d5fa65794e0c06a40131aaf2e0d0d"
+        }
+      ]
+    }
+  ],
+  "aggregation": {
+    "notebook": "notebooks/N08_Aggregation.ipynb",
+    "runner": "notebooks/support/aggregation/run.py",
+    "pipeline": "notebooks/support/aggregation/pipeline.json",
+    "requirements": "notebooks/support/aggregation/requirements.txt",
+    "static_review": {
+      "routes": 18,
+      "code_cells": 4,
+      "code_cells_compile_and_outputs_absent": true,
+      "existing_rq_output_path_occurrences_checked": 160,
+      "missing_existing_rq_paths": [],
+      "frozenlake_availability_references": 7,
+      "explicit_receipt_predicates": true,
+      "private_environment_default": true
+    },
+    "runtime": {
+      "python": "3.12.16",
+      "packages": {
+        "numpy": "2.3.5",
+        "pandas": "2.2.3",
+        "scipy": "1.17.0",
+        "matplotlib": "3.10.8",
+        "reportlab": "4.4.10",
+        "Pillow": "13.0.0",
+        "pyparsing": "3.3.2",
+        "fonttools": "4.61.1",
+        "contourpy": "1.3.3",
+        "kiwisolver": "1.4.9",
+        "pypdf": "6.21.4"
+      }
+    },
+    "fresh_assembled_full_run": "verified; see validation/aggregation.json",
+    "evidence_receipts": [
+      {
+        "receipt_name": "n08_static_review.json",
+        "sha256": "4525073fbfda62be87fd7c339576eb9072bc0cbb76c522eb3ccb179ff06f0f05"
+      },
+      {
+        "receipt_name": "aggregation_notebook_validation.json",
+        "sha256": "941fd37aa9e749a3732eedd122ef5bedea1d31855dc0fcb6dea7a334d18578ab"
+      }
+    ],
+    "earlier_static_reviewed_hashes": {
+      "notebooks/N08_Aggregation.ipynb": "eeb3503c80030e820f9d903228811a54d5b969acf721e656dab467722853fec0",
+      "notebooks/support/aggregation/run.py": "5c4697d6628bc4e66c315d1906f9a3bc600f32459b3c3762fb9a74ea3303d9ea",
+      "notebooks/support/aggregation/pipeline.json": "65595cf3de5e57e86aeefe32dd2566bed0fc6d39ecf297bf0b95a2c712f966eb",
+      "notebooks/support/aggregation/combined.py": "8209be61e5c34ad3840ab590f071be4909edbf6e743a334df541f2e568aa2c18",
+      "notebooks/support/aggregation/combined_provenance.json": "17415ba792d12e87ecf5bafec891b2a71b534c41bf940acbd07ee20827436bdc",
+      "notebooks/support/aggregation/rq_outputs.csv": "0680e39c7b572c168970420aa528433ec074e061f64a1d312c61309971df2018",
+      "notebooks/support/aggregation/requirements.txt": "f9e7de9001e79f8e51459e4569eee6f2b62af850083135760258a8ec6056df7f",
+      "notebooks/support/aggregation/interface.json": "3e0721d60d1b04fdddae40638a59d0dd94f36d419aff1f1f44e18ee0f2af0550"
+    },
+    "earlier_static_runtime": {
+      "python": "3.12.16",
+      "packages": {
+        "numpy": "2.3.5",
+        "pandas": "2.2.3",
+        "scipy": "1.17.0",
+        "matplotlib": "3.10.8",
+        "reportlab": "4.4.10",
+        "Pillow": "13.0.0",
+        "pyparsing": "3.3.2"
+      }
+    },
+    "delivered_hashes": {
+      "notebooks/N08_Aggregation.ipynb": "eeb3503c80030e820f9d903228811a54d5b969acf721e656dab467722853fec0",
+      "notebooks/support/aggregation/run.py": "5c4697d6628bc4e66c315d1906f9a3bc600f32459b3c3762fb9a74ea3303d9ea",
+      "notebooks/support/aggregation/pipeline.json": "e32d9b11752b3843416191c7555c1063699fddc60168818c4fb492a49a119543",
+      "notebooks/support/aggregation/combined.py": "8209be61e5c34ad3840ab590f071be4909edbf6e743a334df541f2e568aa2c18",
+      "notebooks/support/aggregation/combined_provenance.json": "17415ba792d12e87ecf5bafec891b2a71b534c41bf940acbd07ee20827436bdc",
+      "notebooks/support/aggregation/rq_outputs.csv": "0680e39c7b572c168970420aa528433ec074e061f64a1d312c61309971df2018",
+      "notebooks/support/aggregation/requirements.txt": "6d243ed51714c31c4b0b2b50ac94beb3b7fa7f8710e6bd910a811ab0da2fe470",
+      "notebooks/support/aggregation/interface.json": "c4567ae368632a95f985130d843eeb5849a148eda9778f3b31236751f4307090"
+    },
+    "hash_scope": "Earlier static hashes are retained separately. Delivered hashes and the final reporting profile were checked after the successful full saved-data run; scientific sources and receipt predicates are unchanged.",
+    "reporting_dependency_closure": {
+      "status": "all_active_reporting_import_contexts_resolved",
+      "additional_direct_requirement": "pypdf==6.21.4",
+      "receipt_sha256": "89d9831a1cb27bfee00c352919cd6ff0572f181129c3d6f4b9d1de25ee78547a"
+    }
+  },
+  "remaining_documents": "Final FrozenLake full export, final Supplementary Materials 1 and 2 and final manuscript selections remain pending.",
+  "missing_resources": "notebooks/support/replication/missing_resources.csv",
+  "scientific_scope_index": "notebooks/support/replication/fidelity_index.md"
+}

@@ -1,0 +1,6 @@
+Framework,Complete procedure time,Reporting boundary
+F-Oracle,Unavailable,Recorded asset/phase lower bounds supplied separately; shared assets are not summed once per consumer.
+CUSUM-RL,Unavailable,Recorded asset/phase lower bounds supplied separately; shared assets are not summed once per consumer.
+AlphaTest,Unavailable,Recorded asset/phase lower bounds supplied separately; shared assets are not summed once per consumer.
+RLMutation,Unavailable,Recorded asset/phase lower bounds supplied separately; shared assets are not summed once per consumer.
+μPRL,Unavailable,Recorded asset/phase lower bounds supplied separately; shared assets are not summed once per consumer.

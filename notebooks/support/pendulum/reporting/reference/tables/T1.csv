@@ -1,0 +1,9 @@
+﻿Item,Observed value,Verification scope
+Configuration,PETS-Pendulum,One agent-task contribution; no algorithm-only effect
+Retained records,576277,"All record types, not episode count"
+Episode records,313498,"Saved observations, not independent repetitions"
+Unit stores,636,Native blocks/populations and tester jobs retain their own units
+Selected counterfactual stores,359,"Selected validation, not extra repetitions"
+Framework slots,18,All common/native/scoped statuses visible
+Whole-evaluation candidate runs,350,Seven frameworks x five conditions x ten tester repetitions
+Independent training replication,,Common results condition on saved controller; tester runs are not new trained agents

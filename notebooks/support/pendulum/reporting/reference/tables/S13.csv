@@ -1,0 +1,19 @@
+﻿Framework,Common runs,Count-verified events,Median committed count,Clock without prior tail,Pooled median active seconds,End-to-end TTF measurements (n)
+QD-Testing,50,50,3.0,50,21.58415099549711,0
+MDPFuzz,50,50,5.0,50,36.18020033499943,0
+CureFuzz,50,50,3.0,50,22.828032493000137,0
+Indago,50,50,1.0,50,10.079989200006821,0
+GMBT,50,50,2.0,50,15.823044647000643,0
+STARLA,0,0,,0,,0
+NR-RL,0,0,,0,,0
+pi-Fuzz,0,0,,0,,0
+SBF,0,0,,0,,0
+MDPMorph,50,50,6.0,49,45.554012407999835,0
+DLBT,0,0,,0,,0
+AdaStop,0,0,,0,,0
+CUSUM-RL,0,0,,0,,0
+F-Oracle,0,0,,0,,0
+AlphaTest,0,0,,0,,0
+RLMutation,0,0,,0,,0
+μPRL,0,0,,0,,0
+FS,50,50,2.0,50,15.775481548998869,0

@@ -1,0 +1,3 @@
+﻿any_rejection_possible_at_alpha_0p05,best_possible_first_Holm_adjusted_p,design_change_applied,family,family_size,first_Holm_threshold_alpha_0p05,paired_tester_repetitions,scope,smallest_possible_two_sided_signflip_p_nonzero_contrast
+False,0.66796875,False,previous_all_inventoried_within_condition_pairs,342,0.00014619883040935673,10,"Resolution bound, not an observed p-value, power analysis or recommended sample size. Ties and zero differences cannot improve this bound.",0.001953125
+False,0.205078125,False,candidate_pairs_only_resolution_diagnostic_not_adopted,105,0.0004761904761904762,10,"Resolution bound, not an observed p-value, power analysis or recommended sample size. Ties and zero differences cannot improve this bound.",0.001953125

@@ -1,0 +1,19 @@
+Framework,Tester stores,Charged executions,Terminal tester states,Native report
+AdaStop,70/70,"21,840",70 complete,—
+F-Oracle,0/0,0,Separate native pipeline,complete
+CUSUM-RL,0/0,0,Separate native pipeline,inconclusive_support_or_fitting
+DLBT,70/70,"34,574",70 inconclusive,—
+QD-Testing,70/70,"35,000",70 complete,—
+STARLA,60/60,"24,930",47 complete; 2 pool exhausted; 11 inconclusive,—
+Indago,30/30,0,30 blocked,—
+AlphaTest,0/0,0,Separate native pipeline,complete_declared_search_budget
+NR-RL,30/30,"13,140",30 pool exhausted,—
+SBF,70/70,"22,490",70 budget complete,—
+MDPFuzz,70/70,"35,000",70 complete,—
+π-Fuzz,70/70,"14,277",70 pool exhausted,—
+GMBT,70/70,"35,000",70 complete,—
+CureFuzz,70/70,"30,800",60 complete; 10 inconclusive,—
+RLMutation,0/0,0,Separate native pipeline,complete_declared_continuation_population
+FS,30/30,"15,000",30 complete,—
+μPRL,0/0,0,Separate native pipeline,complete_declared_continuation_population
+MDPMorph,30/30,"15,000",30 complete,—

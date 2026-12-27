@@ -1,0 +1,44 @@
+{
+  "fresh_execution": "unchanged frozen source with executed CUSUM diagnostic encoder and accelerated runtime",
+  "historical_amendments": [
+    {
+      "name": "first-pass recovery",
+      "scope": "CUSUM diagnostic encoding; one F-Oracle reference replacement and one missing MDPFuzz/sham validation, with explicit one-attempt allowances"
+    },
+    {
+      "name": "F-Oracle asset route",
+      "scope": "regenerated suffix of one native policy from its verified surviving prefix; original missing checkpoint bytes were not recovered"
+    },
+    {
+      "name": "μPRL cap1201",
+      "scope": "six existing NEI/block-10 units only; original cap1200 and interrupted attempts remain in provenance; no new policy training"
+    }
+  ],
+  "historical_replay_prerequisites": "Original archived study manifests, prefix unit stores, native metadata and matching binary assets are required by the unchanged guarded helpers.",
+  "muprl_missing_binary_files": [
+    {
+      "path": "native_assets/7b99fb7cb426ed44e6a0310d261b3f89c24609465f0ebc5500c53d3c80791c63/checkpoint_000031.pt",
+      "sha256": "f9675fa90366b0be5fbc621d0cc73e159c49419750e40b9cdb9f64f8cae4c1df"
+    },
+    {
+      "path": "native_assets/f85e09ee0712fca534ba9277f339dc75a2e1784b1201500f2e5b9c1374916c9a/checkpoint_000031.pt",
+      "sha256": "f6c1fff5cccbefe3a52e87f5465106ebe31aebfd40009f92c3ee08b9834aa710"
+    },
+    {
+      "path": "native_assets/bfec06d1c2499b58883b6181f57fad2634f971a8448b92c920ebea0286977963/checkpoint_prefix.pt",
+      "sha256": "d9360d970f8d6e371ad81aebb4fba2dd15a143f45eef9d99b3cdede859246119"
+    },
+    {
+      "path": "native_assets/f85e09ee0712fca534ba9277f339dc75a2e1784b1201500f2e5b9c1374916c9a/inference_weights.pt",
+      "sha256": "7bb24c8248b36ab0e1b270ce0b80853b36d154b52e0b58801fbf3c470f1b6b95"
+    },
+    {
+      "path": "native_assets/bfec06d1c2499b58883b6181f57fad2634f971a8448b92c920ebea0286977963/inference_weights.pt",
+      "sha256": "5dfed961237b61c8454607b862c0cf2e4d2c47eebf5e0bc78a573688a0092610"
+    }
+  ],
+  "fresh_run_uses_historical_amendment_state": false,
+  "global_native_budget_changed": false,
+  "saved_amended_analysis": "N08 reads saved CSV records and keeps amendment and baseline scopes distinct.",
+  "timing": "Mixed-device concurrent runs, recovered suffix costs and the one-worker CPU amendment are separately scoped."
+}

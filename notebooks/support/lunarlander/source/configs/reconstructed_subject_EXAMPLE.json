@@ -1,0 +1,72 @@
+{
+  "subject_identity_mode": "reconstructed_declared",
+  "reconstruction_rationale": "Explicit prospective reconstruction using hash-verified published weights and pinned 2022 MuZero source; historical source/config/Gym versions remain unverified. This creates a new subject identity and does not reproduce historical scores.",
+  "checkpoint_path": "model.checkpoint.zip",
+  "checkpoint_sha256": "e35caa344e5128ff087e7c4c65e6a202a4f9a3f5f57ddc24aa3f9f55a027e3db",
+  "source_root": null,
+  "source_commit": "0825bd544fc172a2e2dcc96d43711123222c4a2f",
+  "effective_config": {
+    "observation_shape": [
+      1,
+      1,
+      8
+    ],
+    "action_space": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "players": [
+      0
+    ],
+    "stacked_observations": 0,
+    "network": "fullyconnected",
+    "encoding_size": 10,
+    "fc_representation_layers": [],
+    "fc_dynamics_layers": [
+      64
+    ],
+    "fc_reward_layers": [
+      64
+    ],
+    "fc_value_layers": [
+      64
+    ],
+    "fc_policy_layers": [
+      64
+    ],
+    "support_size": 10,
+    "num_simulations": 50,
+    "discount": 0.999,
+    "pb_c_base": 19652,
+    "pb_c_init": 1.25,
+    "root_dirichlet_alpha": 0.25,
+    "root_exploration_fraction": 0.25
+  },
+  "environment_manifest": {
+    "raw_class": "DeterministicLunarLander",
+    "game_source_sha256": "5ce3a640afef27922a969ead1254807595a1765abd1034b973fa76ad0896807c",
+    "gym_version": "0.23.1",
+    "box2d_version": "2.3.10",
+    "action_mapping": [
+      "noop",
+      "left_orientation_engine",
+      "main_engine",
+      "right_orientation_engine"
+    ],
+    "outer_wrappers": [
+      "DeterministicLunarLander"
+    ],
+    "wind_enabled": false,
+    "reward_scale": 0.3333333333333333,
+    "raw_observation_shape": [
+      8
+    ]
+  },
+  "horizon": 1000,
+  "primary_oracle": "physical_terminal",
+  "performance_threshold": 50.0,
+  "initialization_seed": 2025,
+  "trust_checkpoint_pickle": false
+}

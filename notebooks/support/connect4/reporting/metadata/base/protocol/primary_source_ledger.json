@@ -1,0 +1,168 @@
+{
+  "audit_date": "2026-11-20",
+  "warning": "Abstract/repository README verification establishes method identity/scope, not equation-level artifact equivalence. Package prior paper hashes and upstream hashes are retained as historical audit metadata, not freshly rehashed absent files.",
+  "sources": [
+    {
+      "framework": "AdaStop",
+      "title": "AdaStop: Adaptive Statistical Testing for Sound Comparisons of Deep Reinforcement Learning Agents",
+      "url": "https://arxiv.org/abs/2306.10882",
+      "retrieval_ref": "turn408424712view0",
+      "verification_level": "primary_abstract",
+      "brief_supported_scope": "Group-sequential algorithm comparisons with adaptive stopping; this assay changes the sampling unit to independent episodes conditional on frozen controllers.",
+      "full_original_equivalence_established": false
+    },
+    {
+      "framework": "F-Oracle",
+      "title": "Fuzzy Logic Guided Reward Function Variation: An Oracle for Testing Reinforcement Learning Programs",
+      "url": "https://arxiv.org/abs/2406.19812",
+      "retrieval_ref": "turn174382874view2",
+      "verification_level": "primary_abstract",
+      "brief_supported_scope": "Fuzzy intended reward policies and behavior-compliance evolution during learning support a program-level oracle.",
+      "full_original_equivalence_established": false
+    },
+    {
+      "framework": "CUSUM-RL",
+      "title": "Testing Stationarity and Change Point Detection in Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2203.01707",
+      "retrieval_ref": "turn42view2",
+      "verification_level": "primary_abstract",
+      "brief_supported_scope": "Tests stationarity of the environment's optimal Q function from collected transition data, rather than policy failure frequency.",
+      "full_original_equivalence_established": false
+    },
+    {
+      "framework": "DLBT",
+      "title": "Differential Safety Testing of Deep RL Agents Enabled by Automata Learning",
+      "url": "https://tugraz.elsevierpure.com/en/publications/differential-safety-testing-of-deep-rl-agents-enabled-by-automata",
+      "retrieval_ref": "turn941856840search4",
+      "verification_level": "primary_institution_record",
+      "brief_supported_scope": "Automata-learning-guided differential safety testing compares agents; originally demonstrated in Super Mario Bros.",
+      "full_original_equivalence_established": false
+    },
+    {
+      "framework": "QD-Testing",
+      "title": "Testing for Fault Diversity in Reinforcement Learning",
+      "url": "https://github.com/QuentinMaz/QD_Based_Testing_RL",
+      "retrieval_ref": "turn839407841search0",
+      "verification_level": "author_artifact_readme",
+      "brief_supported_scope": "Quality-diversity search targets diverse policy failures; the package selects a MAP-Elites-style instance.",
+      "full_original_equivalence_established": false
+    },
+    {
+      "framework": "STARLA",
+      "title": "A Search-Based Testing Approach for Deep Reinforcement Learning Agents",
+      "url": "https://arxiv.org/abs/2206.07813",
+      "retrieval_ref": "turn839407841academia8",
+      "verification_level": "primary_abstract_and_author_readme",
+      "brief_supported_scope": "ML-guided genetic search uses episode abstraction, fault probability and multiple objectives. Author repository also names training data as an input.",
+      "full_original_equivalence_established": false
+    },
+    {
+      "framework": "Indago",
+      "title": "Testing of Deep Reinforcement Learning Agents with Surrogate Models",
+      "url": "https://arxiv.org/abs/2305.12751",
+      "retrieval_ref": "turn408424712view2",
+      "verification_level": "primary_abstract",
+      "brief_supported_scope": "Learns a failure predictor from training configurations/outcomes and uses it to guide subsequent test generation.",
+      "full_original_equivalence_established": false
+    },
+    {
+      "framework": "AlphaTest",
+      "title": "Testing the Plasticity of Reinforcement Learning Based Systems",
+      "url": "https://github.com/testingautomated-usi/rl-plasticity-experiments",
+      "retrieval_ref": "turn719703287search12",
+      "verification_level": "author_artifact_readme",
+      "brief_supported_scope": "Explores environment changes and tests adaptation/regression through further learning; original examples vary continuous environment parameters.",
+      "full_original_equivalence_established": false
+    },
+    {
+      "framework": "NR-RL",
+      "title": "A study of natural robustness of deep reinforcement learning algorithms towards adversarial perturbations",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2666651024000159",
+      "retrieval_ref": "turn941856840search0",
+      "verification_level": "primary_publisher_abstract",
+      "brief_supported_scope": "Compares robustness to observation- and action-channel perturbations, using black-box and white-box attacks.",
+      "full_original_equivalence_established": false
+    },
+    {
+      "framework": "SBF",
+      "title": "Search-Based Testing of Reinforcement Learning",
+      "url": "https://ijcai.org/proceedings/2022/72",
+      "retrieval_ref": "turn262820478view0",
+      "verification_level": "primary_proceedings_abstract_and_full_text",
+      "brief_supported_scope": "Uses search-generated reference traces, boundary-state safety tests and diverse fuzz traces for robust-performance comparisons.",
+      "full_original_equivalence_established": false
+    },
+    {
+      "framework": "MDPFuzz",
+      "title": "MDPFuzz: Testing Models Solving Markov Decision Processes",
+      "url": "https://arxiv.org/abs/2112.02807",
+      "retrieval_ref": "turn174382874view1",
+      "verification_level": "primary_abstract",
+      "brief_supported_scope": "Coverage/sensitivity-guided stateful fuzzing; the supplied PDF named in package metadata is a later replicability study, not the original paper.",
+      "full_original_equivalence_established": false
+    },
+    {
+      "framework": "pi-Fuzz",
+      "title": "Metamorphic Relations via Relaxations: An Approach to Obtain Oracles for Action-Policy Testing",
+      "url": "https://fai.cs.uni-saarland.de/hoffmann/papers/issta22.pdf",
+      "retrieval_ref": "turn719703287search14",
+      "verification_level": "primary_author_pdf_search_excerpt",
+      "brief_supported_scope": "Solvability-preserving relaxations support an oracle for avoidable policy failures. The Connect Four implementation uses exact late-game certificates.",
+      "full_original_equivalence_established": false
+    },
+    {
+      "framework": "GMBT",
+      "title": "Generative Model-Based Testing on Decision-Making Policies",
+      "url": "https://ink.library.smu.edu.sg/sis_research/8270/",
+      "retrieval_ref": "turn7837322search0",
+      "verification_level": "primary_institution_record_abstract",
+      "brief_supported_scope": "A diffusion-based input generator is guided toward novel terminal states; the evaluated package explicitly substitutes a corrected score-function update.",
+      "full_original_equivalence_established": false
+    },
+    {
+      "framework": "CureFuzz",
+      "title": "Curiosity-Driven Testing for Sequential Decision-Making Process",
+      "url": "https://doi.org/10.1145/3597503.3639149",
+      "retrieval_ref": "turn839407841search2",
+      "verification_level": "primary_publisher_abstract_and_author_readme",
+      "brief_supported_scope": "Curiosity-guided black-box fuzzing balances novelty exploration and failure-directed seed selection.",
+      "full_original_equivalence_established": false
+    },
+    {
+      "framework": "RLMutation",
+      "title": "Mutation Testing of Deep Reinforcement Learning Based on Real Faults",
+      "url": "https://github.com/FlowSs/RLMutation",
+      "retrieval_ref": "turn499018527view1",
+      "verification_level": "author_artifact_readme",
+      "brief_supported_scope": "Training mutations, environment-boundary testing and higher-order mutant analysis are distinct parts of the native method.",
+      "full_original_equivalence_established": false
+    },
+    {
+      "framework": "FS",
+      "title": "Formal Specification and Testing for Reinforcement Learning",
+      "url": "https://pure.itu.dk/en/publications/formal-specification-and-testing-for-reinforcement-learning/",
+      "retrieval_ref": "turn7837322search2",
+      "verification_level": "primary_institution_record_abstract",
+      "brief_supported_scope": "Separates generic RL-problem properties from a backup-diagram language and temporal-difference learning-algorithm tests.",
+      "full_original_equivalence_established": false
+    },
+    {
+      "framework": "MDPMorph",
+      "title": "MDPMorph: An MDP-Based Metamorphic Testing Framework for Deep Reinforcement Learning Agents",
+      "url": "https://valerio-terragni.github.io/assets/pdf/li-issre-2025.pdf",
+      "retrieval_ref": "turn499018527view0",
+      "verification_level": "primary_full_author_pdf",
+      "brief_supported_scope": "The paper gives nine relations; domain-specified thresholds are allowed, and learned thresholds rely on a reference-correctness assumption. MR4/MR5 compare sequences from identical initial states.",
+      "full_original_equivalence_established": false
+    },
+    {
+      "framework": "μPRL",
+      "title": "muPRL: A Mutation Testing Pipeline for Deep Reinforcement Learning based on Real Faults",
+      "url": "https://arxiv.org/html/2408.15150v1",
+      "retrieval_ref": "turn43view0",
+      "verification_level": "primary_full_paper_html",
+      "brief_supported_scope": "Training mutants and native filtering support strong-versus-weak test-generator adequacy; operator applicability depends on the learner components.",
+      "full_original_equivalence_established": false
+    }
+  ]
+}

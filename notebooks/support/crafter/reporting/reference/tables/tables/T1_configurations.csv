@@ -1,0 +1,8 @@
+reporting_id,registry_reporting_id,agent,task,study_id,evidence_status,production_run_summaries,all_run_summaries,episode_csvs_available,common_cohort_runs,common_cohort_episode_csvs,source_ref,scope
+dynaq_taxi,dynaq_taxi,Dyna-Q,Taxi,NA,not_assessed_in_this_package,NA,NA,NA,NA,NA,NA,Configuration-specific results only; cross-configuration attribution is not established here
+dynaq_frozenlake,dynaq_frozenlake,Dyna-Q,FrozenLake,NA,not_assessed_in_this_package,NA,NA,NA,NA,NA,NA,Configuration-specific results only; cross-configuration attribution is not established here
+muzero_connect_four,muzero_connect_four,MuZero,Connect Four,NA,not_assessed_in_this_package,NA,NA,NA,NA,NA,NA,Configuration-specific results only; cross-configuration attribution is not established here
+muzero_cartpole,muzero_cartpole,MuZero,CartPole,NA,not_assessed_in_this_package,NA,NA,NA,NA,NA,NA,Configuration-specific results only; cross-configuration attribution is not established here
+pets_pendulum,pets_pendulum,PETS-style,Pendulum,NA,not_assessed_in_this_package,NA,NA,NA,NA,NA,NA,Configuration-specific results only; cross-configuration attribution is not established here
+dreamer_V3_Crafter,dreamerv3_crafter,DreamerV3,Crafter,dreamerv3_crafter_revision_v2_h250,saved_Crafter_snapshot,525,664,664,240,240,metadata/study_manifest.json; reviews/live_v2/runs/**/summary.json,Configuration-specific results only; cross-configuration attribution is not established here
+muzero_lunarlander,muzero_lunarlander,MuZero,LunarLander,NA,not_assessed_in_this_package,NA,NA,NA,NA,NA,NA,Configuration-specific results only; cross-configuration attribution is not established here

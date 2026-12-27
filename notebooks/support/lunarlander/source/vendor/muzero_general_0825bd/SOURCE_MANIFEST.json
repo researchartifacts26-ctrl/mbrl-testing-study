@@ -1,0 +1,14 @@
+{
+  "repository": "https://github.com/werner-duvaud/muzero-general",
+  "commit": "0825bd544fc172a2e2dcc96d43711123222c4a2f",
+  "historical_match": false,
+  "status": "reconstruction_candidate_only",
+  "files": {
+    "self_play.py": "7b8779c94cba140ebcbc9101f1ad45ae9249842f0d540e43153c42abd6750c3b",
+    "models.py": "649188948d72b9b0a83016cc3048992cfd614482a53f0737619e0bfbaed2d0d4",
+    "LICENSE": "eb36d617632c1e0fc8baf147c7ea942c5a3dc63bee95ea8aecafa328f1711e69",
+    "games/abstract_game.py": "b33830eacf6b6e91646e6b72d9ba79abc2daaf58f61e18fae849ef7e380456bd",
+    "games/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "games/lunarlander.py": "5ce3a640afef27922a969ead1254807595a1765abd1034b973fa76ad0896807c"
+  }
+}

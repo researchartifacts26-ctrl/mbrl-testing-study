@@ -1,0 +1,7 @@
+section,setting,value
+"""Common subject""","""Historical training provenance""","""Source config explicitly says some original learner settings were absent from the saved inference bundle. Newly reconstructed learning is not claimed to reproduce historical subject training."""
+"""Reconstructed native learning""","""Source defaults; actual overrides unverified""","""{\""activation\"": \""relu\"", \""batch_size\"": 256, \""bootstrap_members\"": true, \""data_stream\"": \""online_pets_collection_v1\"", \""episode_len\"": 200, \""episodes\"": 20, \""learning_rate\"": 0.001, \""loss\"": \""mse\"", \""normalization\"": \""identity\"", \""optimizer\"": \""Adam\"", \""train_batches_per_ep\"": 50, \""training_start_episode\"": 5, \""warmup_episodes\"": 5}"""
+"""Planner""","""Fallback class values; not verified active values""","""{\""action_high\"": 2.0, \""action_low\"": -2.0, \""elite_frac\"": 0.2, \""ensemble_size\"": 5, \""hidden_dim\"": 128, \""horizon\"": 20, \""init_std\"": 1.0, \""num_iters\"": 4, \""pop_size\"": 400}"""
+"""Testing""","""Master-seed source default""","""20261110; StudyConfig default only, not a claim that every effective run seed or RNG trace equals this integer."""
+"""Source binding""","""Original 21-file manifest digest""","""31dfafdf8f6ce79f6adce9ce49d54d63d9b90607ec333664d1b9c0268d2c4f83"""
+"""Source binding""","""Runtime limits""","""Hashes identify the original source definitions. They do not independently attest notebook monkeypatches, C recovery-variant equivalence, or absence of settings overrides."""

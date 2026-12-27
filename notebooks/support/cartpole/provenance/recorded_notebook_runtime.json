@@ -1,0 +1,27 @@
+{
+  "notebook": "sources/MuZero_CartPole_Complete_Experiments(2).ipynb",
+  "notebook_sha256": "195b1e88747ed8002f38cf9e78d8d095bcacfac9e0791eda90f62d6bab4da5b4",
+  "scope": "Recorded notebook outputs, not a newly recreated runtime",
+  "evidence": [
+    {
+      "cell_zero_based": 4,
+      "runtime_evidence_lines": [
+        "Python 3.13.16 | torch 2.14.1+cu130 | gymnasium 0.29.1 | numpy 2.4.6"
+      ],
+      "entire_output_sha256": "35f2c807542b4a742eacc0493a978ee1f7d0147153b9ce99109c52590ee4276e"
+    },
+    {
+      "cell_zero_based": 13,
+      "runtime_evidence_lines": [
+        "\"aalpy\": \"2.0.0\",",
+        "\"gymnasium\": \"0.29.1\",",
+        "\"numpy\": \"2.4.6\",",
+        "\"python\": \"3.13.16\",",
+        "\"scipy\": \"1.16.3\",",
+        "\"sklearn\": \"1.6.1\",",
+        "\"torch\": \"2.14.1+cu130\","
+      ],
+      "entire_output_sha256": "d719ba8de81430fe83c07b4f9d34ede86e08ef1f48ab5e72426af48812fcd5c5"
+    }
+  ]
+}

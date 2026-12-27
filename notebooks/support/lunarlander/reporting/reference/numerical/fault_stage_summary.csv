@@ -1,0 +1,25 @@
+condition,stage,numerator,denominator,fraction,source_rows,known_source_rows,status,scope
+clean,altered_latent_consumed,,0,,130,0,unavailable,pooled descriptive counts; no episode-level independent-sample inference
+clean,component_exercised,0,44015,0.0,130,110,computed,pooled descriptive counts; no episode-level independent-sample inference
+clean,injection_recorded,44015,44015,1.0,130,110,computed,pooled descriptive counts; no episode-level independent-sample inference
+clean,local_value_changed,0,44015,0.0,130,110,computed,pooled descriptive counts; no episode-level independent-sample inference
+dynamics_latent_scale,altered_latent_consumed,39723,41773,0.9509252387906064,130,110,computed,pooled descriptive counts; no episode-level independent-sample inference
+dynamics_latent_scale,component_exercised,39723,41773,0.9509252387906064,130,110,computed,pooled descriptive counts; no episode-level independent-sample inference
+dynamics_latent_scale,injection_recorded,41773,41773,1.0,130,110,computed,pooled descriptive counts; no episode-level independent-sample inference
+dynamics_latent_scale,local_value_changed,39723,41773,0.9509252387906064,130,110,computed,pooled descriptive counts; no episode-level independent-sample inference
+planner_discount_zero,altered_latent_consumed,,0,,130,0,unavailable,pooled descriptive counts; no episode-level independent-sample inference
+planner_discount_zero,component_exercised,25736,27459,0.9372519028369569,130,110,computed,pooled descriptive counts; no episode-level independent-sample inference
+planner_discount_zero,injection_recorded,27459,27459,1.0,130,110,computed,pooled descriptive counts; no episode-level independent-sample inference
+planner_discount_zero,local_value_changed,25736,27459,0.9372519028369569,130,110,computed,pooled descriptive counts; no episode-level independent-sample inference
+reward_sign,altered_latent_consumed,,0,,130,0,unavailable,pooled descriptive counts; no episode-level independent-sample inference
+reward_sign,component_exercised,38825,40591,0.9564928186051095,130,110,computed,pooled descriptive counts; no episode-level independent-sample inference
+reward_sign,injection_recorded,40591,40591,1.0,130,110,computed,pooled descriptive counts; no episode-level independent-sample inference
+reward_sign,local_value_changed,38825,40591,0.9564928186051095,130,110,computed,pooled descriptive counts; no episode-level independent-sample inference
+sham,altered_latent_consumed,,0,,130,0,unavailable,pooled descriptive counts; no episode-level independent-sample inference
+sham,component_exercised,40139,42180,0.9516121384542438,130,110,computed,pooled descriptive counts; no episode-level independent-sample inference
+sham,injection_recorded,42180,42180,1.0,130,110,computed,pooled descriptive counts; no episode-level independent-sample inference
+sham,local_value_changed,0,42180,0.0,130,110,computed,pooled descriptive counts; no episode-level independent-sample inference
+value_sign,altered_latent_consumed,,0,,130,0,unavailable,pooled descriptive counts; no episode-level independent-sample inference
+value_sign,component_exercised,25835,27664,0.9338851937536148,130,110,computed,pooled descriptive counts; no episode-level independent-sample inference
+value_sign,injection_recorded,27664,27664,1.0,130,110,computed,pooled descriptive counts; no episode-level independent-sample inference
+value_sign,local_value_changed,25835,27664,0.9338851937536148,130,110,computed,pooled descriptive counts; no episode-level independent-sample inference

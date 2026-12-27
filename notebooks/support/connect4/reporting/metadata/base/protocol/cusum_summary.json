@@ -1,0 +1,18 @@
+{
+  "dataset_records": 20,
+  "status_counts": {
+    "inconclusive_missing_support_or_FQI": 20
+  },
+  "control_counts": {
+    "stationary": 10,
+    "opponent_change": 10
+  },
+  "half_fit_reason_counts": {
+    "singular_or_uncovered_sieve_design": 120
+  },
+  "all_p_values_missing": true,
+  "all_statistics_missing": true,
+  "all_native_alarms_missing": true,
+  "total_bootstrap_samples_computed": 0.0,
+  "interpretation": "Executed datasets did not pass sieve-support gate; no native CUSUM statistic, multiplier p-value or alarm was computed. Inconclusive is not nonrejection. Any independent arithmetic reconstruction must be labeled separately."
+}

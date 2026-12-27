@@ -1,0 +1,409 @@
+{
+  "declared_source_code_id": "ae2330972d0f30c60028d05b043bbffd4e57bf8baed187e9c984ae153b8f7fbf",
+  "recomputed_source_code_id": "ae2330972d0f30c60028d05b043bbffd4e57bf8baed187e9c984ae153b8f7fbf",
+  "source_id_match": true,
+  "file_checks": [
+    {
+      "path": "__init__.py",
+      "expected_sha256": "ca1cae3c06583e927ef8b469121ad9d6ada2b2edaf485461718d23621fad8bde",
+      "actual_sha256": "ca1cae3c06583e927ef8b469121ad9d6ada2b2edaf485461718d23621fad8bde",
+      "match": true
+    },
+    {
+      "path": "analysis.py",
+      "expected_sha256": "864137d421d4730902c6f3a95fe1ebbd1e39e6c6294a9e434567046f0d3e89bc",
+      "actual_sha256": "864137d421d4730902c6f3a95fe1ebbd1e39e6c6294a9e434567046f0d3e89bc",
+      "match": true
+    },
+    {
+      "path": "bootstrap.py",
+      "expected_sha256": "aae2e690752cca12d56a9fd5101a3feaf35546577c5d2bde5c4f793001ebd9d9",
+      "actual_sha256": "aae2e690752cca12d56a9fd5101a3feaf35546577c5d2bde5c4f793001ebd9d9",
+      "match": true
+    },
+    {
+      "path": "campaign.py",
+      "expected_sha256": "d4cc3fc4104f7df114abe228f003583b22d5bb86d6f0330a63d8481a0c7431fe",
+      "actual_sha256": "d4cc3fc4104f7df114abe228f003583b22d5bb86d6f0330a63d8481a0c7431fe",
+      "match": true
+    },
+    {
+      "path": "config.py",
+      "expected_sha256": "9d2310e4f64a6ef81a800841d59a20fd2759af29124a15f8692ffbe97b7af851",
+      "actual_sha256": "9d2310e4f64a6ef81a800841d59a20fd2759af29124a15f8692ffbe97b7af851",
+      "match": true
+    },
+    {
+      "path": "environment.py",
+      "expected_sha256": "2aa8228e0446d3eaf9f923a1b8d8f3ad8e2030d7e5d2635fc2acf2eefdb7d776",
+      "actual_sha256": "2aa8228e0446d3eaf9f923a1b8d8f3ad8e2030d7e5d2635fc2acf2eefdb7d776",
+      "match": true
+    },
+    {
+      "path": "exports.py",
+      "expected_sha256": "7f93b2c2762aecb0f326bfbdbba20c4dd9ee543a4c630666ea4e50414ee45a37",
+      "actual_sha256": "7f93b2c2762aecb0f326bfbdbba20c4dd9ee543a4c630666ea4e50414ee45a37",
+      "match": true
+    },
+    {
+      "path": "frameworks/__init__.py",
+      "expected_sha256": "aafc6a89d7da029c37bfb4340aeccab47ecb5cd5ba7d424be4c274065b41b888",
+      "actual_sha256": "aafc6a89d7da029c37bfb4340aeccab47ecb5cd5ba7d424be4c274065b41b888",
+      "match": true
+    },
+    {
+      "path": "frameworks/learning.py",
+      "expected_sha256": "3a2f1e080936838b00169d656989583d32c217a7b837cbe8655f769cbbd304d7",
+      "actual_sha256": "3a2f1e080936838b00169d656989583d32c217a7b837cbe8655f769cbbd304d7",
+      "match": true
+    },
+    {
+      "path": "frameworks/search.py",
+      "expected_sha256": "84c47b8806efe043254aca4ea0ab8022b57979c350109528b2230b07d61364ba",
+      "actual_sha256": "84c47b8806efe043254aca4ea0ab8022b57979c350109528b2230b07d61364ba",
+      "match": true
+    },
+    {
+      "path": "frameworks/structural.py",
+      "expected_sha256": "fcdb37f1f35734f1ac101baf4342fdc6b2a007af1506c1beb15dc35710d8a6b9",
+      "actual_sha256": "fcdb37f1f35734f1ac101baf4342fdc6b2a007af1506c1beb15dc35710d8a6b9",
+      "match": true
+    },
+    {
+      "path": "native_learning.py",
+      "expected_sha256": "fd146283095eedc700b309bad7d2ec7cbda325897099813b1a03b928733470b6",
+      "actual_sha256": "fd146283095eedc700b309bad7d2ec7cbda325897099813b1a03b928733470b6",
+      "match": true
+    },
+    {
+      "path": "profiling.py",
+      "expected_sha256": "4008eef9858649836a80d287fa1e7f48775746ec33fae647d50ac2ad3a389728",
+      "actual_sha256": "4008eef9858649836a80d287fa1e7f48775746ec33fae647d50ac2ad3a389728",
+      "match": true
+    },
+    {
+      "path": "storage.py",
+      "expected_sha256": "23f113f758484f31f470d116943e6a2546c89989b8fc719cdebaace5ce7f37cb",
+      "actual_sha256": "23f113f758484f31f470d116943e6a2546c89989b8fc719cdebaace5ce7f37cb",
+      "match": true
+    },
+    {
+      "path": "subject.py",
+      "expected_sha256": "ac6375ce7ef1f8063dbf21902250b1dc853cbad09eb7ea2a83f74f893f7c6ffb",
+      "actual_sha256": "ac6375ce7ef1f8063dbf21902250b1dc853cbad09eb7ea2a83f74f893f7c6ffb",
+      "match": true
+    },
+    {
+      "path": "util.py",
+      "expected_sha256": "d5a5375db7545363628ae96bf2652e848adcd85c2aea45c3ae3d47e055eeffd2",
+      "actual_sha256": "d5a5375db7545363628ae96bf2652e848adcd85c2aea45c3ae3d47e055eeffd2",
+      "match": true
+    },
+    {
+      "path": "validation.py",
+      "expected_sha256": "0f7b2a0dd72523d6c19942c47b10917f666205102eaa618a05876cc75c6536b4",
+      "actual_sha256": "0f7b2a0dd72523d6c19942c47b10917f666205102eaa618a05876cc75c6536b4",
+      "match": true
+    },
+    {
+      "path": "vendor/__init__.py",
+      "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "path": "vendor/muzero_general/__init__.py",
+      "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "path": "vendor/muzero_general/games/__init__.py",
+      "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "path": "vendor/muzero_general/games/cartpole.py",
+      "expected_sha256": "63a5e5181c93e09268aed07601bbe39bcf0a8a688fc80ca5531dc26825a02358",
+      "actual_sha256": "63a5e5181c93e09268aed07601bbe39bcf0a8a688fc80ca5531dc26825a02358",
+      "match": true
+    },
+    {
+      "path": "vendor/muzero_general/models.py",
+      "expected_sha256": "649188948d72b9b0a83016cc3048992cfd614482a53f0737619e0bfbaed2d0d4",
+      "actual_sha256": "649188948d72b9b0a83016cc3048992cfd614482a53f0737619e0bfbaed2d0d4",
+      "match": true
+    },
+    {
+      "path": "vendor/muzero_general/search_reference.py",
+      "expected_sha256": "656f0665f4becaced180b3bbe4c400c8fdf4181c15fd601ea536fe010dc3dc00",
+      "actual_sha256": "656f0665f4becaced180b3bbe4c400c8fdf4181c15fd601ea536fe010dc3dc00",
+      "match": true
+    },
+    {
+      "path": "vendor/muzero_general/self_play.py",
+      "expected_sha256": "7b8779c94cba140ebcbc9101f1ad45ae9249842f0d540e43153c42abd6750c3b",
+      "actual_sha256": "7b8779c94cba140ebcbc9101f1ad45ae9249842f0d540e43153c42abd6750c3b",
+      "match": true
+    }
+  ],
+  "complete_package_comparison": [
+    {
+      "path": "cartpole_revision/__init__.py",
+      "bytes": 116,
+      "same_as_complete_package": true
+    },
+    {
+      "path": "cartpole_revision/analysis.py",
+      "bytes": 84920,
+      "same_as_complete_package": true
+    },
+    {
+      "path": "cartpole_revision/bootstrap.py",
+      "bytes": 2622,
+      "same_as_complete_package": true
+    },
+    {
+      "path": "cartpole_revision/campaign.py",
+      "bytes": 39264,
+      "same_as_complete_package": true
+    },
+    {
+      "path": "cartpole_revision/config.py",
+      "bytes": 5006,
+      "same_as_complete_package": true
+    },
+    {
+      "path": "cartpole_revision/environment.py",
+      "bytes": 16770,
+      "same_as_complete_package": true
+    },
+    {
+      "path": "cartpole_revision/exports.py",
+      "bytes": 4171,
+      "same_as_complete_package": true
+    },
+    {
+      "path": "cartpole_revision/frameworks/__init__.py",
+      "bytes": 75,
+      "same_as_complete_package": true
+    },
+    {
+      "path": "cartpole_revision/frameworks/learning.py",
+      "bytes": 86403,
+      "same_as_complete_package": true
+    },
+    {
+      "path": "cartpole_revision/frameworks/search.py",
+      "bytes": 53591,
+      "same_as_complete_package": true
+    },
+    {
+      "path": "cartpole_revision/frameworks/structural.py",
+      "bytes": 54102,
+      "same_as_complete_package": true
+    },
+    {
+      "path": "cartpole_revision/native_learning.py",
+      "bytes": 48817,
+      "same_as_complete_package": true
+    },
+    {
+      "path": "cartpole_revision/profiling.py",
+      "bytes": 32656,
+      "same_as_complete_package": true
+    },
+    {
+      "path": "cartpole_revision/storage.py",
+      "bytes": 13079,
+      "same_as_complete_package": true
+    },
+    {
+      "path": "cartpole_revision/subject.py",
+      "bytes": 16095,
+      "same_as_complete_package": true
+    },
+    {
+      "path": "cartpole_revision/util.py",
+      "bytes": 3411,
+      "same_as_complete_package": true
+    },
+    {
+      "path": "cartpole_revision/validation.py",
+      "bytes": 4098,
+      "same_as_complete_package": true
+    },
+    {
+      "path": "cartpole_revision/vendor/__init__.py",
+      "bytes": 0,
+      "same_as_complete_package": true
+    },
+    {
+      "path": "cartpole_revision/vendor/muzero_general/SOURCE.json",
+      "bytes": 989,
+      "same_as_complete_package": true
+    },
+    {
+      "path": "cartpole_revision/vendor/muzero_general/__init__.py",
+      "bytes": 0,
+      "same_as_complete_package": true
+    },
+    {
+      "path": "cartpole_revision/vendor/muzero_general/games/__init__.py",
+      "bytes": 0,
+      "same_as_complete_package": true
+    },
+    {
+      "path": "cartpole_revision/vendor/muzero_general/games/cartpole.py",
+      "bytes": 9175,
+      "same_as_complete_package": true
+    },
+    {
+      "path": "cartpole_revision/vendor/muzero_general/models.py",
+      "bytes": 22899,
+      "same_as_complete_package": true
+    },
+    {
+      "path": "cartpole_revision/vendor/muzero_general/search_reference.py",
+      "bytes": 8790,
+      "same_as_complete_package": true
+    },
+    {
+      "path": "cartpole_revision/vendor/muzero_general/self_play.py",
+      "bytes": 21137,
+      "same_as_complete_package": true
+    }
+  ],
+  "fidelity_table_source_checks": [
+    {
+      "framework": "AdaStop",
+      "source_file": "frameworks/learning.py",
+      "source_symbol": "AdaStopEngine",
+      "sha256_match": true,
+      "symbol_line_bounds_match": true
+    },
+    {
+      "framework": "F-Oracle",
+      "source_file": "frameworks/learning.py",
+      "source_symbol": "_run_foracle",
+      "sha256_match": true,
+      "symbol_line_bounds_match": true
+    },
+    {
+      "framework": "CUSUM-RL",
+      "source_file": "frameworks/learning.py",
+      "source_symbol": "cusum_sieve",
+      "sha256_match": true,
+      "symbol_line_bounds_match": true
+    },
+    {
+      "framework": "DLBT",
+      "source_file": "frameworks/structural.py",
+      "source_symbol": "DLBTEngine",
+      "sha256_match": true,
+      "symbol_line_bounds_match": true
+    },
+    {
+      "framework": "QD-Testing",
+      "source_file": "frameworks/search.py",
+      "source_symbol": "MapElites",
+      "sha256_match": true,
+      "symbol_line_bounds_match": true
+    },
+    {
+      "framework": "STARLA",
+      "source_file": "frameworks/search.py",
+      "source_symbol": "STARLA",
+      "sha256_match": true,
+      "symbol_line_bounds_match": true
+    },
+    {
+      "framework": "Indago",
+      "source_file": "frameworks/search.py",
+      "source_symbol": "Indago",
+      "sha256_match": true,
+      "symbol_line_bounds_match": true
+    },
+    {
+      "framework": "AlphaTest",
+      "source_file": "frameworks/learning.py",
+      "source_symbol": "_run_alpha",
+      "sha256_match": true,
+      "symbol_line_bounds_match": true
+    },
+    {
+      "framework": "NR-RL",
+      "source_file": "frameworks/search.py",
+      "source_symbol": "NaturalRobustness",
+      "sha256_match": true,
+      "symbol_line_bounds_match": true
+    },
+    {
+      "framework": "SBF",
+      "source_file": "frameworks/structural.py",
+      "source_symbol": "SBFEngine",
+      "sha256_match": true,
+      "symbol_line_bounds_match": true
+    },
+    {
+      "framework": "MDPFuzz",
+      "source_file": "frameworks/search.py",
+      "source_symbol": "MDPFuzz",
+      "sha256_match": true,
+      "symbol_line_bounds_match": true
+    },
+    {
+      "framework": "\u03c0-Fuzz",
+      "source_file": "frameworks/search.py",
+      "source_symbol": "PiFuzz",
+      "sha256_match": true,
+      "symbol_line_bounds_match": true
+    },
+    {
+      "framework": "GMBT",
+      "source_file": "frameworks/structural.py",
+      "source_symbol": "GMBTEngine",
+      "sha256_match": true,
+      "symbol_line_bounds_match": true
+    },
+    {
+      "framework": "CureFuzz",
+      "source_file": "frameworks/structural.py",
+      "source_symbol": "CureFuzzEngine",
+      "sha256_match": true,
+      "symbol_line_bounds_match": true
+    },
+    {
+      "framework": "RLMutation",
+      "source_file": "frameworks/learning.py",
+      "source_symbol": "_run_rlmutation",
+      "sha256_match": true,
+      "symbol_line_bounds_match": true
+    },
+    {
+      "framework": "FS",
+      "source_file": "frameworks/structural.py",
+      "source_symbol": "FSEngine",
+      "sha256_match": true,
+      "symbol_line_bounds_match": true
+    },
+    {
+      "framework": "\u03bcPRL",
+      "source_file": "frameworks/learning.py",
+      "source_symbol": "_run_muprl",
+      "sha256_match": true,
+      "symbol_line_bounds_match": true
+    },
+    {
+      "framework": "MDPMorph",
+      "source_file": "frameworks/structural.py",
+      "source_symbol": "MDPMorphEngine",
+      "sha256_match": true,
+      "symbol_line_bounds_match": true
+    }
+  ],
+  "all_source_files_match": true,
+  "all_package_files_match": true,
+  "all_fidelity_symbols_and_hashes_match": true
+}

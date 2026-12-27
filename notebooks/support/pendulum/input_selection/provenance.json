@@ -1,0 +1,28 @@
+{
+  "source_archive": "Pendulum-20261220T231216Z-1-001.zip",
+  "source_archive_sha256": "2e83d1da7a65e9c99d4c1f9f2f25491a0776b2e662fc2a76afc8dc5410d3c836",
+  "original_export_notebook": "RQ7_Account_1_Taxi_Pendulum_FAST.ipynb",
+  "original_export_notebook_sha256": "446370026c9d0b4cf58d17bcb98c8af6b9030377432b5d757b40b3d74864b57a",
+  "expected_runs_source_sha256": "4bfaf20a18f5bf0d4d824973fbee94c40fd7de9219e9587ddba0996724bb1521",
+  "original_count_function_sha256": "f7b8941c2778ec72232800ee942de2b7d533d3fe4c127ad2ed48fb48f0ac6bc3",
+  "reference_document": "EMSE_Online_Resource_2_S85_verified.tex",
+  "reference_document_sha256": "3eb0761b8372cd4346f818f94c2c2dce377d87fc43230a070cfe653e78a17e65",
+  "reference_table": "tab:selection_pend",
+  "source_hashes": {
+    "source/context.py": "f8e73d8fbe1b76c250438cab03600e231d4642227698eb036566f534cec71eff",
+    "source/task.py": "7135187db0b7067410e88ee2ed4cda606a5922897283d4af56eba5bad33db99f",
+    "source/util.py": "67b267f3f5b1f3bbf568d984cae336c2316c10c68d3e0bb88cff39a774e61588"
+  },
+  "data_hashes": {
+    "schema.json": "740b3b2d4dfc5a2609b5d3aba89e4b681cdf2c3335e9ee530fa74931e1ae066b",
+    "coverage.csv": "e24c3df379663de58f67e896b3a08388b80538405db354021db7148c6af0a3ad",
+    "expected_runs.csv": "bcc1eaf78fd5849ea68b6b818e53e7560934ce13ee22a04a0fe64af5f871062c"
+  },
+  "calculation_scope": "Original canonical input IDs, exact physical starts and recorded order. Source projected records are read from the main Pendulum CSV transport; complete raw trajectory arrays are outside this identity audit.",
+  "reset_payloads_available": true,
+  "new_experiments": false,
+  "transport_hashes": {
+    "csv_io.py": "2b3cbc20ed273b4648ce73cd856c01a756b062eaf9a7921f982a815da24675bd",
+    "schema.json": "738dd59d610e75fff7412efb940fc093c55793736ccda91dd3404cd6d90abb21"
+  }
+}

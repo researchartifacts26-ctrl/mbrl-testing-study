@@ -1,0 +1,21 @@
+{
+  "files": {
+    "counterfactual_references.jsonl.gz": {
+      "bytes": 3058505,
+      "sha256": "50ede61bfb2e72c26577660540ceacbf3885d5b398272388fcaba947bc40852f"
+    },
+    "extraction_audit.json": {
+      "bytes": 1629614,
+      "sha256": "6f5269e850c6fd85f630be3a4fec2278a41711ff15e5abe72551dd607b8f4b9d"
+    },
+    "extraction_contract.json": {
+      "bytes": 27594,
+      "sha256": "00c594e18539ebb85f1cf59a08ae390900b2e83bbbda891b4fb57eda54859655"
+    },
+    "selected_inputs.jsonl.gz": {
+      "bytes": 5565868,
+      "sha256": "b12fb027ab8f594de58dee78dff887fc3a4220c6a1a381e202cdbf88446f7a28"
+    }
+  },
+  "status": "complete"
+}

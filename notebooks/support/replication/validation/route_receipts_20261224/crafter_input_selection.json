@@ -1,0 +1,26 @@
+{
+  "original_receipt_sha256": "bd16b31b6eec1779262049fd9c9ec2b90e90a6c1730ce46cca453c0c12850d7e",
+  "path_normalization": "Absolute review paths use {repo}, {analysis_output} and {review_workspace}; numerical values and original input/output identities are unchanged.",
+  "receipt": {
+    "status": "recorded_input_id_overlap_reproduced",
+    "retained_rows": 119996,
+    "retained_runs": 240,
+    "eligible_comparisons": 176,
+    "excluded_available_comparisons": 4,
+    "publication_rows": 18,
+    "saved_publication_values_equal": true,
+    "source_count_checks_passed": true,
+    "original_export_csv_bytes_reconstructed": true,
+    "world_seed_records_checked_against_original_episode_csvs_at_export": true,
+    "world_seed_disjoint_eligible_comparisons": 175,
+    "eligible_comparisons_with_shared_world_seeds": 1,
+    "canonical_input_ids_with_multiple_agent_seeds": 710,
+    "raw_reset_payloads_revalidated": false,
+    "raw_event_chains_revalidated": false,
+    "identity_definition": "The original runtime overwrites case_id with the hash of canonical_case. It includes environment identity, world seed, setup/action-prefix and observation settings. It excludes condition, framework, repetition, execution identity and agent seed. Full per-test prefix payloads are absent from the episode CSVs.",
+    "uncertainty": "Equal-weight means and observed ranges across eligible repetitions, as specified for S8.5; no added significance tests or confidence intervals.",
+    "matched_failure_estimation": "not_performed; selected-set overlap is not a matched-outcome experiment",
+    "new_training_or_policy_execution": false,
+    "data_scope": "Canonical input identifiers and actual world seeds from the saved episode CSVs. All exported eligible episode rows were checked against those CSVs. Complete action-prefix payloads are not retained in the episode CSVs."
+  }
+}

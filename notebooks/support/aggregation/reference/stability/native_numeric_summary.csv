@@ -1,0 +1,33 @@
+configuration,framework,measure,scope,repetitions,mean,sd,minimum,maximum
+Taxi,AlphaTest,Adaptation volume (%),native clean,10,51.838,5.161935037690162,41.370000000000005,58.830000000000005
+Taxi,AlphaTest,Anti-regression volume (%),native clean,10,22.413,5.367844694723076,13.489999999999998,30.39
+Taxi,SBF,Policy minus reference return,published checkpoint,10,10.35,1.6413070672146906,7.25,12.4
+Taxi,NR-RL,Mean return difference,unweighted mean across the same 144 recorded perturbation profiles per repetition,10,-173.5811111111111,15.985427313731911,-192.22569444444446,-148.71805555555557
+Connect-4,NR-RL,Mean score drop,clean; mean across recorded native pairs per repetition,10,0.010400000000000001,0.022326864734863443,-0.016,0.048
+Connect-4,SBF,Mean reference-relative regret,clean; mean across recorded native pairs per repetition,10,1.7914163090128756,0.06637191004976754,1.6738197424892705,1.905579399141631
+Connect-4,QD-Testing,Final occupied archive cells (count),clean; last recorded cumulative measurement per repetition,10,50.6,4.141926551202419,44.0,59.0
+Connect-4,QD-Testing,Final failure-revealing archive cells (count),clean; last recorded cumulative measurement per repetition,10,45.8,4.022160834399563,38.0,53.0
+Connect-4,MDPFuzz,Final corpus size (count),clean; last recorded cumulative measurement per repetition,10,16.0,0.0,16.0,16.0
+Connect-4,MDPFuzz,Recorded crash executions (count),clean; last recorded cumulative measurement per repetition,10,345.2,69.48509032719018,250.0,455.0
+Connect-4,CureFuzz,Final corpus size (count),clean; last recorded cumulative measurement per repetition,10,16.1,0.31622776601683766,16.0,17.0
+LunarLander,μPRL,NEI calibration killing rate (%),saved population-level calibration rate per repetition; native validity not independently established; generator sensitivity unavailable,10,0.0,0.0,0.0,0.0
+LunarLander,μPRL,SDF calibration killing rate (%),saved population-level calibration rate per repetition; native validity not independently established; generator sensitivity unavailable,10,87.0,6.74948557710553,80.0,100.0
+CartPole (MCTS),QD-Testing,Final occupied archive cells (count),clean; mean across recorded comparisons where applicable,10,6.6,1.0749676997731399,5.0,9.0
+CartPole (MCTS),QD-Testing,Failing archive elites (count),clean; mean across recorded comparisons where applicable,10,6.4,1.1737877907772674,5.0,9.0
+CartPole (MCTS),MDPFuzz,Final corpus size (count),clean; mean across recorded comparisons where applicable,10,20.0,0.0,20.0,20.0
+CartPole (MCTS),MDPFuzz,Recorded crash executions (count),clean; mean across recorded comparisons where applicable,10,398.2,52.73792647506052,306.0,480.0
+CartPole (MCTS),NR-RL,Mean perturbed minus control return,clean; mean across recorded comparisons where applicable,10,-178.4,11.337229657250925,-196.80092592592592,-162.96759259259258
+CartPole (MCTS),SBF,Mean policy minus reference return,clean; mean across recorded comparisons where applicable,10,217.67030631638863,61.93572743473474,111.85915492957747,341.0816326530612
+CartPole (MCTS),CureFuzz,Seed crash counts,"clean; recorded seed-with-probe units, not all physical episodes",10,142.0,30.59774864630112,105.0,201.0
+CartPole (policy head),QD-Testing,Final occupied archive cells (count),clean; mean across recorded comparisons where applicable,10,7.1,1.286683937707919,5.0,9.0
+CartPole (policy head),QD-Testing,Failing archive elites (count),clean; mean across recorded comparisons where applicable,10,5.5,0.5270462766947299,5.0,6.0
+CartPole (policy head),MDPFuzz,Final corpus size (count),clean; mean across recorded comparisons where applicable,10,20.0,0.0,20.0,20.0
+CartPole (policy head),MDPFuzz,Recorded crash executions (count),clean; mean across recorded comparisons where applicable,10,364.6,95.9921293069848,207.0,486.0
+CartPole (policy head),NR-RL,Mean perturbed minus control return,clean; mean across recorded comparisons where applicable,10,-193.31203703703704,22.460787955879773,-231.06712962962962,-153.64583333333334
+CartPole (policy head),SBF,Mean policy minus reference return,clean; mean across recorded comparisons where applicable,10,177.36300826622255,58.038771202212104,86.74698795180723,292.47058823529414
+CartPole (policy head),CureFuzz,Seed crash counts,"clean; recorded seed-with-probe units, not all physical episodes",10,85.7,19.2067696398952,54.0,116.0
+CartPole (mutation suites),μPRL,Mutation score (%): CureFuzz,native operator-weighted score per 50-case subsuite,10,54.324074074074076,5.718428697134624,46.666666666666664,63.148148148148145
+CartPole (mutation suites),μPRL,Mutation score (%): GMBT,native operator-weighted score per 50-case subsuite,10,68.08796296296296,3.2158842461335273,63.37962962962962,73.33333333333334
+CartPole (mutation suites),μPRL,Mutation score (%): MDPFuzz,native operator-weighted score per 50-case subsuite,10,59.81018518518518,10.119538019378728,46.24999999999999,81.25
+CartPole (mutation suites),μPRL,Mutation score (%): QD-Testing,native operator-weighted score per 50-case subsuite,10,65.56944444444444,5.767025069409402,55.833333333333336,74.58333333333333
+Pendulum,pi-Fuzz,Violated cases (count),"clean; positive cases count only, no common denominator across the two record units",10,3.4,5.699902533279748,0.0,17.0

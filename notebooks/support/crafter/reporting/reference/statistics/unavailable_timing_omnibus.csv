@@ -1,0 +1,5 @@
+condition,endpoint,statistic,p_raw,p_holm,holm_family_size,status,reason,family_scope
+clean,marginal_testing_seconds,,,,,unavailable,marginal_testing_seconds unavailable; incomplete inclusive timing; execution-call time is not substituted,Not appended to the source omnibus family; the 12 available primary slots are unchanged
+sham,marginal_testing_seconds,,,,,unavailable,marginal_testing_seconds unavailable; incomplete inclusive timing; execution-call time is not substituted,Not appended to the source omnibus family; the 12 available primary slots are unchanged
+rssm_memory_scale,marginal_testing_seconds,,,,,unavailable,marginal_testing_seconds unavailable; incomplete inclusive timing; execution-call time is not substituted,Not appended to the source omnibus family; the 12 available primary slots are unchanged
+rssm_posterior_permute,marginal_testing_seconds,,,,,unavailable,marginal_testing_seconds unavailable; incomplete inclusive timing; execution-call time is not substituted,Not appended to the source omnibus family; the 12 available primary slots are unchanged

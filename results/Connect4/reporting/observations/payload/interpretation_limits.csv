@@ -1,0 +1,10 @@
+value
+"""Extraction of saved verdicts, not an independent trajectory replay or new policy execution."""
+"""Clock-prefix checks for thirty fault jobs do not revalidate every raw event in those complete journals."""
+"""First-failure elapsed time excludes the separately recorded non-marginal scopes; total observed clock is not substituted."""
+"""The producer sampled observed and marginal clocks separately; their difference is not an excluded-cost measurement."""
+"""An unmatched session start leaves the clock ineligible; the recorded numeric value is retained, not imputed."""
+"""Recovered clocks do not repair cross-framework hardware comparability or authorize new time tests."""
+"""Symptom counts use only verified failing games and do not count distinct underlying defects."""
+"""This supplemental export must be reviewed before incorporation into any report."""
+"""The exporter was tested locally on synthetic journals, not on this live Google Drive campaign."""

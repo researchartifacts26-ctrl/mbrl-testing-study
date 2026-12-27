@@ -1,0 +1,33 @@
+{
+  "recorded_asset_entries": 337,
+  "artifact_rows": 674,
+  "unique_artifact_hashes": 674,
+  "archive_name_matches": 0,
+  "public_repo_name_matches": 0,
+  "scanned_archives": [
+    "sources/PETS_C_Block10_MSU_Failure_Evidence_51f47eaead05.zip",
+    "sources/PETS_C_MSU_Block10_Recovery_Review_c9b58155b9b8.zip",
+    "sources/PETS_C_MSU_Block10_Recovery_v1_Reviewed_Code.zip",
+    "sources/PETS_C_MSU_Handoff_Review_d160fa23ba9f.zip",
+    "sources/PETS_C_MSU_Handoff_v1_Reviewed_Code.zip",
+    "sources/PETS_C_MultiGPU_v2_Reviewed_Code.zip",
+    "sources/PETS_C_Pinned_Runtime_Resume_v1_Reviewed_Code.zip",
+    "sources/PETS_Pendulum_Complete_Package.zip",
+    "sources/PETS_Pendulum_Evidence_Audit_v1_2_20261201T144702Z.zip",
+    "sources/PETS_Pendulum_Harmonized_Publication_v1.zip",
+    "sources/PETS_Pendulum_Ordered_Record_Review_20261201T165729Z_776adfdd.zip",
+    "sources/PETS_Pendulum_Parallel_Continuation_Package.zip",
+    "sources/PETS_Pendulum_Publication_and_Replication_v2.zip",
+    "sources/PETS_RLMutation_C_Continuation.zip",
+    "sources/Pendulum-20261220T231216Z-1-001.zip"
+  ],
+  "public_tree_paths": [
+    "agents/pets/pendulum/pets_pendulum_base/checkpoint/ensemble.pt",
+    "agents/pets/pendulum/pets_pendulum_base/components_manifest.json",
+    "agents/pets/pendulum/pets_pendulum_base/config.json",
+    "agents/pets/pendulum/pets_pendulum_base/env_spec.json",
+    "agents/pets/pendulum/pets_pendulum_base/logs/metrics.jsonl",
+    "agents/pets/pendulum/pets_pendulum_base/trajectories/eval_rollouts.pkl.gz"
+  ],
+  "scope": "Final checkpoint and safe-inference paths referenced by retained native indexes; basename inventory only, no absent bytes authenticated. This is an audit catalog, not a minimal current native workload."
+}

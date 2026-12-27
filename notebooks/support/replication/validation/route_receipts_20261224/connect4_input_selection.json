@@ -1,0 +1,79 @@
+{
+  "original_receipt_sha256": "4559d529d48ef96b35a3cfc370bc4d2f72c86aa87b4341a8c248a67b058551c9",
+  "path_normalization": "Absolute review paths use {repo}, {analysis_output} and {review_workspace}; numerical values and original input/output identities are unchanged.",
+  "receipt": {
+    "status": "match",
+    "original_analysis_unchanged": true,
+    "csv_transport_lossless": true,
+    "checked_outputs": 13,
+    "checks": [
+      {
+        "file": "per_repetition.csv",
+        "content_sha256": "48977c62c23e62a1b7acb23037be46a463fb02123a5223e2f6adb2f818e71f43",
+        "equal": true
+      },
+      {
+        "file": "summary_mean_range.csv",
+        "content_sha256": "253e7e7103df77a789cd1a644dfc8f1e4caf1a53562081b4eb08169b7c6524c2",
+        "equal": true
+      },
+      {
+        "file": "job_input_and_outcome_counts.csv",
+        "content_sha256": "f3908eb744df0c83b58795e312319d1e3150897f2f09e585d1c7777cedfb73ff",
+        "equal": true
+      },
+      {
+        "file": "exact_extremes.csv",
+        "content_sha256": "fd13f8d1eb07e0890243764a5548d710fb64797b287fed063550608cc448aafd",
+        "equal": true
+      },
+      {
+        "file": "input_membership_and_frequencies.csv.gz",
+        "content_sha256": "00f959d30bbc079ae6eb5376d3c27a1259a1267436c7cf168aa20730fc0ee7ad",
+        "equal": true
+      },
+      {
+        "file": "decoded_base_inputs.jsonl.gz",
+        "content_sha256": "eb9452249b55167f03a1fb80b362bd45ba390e89cb5fb200165119b38811de0f",
+        "equal": true
+      },
+      {
+        "file": "audit_checks.json",
+        "content_sha256": "2fcfc44d6e645204b6b5a0209682f2d7af13a79bb080b204f1bbacdea1b85276",
+        "equal": true
+      },
+      {
+        "file": "matched_outcomes_per_repetition.csv",
+        "content_sha256": "e21850e90a73adc78529868d9ea922a0e636d8b693361592a40c991147a2104d",
+        "equal": true
+      },
+      {
+        "file": "matched_outcomes_by_input_membership.csv",
+        "content_sha256": "5475e8863edaeb4fb50c96e7c14a2338e94d31ecd57ea4c2ed9b83c7e90de426",
+        "equal": true
+      },
+      {
+        "file": "matched_summary_mean_range.csv",
+        "content_sha256": "6a7dc41305a4a46776e7c5bce835d375558b5586afacf286c0aba99ad27d6b56",
+        "equal": true
+      },
+      {
+        "file": "matched_membership_summary_mean_range.csv",
+        "content_sha256": "435fe10761c4dc295848eb011a8badcf3ede17cfbd07a3716462fd9dc29f40ac",
+        "equal": true
+      },
+      {
+        "file": "matched_event_links.csv.gz",
+        "content_sha256": "5ef1bb80edda2097b622ac1669653618372af71e8090cc09c171e96fa7c7709b",
+        "equal": true
+      },
+      {
+        "file": "matched_audit_checks.json",
+        "content_sha256": "535de18553e605bdf2fd85c4051d31a5db193d397e112bfade2d83b50d8fcbf9",
+        "equal": true
+      }
+    ],
+    "experiments_run": 0,
+    "scope": "Exact original saved S8.5 outputs; the newer STARLA payload verification is reported separately."
+  }
+}

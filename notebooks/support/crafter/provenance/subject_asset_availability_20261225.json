@@ -1,0 +1,92 @@
+{
+  "review_date": "2026-12-25",
+  "review_timezone": "Asia/Riyadh",
+  "status": "all_five_recorded_cache_inputs_available_metadata_bundled_model_external_verified",
+  "source_upload": "Crafter_Metadata_Recovery_20261224T230228Z_8bd93004.zip",
+  "source_upload_bytes": 9122,
+  "source_upload_sha256": "8ac50012d454067585c6e8d6864f2d996fc8de6c59084143146a26327e09c294",
+  "source_library_file_id": "libfile_fde3_f-e914ffb23e5c8191a052e9d4689ed046_7bf45e3960208191929c8e88c7fa4b0c",
+  "original_recovery_receipt": "notebooks/support/crafter/provenance/metadata_recovery_receipt_20261225.json",
+  "requirements_file": "notebooks/support/crafter/provenance/required_subject_assets.json",
+  "requirements_original_bytes_preserved": true,
+  "availability_scope": "Four metadata files are bundled unchanged. The user-supplied Drive download was retrieved and verified against the recorded file and all 69 tensor identities. This supersedes the older missing-input descriptions without editing the pinned requirements or original scientific source.",
+  "metadata_files": [
+    {
+      "source_member": "artifacts/inference_cache/13b3672b4c1bb6b29451c666a0fef31b34b095eff2681b6586677fd4a38f3a7d/manifest.json",
+      "package_path": "agents/dreamerv3/crafter/artifacts/inference_cache/13b3672b4c1bb6b29451c666a0fef31b34b095eff2681b6586677fd4a38f3a7d/manifest.json",
+      "bytes": 14477,
+      "expected_sha256": "a84a9995d32ce8ce1b81d7a0d29cdca58b125fbe13b597d365727a61d41568a2",
+      "observed_sha256": "a84a9995d32ce8ce1b81d7a0d29cdca58b125fbe13b597d365727a61d41568a2",
+      "status": "verified"
+    },
+    {
+      "source_member": "artifacts/inference_cache/13b3672b4c1bb6b29451c666a0fef31b34b095eff2681b6586677fd4a38f3a7d/source_config.yaml",
+      "package_path": "agents/dreamerv3/crafter/artifacts/inference_cache/13b3672b4c1bb6b29451c666a0fef31b34b095eff2681b6586677fd4a38f3a7d/source_config.yaml",
+      "bytes": 4385,
+      "expected_sha256": "2bc5b2422bda98a783c57a67873fe936fc189bb6ac8533dc8056841bbafaa040",
+      "observed_sha256": "2bc5b2422bda98a783c57a67873fe936fc189bb6ac8533dc8056841bbafaa040",
+      "status": "verified"
+    },
+    {
+      "source_member": "metadata/inference_export.json",
+      "package_path": "agents/dreamerv3/crafter/metadata/inference_export.json",
+      "bytes": 1963,
+      "expected_sha256": "fa0bea4b144bf0437726b3f32132c1890c31fd7abd1195720d944eeba44f6fac",
+      "observed_sha256": "fa0bea4b144bf0437726b3f32132c1890c31fd7abd1195720d944eeba44f6fac",
+      "status": "verified"
+    },
+    {
+      "source_member": "metadata/staged_manifest.json",
+      "package_path": "agents/dreamerv3/crafter/metadata/staged_manifest.json",
+      "bytes": 2493,
+      "expected_sha256": "26b63e51956a8307f4494d1087c8907401691730ac5fcb24a1b0be738eaa5d19",
+      "observed_sha256": "26b63e51956a8307f4494d1087c8907401691730ac5fcb24a1b0be738eaa5d19",
+      "status": "verified"
+    }
+  ],
+  "metadata_consistency_checks": {
+    "artifact_identity_matches": true,
+    "cache_format_matches": true,
+    "declared_tensor_identity_matches": true,
+    "declared_cache_sha256_matches": true,
+    "declared_cache_size_matches": true,
+    "config_hash_matches": true,
+    "cache_manifest_hash_matches": true,
+    "source_inventory_identity_matches": true,
+    "original_selection_matches": true,
+    "staged_inference_only": true,
+    "not_a_development_fixture": true,
+    "recovery_model_bytes_not_included": true,
+    "recovery_model_hash_not_checked": true,
+    "recovery_model_observed_size_matches": true
+  },
+  "acting_cache": {
+    "original_recorded_path": "/content/drive/MyDrive/mbrl-testing-revision/dreamerv3_crafter/dreamerv3_crafter_revision_v1/artifacts/inference_cache/13b3672b4c1bb6b29451c666a0fef31b34b095eff2681b6586677fd4a38f3a7d/acting.npz",
+    "expected_package_path": "agents/dreamerv3/crafter/artifacts/inference_cache/13b3672b4c1bb6b29451c666a0fef31b34b095eff2681b6586677fd4a38f3a7d/acting.npz",
+    "source_url": "https://drive.google.com/file/d/1AIi_5DL8i9Ul652xbJh9lY9hc0CK4EEB/view?usp=sharing",
+    "delivery": "external_download",
+    "expected_bytes": 527524906,
+    "expected_sha256": "707347a7bf0f05c7bb6e118351e51816ac494fd452cb6301d75afb8ae83bdeca",
+    "observed_bytes": 527524906,
+    "observed_sha256": "707347a7bf0f05c7bb6e118351e51816ac494fd452cb6301d75afb8ae83bdeca",
+    "status": "verified_file_and_all_saved_tensors",
+    "status_basis": "fresh_download_and_independent_offline_payload_verification",
+    "model_payload_received": true,
+    "reviewer_content_sha256_checked": true,
+    "tensor_arrays_verified": 69,
+    "tensor_identity": "4bf33d518342aee3a43bd7c807afca67495990bc309ea2f25ca317c2025e3a65",
+    "verification_receipt": "notebooks/support/crafter/provenance/acting_cache_verification_20261225.json",
+    "payload_included_in_update_archive": false,
+    "model_load_or_runtime_preflight_performed": false
+  },
+  "native_learning_optimizer_replay_availability_changed": false,
+  "saved_csv_analysis_inputs_changed": false,
+  "final_interval_provenance_changed": false,
+  "scientific_source_modified": false,
+  "notebook_code_modified": false,
+  "new_experiments": false,
+  "github_changed": false,
+  "next_required_resource": null,
+  "missing_recorded_cache_files": [],
+  "remaining_execution_checks": "The original pinned-runtime, JAX device restoration, subject model_id and live preflight gates remain required before production."
+}

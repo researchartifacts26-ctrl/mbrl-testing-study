@@ -1,0 +1,91 @@
+framework,row,column,value,numerator,denominator,status,reason,source,aggregation,missing_code
+QD-Testing,QD-Testing,observed_event,60,,,computed,,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,
+QD-Testing,QD-Testing,right_censored_at_known_followup,0,,,computed,,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,
+QD-Testing,QD-Testing,first_observed_failure_earlier_outcomes_unresolved,0,,,computed,,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,
+QD-Testing,QD-Testing,incomplete_or_interrupted_followup,0,,,computed,,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,
+QD-Testing,QD-Testing,unavailable_no_eligible_followup,0,,,computed,,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,
+MDPFuzz,MDPFuzz,observed_event,59,,,computed,,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,
+MDPFuzz,MDPFuzz,right_censored_at_known_followup,0,,,computed,,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,
+MDPFuzz,MDPFuzz,first_observed_failure_earlier_outcomes_unresolved,1,,,computed,,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,
+MDPFuzz,MDPFuzz,incomplete_or_interrupted_followup,0,,,computed,,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,
+MDPFuzz,MDPFuzz,unavailable_no_eligible_followup,0,,,computed,,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,
+CureFuzz,CureFuzz,observed_event,60,,,computed,,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,
+CureFuzz,CureFuzz,right_censored_at_known_followup,0,,,computed,,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,
+CureFuzz,CureFuzz,first_observed_failure_earlier_outcomes_unresolved,0,,,computed,,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,
+CureFuzz,CureFuzz,incomplete_or_interrupted_followup,0,,,computed,,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,
+CureFuzz,CureFuzz,unavailable_no_eligible_followup,0,,,computed,,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,
+Indago,Indago,observed_event,0,,,computed,,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,
+Indago,Indago,right_censored_at_known_followup,0,,,computed,,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,
+Indago,Indago,first_observed_failure_earlier_outcomes_unresolved,0,,,computed,,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,
+Indago,Indago,incomplete_or_interrupted_followup,0,,,computed,,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,
+Indago,Indago,unavailable_no_eligible_followup,60,,,computed,,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,
+GMBT,GMBT,observed_event,60,,,computed,,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,
+GMBT,GMBT,right_censored_at_known_followup,0,,,computed,,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,
+GMBT,GMBT,first_observed_failure_earlier_outcomes_unresolved,0,,,computed,,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,
+GMBT,GMBT,incomplete_or_interrupted_followup,0,,,computed,,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,
+GMBT,GMBT,unavailable_no_eligible_followup,0,,,computed,,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,
+STARLA,STARLA,observed_event,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+STARLA,STARLA,right_censored_at_known_followup,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+STARLA,STARLA,first_observed_failure_earlier_outcomes_unresolved,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+STARLA,STARLA,incomplete_or_interrupted_followup,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+STARLA,STARLA,unavailable_no_eligible_followup,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+NR-RL,NR-RL,observed_event,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+NR-RL,NR-RL,right_censored_at_known_followup,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+NR-RL,NR-RL,first_observed_failure_earlier_outcomes_unresolved,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+NR-RL,NR-RL,incomplete_or_interrupted_followup,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+NR-RL,NR-RL,unavailable_no_eligible_followup,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+pi-Fuzz,pi-Fuzz,observed_event,0,,,computed,,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,
+pi-Fuzz,pi-Fuzz,right_censored_at_known_followup,0,,,computed,,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,
+pi-Fuzz,pi-Fuzz,first_observed_failure_earlier_outcomes_unresolved,0,,,computed,,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,
+pi-Fuzz,pi-Fuzz,incomplete_or_interrupted_followup,0,,,computed,,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,
+pi-Fuzz,pi-Fuzz,unavailable_no_eligible_followup,60,,,computed,,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,
+SBF,SBF,observed_event,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+SBF,SBF,right_censored_at_known_followup,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+SBF,SBF,first_observed_failure_earlier_outcomes_unresolved,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+SBF,SBF,incomplete_or_interrupted_followup,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+SBF,SBF,unavailable_no_eligible_followup,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+MDPMorph,MDPMorph,observed_event,60,,,computed,,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,
+MDPMorph,MDPMorph,right_censored_at_known_followup,0,,,computed,,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,
+MDPMorph,MDPMorph,first_observed_failure_earlier_outcomes_unresolved,0,,,computed,,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,
+MDPMorph,MDPMorph,incomplete_or_interrupted_followup,0,,,computed,,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,
+MDPMorph,MDPMorph,unavailable_no_eligible_followup,0,,,computed,,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,
+DLBT,DLBT,observed_event,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+DLBT,DLBT,right_censored_at_known_followup,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+DLBT,DLBT,first_observed_failure_earlier_outcomes_unresolved,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+DLBT,DLBT,incomplete_or_interrupted_followup,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+DLBT,DLBT,unavailable_no_eligible_followup,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+AdaStop,AdaStop,observed_event,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+AdaStop,AdaStop,right_censored_at_known_followup,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+AdaStop,AdaStop,first_observed_failure_earlier_outcomes_unresolved,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+AdaStop,AdaStop,incomplete_or_interrupted_followup,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+AdaStop,AdaStop,unavailable_no_eligible_followup,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+CUSUM-RL,CUSUM-RL,observed_event,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+CUSUM-RL,CUSUM-RL,right_censored_at_known_followup,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+CUSUM-RL,CUSUM-RL,first_observed_failure_earlier_outcomes_unresolved,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+CUSUM-RL,CUSUM-RL,incomplete_or_interrupted_followup,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+CUSUM-RL,CUSUM-RL,unavailable_no_eligible_followup,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+F-Oracle,F-Oracle,observed_event,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+F-Oracle,F-Oracle,right_censored_at_known_followup,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+F-Oracle,F-Oracle,first_observed_failure_earlier_outcomes_unresolved,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+F-Oracle,F-Oracle,incomplete_or_interrupted_followup,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+F-Oracle,F-Oracle,unavailable_no_eligible_followup,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+AlphaTest,AlphaTest,observed_event,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+AlphaTest,AlphaTest,right_censored_at_known_followup,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+AlphaTest,AlphaTest,first_observed_failure_earlier_outcomes_unresolved,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+AlphaTest,AlphaTest,incomplete_or_interrupted_followup,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+AlphaTest,AlphaTest,unavailable_no_eligible_followup,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+RLMutation,RLMutation,observed_event,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+RLMutation,RLMutation,right_censored_at_known_followup,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+RLMutation,RLMutation,first_observed_failure_earlier_outcomes_unresolved,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+RLMutation,RLMutation,incomplete_or_interrupted_followup,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+RLMutation,RLMutation,unavailable_no_eligible_followup,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+μPRL,μPRL,observed_event,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+μPRL,μPRL,right_censored_at_known_followup,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+μPRL,μPRL,first_observed_failure_earlier_outcomes_unresolved,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+μPRL,μPRL,incomplete_or_interrupted_followup,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+μPRL,μPRL,unavailable_no_eligible_followup,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+FS,FS,observed_event,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+FS,FS,right_censored_at_known_followup,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+FS,FS,first_observed_failure_earlier_outcomes_unresolved,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+FS,FS,incomplete_or_interrupted_followup,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA
+FS,FS,unavailable_no_eligible_followup,,,,inapplicable,The supplied record does not contain an eligible value,numerical/run_metrics.csv,caller_supplied; no renderer aggregation,NA

@@ -1,0 +1,121 @@
+table_id,pdf_page,configuration,checked_items,matching_items,recorded_only_interval_bounds,not_recomputed_interval_items,differing_interval_cells,qualitative_rows_reviewed,status,analysis_unit,eligibility_and_limits
+R1,1,Multiple,32,32,0,0,0,0,named_values_match,Run/procedure manifest,Completed execution is not necessarily a resolved native decision
+R2,2,Multiple,0,0,0,0,0,5,qualitative_scope_reviewed,Run/procedure manifest,Completed execution is not necessarily a resolved native decision
+R3,2,FrozenLake,75,75,0,0,0,0,named_values_match,Run/procedure manifest,Completed execution is not necessarily a resolved native decision
+R4,3,CartPole,90,90,0,0,0,0,named_values_match,Run/procedure manifest,Completed execution is not necessarily a resolved native decision
+R5,4,Taxi,15,15,0,0,0,0,named_values_match,Tester run,Use task-comparable cohort; preserve partial denominators; never pool episodes for mean FR
+R6,4,FrozenLake,26,26,0,0,0,0,named_values_match,Tester run,Use task-comparable cohort; preserve partial denominators; never pool episodes for mean FR
+R7,4,Connect-4,18,18,0,0,0,0,named_values_match,Tester run,Use task-comparable cohort; preserve partial denominators; never pool episodes for mean FR
+R8,4,LunarLander,21,11,10,0,0,0,named_values_match_interval_procedure_limit,Tester run,Use task-comparable cohort; preserve partial denominators; never pool episodes for mean FR
+R9,5,LunarLander,21,21,0,0,0,0,named_values_match,Tester run,Use task-comparable cohort; preserve partial denominators; never pool episodes for mean FR
+R10,5,CartPole,40,40,0,0,0,0,named_values_match,Tester run,Use task-comparable cohort; preserve partial denominators; never pool episodes for mean FR
+R11,5,Crafter,25,13,12,0,0,0,named_values_match_interval_procedure_limit,Tester run,Use task-comparable cohort; preserve partial denominators; never pool episodes for mean FR
+R12,5,Pendulum,22,22,0,0,0,0,named_values_match,Tester run,Use task-comparable cohort; preserve partial denominators; never pool episodes for mean FR
+R13,6,Taxi,25,25,0,0,0,0,named_values_match,Execution role within tester run,"Reference, derived-policy, search and replay roles are separate from common FR"
+R14,6,FrozenLake,43,43,0,0,0,0,named_values_match,Execution role within tester run,"Reference, derived-policy, search and replay roles are separate from common FR"
+R15,6,Connect-4,115,115,0,0,0,0,named_values_match,Execution role within tester run,"Reference, derived-policy, search and replay roles are separate from common FR"
+R16,7,CartPole,175,175,0,0,0,0,named_values_match,Execution role within tester run,"Reference, derived-policy, search and replay roles are separate from common FR"
+R17,8,Pendulum,19,19,0,0,0,0,named_values_match,Execution role within tester run,"Reference, derived-policy, search and replay roles are separate from common FR"
+R18,9,Multiple,13,13,0,0,0,0,named_values_match,Tester run plus prespecified comparison family,Independent tester runs are the analysis units; native records and episodes are not independent replicates
+R19,9,FrozenLake,87,87,0,0,0,0,named_values_match,Tester run plus prespecified comparison family,Independent tester runs are the analysis units; native records and episodes are not independent replicates
+R20,10,Connect-4,90,90,0,0,0,0,named_values_match,Tester run plus prespecified comparison family,Independent tester runs are the analysis units; native records and episodes are not independent replicates
+R21,10,CartPole,10,10,0,0,0,0,named_values_match,Tester run plus prespecified comparison family,Independent tester runs are the analysis units; native records and episodes are not independent replicates
+R22,10,CartPole,36,36,0,0,0,0,named_values_match,Tester run plus prespecified comparison family,Independent tester runs are the analysis units; native records and episodes are not independent replicates
+R23,10,CartPole,36,36,0,0,0,0,named_values_match,Tester run plus prespecified comparison family,Independent tester runs are the analysis units; native records and episodes are not independent replicates
+R24,11,Crafter,76,76,0,0,0,0,named_values_match,Tester run plus prespecified comparison family,Independent tester runs are the analysis units; native records and episodes are not independent replicates
+R25,12,Pendulum,148,148,0,0,0,0,named_values_match,Tester run plus prespecified comparison family,Independent tester runs are the analysis units; native records and episodes are not independent replicates
+R26,13,Taxi,75,75,0,0,0,0,named_values_match,Native procedure unit and status,Preserve original/adapted/restricted/unsupported status; do not turn native counts into a common detection rate
+R27,14,FrozenLake,73,73,0,0,0,0,named_values_match,Native procedure unit and status,Preserve original/adapted/restricted/unsupported status; do not turn native counts into a common detection rate
+R28,14,FrozenLake,73,73,0,0,0,0,named_values_match,Native procedure unit and status,Preserve original/adapted/restricted/unsupported status; do not turn native counts into a common detection rate
+R29,15,FrozenLake,25,25,0,0,0,0,named_values_match,Native procedure unit and status,Preserve original/adapted/restricted/unsupported status; do not turn native counts into a common detection rate
+R30,15,Connect-4,54,54,0,0,0,0,named_values_match,Native procedure unit and status,Preserve original/adapted/restricted/unsupported status; do not turn native counts into a common detection rate
+R31,16,LunarLander,57,57,0,0,0,0,named_values_match,Native procedure unit and status,Preserve original/adapted/restricted/unsupported status; do not turn native counts into a common detection rate
+R32,17,CartPole,54,54,0,0,0,0,named_values_match,Native procedure unit and status,Preserve original/adapted/restricted/unsupported status; do not turn native counts into a common detection rate
+R33,18,CartPole,35,35,0,0,0,0,named_values_match,Native procedure unit and status,Preserve original/adapted/restricted/unsupported status; do not turn native counts into a common detection rate
+R34,18,CartPole,30,30,0,0,0,0,named_values_match,Native procedure unit and status,Preserve original/adapted/restricted/unsupported status; do not turn native counts into a common detection rate
+R35,19,CartPole,30,30,0,0,0,0,named_values_match,Native procedure unit and status,Preserve original/adapted/restricted/unsupported status; do not turn native counts into a common detection rate
+R36,19,CartPole,20,20,0,0,0,0,named_values_match,Native procedure unit and status,Preserve original/adapted/restricted/unsupported status; do not turn native counts into a common detection rate
+R37,19,CartPole,288,288,0,0,0,0,named_values_match,Native procedure unit and status,Preserve original/adapted/restricted/unsupported status; do not turn native counts into a common detection rate
+R38,20,CartPole,65,65,0,0,0,0,named_values_match,Native procedure unit and status,Preserve original/adapted/restricted/unsupported status; do not turn native counts into a common detection rate
+R39,21,Crafter,62,62,0,0,0,0,named_values_match,Native procedure unit and status,Preserve original/adapted/restricted/unsupported status; do not turn native counts into a common detection rate
+R40,22,Pendulum,78,78,0,0,0,0,named_values_match,Native procedure unit and status,Preserve original/adapted/restricted/unsupported status; do not turn native counts into a common detection rate
+R41,23,Multiple,83,83,0,0,0,0,named_values_match,Native decision linked to independent reference for same claim,Task failure is not a false alarm; unresolved or unvalidated references are excluded and reported
+R42,25,Taxi,25,25,0,0,0,0,named_values_match,Run x saved budget and first-failure observation,Right-censored no-failure runs have no observed TTF; unknown results are not zero; prefixes are not independent repetitions
+R43,25,FrozenLake,56,56,0,0,0,0,named_values_match,Run x saved budget and first-failure observation,Right-censored no-failure runs have no observed TTF; unknown results are not zero; prefixes are not independent repetitions
+R44,26,Connect-4,30,30,0,0,0,0,named_values_match,Run x saved budget and first-failure observation,Right-censored no-failure runs have no observed TTF; unknown results are not zero; prefixes are not independent repetitions
+R45,26,LunarLander,56,56,0,0,0,0,named_values_match,Run x saved budget and first-failure observation,Right-censored no-failure runs have no observed TTF; unknown results are not zero; prefixes are not independent repetitions
+R46,26,CartPole,48,48,0,0,0,0,named_values_match,Run x saved budget and first-failure observation,Right-censored no-failure runs have no observed TTF; unknown results are not zero; prefixes are not independent repetitions
+R47,26,Crafter,67,67,0,0,0,0,named_values_match,Run x saved budget and first-failure observation,Right-censored no-failure runs have no observed TTF; unknown results are not zero; prefixes are not independent repetitions
+R48,27,Pendulum,78,78,0,0,0,0,named_values_match,Run x saved budget and first-failure observation,Right-censored no-failure runs have no observed TTF; unknown results are not zero; prefixes are not independent repetitions
+R49,27,FrozenLake,21,21,0,0,0,0,named_values_match,Run first-failure timing,Preserve each configuration's timer scope; do not interpret all columns as total wall time
+R50,27,Connect-4,18,18,0,0,0,0,named_values_match,Run first-failure timing,Preserve each configuration's timer scope; do not interpret all columns as total wall time
+R51,28,LunarLander,21,21,0,0,0,0,named_values_match,Run first-failure timing,Preserve each configuration's timer scope; do not interpret all columns as total wall time
+R52,28,CartPole,32,32,0,0,0,0,named_values_match,Run first-failure timing,Preserve each configuration's timer scope; do not interpret all columns as total wall time
+R53,28,Crafter,25,25,0,0,0,0,named_values_match,Run first-failure timing,Preserve each configuration's timer scope; do not interpret all columns as total wall time
+R54,28,Pendulum,29,29,0,0,0,0,named_values_match,Run first-failure timing,Preserve each configuration's timer scope; do not interpret all columns as total wall time
+R55,29,Multiple (excluding Taxi),30,30,0,0,0,0,named_values_match,Configuration x framework mean derived from run data,"Taxi excluded; configuration differences are descriptive, not an isolation of agent or task effects"
+R56,29,Multiple,72,72,0,0,0,0,named_values_match,Configuration x framework at 300-test prefix,FrozenLake GMBT is FR only; unavailable entries are not last place or zero
+R57,30,Taxi,90,90,0,0,0,0,named_values_match,Recorded run/procedure/asset timing unit,"Activities, timing completeness and shared costs differ; do not double-count shared or nested times"
+R58,30,FrozenLake,91,91,0,0,0,0,named_values_match,Recorded run/procedure/asset timing unit,"Activities, timing completeness and shared costs differ; do not double-count shared or nested times"
+R59,31,Connect-4,68,68,0,0,0,0,named_values_match,Recorded run/procedure/asset timing unit,"Activities, timing completeness and shared costs differ; do not double-count shared or nested times"
+R60,32,LunarLander,91,91,0,0,0,0,named_values_match,Recorded run/procedure/asset timing unit,"Activities, timing completeness and shared costs differ; do not double-count shared or nested times"
+R61,32,CartPole,125,125,0,0,0,0,named_values_match,Recorded run/procedure/asset timing unit,"Activities, timing completeness and shared costs differ; do not double-count shared or nested times"
+R62,33,CartPole,25,25,0,0,0,0,named_values_match,Recorded run/procedure/asset timing unit,"Activities, timing completeness and shared costs differ; do not double-count shared or nested times"
+R63,33,Crafter,92,92,0,0,0,0,named_values_match,Recorded run/procedure/asset timing unit,"Activities, timing completeness and shared costs differ; do not double-count shared or nested times"
+R64,34,Pendulum,93,93,0,0,0,0,named_values_match,Recorded run/procedure/asset timing unit,"Activities, timing completeness and shared costs differ; do not double-count shared or nested times"
+R65,34,Multiple,32,32,0,0,0,0,named_values_match,QD-Testing run execution sum and timed test count,Taxi separate execution timer unavailable; exclude LunarLander unresolved run; not full tester time
+R66,35,CartPole,28,28,0,0,0,0,named_values_match,CartPole run mean episode execution time,Same checkpoint and CPU profile; test inputs and episode lengths were not matched
+R67,35,Connect-4,4,4,0,0,0,0,named_values_match,Connect-4 run activity totals,"Only QD-Testing and Indago; excludes shared preparation, separate validation and other activities"
+R68,35,Crafter,31,31,0,0,0,0,named_values_match,Crafter run non-overlapping activity totals,Activity timer differs slightly from execution-call timer; no full reporting time
+R69,36,CartPole,32,32,0,0,0,0,named_values_match,Eligible CartPole run failures and active testing seconds,Complete 500-episode common endpoint and common CPU; exclude active timing gaps
+R70,36,Taxi,20,20,0,0,0,0,named_values_match,Tester run,Repeated testing of evaluated checkpoint; not independent trained-agent variation
+R71,37,FrozenLake,16,16,0,0,0,0,named_values_match,Tester run,Repeated testing of evaluated checkpoint; not independent trained-agent variation
+R72,37,Connect-4,24,24,0,0,0,0,named_values_match,Tester run,Repeated testing of evaluated checkpoint; not independent trained-agent variation
+R73,37,LunarLander,21,21,0,0,0,0,named_values_match,Tester run,Repeated testing of evaluated checkpoint; not independent trained-agent variation
+R74,37,CartPole,40,40,0,0,0,0,named_values_match,Tester run,Repeated testing of evaluated checkpoint; not independent trained-agent variation
+R75,38,Crafter,25,25,0,0,0,0,named_values_match,Tester run,Repeated testing of evaluated checkpoint; not independent trained-agent variation
+R76,38,Pendulum,29,29,0,0,0,0,named_values_match,Tester run,Repeated testing of evaluated checkpoint; not independent trained-agent variation
+R77,38,Multiple,81,81,0,0,0,0,named_values_match,Tester run at 300-test prefix,Use same budget definitions and eligible outcomes as RQ2/RQ3
+R78,39,Pendulum,43,43,0,0,0,0,named_values_match,Pendulum tester run within execution batch,Batch/runtime heterogeneity must remain visible
+R79,39,Multiple,469,469,0,0,0,0,named_values_match,Run or native training/suite unit x native claim,Do not treat unresolved records as negative or shared trained populations as independent
+R80,41,Multiple,224,224,0,0,0,0,named_values_match,Native numeric outcome per original repetition unit,Aggregate-only measurements cannot establish a repeated-run range
+R81,43,Taxi,25,25,0,0,0,0,named_values_match,Tester run x failure label or symptom,Labels can overlap; symptoms are not distinct root faults; constant or unavailable interval is a dash
+R82,43,FrozenLake,51,31,20,0,0,0,named_values_match_interval_procedure_limit,Tester run x failure label or symptom,Labels can overlap; symptoms are not distinct root faults; constant or unavailable interval is a dash
+R83,43,Connect-4,120,102,0,18,0,0,named_values_match_interval_procedure_limit,Tester run x failure label or symptom,Labels can overlap; symptoms are not distinct root faults; constant or unavailable interval is a dash
+R84,44,LunarLander,51,31,0,20,0,0,named_values_match_interval_procedure_limit,Tester run x failure label or symptom,Labels can overlap; symptoms are not distinct root faults; constant or unavailable interval is a dash
+R85,45,CartPole,192,192,0,0,0,0,named_values_match,Tester run x failure label or symptom,Labels can overlap; symptoms are not distinct root faults; constant or unavailable interval is a dash
+R86,45,CartPole,150,150,0,0,0,0,named_values_match,Tester run x failure label or symptom,Labels can overlap; symptoms are not distinct root faults; constant or unavailable interval is a dash
+R87,46,Crafter,73,49,0,24,0,0,named_values_match_interval_procedure_limit,Tester run x failure label or symptom,Labels can overlap; symptoms are not distinct root faults; constant or unavailable interval is a dash
+R88,47,Crafter,210,152,0,58,0,0,named_values_match_interval_procedure_limit,Tester run x failure label or symptom,Labels can overlap; symptoms are not distinct root faults; constant or unavailable interval is a dash
+R89,48,Pendulum,29,29,0,0,0,0,named_values_match,Tester run x failure label or symptom,Labels can overlap; symptoms are not distinct root faults; constant or unavailable interval is a dash
+R90,48,Taxi,42,42,0,0,0,0,named_values_match,Independent fault-validation unit,Independent component checks are not framework detections; unit differs across configurations
+R91,48,FrozenLake,25,25,0,0,0,0,named_values_match,Independent fault-validation unit,Independent component checks are not framework detections; unit differs across configurations
+R92,49,Connect-4,24,24,0,0,0,0,named_values_match,Independent fault-validation unit,Independent component checks are not framework detections; unit differs across configurations
+R93,49,LunarLander,22,22,0,0,0,0,named_values_match,Independent fault-validation unit,Independent component checks are not framework detections; unit differs across configurations
+R94,49,CartPole,35,35,0,0,0,0,named_values_match,Independent fault-validation unit,Independent component checks are not framework detections; unit differs across configurations
+R95,49,CartPole,35,35,0,0,0,0,named_values_match,Independent fault-validation unit,Independent component checks are not framework detections; unit differs across configurations
+R96,50,Crafter,19,19,0,0,0,0,named_values_match,Independent fault-validation unit,Independent component checks are not framework detections; unit differs across configurations
+R97,50,Pendulum,16,16,0,0,0,0,named_values_match,Independent fault-validation unit,Independent component checks are not framework detections; unit differs across configurations
+R98,50,Taxi,40,40,0,0,0,0,named_values_match,Tester run x condition,Different condition runs can use different inputs; differences in FR are not matched causal effects
+R99,51,FrozenLake,61,61,0,0,0,0,named_values_match,Tester run x condition,Different condition runs can use different inputs; differences in FR are not matched causal effects
+R100,51,Connect-4,36,36,0,0,0,0,named_values_match,Tester run x condition,Different condition runs can use different inputs; differences in FR are not matched causal effects
+R101,51,LunarLander,65,65,0,0,0,0,named_values_match,Tester run x condition,Different condition runs can use different inputs; differences in FR are not matched causal effects
+R102,51,CartPole,120,103,0,0,17,0,point_values_match_interval_difference,Tester run x condition,Different condition runs can use different inputs; differences in FR are not matched causal effects
+R103,52,Crafter,49,49,0,0,0,0,named_values_match,Tester run x condition,Different condition runs can use different inputs; differences in FR are not matched causal effects
+R104,52,Pendulum,71,71,0,0,0,0,named_values_match,Tester run x condition,Different condition runs can use different inputs; differences in FR are not matched causal effects
+R105,53,Taxi,409,392,0,17,0,0,named_values_match_interval_procedure_limit,Verified matched case plus run totals,"Preserve matching evidence, partial matches, intervention scope and the configuration-specific denominator"
+R106,54,FrozenLake,197,197,0,0,0,0,named_values_match,Verified matched case plus run totals,"Preserve matching evidence, partial matches, intervention scope and the configuration-specific denominator"
+R107,55,Connect-4,144,126,0,18,0,0,named_values_match_interval_procedure_limit,Verified matched case plus run totals,"Preserve matching evidence, partial matches, intervention scope and the configuration-specific denominator"
+R108,56,LunarLander,297,229,0,68,0,0,named_values_match_interval_procedure_limit,Verified matched case plus run totals,"Preserve matching evidence, partial matches, intervention scope and the configuration-specific denominator"
+R109,57,CartPole,128,128,0,0,0,0,named_values_match,Verified matched case plus run totals,"Preserve matching evidence, partial matches, intervention scope and the configuration-specific denominator"
+R110,58,CartPole,20,20,0,0,0,0,named_values_match,Verified newly failing CartPole case x failure label,"Preserve matching evidence, partial matches, intervention scope and the configuration-specific denominator"
+R111,58,Crafter,101,79,0,22,0,0,named_values_match_interval_procedure_limit,Verified matched case plus run totals,"Preserve matching evidence, partial matches, intervention scope and the configuration-specific denominator"
+R112,59,Pendulum,255,217,0,38,0,0,named_values_match_interval_procedure_limit,Verified matched case plus run totals,"Preserve matching evidence, partial matches, intervention scope and the configuration-specific denominator"
+R113,60,Taxi,60,60,0,0,0,0,named_values_match,Taxi native decision with known positive reference,Only resolved native verdicts with same-claim positive reference; not generic fault detection
+R114,61,Taxi,180,180,0,0,0,0,named_values_match,Clean/other run pair and compact canonical input identities,Exact set identity is not frequency/order identity; FrozenLake uses distinct-count bounds instead of unavailable identities
+R115,63,FrozenLake,31,31,0,0,0,0,named_values_match,FrozenLake clean/other paired run distinct-state counts,Exact set identity is not frequency/order identity; FrozenLake uses distinct-count bounds instead of unavailable identities
+R116,64,Connect-4,144,144,0,0,0,0,named_values_match,Clean/other run pair and compact canonical input identities,Exact set identity is not frequency/order identity; FrozenLake uses distinct-count bounds instead of unavailable identities
+R117,65,LunarLander,127,127,0,0,0,0,named_values_match,Clean/other run pair and compact canonical input identities,Exact set identity is not frequency/order identity; FrozenLake uses distinct-count bounds instead of unavailable identities
+R118,66,CartPole,120,120,0,0,0,0,named_values_match,Clean/other run pair and compact canonical input identities,Exact set identity is not frequency/order identity; FrozenLake uses distinct-count bounds instead of unavailable identities
+R119,67,Crafter,109,109,0,0,0,0,named_values_match,Clean/other run pair and compact canonical input identities,Exact set identity is not frequency/order identity; FrozenLake uses distinct-count bounds instead of unavailable identities
+R120,68,Pendulum,177,177,0,0,0,0,named_values_match,Clean/other run pair and compact canonical input identities,Exact set identity is not frequency/order identity; FrozenLake uses distinct-count bounds instead of unavailable identities

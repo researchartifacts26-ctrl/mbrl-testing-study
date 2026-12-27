@@ -1,0 +1,24 @@
+{
+  "configuration": "MuZero–CartPole",
+  "data_dir": "results/Cartpole/matched_audit",
+  "support_dir": "notebooks/support/cartpole/matched_audit",
+  "command": [
+    "python",
+    "notebooks/support/cartpole/matched_audit/reproduce.py",
+    "--data",
+    "results/Cartpole/matched_audit",
+    "--output",
+    "OUTPUT/Cartpole/matched_audit"
+  ],
+  "status": "exact_final_matched_results_reproduced",
+  "scientific_status": "all_candidates_attempted_with_unresolved_matches",
+  "scope": "Reproduce the final saved candidate index, run denominators, complete case-disposition ledger and original reports. No new clean trajectories are retrieved or verified.",
+  "report_targets": 6,
+  "verified_target_hashes": true,
+  "unresolved_candidates": 1647,
+  "rates_and_confidence_intervals": "Available for 15 of 16 groups; QD-Testing dynamics-action-swap remains unavailable.",
+  "source_modules": 4,
+  "source_bytes_unchanged": true,
+  "validation_file": "replication_validation.json",
+  "groups_with_complete_rates": 15
+}

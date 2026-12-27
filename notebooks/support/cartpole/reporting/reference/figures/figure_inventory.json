@@ -1,0 +1,22 @@
+[
+  {
+    "id": "CP_F1_Clean_Failure_Rates",
+    "caption": "Clean-condition failure rates. Light points show ten tester repetitions; dark points and bars show the equal-weight mean and 95% run-bootstrap interval. Each run contains 500 eligible episodes. The two controller profiles are separate cohorts, not independently trained agents."
+  },
+  {
+    "id": "CP_F2_Failure_Discovery",
+    "caption": "Failure discovery over the actual charged-execution order. Curves average ten clean runs at every index; the vertical line marks the 300-execution prefix. Repeated physical failures are not counted as distinct underlying defects. No missing suffix is extrapolated."
+  },
+  {
+    "id": "CP_F3_Execution_Cost",
+    "caption": "Recorded execution time for clean common-task runs: median and interquartile range across ten repetitions. Panels have different horizontal scales. The clock excludes shared training, generator fitting, persistence and missing interruption/recovery time; it is not total campaign duration."
+  },
+  {
+    "id": "CP_F4_Failure_Types",
+    "caption": "Mean episode-level rates (%) of the four physical failure labels in clean runs. Each cell uses all eligible episodes as denominator, not only failures. Multiple physical labels are permitted. A zero cell is an observed zero, not proof that the failure type is impossible."
+  },
+  {
+    "id": "CP_F5_Fixed_Input_Effects",
+    "caption": "Fixed-input validation panel, not framework-generated detections. Each condition has 20 pairs. *Value sign is a generic value-head diagnostic, not classified as MBRL-specific in the source. Local/action changes are retained instrumentation comparisons; physical failure transitions are recomputed from the two saved outcomes and checked against final states."
+  }
+]

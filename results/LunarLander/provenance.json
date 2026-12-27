@@ -1,0 +1,149 @@
+{
+  "schema": "lunarlander_csv_export_v1",
+  "files": {
+    "budget_prefixes.csv": {
+      "sha256": "ff286bd149e60f3cf35d021427e12da3cf569351ab365efb23f827f430df633f",
+      "bytes": 1059714,
+      "original_path": "source_extract/lunarlander_reporting/MuZero_LunarLander_Verified_Reporting_Package_2026-12-09/reporting/results/publication/publication/numerical/budget_prefixes.csv"
+    },
+    "cost_invocations.csv": {
+      "sha256": "1bc55e0fe6ec549a2125323a08ee826290f8169c7c306054bc622c542e29b7ca",
+      "bytes": 4817146,
+      "original_path": "source_extract/lunarlander_reporting/MuZero_LunarLander_Verified_Reporting_Package_2026-12-09/reporting/results/publication/publication/numerical/cost_invocations.csv"
+    },
+    "execution_coverage.csv": {
+      "sha256": "615d95e2dc7d54275a43b3db5fb135d6f978ba401803bc5423133f4dd67ed30c",
+      "bytes": 308123,
+      "original_path": "source_extract/lunarlander_reporting/MuZero_LunarLander_Verified_Reporting_Package_2026-12-09/reporting/results/publication/publication/numerical/execution_coverage.csv"
+    },
+    "failure_types.csv": {
+      "sha256": "91d486942430da59914610aae8a2fd84da8a3985c55cfe185a330d53f50c2209",
+      "bytes": 1409983,
+      "original_path": "source_extract/lunarlander_reporting/MuZero_LunarLander_Verified_Reporting_Package_2026-12-09/reporting/results/publication/publication/numerical/failure_types.csv"
+    },
+    "fault_stages.csv": {
+      "sha256": "c942a0118c2271120b8016cfe5b65a506e6bfa00369a5b3e69a78401991157b3",
+      "bytes": 998991,
+      "original_path": "source_extract/lunarlander_reporting/MuZero_LunarLander_Verified_Reporting_Package_2026-12-09/reporting/results/publication/publication/numerical/fault_stages.csv"
+    },
+    "gmbt_guidance.csv": {
+      "sha256": "e7e4c9acb4cf1108efeec3c77f8cda08f028eb109a553ae92c57a1aeca9f6945",
+      "bytes": 20647,
+      "original_path": "source_extract/lunarlander_reporting/MuZero_LunarLander_Verified_Reporting_Package_2026-12-09/reporting/results/publication/publication/numerical/gmbt_guidance.csv"
+    },
+    "matched_run_effects.csv": {
+      "sha256": "a99ae1fe567cba9be08dcc39d2f15a97f755e67a0fb36897b8890477cd85a3cc",
+      "bytes": 281522,
+      "original_path": "source_extract/lunarlander_reporting/MuZero_LunarLander_Verified_Reporting_Package_2026-12-09/reporting/results/publication/publication/numerical/matched_run_effects.csv"
+    },
+    "mdpmorph_decision_summary.csv": {
+      "sha256": "624ba9c53b87ba2e2a2485f829efc4b879f0b207e0c6e3722aa7d796bb44ba36",
+      "bytes": 15002,
+      "original_path": "source_extract/lunarlander_reporting/MuZero_LunarLander_Verified_Reporting_Package_2026-12-09/reporting/results/publication/publication/numerical/mdpmorph_decision_summary.csv"
+    },
+    "muprl_continuation_binary_comparisons.csv": {
+      "sha256": "855de510abfb424a04aec23094822bd022139690630b783968e8171fa086ad24",
+      "bytes": 4204,
+      "original_path": "source_extract/lunarlander_reporting/MuZero_LunarLander_Verified_Reporting_Package_2026-12-09/reporting/results/publication/publication/numerical/muprl_continuation_binary_comparisons.csv"
+    },
+    "muprl_continuation_population_denominators.csv": {
+      "sha256": "cc0653a326d4f9e341ccb245b3b8ae39e08fdfbb7f25a9821807af911e89f5cc",
+      "bytes": 6190,
+      "original_path": "source_extract/lunarlander_reporting/MuZero_LunarLander_Verified_Reporting_Package_2026-12-09/reporting/results/publication/publication/numerical/muprl_continuation_population_denominators.csv"
+    },
+    "native_assessment_framework_summary.csv": {
+      "sha256": "a6a9219021cc564642623bb3f85e1918e50bb81d12c96ffefc1da499e7e83b04",
+      "bytes": 5858,
+      "original_path": "source_extract/lunarlander_reporting/MuZero_LunarLander_Verified_Reporting_Package_2026-12-09/reporting/results/publication/publication/numerical/native_assessment_framework_summary.csv"
+    },
+    "native_assessment_issues.csv": {
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "bytes": 2,
+      "original_path": "source_extract/lunarlander_reporting/MuZero_LunarLander_Verified_Reporting_Package_2026-12-09/reporting/results/publication/publication/numerical/native_assessment_issues.csv"
+    },
+    "native_assessment_operational_controls.csv": {
+      "sha256": "6d53b3729cc0e014861ce221d13a2971f6146288468997bb6df6b2eb1e8b7b93",
+      "bytes": 6543,
+      "original_path": "source_extract/lunarlander_reporting/MuZero_LunarLander_Verified_Reporting_Package_2026-12-09/reporting/results/publication/publication/numerical/native_assessment_operational_controls.csv"
+    },
+    "native_assessment_reference_crosstabs.csv": {
+      "sha256": "b4b4f56e1b196cde8b1f453bbeae9e6de6653a015ee51230ab2418e74c972d95",
+      "bytes": 14839,
+      "original_path": "source_extract/lunarlander_reporting/MuZero_LunarLander_Verified_Reporting_Package_2026-12-09/reporting/results/publication/publication/numerical/native_assessment_reference_crosstabs.csv"
+    },
+    "native_assessment_reference_rules.csv": {
+      "sha256": "9dfb37ce3966a1ecd6934c35768c5145351c62b98b577b5a4c5ce8408b2fe507",
+      "bytes": 2055,
+      "original_path": "source_extract/lunarlander_reporting/MuZero_LunarLander_Verified_Reporting_Package_2026-12-09/reporting/results/publication/publication/numerical/native_assessment_reference_rules.csv"
+    },
+    "native_population_outcomes.csv": {
+      "sha256": "0242b829dcf962fe3ee5c324f1d6e0c0ad4053dd9fd111f5d0aa7019c6cda13c",
+      "bytes": 111133,
+      "original_path": "source_extract/lunarlander_reporting/MuZero_LunarLander_Verified_Reporting_Package_2026-12-09/reporting/results/publication/publication/numerical/native_population_outcomes.csv"
+    },
+    "native_summary_derived_bindings.csv": {
+      "sha256": "3bb3f135bee96bf45eacb9f233737a5c3ba0b8a9bde50be9a350e19e18423d22",
+      "bytes": 81864,
+      "original_path": "source_extract/lunarlander_reporting/MuZero_LunarLander_Verified_Reporting_Package_2026-12-09/reporting/results/publication/publication/numerical/native_summary_derived_bindings.csv"
+    },
+    "native_summary_direct_bindings.csv": {
+      "sha256": "55357c2801e342c7fa1036b9468db9e65530a3ff0a6199cf9961fd22d38936a5",
+      "bytes": 1561115,
+      "original_path": "source_extract/lunarlander_reporting/MuZero_LunarLander_Verified_Reporting_Package_2026-12-09/reporting/results/publication/publication/numerical/native_summary_direct_bindings.csv"
+    },
+    "native_summary_event_bindings.csv": {
+      "sha256": "a8fc644742cebdc99e97cc9b70635081f3aeb1ad0e50e4ce3676aba7bac9b25e",
+      "bytes": 474183,
+      "original_path": "source_extract/lunarlander_reporting/MuZero_LunarLander_Verified_Reporting_Package_2026-12-09/reporting/results/publication/publication/numerical/native_summary_event_bindings.csv"
+    },
+    "run_metrics.csv": {
+      "sha256": "6c7f06293cee9e904eb1d01a78fd56d61b09f6e0150c9cd9cdddbb58096c3494",
+      "bytes": 990656,
+      "original_path": "source_extract/lunarlander_reporting/MuZero_LunarLander_Verified_Reporting_Package_2026-12-09/reporting/results/publication/publication/numerical/run_metrics.csv"
+    }
+  },
+  "origins": {
+    "native_summary_review": {
+      "path": "source_extract/lunarlander_reporting/MuZero_LunarLander_Verified_Reporting_Package_2026-12-09/reporting/results/publication/publication/numerical/native_summary_review.json",
+      "sha256": "dd9b9f2bc38da626ecedea2d07ecafe0b51bf6a9c1227a7e42e2ac085a15d384",
+      "bytes": 303875
+    },
+    "native_statistical_verification": {
+      "path": "source_extract/lunarlander_reporting/MuZero_LunarLander_Verified_Reporting_Package_2026-12-09/reporting/results/publication/publication/numerical/native_statistical_verification.json",
+      "sha256": "32596095adc04e6b8dc9486549d4939a2c3f03626a6725a8ae766726fe39f5ce",
+      "bytes": 285935
+    },
+    "saved_report_freshness": {
+      "path": "source_extract/lunarlander_reporting/MuZero_LunarLander_Verified_Reporting_Package_2026-12-09/reporting/results/publication/publication/numerical/saved_report_freshness.json",
+      "sha256": "f038d0eb809ca61d8c40a9ace4c60bead804ec409bdc99e50d6713b22e4960a3",
+      "bytes": 3589
+    },
+    "muprl_amendment": {
+      "path": "source_extract/lunarlander_reporting/MuZero_LunarLander_Verified_Reporting_Package_2026-12-09/reporting/results/publication/publication/numerical/muprl_amendment.json",
+      "sha256": "46965b007dcc096f568ef8468606067e9b4a7b854b1611a6c850ae27d3d58149",
+      "bytes": 7911
+    },
+    "muprl_runtime_receipt": {
+      "path": "source_extract/lunarlander_reporting/MuZero_LunarLander_Verified_Reporting_Package_2026-12-09/reporting/results/publication/publication/numerical/muprl_runtime_receipt.json",
+      "sha256": "f35084ed71ed3a3c7d34740383c8c148995375ba6b9562611035904e44285561",
+      "bytes": 97719
+    },
+    "muprl_execution_receipt": {
+      "path": "source_extract/lunarlander_reporting/MuZero_LunarLander_Verified_Reporting_Package_2026-12-09/reporting/results/publication/publication/numerical/muprl_execution_receipt.json",
+      "sha256": "d0ea6e6cd5971774a2e246ff1b63d358ef055ef6422cc9f743fd2a8f02683b5f",
+      "bytes": 1294
+    },
+    "muprl_continuation_run_result": {
+      "path": "source_extract/lunarlander_reporting/MuZero_LunarLander_Verified_Reporting_Package_2026-12-09/reporting/results/publication/publication/numerical/muprl_continuation_run_result.json",
+      "sha256": "5b3d411e60c065002d8ac63a3d091764080a921079843967954ea9544fa8b559",
+      "bytes": 139160
+    }
+  },
+  "native_asset_sources_checked": 327,
+  "scope": "Saved per-run measurements and native count/pair measurements. The full original event and native-decision datasets are not reconstructed from grouped counts.",
+  "source_archive": {
+    "name": "Muzero_Lunarlander_Current_Reporting_Source.zip",
+    "sha256": "cb81e5722be2474fb1d8ad4262ca07558def67a9499b0af76bb924d8b5842c79"
+  },
+  "new_experiments": false
+}

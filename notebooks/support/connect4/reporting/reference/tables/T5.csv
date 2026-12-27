@@ -1,0 +1,10 @@
+metric,rule,limit
+Common FR,Loss or illegal action / games recorded as valid and eligible for the common complete-game endpoint. Draws remain neutral.,Not native-alarm accuracy. Selected original traces were replay-checked in the prior audit; this revision reconciles saved summaries/v2 verdicts without new replay.
+Native outcomes,"Retain policy origin, role, endpoint and effective condition.",Do not pool reference/perturbed/derived-learning roles.
+Matched effect,Faulty failure with a nonfailing matched clean counterpart. Inherited failures remain separate.,Same seed is not the same trajectory; matching assumes exported coupling is authentic.
+Native reference agreement,Use explicit native claim/unit/alarm/reference; unresolved truth remains missing.,A truth_reason field is not an independent truth certificate.
+Time to first failure,First common failure on charged execution and recorded marginal-testing clocks.,"No common endpoint is unavailable, not censored; missing clocks remain unavailable."
+Cost,"Exclusive active-session scopes, with unique producer costs separate.",Not calendar makespan or uncontrolled hardware speed ranking.
+APFD / APFD-time,"Require a fixed fault universe, valid test–fault matrix, ordering, costs and undetected handling.",Unavailable for this campaign; failed episodes cannot substitute for distinct faults.
+Diversity,Overlapping observed labels and exact tested/failing-case identities.,Not an estimate of distinct root causes.
+Statistical unit,Complete tester run conditional on frozen subject and shared assets.,Ten independent tester runs conditional on the fixed subject and shared assets; not ten trained agents. Current families use corrected STARLA-v2 only; numerical exactness does not establish exchangeability or full method fidelity.

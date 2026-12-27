@@ -1,0 +1,11 @@
+{
+  "configuration": "MuZero–LunarLander",
+  "status": "recorded_input_id_overlap_reproduced",
+  "data_dir": "results/LunarLander/input_selection",
+  "support_dir": "notebooks/support/lunarlander/input_selection",
+  "command": ["python", "notebooks/support/lunarlander/input_selection/reproduce.py", "--data-dir", "results/LunarLander/input_selection", "--run-metrics", "results/LunarLander/run_metrics.csv", "--output-dir", "OUTPUT/LunarLander/input_selection"],
+  "output_files": ["per_run.csv", "comparisons.csv", "summary.csv", "excluded_comparisons.csv", "selection_lunar.csv", "validation.json"],
+  "raw_reset_payloads_available": false,
+  "raw_event_chains_available": false,
+  "reference_scope": "Working Supplementary Material 2, tab:selection_lunar; final supplement pending."
+}

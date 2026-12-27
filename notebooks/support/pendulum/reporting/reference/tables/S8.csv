@@ -1,0 +1,10 @@
+﻿Relation,Evaluated scope,Saved claim records,Rationale/limit
+MDPMorph_MR1.1,OBSERVED_SAVED_RELATION_CLAIM,5000,Regression consistency alarm; native deterministic-policy assumptions fail for stochastic CEM.
+MDPMorph_MR1.2,OBSERVED_SAVED_RELATION_CLAIM,5000,Regression consistency alarm; native deterministic-policy assumptions fail for stochastic CEM.
+MDPMorph_MR1.3,OBSERVED_SAVED_RELATION_CLAIM,5000,Regression consistency alarm; native deterministic-policy assumptions fail for stochastic CEM.
+MDPMorph_MR2,OBSERVED_SAVED_RELATION_CLAIM,5000,Regression consistency alarm; native deterministic-policy assumptions fail for stochastic CEM.
+MDPMorph_MR3.1,OBSERVED_SAVED_RELATION_CLAIM,5000,Regression consistency alarm; native deterministic-policy assumptions fail for stochastic CEM.
+MDPMorph_MR3.2,OBSERVED_SAVED_RELATION_CLAIM,5000,Regression consistency alarm; native deterministic-policy assumptions fail for stochastic CEM.
+MDPMorph_MR3.3,OBSERVED_SAVED_RELATION_CLAIM,5000,Regression consistency alarm; native deterministic-policy assumptions fail for stochastic CEM.
+MDPMorph_MR4,OBSERVED_SAVED_RELATION_CLAIM,5000,Regression consistency alarm; native deterministic-policy assumptions fail for stochastic CEM.
+MDPMorph_MR5,OBSERVED_SAVED_RELATION_CLAIM,5000,Regression consistency alarm; native deterministic-policy assumptions fail for stochastic CEM.

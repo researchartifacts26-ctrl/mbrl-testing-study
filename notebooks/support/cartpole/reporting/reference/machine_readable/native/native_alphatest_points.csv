@@ -1,0 +1,14 @@
+point_index,parameters,adaptation_probability,regression_probability,origin,source_file
+0,"[1.0,0.1]",1.0,0.0,verified_pretrained_baseline,metadata/metadata/inputs/assets/native/native_reports/AlphaTest_efa75e05fc2487cf.json
+1,"[2.0,4.0]",0.6666666666666666,0.0,measured_continual_adaptation,metadata/metadata/inputs/assets/native/native_reports/AlphaTest_efa75e05fc2487cf.json
+2,"[8.0,0.4]",1.0,0.0,measured_continual_adaptation,metadata/metadata/inputs/assets/native/native_reports/AlphaTest_efa75e05fc2487cf.json
+3,"[1.0,0.4]",1.0,0.3333333333333333,measured_continual_adaptation,metadata/metadata/inputs/assets/native/native_reports/AlphaTest_efa75e05fc2487cf.json
+4,"[2.0,1.6]",0.6666666666666666,0.0,measured_continual_adaptation,metadata/metadata/inputs/assets/native/native_reports/AlphaTest_efa75e05fc2487cf.json
+5,"[10.0,0.1]",0.3333333333333333,,measured_continual_adaptation,metadata/metadata/inputs/assets/native/native_reports/AlphaTest_efa75e05fc2487cf.json
+6,"[10.0,0.25]",0.6666666666666666,0.0,measured_continual_adaptation,metadata/metadata/inputs/assets/native/native_reports/AlphaTest_efa75e05fc2487cf.json
+7,"[10.0,0.175]",0.3333333333333333,,measured_continual_adaptation,metadata/metadata/inputs/assets/native/native_reports/AlphaTest_efa75e05fc2487cf.json
+8,"[10.0,0.2125]",1.0,0.0,measured_continual_adaptation,metadata/metadata/inputs/assets/native/native_reports/AlphaTest_efa75e05fc2487cf.json
+9,"[10.0,0.19374999999999998]",1.0,0.0,measured_continual_adaptation,metadata/metadata/inputs/assets/native/native_reports/AlphaTest_efa75e05fc2487cf.json
+10,"[10.0,0.18437499999999998]",0.6666666666666666,0.0,measured_continual_adaptation,metadata/metadata/inputs/assets/native/native_reports/AlphaTest_efa75e05fc2487cf.json
+11,"[1.0,4.0]",0.6666666666666666,0.0,measured_continual_adaptation,metadata/metadata/inputs/assets/native/native_reports/AlphaTest_efa75e05fc2487cf.json
+12,"[1.0,2.0875]",1.0,0.0,measured_continual_adaptation,metadata/metadata/inputs/assets/native/native_reports/AlphaTest_efa75e05fc2487cf.json

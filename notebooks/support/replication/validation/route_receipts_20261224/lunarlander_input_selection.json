@@ -1,0 +1,28 @@
+{
+  "original_receipt_sha256": "c6dea7752d9e09906fba9c972a8b46a09d745ef0edebc6ed57b8a3d879354ec7",
+  "path_normalization": "Absolute review paths use {repo}, {analysis_output} and {review_workspace}; numerical values and original input/output identities are unchanged.",
+  "receipt": {
+    "status": "recorded_input_id_overlap_reproduced",
+    "retained_rows": 111000,
+    "retained_runs": 222,
+    "eligible_comparisons": 153,
+    "excluded_available_comparisons": 28,
+    "publication_rows": 21,
+    "saved_publication_values_equal": true,
+    "source_count_checks_passed": true,
+    "main_run_metrics_check": {
+      "status": "match",
+      "runs": 222,
+      "file_sha256": "6c7f06293cee9e904eb1d01a78fd56d61b09f6e0150c9cd9cdddbb58096c3494",
+      "scope": "Eligible counts, observed failures, distinct inputs, distinct failing inputs, failure rates and run labels."
+    },
+    "original_export_csv_bytes_reconstructed": true,
+    "raw_reset_payloads_revalidated": false,
+    "raw_event_chains_revalidated": false,
+    "identity_definition": "Input IDs hash the complete input_spec. The broker adds condition, controller, role and policy seed to a separate request and constructs episode IDs separately. This does not revalidate the missing per-test input_spec payloads.",
+    "uncertainty": "Equal-weight means and observed ranges across eligible repetitions, as specified for S8.5; no added significance tests or confidence intervals.",
+    "matched_failure_estimation": "not_performed; selected-set overlap is not a matched-outcome experiment",
+    "new_training_or_policy_execution": false,
+    "data_scope": "Exact recorded input-recipe identifiers; per-run counts and outcomes rechecked. Original export checked saved event-chain identities. This replay has no raw reset specifications or event-chain files."
+  }
+}

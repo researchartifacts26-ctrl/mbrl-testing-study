@@ -1,0 +1,54 @@
+{
+  "status": "environment_and_paths_verified",
+  "runtime": {
+    "python": "3.12.16",
+    "packages": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scipy": "1.17.0",
+      "matplotlib": "3.10.8",
+      "reportlab": "4.4.10",
+      "Pillow": "13.0.0",
+      "pyparsing": "3.3.2",
+      "fonttools": "4.61.1",
+      "contourpy": "1.3.3",
+      "kiwisolver": "1.4.9",
+      "pypdf": "6.21.4"
+    }
+  },
+  "analysis_routes": 21,
+  "scientific_reproduction": {
+    "status": "incomplete_final_interval_procedures",
+    "full_final_publication_reproduction": false,
+    "missing_final_interval_tables": [
+      "R83",
+      "R84",
+      "R87",
+      "R88",
+      "R105",
+      "R107",
+      "R108",
+      "R111",
+      "R112"
+    ],
+    "differing_final_interval_tables": [
+      "R102"
+    ],
+    "withheld_manuscript_figures": [],
+    "publication_reference_values_are_comparison_targets_only": true,
+    "protocol_recalculated_interval_tables": [
+      "R8",
+      "R11",
+      "R82"
+    ],
+    "published_interval_seed_settings_available": true,
+    "protocol_recalculated_interval_subscopes": {
+      "R107": "15 non-STARLA pairs under the explicit five-framework setting; all three STARLA interval additions remain unresolved."
+    }
+  },
+  "final_alignment_limits": [
+    "Final Online Resource 1 supplies interval methods, seeds and resample counts. R8, R11, R82 and the documented five-framework R107 scope are recalculated with unchanged original helpers. Remaining final caller scopes are R83, R84, R87, R88, R105, R107 STARLA, R108, R111, R112.",
+    "R102 retains 17 non-clean CartPole interval cells that differ under the unchanged original group-seeded calculation. Means and denominators agree.",
+    "Figures 3\u20137 are generated from saved CSV observations. Figure 3 recalculates 42 means and 37 interval pairs. Publication endpoints are comparison targets and are not inserted into calculated outputs."
+  ]
+}

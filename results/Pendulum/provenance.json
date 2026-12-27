@@ -1,0 +1,213 @@
+{
+  "documents": {
+    "SOURCE_DEFINITION_SETTINGS.json": {
+      "keys": [
+        "binding",
+        "design_settings",
+        "framework_settings",
+        "planner_default_dictionary",
+        "reconstructed_training_default_dictionary",
+        "schema",
+        "source_default_dictionaries",
+        "training_contract"
+      ],
+      "source_sha256": "7ac9dc4ea23767b2e88b7d1f31ad4b954b17e18bde7addbed44632202db63c09",
+      "omitted_cached_keys": []
+    },
+    "REFERENCE_REPORTING_CONTRACT.json": {
+      "keys": [
+        "connect4_table_slots",
+        "figure_slots",
+        "reference_use",
+        "references",
+        "research_questions",
+        "taxi_table_slots"
+      ],
+      "source_sha256": "891f4a09e80109951e60c3f959679b04c1f017a70d9098d6ea4c39539418e991",
+      "omitted_cached_keys": []
+    },
+    "SOURCE_PROVENANCE.json": {
+      "keys": [
+        "collector_locks_accessed",
+        "experiments_executed",
+        "original_evidence_read_only",
+        "scientific_values_source",
+        "snapshot",
+        "snapshot_projected_records",
+        "snapshot_stores",
+        "source_code_identity",
+        "source_reports",
+        "verification_this_build"
+      ],
+      "source_sha256": "5a10c46c0ba9011aef75d886fa40c9021f223919732243c83a58e1c455eaf8f9",
+      "omitted_cached_keys": []
+    },
+    "EVIDENCE_CLOSURE.json": {
+      "keys": [
+        "counterfactual_cases",
+        "counterfactual_summary",
+        "effective_configuration",
+        "input_files_modified",
+        "locks_modified",
+        "missing_session_targets",
+        "new_experiments_started",
+        "remaining_interpretation",
+        "session_rows",
+        "starla_resolution",
+        "timing_rows",
+        "timing_summary",
+        "verification",
+        "version"
+      ],
+      "source_sha256": "2f5d3de8ff1bfbd9b4d0bec0be13e9fec4c2a203063c83138a277f5637c3d6a3",
+      "omitted_cached_keys": [
+        "counterfactual_groups"
+      ]
+    },
+    "NATIVE_CLOSURE.json": {
+      "keys": [
+        "all_selected_terminal_projection_checks_passed",
+        "closure",
+        "full_native_decisions",
+        "inputs",
+        "muprl_block_evidence",
+        "native_results_recovered_from_original_saved_terminal_chunks",
+        "new_experiments_started",
+        "new_native_tests_computed",
+        "original_locks_accessed_or_released",
+        "original_terminal_receipts",
+        "raw_operator_eligibility_notes",
+        "rules",
+        "source_read_only",
+        "version",
+        "training_asset_consumer_ledger"
+      ],
+      "source_sha256": "2ab2938535dac2fe7c9371b4b95203b4fa6acdc4405d90067932f741757b00a1",
+      "omitted_cached_keys": [
+        "tables"
+      ]
+    },
+    "GUIDANCE_MORPH_CLOSURE.json": {
+      "keys": [
+        "audit_member_reads",
+        "interpretation",
+        "mdpmorph_assets",
+        "new_experiments_started",
+        "new_statistical_tests_performed",
+        "optional_mdpmorph_raw_targets",
+        "raw_normalized_evidence",
+        "source_read_only",
+        "summary",
+        "terminal_receipts",
+        "version"
+      ],
+      "source_sha256": "5045387c1cdb59e4b090eb51b4f41e728c3b10b72ccc672ff110e9823f3a1db8",
+      "omitted_cached_keys": [
+        "tables"
+      ]
+    },
+    "FROZEN_STATISTICAL_INPUTS.json": {
+      "keys": [
+        "candidate_runs",
+        "observations_are_saved_not_simulated",
+        "original_342_slot_family",
+        "provenance",
+        "runtime_hardware_profiles",
+        "schema",
+        "scientific_configuration",
+        "scope"
+      ],
+      "source_sha256": "1fd75fbc23fe3907bedc6c3631af2e57be3a3ae450c0a2cc2c2bbbc3f19569b9",
+      "omitted_cached_keys": []
+    },
+    "FROZEN_NATIVE_SCORE_VECTORS.json": {
+      "keys": [
+        "compact_commit_digest",
+        "experiments_started",
+        "extraction_checks",
+        "native_terminal_sha256",
+        "original_native_decisions_replaced",
+        "parameters",
+        "saved_boundary_search_tests",
+        "saved_first_order_tests",
+        "scope",
+        "score_suites",
+        "source_pins",
+        "source_read_only",
+        "source_store_digest",
+        "source_store_id",
+        "source_store_identity",
+        "version"
+      ],
+      "source_sha256": "a7145afe40a9bff23a3f5f91f0c3115bc4334a381256e72f556da17599d1c742",
+      "omitted_cached_keys": []
+    },
+    "INDEPENDENT_FIXED_PANEL.json": {
+      "keys": [
+        "APFD",
+        "APFD_time",
+        "apfd_closure",
+        "case_rows",
+        "condition_comparisons",
+        "full_trace_assets_reverified",
+        "matching_evidence",
+        "new_experiments_started",
+        "provenance",
+        "scope",
+        "source_files_modified",
+        "unique_starts",
+        "version"
+      ],
+      "source_sha256": "48c29065fe528ba04ebc40b7eff5836fa7e62358abdee1918151fa365fbec49e",
+      "omitted_cached_keys": [
+        "summary_rows"
+      ]
+    },
+    "PREFIX_EVIDENCE.json": {
+      "keys": [
+        "protocol",
+        "verification"
+      ],
+      "source_sha256": "6131b7b830849ba274891bd66765a4a1c9928bf73a6b45e64c59928cc0c6f8fa",
+      "omitted_cached_keys": [
+        "summary",
+        "run_prefix_rows",
+        "first_failure_physical_rows",
+        "run_distinctness_rows",
+        "prefix_summary_rows"
+      ]
+    }
+  },
+  "ordered_records": {
+    "source_archive": "verified_analysis_v1-20261203T215305Z-1-001.zip",
+    "source_archive_sha256": "0eb4d0c4a93f81650c549b6587e9fc20dd450c0c47d413c8011350400fb7a50c",
+    "source_controls": {
+      "OWNER.json": "72a12549d1ccc8dc096ed1b93cf1870a0d559f137466da7c56a09cc7a60022ce",
+      "COVERAGE.json": "24635f43071e8b973d4361fdf2fa96e309bbe4d4f4c6c1642f6861683b17b355",
+      "sessions/2d89456d9a4f47ee9c02ce6e272bab91/RESULT.json": "e1c693f3f93bdc72f23fb90e0b2b2c9af4491580bfb5e8997221250eb6693715"
+    },
+    "source_commit_digest": "aa6de691e18c98cbcfd3bbc02799622681d7ba974d6b41239d54b9a07cf6a362",
+    "record_type_counts": {
+      "episode": 313498,
+      "note": 55672,
+      "method_summary": 1002,
+      "native_decision": 206105
+    },
+    "original_projected_fields_retained": true,
+    "original_projection_omissions_preserved": true,
+    "full_physical_trajectory_arrays_available": false
+  },
+  "export_validation": {
+    "stores": 995,
+    "records": 576277,
+    "all_projected_values_roundtrip_exact": true
+  },
+  "scientific_data_source": "Original verified projected events and bound normalized source observations; no cached publication tables are used as calculation inputs.",
+  "fixed_panel_raw_catalogue": {
+    "archive": "PETS_Pendulum_Evidence_Audit_v1_2_20261201T144702Z.zip",
+    "archive_sha256": "7670c87a84b3918486091f17233578025736e16e183c1cf41b4361596be35edf",
+    "catalogue_sha256": "72c24f7ca1751c95f7bdf500698f55b44da284bdf2742d84a3fecf8cb032c91e",
+    "manifest_sha256": "95595a5c5f4031685557c9f92890594273ea86c2c3856c898a48b365510621d4",
+    "recovered_panel_equals_original_normalized_input": true
+  }
+}

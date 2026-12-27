@@ -1,0 +1,16 @@
+{
+  "format": "typed_csv_grouped_records_v1",
+  "rows": 25150,
+  "groups": 50,
+  "source_name": "starla_events.jsonl.gz",
+  "source_sha256": "0e10500d8f560727da15da687412e60a9abd26c2932b94629faa0dd708614868",
+  "canonical_records_sha256": "fadd5ad5510e801fbbc2ac0cee76120cf83cd0f3749d53df6e0b09c400686558",
+  "shards": [
+    "records_001.csv"
+  ],
+  "encoding": "CSV column labels are JSON key paths. Nonempty data cells contain JSON values. Empty cells mean absent or stored in group constants.",
+  "sha256": {
+    "groups.csv": "2cc76177bc194aec845532508a7230c40ae5d04d6c439491dea6c5948845c044",
+    "records_001.csv": "c32b81ad48c1b83111abdf5daf1e666fe3b52fb3ab8d502fdec4f91d556aaa7a"
+  }
+}

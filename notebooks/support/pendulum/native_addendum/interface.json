@@ -1,0 +1,40 @@
+{
+  "schema": "pendulum_native_addendum_interface_v1",
+  "support_destination": "notebooks/support/pendulum/native_addendum",
+  "results_destination": "results/Pendulum/native_addendum",
+  "support_files": [
+    "reproduce.py",
+    "provenance.json",
+    "README.md",
+    "source/refit_native_scores.py"
+  ],
+  "result_files": [
+    "normalized/schema.json",
+    "normalized/blocks_001.csv",
+    "normalized/episodes_001.csv",
+    "normalized/lineages_001.csv",
+    "normalized/starts_001.csv",
+    "normalized/suites_001.csv"
+  ],
+  "callable": "reproduce.reproduce(data, main_data, reporting_support, output)",
+  "command": "python notebooks/support/pendulum/native_addendum/reproduce.py --data results/Pendulum/native_addendum --main-data results/Pendulum --reporting-support notebooks/support/pendulum/reporting --output analysis/Pendulum_native_addendum",
+  "dependencies": [
+    "Python >=3.10",
+    "numpy",
+    "scipy"
+  ],
+  "validated_runtime": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "scope": "Separate 10 origin plus28boundary score-source refits; original publication targets unchanged.",
+  "output_guard_verified": true,
+  "support_sha256": {
+    "reproduce.py": "fb08b55d0aa5a29493d158117e6d3229890b6f23044d131382f4d515c5eba2da",
+    "provenance.json": "b1e2dfb34b4796232207cfa5bd8f2c9b0a1d0b92d495a8b33d65cb30a7b7de63",
+    "README.md": "34e10d8f1e24a25eb73705530eb6ead97f90c3245303f7b8cf7523aa2433a55b",
+    "source/refit_native_scores.py": "19266c3eea74ca3cfc00e80dbd80b03b7985a6fe35b30bb24283f84e12286a96"
+  },
+  "validation_sha256": "50ecf59264e26ed6f492767153ec4907ce3d5fa65794e0c06a40131aaf2e0d0d"
+}

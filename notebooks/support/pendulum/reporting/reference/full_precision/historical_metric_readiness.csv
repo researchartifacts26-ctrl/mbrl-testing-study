@@ -1,0 +1,9 @@
+﻿definition,metric,status
+Stored Boolean failure count / eligible evaluation episode count; one rate per testing run. Partial sampling frames and unresolved statuses are separate.,common_task_failure_rate,COMPUTED_SCOPED_DESCRIPTIVE
+"One-based index in the stored eligible episode sequence, not APFD or an independent fault-detection count. No-failure runs retain null plus explicit observation status.",first_failure_eligible_ordinal,COMPUTED_SCOPED_DESCRIPTIVE
+Maximum recorded cumulative active-time lower bound observed through the first eligible task failure. Missing tails and resets are preserved. Not exact TTF.,ttf_active_time_lower_bound,COMPUTED_LOWER_BOUND_ONLY
+Do not promote lower-bound clocks or sum overlapping recorded cost fields into exact full-runtime metrics.,exact_TTF_APFD_time_total_runtime,HELD_TIMING_SEMANTICS
+No approved independent fault catalogue and test-by-fault detection matrix is established by these projections. Episode failures and behavior bins are not distinct faults.,APFD,HELD_FAULT_CATALOGUE
+"FP/(FP+TN), separately within each native claim/unit/truth reason; unknown truths and abstentions explicitly counted. Explicit inapplicability leaves the rate null.",native_declared_truth_false_alarm_fraction,COMPUTED_WHERE_BINARY_TRUTH_AND_ALARM_EXIST
+"Clean or sham task failure is still a task endpoint, not automatically a testing false positive.",clean_sham_task_failure_as_FPR,PROHIBITED_CONFLATION
+Only linked selected cases; full raw trace/RNG equivalence and population causal fault attribution remain unverified.,counterfactual_case_outcomes,COMPUTED_SELECTED_CASE_AUDIT

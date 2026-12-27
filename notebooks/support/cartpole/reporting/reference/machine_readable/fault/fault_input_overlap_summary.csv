@@ -1,0 +1,21 @@
+framework,controller,condition,runs,prefix_min,prefix_max,input_overlap_pct_mean,input_overlap_pct_min,input_overlap_pct_max,identical_sets_repetitions,mean_only_clean_input_count,mean_only_other_input_count,pairing_scope
+CureFuzz,declared_mcts25,dynamics_action_swap,10,500,500,0.0,0.0,0.0,0,500,500,paired by repetition label only; RNG seed is condition-dependent; no causal attribution
+CureFuzz,declared_mcts25,planner_discount_zero,10,500,500,0.0,0.0,0.0,0,500,500,paired by repetition label only; RNG seed is condition-dependent; no causal attribution
+CureFuzz,declared_mcts25,reward_sign,10,500,500,0.0,0.0,0.0,0,500,500,paired by repetition label only; RNG seed is condition-dependent; no causal attribution
+CureFuzz,declared_mcts25,sham,10,500,500,0.0,0.0,0.0,0,500,500,paired by repetition label only; RNG seed is condition-dependent; no causal attribution
+CureFuzz,declared_mcts25,value_sign,10,80,80,0.0,0.0,0.0,0,80,80,paired by repetition label only; RNG seed is condition-dependent; no causal attribution
+GMBT,declared_mcts25,dynamics_action_swap,10,500,500,0.0,0.0,0.0,0,500,500,paired by repetition label only; RNG seed is condition-dependent; no causal attribution
+GMBT,declared_mcts25,planner_discount_zero,10,500,500,0.0,0.0,0.0,0,500,500,paired by repetition label only; RNG seed is condition-dependent; no causal attribution
+GMBT,declared_mcts25,reward_sign,10,500,500,0.0,0.0,0.0,0,500,500,paired by repetition label only; RNG seed is condition-dependent; no causal attribution
+GMBT,declared_mcts25,sham,10,500,500,0.0,0.0,0.0,0,500,500,paired by repetition label only; RNG seed is condition-dependent; no causal attribution
+GMBT,declared_mcts25,value_sign,10,500,500,0.0,0.0,0.0,0,500,500,paired by repetition label only; RNG seed is condition-dependent; no causal attribution
+MDPFuzz,declared_mcts25,dynamics_action_swap,10,500,500,0.0,0.0,0.0,0,500,500,paired by repetition label only; RNG seed is condition-dependent; no causal attribution
+MDPFuzz,declared_mcts25,planner_discount_zero,10,500,500,0.0,0.0,0.0,0,500,500,paired by repetition label only; RNG seed is condition-dependent; no causal attribution
+MDPFuzz,declared_mcts25,reward_sign,10,500,500,0.0,0.0,0.0,0,500,500,paired by repetition label only; RNG seed is condition-dependent; no causal attribution
+MDPFuzz,declared_mcts25,sham,10,500,500,0.0,0.0,0.0,0,500,500,paired by repetition label only; RNG seed is condition-dependent; no causal attribution
+MDPFuzz,declared_mcts25,value_sign,10,500,500,0.0,0.0,0.0,0,500,500,paired by repetition label only; RNG seed is condition-dependent; no causal attribution
+QD-Testing,declared_mcts25,dynamics_action_swap,10,500,500,0.0,0.0,0.0,0,500,500,paired by repetition label only; RNG seed is condition-dependent; no causal attribution
+QD-Testing,declared_mcts25,planner_discount_zero,10,500,500,0.0,0.0,0.0,0,500,500,paired by repetition label only; RNG seed is condition-dependent; no causal attribution
+QD-Testing,declared_mcts25,reward_sign,10,500,500,0.0,0.0,0.0,0,500,500,paired by repetition label only; RNG seed is condition-dependent; no causal attribution
+QD-Testing,declared_mcts25,sham,10,500,500,0.0,0.0,0.0,0,500,500,paired by repetition label only; RNG seed is condition-dependent; no causal attribution
+QD-Testing,declared_mcts25,value_sign,10,500,500,0.0,0.0,0.0,0,500,500,paired by repetition label only; RNG seed is condition-dependent; no causal attribution

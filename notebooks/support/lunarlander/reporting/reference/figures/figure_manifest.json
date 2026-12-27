@@ -1,0 +1,891 @@
+[
+  {
+    "id": "F1",
+    "title": "Common-task outcome overview",
+    "status": "rendered_supplied_cells",
+    "reason": "",
+    "caption": "Comparable primary-endpoint runs only. Run counts are in the CSV. Native cohorts are not ranked here.  Values carried forward after verifying the amended native cohort is outside these endpoints (SF3 gate values unchanged). All 18 framework slots remain visible. Incompatible policy cohorts must not be pooled or ranked together. Missing cells retain their explicit status; none is imputed as zero. All numeric values and aggregation definitions are supplied by the analysis, not calculated by this renderer.",
+    "row_key": "framework",
+    "rows": [
+      "QD-Testing",
+      "MDPFuzz",
+      "CureFuzz",
+      "Indago",
+      "GMBT",
+      "STARLA",
+      "NR-RL",
+      "pi-Fuzz",
+      "SBF",
+      "MDPMorph",
+      "DLBT",
+      "AdaStop",
+      "CUSUM-RL",
+      "F-Oracle",
+      "AlphaTest",
+      "RLMutation",
+      "μPRL",
+      "FS"
+    ],
+    "columns": [
+      "clean",
+      "sham",
+      "dynamics_latent_scale",
+      "reward_sign",
+      "value_sign",
+      "planner_discount_zero"
+    ],
+    "framework_order": [
+      "QD-Testing",
+      "MDPFuzz",
+      "CureFuzz",
+      "Indago",
+      "GMBT",
+      "STARLA",
+      "NR-RL",
+      "pi-Fuzz",
+      "SBF",
+      "MDPMorph",
+      "DLBT",
+      "AdaStop",
+      "CUSUM-RL",
+      "F-Oracle",
+      "AlphaTest",
+      "RLMutation",
+      "μPRL",
+      "FS"
+    ],
+    "cells": 108,
+    "numeric_cells": 26,
+    "missing_cells": 82,
+    "value_kind": "percent",
+    "scale": [
+      0.0,
+      100.0
+    ],
+    "font": "DejaVu Sans regular 8 pt",
+    "palette": [
+      "#F6FAF9",
+      "#E0F0EB",
+      "#B9DDD5",
+      "#83BDB5",
+      "#4C9396",
+      "#286A7D"
+    ],
+    "missing_color": "#EBEFF0",
+    "png_dpi": 600,
+    "width_inches": 7.16,
+    "panels": [
+      {
+        "panel": 1,
+        "columns": [
+          "clean",
+          "sham",
+          "dynamics_latent_scale",
+          "reward_sign",
+          "value_sign",
+          "planner_discount_zero"
+        ],
+        "width_inches": 7.16,
+        "height_inches": 7.194000000000001,
+        "files": {
+          "svg": "F1_MuZero_Lunar_Lander.svg",
+          "png": "F1_MuZero_Lunar_Lander.png"
+        }
+      }
+    ],
+    "panel_selection": "all declared columns, consecutive fixed-size panels; no value-based selection",
+    "data": [
+      {
+        "path": "F1_MuZero_Lunar_Lander.csv",
+        "sha256": "3c8cf88f635d22b79357625da26d068285252ef4c34b98d42e10bba04b15285e",
+        "bytes": 19210
+      },
+      {
+        "path": "F1_MuZero_Lunar_Lander.json",
+        "sha256": "c4ad2a0e9710a145183e173490e2cecd55202aaf7f53b98cbd473c44e7efd772",
+        "bytes": 45032
+      }
+    ],
+    "outputs": [
+      {
+        "path": "F1_MuZero_Lunar_Lander.pdf",
+        "sha256": "67a810740312ad54444f887cca9cb0d135fc535ecb5636713cef3b6001432be3",
+        "bytes": 29765
+      },
+      {
+        "path": "F1_MuZero_Lunar_Lander.svg",
+        "sha256": "d6b514e260fc06bc6c4dd4e9f20c77b6dfd3e06bca9b53a9dde7cacf8b9f57d3",
+        "bytes": 100905
+      },
+      {
+        "path": "F1_MuZero_Lunar_Lander.png",
+        "sha256": "e2918ae72c65b5bbb517279310aae79a591e4e4960becb03c4dfbf5b9fa8f95c",
+        "bytes": 608507
+      }
+    ],
+    "generation_scope": "appearance only; no empirical reconstruction or validity certification"
+  },
+  {
+    "id": "F2",
+    "title": "Injected-fault observability",
+    "status": "rendered_supplied_cells",
+    "reason": "",
+    "caption": "Condition-record, component-read, local-change and latent-consumption probes have separate denominators. Planner-discount local change is a recorded configuration change, not a tensor-change probe. Not a nested funnel.  Values carried forward after verifying the amended native cohort is outside these endpoints (SF3 gate values unchanged). Stage-specific units and denominators are retained; this is not an assumed nested funnel. Missing cells retain their explicit status; none is imputed as zero. All numeric values and aggregation definitions are supplied by the analysis, not calculated by this renderer.",
+    "row_key": "condition",
+    "rows": [
+      "clean",
+      "sham",
+      "dynamics_latent_scale",
+      "reward_sign",
+      "value_sign",
+      "planner_discount_zero"
+    ],
+    "columns": [
+      "injection_recorded",
+      "component_exercised",
+      "local_value_changed",
+      "altered_latent_consumed"
+    ],
+    "framework_order": null,
+    "cells": 24,
+    "numeric_cells": 19,
+    "missing_cells": 5,
+    "value_kind": "percent",
+    "scale": [
+      0.0,
+      100.0
+    ],
+    "font": "DejaVu Sans regular 8 pt",
+    "palette": [
+      "#F6FAF9",
+      "#E0F0EB",
+      "#B9DDD5",
+      "#83BDB5",
+      "#4C9396",
+      "#286A7D"
+    ],
+    "missing_color": "#EBEFF0",
+    "png_dpi": 600,
+    "width_inches": 7.16,
+    "panels": [
+      {
+        "panel": 1,
+        "columns": [
+          "injection_recorded",
+          "component_exercised",
+          "local_value_changed",
+          "altered_latent_consumed"
+        ],
+        "width_inches": 7.16,
+        "height_inches": 3.9420000000000006,
+        "files": {
+          "svg": "F2_MuZero_Lunar_Lander.svg",
+          "png": "F2_MuZero_Lunar_Lander.png"
+        }
+      }
+    ],
+    "panel_selection": "all declared columns, consecutive fixed-size panels; no value-based selection",
+    "data": [
+      {
+        "path": "F2_MuZero_Lunar_Lander.csv",
+        "sha256": "d7fb9fedfee1771ace9528cc4c58abf5e257337c891ee9bdaf73e8e5966d5ca9",
+        "bytes": 4364
+      },
+      {
+        "path": "F2_MuZero_Lunar_Lander.json",
+        "sha256": "3ee5b16e94abb229f56d94e3d47dc6a3cc6a7b494242fbb861570af4b369b581",
+        "bytes": 9865
+      }
+    ],
+    "outputs": [
+      {
+        "path": "F2_MuZero_Lunar_Lander.pdf",
+        "sha256": "f3f1164d7c20c82d17d447575a867d50af6274e1031208a7fcc94da9a5373bbd",
+        "bytes": 25941
+      },
+      {
+        "path": "F2_MuZero_Lunar_Lander.svg",
+        "sha256": "b3115074d765bc3e025528c839a4c25f8d2e30f0e34584bf4f0aead10c07df59",
+        "bytes": 64751
+      },
+      {
+        "path": "F2_MuZero_Lunar_Lander.png",
+        "sha256": "a3a258d2eb4f1d2c6b90c08f3bf22ee30ab5e838bcf7ea7c1311c4a8e84ab8ea",
+        "bytes": 449098
+      }
+    ],
+    "generation_scope": "appearance only; no empirical reconstruction or validity certification"
+  },
+  {
+    "id": "F3",
+    "title": "Matched behavioral fault exposure",
+    "status": "rendered_supplied_cells",
+    "reason": "",
+    "caption": "Ordinary-task matched pairs only. Partial pairing and uncertainty remain explicit in S4 and the data.  Values carried forward after verifying the amended native cohort is outside these endpoints (SF3 gate values unchanged). Matched newly failing episodes or eligible runs measure behavioral exposure, not native detector recall. Missing cells retain their explicit status; none is imputed as zero. All numeric values and aggregation definitions are supplied by the analysis, not calculated by this renderer.",
+    "row_key": "framework",
+    "rows": [
+      "QD-Testing",
+      "MDPFuzz",
+      "CureFuzz",
+      "Indago",
+      "GMBT",
+      "STARLA",
+      "NR-RL",
+      "pi-Fuzz",
+      "SBF",
+      "MDPMorph",
+      "DLBT",
+      "AdaStop",
+      "CUSUM-RL",
+      "F-Oracle",
+      "AlphaTest",
+      "RLMutation",
+      "μPRL",
+      "FS"
+    ],
+    "columns": [
+      "sham",
+      "dynamics_latent_scale",
+      "reward_sign",
+      "value_sign",
+      "planner_discount_zero"
+    ],
+    "framework_order": [
+      "QD-Testing",
+      "MDPFuzz",
+      "CureFuzz",
+      "Indago",
+      "GMBT",
+      "STARLA",
+      "NR-RL",
+      "pi-Fuzz",
+      "SBF",
+      "MDPMorph",
+      "DLBT",
+      "AdaStop",
+      "CUSUM-RL",
+      "F-Oracle",
+      "AlphaTest",
+      "RLMutation",
+      "μPRL",
+      "FS"
+    ],
+    "cells": 90,
+    "numeric_cells": 40,
+    "missing_cells": 50,
+    "value_kind": "percent",
+    "scale": [
+      0.0,
+      100.0
+    ],
+    "font": "DejaVu Sans regular 8 pt",
+    "palette": [
+      "#F6FAF9",
+      "#E0F0EB",
+      "#B9DDD5",
+      "#83BDB5",
+      "#4C9396",
+      "#286A7D"
+    ],
+    "missing_color": "#EBEFF0",
+    "png_dpi": 600,
+    "width_inches": 7.16,
+    "panels": [
+      {
+        "panel": 1,
+        "columns": [
+          "sham",
+          "dynamics_latent_scale",
+          "reward_sign",
+          "value_sign",
+          "planner_discount_zero"
+        ],
+        "width_inches": 7.16,
+        "height_inches": 7.194000000000001,
+        "files": {
+          "svg": "F3_MuZero_Lunar_Lander.svg",
+          "png": "F3_MuZero_Lunar_Lander.png"
+        }
+      }
+    ],
+    "panel_selection": "all declared columns, consecutive fixed-size panels; no value-based selection",
+    "data": [
+      {
+        "path": "F3_MuZero_Lunar_Lander.csv",
+        "sha256": "a1ff961727a2d9a27a739f8a819d7613209384f782fccced3522dbe80ddd24dd",
+        "bytes": 20342
+      },
+      {
+        "path": "F3_MuZero_Lunar_Lander.json",
+        "sha256": "49986c042bc9f572a87f4ad4bbbb094edf6bdab2f11d7b9e46632e1746c3c78b",
+        "bytes": 42390
+      }
+    ],
+    "outputs": [
+      {
+        "path": "F3_MuZero_Lunar_Lander.pdf",
+        "sha256": "e8c0cfabfb878efc6bb5b1a101da410836a894fb8b371e37a0597ce3b2961052",
+        "bytes": 30010
+      },
+      {
+        "path": "F3_MuZero_Lunar_Lander.svg",
+        "sha256": "186c21018bb345d47a344eb9918cc66d9d4a78b897a86ce0c7ea83fe6bb7b538",
+        "bytes": 94757
+      },
+      {
+        "path": "F3_MuZero_Lunar_Lander.png",
+        "sha256": "580531f99bb205e64a43a1b5bb1b3f84b3db2ab2fb4989e8ecc0a8928f88f318",
+        "bytes": 623027
+      }
+    ],
+    "generation_scope": "appearance only; no empirical reconstruction or validity certification"
+  },
+  {
+    "id": "SF1",
+    "title": "Fault-condition failure-type panels",
+    "status": "rendered_supplied_cells",
+    "reason": "",
+    "caption": "All four injected conditions retained. Pooled descriptive episode fractions; observable labels may overlap.  Values carried forward after verifying the amended native cohort is outside these endpoints (SF3 gate values unchanged). Observable failure labels may overlap and are not distinct underlying defects; retain every eligible condition in the data. Missing cells retain their explicit status; none is imputed as zero. All numeric values and aggregation definitions are supplied by the analysis, not calculated by this renderer.",
+    "row_key": "framework",
+    "rows": [
+      "QD-Testing",
+      "MDPFuzz",
+      "CureFuzz",
+      "Indago",
+      "GMBT",
+      "STARLA",
+      "NR-RL",
+      "pi-Fuzz",
+      "SBF",
+      "MDPMorph",
+      "DLBT",
+      "AdaStop",
+      "CUSUM-RL",
+      "F-Oracle",
+      "AlphaTest",
+      "RLMutation",
+      "μPRL",
+      "FS"
+    ],
+    "columns": [
+      "dynamics_latent_scale / crash",
+      "dynamics_latent_scale / out_of_bounds",
+      "reward_sign / crash",
+      "reward_sign / out_of_bounds",
+      "value_sign / crash",
+      "value_sign / out_of_bounds",
+      "planner_discount_zero / crash",
+      "planner_discount_zero / out_of_bounds"
+    ],
+    "framework_order": [
+      "QD-Testing",
+      "MDPFuzz",
+      "CureFuzz",
+      "Indago",
+      "GMBT",
+      "STARLA",
+      "NR-RL",
+      "pi-Fuzz",
+      "SBF",
+      "MDPMorph",
+      "DLBT",
+      "AdaStop",
+      "CUSUM-RL",
+      "F-Oracle",
+      "AlphaTest",
+      "RLMutation",
+      "μPRL",
+      "FS"
+    ],
+    "cells": 144,
+    "numeric_cells": 40,
+    "missing_cells": 104,
+    "value_kind": "percent",
+    "scale": [
+      0.0,
+      100.0
+    ],
+    "font": "DejaVu Sans regular 8 pt",
+    "palette": [
+      "#F6FAF9",
+      "#E0F0EB",
+      "#B9DDD5",
+      "#83BDB5",
+      "#4C9396",
+      "#286A7D"
+    ],
+    "missing_color": "#EBEFF0",
+    "png_dpi": 600,
+    "width_inches": 7.16,
+    "panels": [
+      {
+        "panel": 1,
+        "columns": [
+          "dynamics_latent_scale / crash",
+          "dynamics_latent_scale / out_of_bounds",
+          "reward_sign / crash",
+          "reward_sign / out_of_bounds",
+          "value_sign / crash",
+          "value_sign / out_of_bounds"
+        ],
+        "width_inches": 7.16,
+        "height_inches": 7.3020000000000005,
+        "files": {
+          "svg": "SF1_MuZero_Lunar_Lander_panel_01.svg",
+          "png": "SF1_MuZero_Lunar_Lander_panel_01.png"
+        }
+      },
+      {
+        "panel": 2,
+        "columns": [
+          "planner_discount_zero / crash",
+          "planner_discount_zero / out_of_bounds"
+        ],
+        "width_inches": 7.16,
+        "height_inches": 7.3020000000000005,
+        "files": {
+          "svg": "SF1_MuZero_Lunar_Lander_panel_02.svg",
+          "png": "SF1_MuZero_Lunar_Lander_panel_02.png"
+        }
+      }
+    ],
+    "panel_selection": "all declared columns, consecutive fixed-size panels; no value-based selection",
+    "data": [
+      {
+        "path": "SF1_MuZero_Lunar_Lander.csv",
+        "sha256": "e3abe0053f3c067a573fbee9d7b47774fb17a6ee2225475b51025c726973b60d",
+        "bytes": 24280
+      },
+      {
+        "path": "SF1_MuZero_Lunar_Lander.json",
+        "sha256": "55cdebff27b2885d6e5acf853ca9b0f3af983355de3b2664fd9acc74024730d1",
+        "bytes": 56437
+      }
+    ],
+    "outputs": [
+      {
+        "path": "SF1_MuZero_Lunar_Lander.pdf",
+        "sha256": "f0dbf06aeb85b97e871dbf62e4b41b0b0b66a8e55c8713dba474f07c8092b60b",
+        "bytes": 44226
+      },
+      {
+        "path": "SF1_MuZero_Lunar_Lander_panel_01.svg",
+        "sha256": "d64a65b5893b8f2aea88537e06c6fb1ee0e225ec7affe94136e3183d9497dabb",
+        "bytes": 101343
+      },
+      {
+        "path": "SF1_MuZero_Lunar_Lander_panel_01.png",
+        "sha256": "f1240d0c356a79ec627ed0d3d75520b480842f4b552f933a144fb3624a2d58c2",
+        "bytes": 655511
+      },
+      {
+        "path": "SF1_MuZero_Lunar_Lander_panel_02.svg",
+        "sha256": "2c41a916c2a9c4fc08c92e288a00aded24145f9885dd69b0daee7947f1bc2d40",
+        "bytes": 74069
+      },
+      {
+        "path": "SF1_MuZero_Lunar_Lander_panel_02.png",
+        "sha256": "176d2ee087c051418d4c0c9d847ebfdc4e8cec775e714f30efbba063992c86af",
+        "bytes": 457801
+      }
+    ],
+    "generation_scope": "appearance only; no empirical reconstruction or validity certification"
+  },
+  {
+    "id": "SF2",
+    "title": "First-task-failure observation status",
+    "status": "rendered_supplied_cells",
+    "reason": "",
+    "caption": "Counts of run observation states. No artificial zero-time censoring or pooled survival inference.  Values carried forward after verifying the amended native cohort is outside these endpoints (SF3 gate values unchanged). Events, justified right-censoring, interruptions and unavailable or inapplicable endpoints are distinct. Missing cells retain their explicit status; none is imputed as zero. All numeric values and aggregation definitions are supplied by the analysis, not calculated by this renderer.",
+    "row_key": "framework",
+    "rows": [
+      "QD-Testing",
+      "MDPFuzz",
+      "CureFuzz",
+      "Indago",
+      "GMBT",
+      "STARLA",
+      "NR-RL",
+      "pi-Fuzz",
+      "SBF",
+      "MDPMorph",
+      "DLBT",
+      "AdaStop",
+      "CUSUM-RL",
+      "F-Oracle",
+      "AlphaTest",
+      "RLMutation",
+      "μPRL",
+      "FS"
+    ],
+    "columns": [
+      "observed_event",
+      "right_censored_at_known_followup",
+      "first_observed_failure_earlier_outcomes_unresolved",
+      "incomplete_or_interrupted_followup",
+      "unavailable_no_eligible_followup"
+    ],
+    "framework_order": [
+      "QD-Testing",
+      "MDPFuzz",
+      "CureFuzz",
+      "Indago",
+      "GMBT",
+      "STARLA",
+      "NR-RL",
+      "pi-Fuzz",
+      "SBF",
+      "MDPMorph",
+      "DLBT",
+      "AdaStop",
+      "CUSUM-RL",
+      "F-Oracle",
+      "AlphaTest",
+      "RLMutation",
+      "μPRL",
+      "FS"
+    ],
+    "cells": 90,
+    "numeric_cells": 35,
+    "missing_cells": 55,
+    "value_kind": "count",
+    "scale": [
+      0.0,
+      60.0
+    ],
+    "font": "DejaVu Sans regular 8 pt",
+    "palette": [
+      "#F6FAF9",
+      "#E0F0EB",
+      "#B9DDD5",
+      "#83BDB5",
+      "#4C9396",
+      "#286A7D"
+    ],
+    "missing_color": "#EBEFF0",
+    "png_dpi": 600,
+    "width_inches": 7.16,
+    "panels": [
+      {
+        "panel": 1,
+        "columns": [
+          "observed_event",
+          "right_censored_at_known_followup",
+          "first_observed_failure_earlier_outcomes_unresolved",
+          "incomplete_or_interrupted_followup",
+          "unavailable_no_eligible_followup"
+        ],
+        "width_inches": 7.16,
+        "height_inches": 7.356000000000001,
+        "files": {
+          "svg": "SF2_MuZero_Lunar_Lander.svg",
+          "png": "SF2_MuZero_Lunar_Lander.png"
+        }
+      }
+    ],
+    "panel_selection": "all declared columns, consecutive fixed-size panels; no value-based selection",
+    "data": [
+      {
+        "path": "SF2_MuZero_Lunar_Lander.csv",
+        "sha256": "fcc3bf80604f0d7022c76cb95369d8055bc3b66536a413d1223ee66ad3e5c6b8",
+        "bytes": 15083
+      },
+      {
+        "path": "SF2_MuZero_Lunar_Lander.json",
+        "sha256": "425fdbac43387ac257e234ee3bdd2f6ba4a9fbedfe1c43c9e33d12cd9da15ff2",
+        "bytes": 34561
+      }
+    ],
+    "outputs": [
+      {
+        "path": "SF2_MuZero_Lunar_Lander.pdf",
+        "sha256": "bb106bd4b30253c272c258d0e270bfd28a777cfa2f7b4510ae5b6058b462d4bb",
+        "bytes": 28874
+      },
+      {
+        "path": "SF2_MuZero_Lunar_Lander.svg",
+        "sha256": "11f7efb24d8bc737a2e051e1c130cfbec50363c99377524e17f082df19711dfa",
+        "bytes": 95246
+      },
+      {
+        "path": "SF2_MuZero_Lunar_Lander.png",
+        "sha256": "7da9e09901e91c715f5234a6f7f99e3c11447415583c850f867b4dae59e9d2bd",
+        "bytes": 694702
+      }
+    ],
+    "generation_scope": "appearance only; no empirical reconstruction or validity certification"
+  },
+  {
+    "id": "SF3",
+    "title": "Cost and timing measurement coverage",
+    "status": "rendered_supplied_cells",
+    "reason": "",
+    "caption": "Measurement coverage, not a speed ranking. A hardware identity within a run does not establish comparability across runs.  Values carried forward after verifying the amended native cohort is outside these endpoints (SF3 gate values unchanged). Coverage of recorded timing is not a cross-hardware speed ranking; missing time is not zero. Missing cells retain their explicit status; none is imputed as zero. All numeric values and aggregation definitions are supplied by the analysis, not calculated by this renderer.",
+    "row_key": "framework",
+    "rows": [
+      "QD-Testing",
+      "MDPFuzz",
+      "CureFuzz",
+      "Indago",
+      "GMBT",
+      "STARLA",
+      "NR-RL",
+      "pi-Fuzz",
+      "SBF",
+      "MDPMorph",
+      "DLBT",
+      "AdaStop",
+      "CUSUM-RL",
+      "F-Oracle",
+      "AlphaTest",
+      "RLMutation",
+      "μPRL",
+      "FS"
+    ],
+    "columns": [
+      "invocation_recorded",
+      "invocation_complete",
+      "episode_timing_complete",
+      "single_recorded_hardware"
+    ],
+    "framework_order": [
+      "QD-Testing",
+      "MDPFuzz",
+      "CureFuzz",
+      "Indago",
+      "GMBT",
+      "STARLA",
+      "NR-RL",
+      "pi-Fuzz",
+      "SBF",
+      "MDPMorph",
+      "DLBT",
+      "AdaStop",
+      "CUSUM-RL",
+      "F-Oracle",
+      "AlphaTest",
+      "RLMutation",
+      "μPRL",
+      "FS"
+    ],
+    "cells": 72,
+    "numeric_cells": 72,
+    "missing_cells": 0,
+    "value_kind": "percent",
+    "scale": [
+      0.0,
+      100.0
+    ],
+    "font": "DejaVu Sans regular 8 pt",
+    "palette": [
+      "#F6FAF9",
+      "#E0F0EB",
+      "#B9DDD5",
+      "#83BDB5",
+      "#4C9396",
+      "#286A7D"
+    ],
+    "missing_color": "#EBEFF0",
+    "png_dpi": 600,
+    "width_inches": 7.16,
+    "panels": [
+      {
+        "panel": 1,
+        "columns": [
+          "invocation_recorded",
+          "invocation_complete",
+          "episode_timing_complete",
+          "single_recorded_hardware"
+        ],
+        "width_inches": 7.16,
+        "height_inches": 7.096000000000001,
+        "files": {
+          "svg": "SF3_MuZero_Lunar_Lander.svg",
+          "png": "SF3_MuZero_Lunar_Lander.png"
+        }
+      }
+    ],
+    "panel_selection": "all declared columns, consecutive fixed-size panels; no value-based selection",
+    "data": [
+      {
+        "path": "SF3_MuZero_Lunar_Lander.csv",
+        "sha256": "f73d3c3c6d586687dbd96d8574251f0238577c1368daef0cfe606fb241506c6a",
+        "bytes": 11102
+      },
+      {
+        "path": "SF3_MuZero_Lunar_Lander.json",
+        "sha256": "1d449514fad6b549d12c10f2246b342ad8915f43e3534daeb644a2ed1215e581",
+        "bytes": 28267
+      }
+    ],
+    "outputs": [
+      {
+        "path": "SF3_MuZero_Lunar_Lander.pdf",
+        "sha256": "d0b694a6f63db35a561cffbbb21153279ba4b43835879ff76c07dd65365e10ea",
+        "bytes": 27478
+      },
+      {
+        "path": "SF3_MuZero_Lunar_Lander.svg",
+        "sha256": "ccd678253da2627e15dc8003d91d48571c750800a8c21f51bd3c8d3d9a0b77d1",
+        "bytes": 87150
+      },
+      {
+        "path": "SF3_MuZero_Lunar_Lander.png",
+        "sha256": "41c73977478c3a5e734a713ae7dd14935fd289f2dd6f82cef45d75f2610d1a40",
+        "bytes": 655218
+      }
+    ],
+    "generation_scope": "appearance only; no empirical reconstruction or validity certification"
+  },
+  {
+    "id": "SF4",
+    "title": "Baseline failure-type overview",
+    "status": "rendered_supplied_cells",
+    "reason": "",
+    "caption": "Baseline common cohort. Timeout is a separate outcome, not a physical failure. Other cohorts remain in S17.  Values carried forward after verifying the amended native cohort is outside these endpoints (SF3 gate values unchanged). Baseline policy cohorts and LunarLander failure labels must remain separate from native-learning cohorts. Missing cells retain their explicit status; none is imputed as zero. All numeric values and aggregation definitions are supplied by the analysis, not calculated by this renderer.",
+    "row_key": "framework",
+    "rows": [
+      "QD-Testing",
+      "MDPFuzz",
+      "CureFuzz",
+      "Indago",
+      "GMBT",
+      "STARLA",
+      "NR-RL",
+      "pi-Fuzz",
+      "SBF",
+      "MDPMorph",
+      "DLBT",
+      "AdaStop",
+      "CUSUM-RL",
+      "F-Oracle",
+      "AlphaTest",
+      "RLMutation",
+      "μPRL",
+      "FS"
+    ],
+    "columns": [
+      "clean / crash",
+      "clean / out_of_bounds",
+      "clean / timeout",
+      "clean / landing_success",
+      "sham / crash",
+      "sham / out_of_bounds",
+      "sham / timeout",
+      "sham / landing_success"
+    ],
+    "framework_order": [
+      "QD-Testing",
+      "MDPFuzz",
+      "CureFuzz",
+      "Indago",
+      "GMBT",
+      "STARLA",
+      "NR-RL",
+      "pi-Fuzz",
+      "SBF",
+      "MDPMorph",
+      "DLBT",
+      "AdaStop",
+      "CUSUM-RL",
+      "F-Oracle",
+      "AlphaTest",
+      "RLMutation",
+      "μPRL",
+      "FS"
+    ],
+    "cells": 144,
+    "numeric_cells": 40,
+    "missing_cells": 104,
+    "value_kind": "percent",
+    "scale": [
+      0.0,
+      100.0
+    ],
+    "font": "DejaVu Sans regular 8 pt",
+    "palette": [
+      "#F6FAF9",
+      "#E0F0EB",
+      "#B9DDD5",
+      "#83BDB5",
+      "#4C9396",
+      "#286A7D"
+    ],
+    "missing_color": "#EBEFF0",
+    "png_dpi": 600,
+    "width_inches": 7.16,
+    "panels": [
+      {
+        "panel": 1,
+        "columns": [
+          "clean / crash",
+          "clean / out_of_bounds",
+          "clean / timeout",
+          "clean / landing_success",
+          "sham / crash",
+          "sham / out_of_bounds"
+        ],
+        "width_inches": 7.16,
+        "height_inches": 7.3020000000000005,
+        "files": {
+          "svg": "SF4_MuZero_Lunar_Lander_panel_01.svg",
+          "png": "SF4_MuZero_Lunar_Lander_panel_01.png"
+        }
+      },
+      {
+        "panel": 2,
+        "columns": [
+          "sham / timeout",
+          "sham / landing_success"
+        ],
+        "width_inches": 7.16,
+        "height_inches": 7.248000000000001,
+        "files": {
+          "svg": "SF4_MuZero_Lunar_Lander_panel_02.svg",
+          "png": "SF4_MuZero_Lunar_Lander_panel_02.png"
+        }
+      }
+    ],
+    "panel_selection": "all declared columns, consecutive fixed-size panels; no value-based selection",
+    "data": [
+      {
+        "path": "SF4_MuZero_Lunar_Lander.csv",
+        "sha256": "f22ea91256881492f495a5759b6670212f124cbc95129687b671112f7c4f6cd0",
+        "bytes": 22721
+      },
+      {
+        "path": "SF4_MuZero_Lunar_Lander.json",
+        "sha256": "d6656090d61370fc5b764f9685a7df3c69dea924112b23e95eb43ce712e88e5b",
+        "bytes": 54878
+      }
+    ],
+    "outputs": [
+      {
+        "path": "SF4_MuZero_Lunar_Lander.pdf",
+        "sha256": "f4b3b151ec9d894f347f61b372a692ba0c8040b14fbdaad13a538a2a0f84c015",
+        "bytes": 43835
+      },
+      {
+        "path": "SF4_MuZero_Lunar_Lander_panel_01.svg",
+        "sha256": "4af9a914c2b5fef5814c2d97f08515d6aa7c69f361ef1456e81f298b9e081f31",
+        "bytes": 100922
+      },
+      {
+        "path": "SF4_MuZero_Lunar_Lander_panel_01.png",
+        "sha256": "78c23e2db0990c118124cb5c763c12f06468e44c91e4259dc421474a959e29c6",
+        "bytes": 641816
+      },
+      {
+        "path": "SF4_MuZero_Lunar_Lander_panel_02.svg",
+        "sha256": "d82ff194a43d7468aca2006d5459b4e2977e4482ee45fffc1de566a2ce39d63c",
+        "bytes": 73849
+      },
+      {
+        "path": "SF4_MuZero_Lunar_Lander_panel_02.png",
+        "sha256": "0b465220a998e62220fc1de9273a88da9d040fa2367aa7d099debc64a952b3f7",
+        "bytes": 448684
+      }
+    ],
+    "generation_scope": "appearance only; no empirical reconstruction or validity certification"
+  }
+]
