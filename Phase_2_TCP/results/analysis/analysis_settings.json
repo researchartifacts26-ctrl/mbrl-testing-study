@@ -1,0 +1,26 @@
+{
+  "primary_metric": "APFD",
+  "analysis_unit": "matched repetition/pool",
+  "alpha": 0.05,
+  "confidence_intervals": "pointwise paired percentile bootstrap, 10000 resamples",
+  "framework_configurations": [
+    "Taxi",
+    "FrozenLake",
+    "FourRooms",
+    "Windy",
+    "Connect4",
+    "CartPole",
+    "Crafter",
+    "Pendulum"
+  ],
+  "framework_test": "joint block sign flips with best-method reselection",
+  "framework_family_size": 6,
+  "goal_oracle_definition": "Success iff the actual final base-environment state is the goal; initially satisfied goals count as success.",
+  "software": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0"
+  },
+  "input_manifest_sha256": "732226bc312a7774d26a4887948ffe771529e8ec43a3d5dea02c5ab21d83e929"
+}

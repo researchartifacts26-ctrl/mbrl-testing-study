@@ -22,5 +22,5 @@
     "generate_figures.py": "438a6845434f551122f083fcf78ca295bdba7741d40ab9fedb6da1e67eeee4ea",
     "evidence.py": "4bc152ccb76cb2cd4abe083b9b961c29905344b10b14b17e81ad00d02111ab9e"
   },
-  "target": "Saved Taxi publication_v1 tables and figure definitions; final supplements and manuscript pending"
+  "target": "Saved Taxi publication_v1 tables and figure definitions. Later final-document checks are recorded separately in notebooks/support/replication/validation/final_or2/verification.json and notebooks/support/replication/final_table_sources.csv."
 }

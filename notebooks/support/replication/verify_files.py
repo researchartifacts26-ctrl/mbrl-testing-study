@@ -14,6 +14,13 @@ NOTEBOOKS = [
     'N05_MuZero_LunarLander.ipynb', 'N06_DreamerV3_Crafter.ipynb',
     'N07_PETS_Pendulum.ipynb', 'N08_Aggregation.ipynb',
 ]
+TCP_NOTEBOOKS = [
+    '01_TCP_DynaQ_Taxi.ipynb', '02_TCP_DynaQ_FrozenLake.ipynb',
+    '03_TCP_DynaQ_FOURROOMS.ipynb', '04_TCP_DynaQ_StochasticWindy.ipynb',
+    '05_TCP_Muzero_Connect4.ipynb', '06_TCP_Muzero_Cartpole.ipynb',
+    '07_TCP_Muzero_Lunalander.ipynb', '08_TCP_Dreamer_Crafter.ipynb',
+    '09_TCP_PETS_PENDULUM.ipynb', '10_TCP_Aggregation.ipynb',
+]
 CONFIGURATIONS = ['Taxi', 'FrozenLake', 'Connect4', 'Cartpole', 'LunarLander', 'Crafter', 'Pendulum']
 
 
@@ -42,8 +49,10 @@ def verify(repo):
     if failures:
         raise ValueError(json.dumps({'file_mismatches': failures}, indent=2))
     notebooks = []
-    for name in NOTEBOOKS:
-        item = json.loads((root / 'notebooks' / name).read_text())
+    notebook_paths = [('notebooks', name) for name in NOTEBOOKS]
+    notebook_paths += [('Phase_2_TCP', name) for name in TCP_NOTEBOOKS]
+    for folder, name in notebook_paths:
+        item = json.loads((root / folder / name).read_text(encoding='utf-8'))
         code_cells = 0
         for cell in item['cells']:
             if cell.get('attachments'):
@@ -53,7 +62,7 @@ def verify(repo):
                 ast.parse(''.join(cell['source']))
                 if cell.get('outputs') or cell.get('execution_count') is not None:
                     raise ValueError('Saved notebook execution output: ' + name)
-        notebooks.append({'file': name, 'cells': len(item['cells']), 'code_cells': code_cells,
+        notebooks.append({'file': folder + '/' + name, 'cells': len(item['cells']), 'code_cells': code_cells,
                           'syntax_valid': True, 'saved_outputs_absent': True})
     results = {}
     for configuration in CONFIGURATIONS:
@@ -66,7 +75,7 @@ def verify(repo):
     return {'status': 'delivered_files_and_layout_verified', 'files_checked': len(rows),
             'bytes_checked': sum(int(row['bytes']) for row in rows), 'file_mismatches': [],
             'notebooks': notebooks, 'results': results, 'experiments_executed': False,
-            'scope': 'Listed review files only. External trained assets and newly generated analysis outputs are checked by their own routes.'}
+            'scope': 'File hashes, notebook syntax and directory layout. External trained assets and experiment execution are outside this check.'}
 
 
 if __name__ == '__main__':
@@ -79,7 +88,7 @@ if __name__ == '__main__':
         path = Path(args.output).resolve()
         root = Path(args.repo).resolve()
         if any(path == folder or path.is_relative_to(folder)
-               for folder in (root / 'results', root / 'notebooks')):
+               for folder in (root / 'results', root / 'notebooks', root / 'Phase_2_TCP')):
             raise ValueError('Store the verification receipt outside saved inputs and source')
         path.parent.mkdir(parents=True, exist_ok=True)
         with path.open('x', encoding='utf-8') as stream:

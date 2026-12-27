@@ -22,8 +22,8 @@ Paths beneath `/content/drive/MyDrive/` are reproduced beneath the selected dest
 
 ## External journals
 
-`external_journals.csv` links the nine older and two final committed record stores. The manifests reference 24,066 chunks in total. Exact manifests and bounded samples were checked; the entire chains were not downloaded or byte-verified. Retain the complete stores and their original final metadata at the listed paths before the original continuation checks. The existing final extension is available at [the supplied handoff folder](https://drive.google.com/drive/folders/1NtP8prrnNtv184FWuZofub-KStQ6W9fD).
+`external_journals.csv` links the nine older and two final committed record stores. The manifests reference 24,066 chunks in total. Exact manifests and bounded samples were checked; the entire chains were not downloaded or byte-verified. Retain the complete stores and their original final metadata at the listed paths before the original continuation checks. The existing final extension is available at [the final extension folder](https://drive.google.com/drive/folders/1NtP8prrnNtv184FWuZofub-KStQ6W9fD).
 
-These external locations have already been supplied. They are not a request to upload the journals again. N08 uses saved CSVs and does not read these native files or journals.
+N08 uses saved CSVs and does not read these native files or journals.
 
 The original dependency inventories under `notebooks/support/pendulum/provenance/` retain their original labels. Current availability is recorded in `notebooks/support/replication/input_availability_20261226.json`. In particular, the old count of 199 missing binaries is now resolved. The recovered evidence commit's original `complete: false` is retained; no new completion decision is inferred from file verification.

@@ -10,4 +10,4 @@ All eligible comparisons have zero shared canonical input IDs. Actual world seed
 
 Set equality, sequence equality and frequency equality are calculated separately. Selected-input overlap does not establish matched failure effects. The original component/replay analysis remains a separate reporting input.
 
-The table reference comes from the working `EMSE_Online_Resource_2_S85_verified.tex`, not from a final supplement supplied for publication. The implementation calculates all displayed values from the CSV records and uses that reference only for comparison.
+The table comparison reference is the working `EMSE_Online_Resource_2_S85_verified.tex`. The implementation calculates the displayed values from the CSV records and uses that reference only for comparison. The [final-document checks](../../replication/validation/final_or2/SCOPE.md) are recorded separately.

@@ -23,7 +23,7 @@ In [configuration_fidelity.csv](configuration_fidelity.csv), `fidelity_scope` pa
 - **Connect4:** The exact revised 64-channel checkpoint and required calibration/native-reference inputs are included under replication_inputs/Connect4. Final STARLA amendments and later CUSUM/MDPMorph qualifications remain separate.
 - **Cartpole:** MCTS25 and policy-head sensitivity remain separate. Fresh native execution uses the original serial evaluator; historical parallel continuation has separate input requirements. Final matched evidence is partial.
 - **LunarLander:** The exact checkpoint is verified under a reconstructed evaluation subject; original historical training provenance remains unverified. Later six-unit μPRL cap amendments stay separately identified.
-- **Crafter:** The executed H250 fixed-subject profile and native-learning-disabled restrictions remain. Fresh actor execution requires the exact acting cache and original sidecars, which are not included.
+- **Crafter:** The executed H250 fixed-subject profile and native-learning-disabled restrictions remain. Four exact cache metadata/configuration files are bundled under agents/dreamerv3/crafter; the verified acting.npz model is an external download. Original runtime and live preflight checks remain required.
 - **Pendulum:** The deterministic PETS-style subject and fresh base route are retained. The selected corrected RLMutation continuation requires its original native assets and sealed records, including the declared MSU variant.
 
 ## Interpretation

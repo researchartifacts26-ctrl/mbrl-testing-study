@@ -1,6 +1,6 @@
 # Execution inputs
 
-The notebooks use the accompanying `support` directories, saved configurations and dependency files. Preserve these files when copying a notebook. The package is applied to the existing repository so that its `agents/` tree remains available.
+The notebooks use the accompanying `support` directories, saved configurations and dependency files. Preserve these files when copying a notebook. The trained-agent files are retained in the shared `agents/` directory.
 
 N08 reads saved CSV files and does not require the trained agents or old execution journals. N01–N07 have the following input scopes.
 

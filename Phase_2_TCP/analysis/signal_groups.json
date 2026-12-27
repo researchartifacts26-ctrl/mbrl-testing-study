@@ -1,0 +1,37 @@
+{
+  "Taxi": [
+    "ValueReturnGap",
+    "Entropy",
+    "Confidence"
+  ],
+  "FrozenLake": [
+    "Entropy",
+    "Confidence",
+    "Margin"
+  ],
+  "FourRooms": [
+    "ValueReturnGap",
+    "Confidence"
+  ],
+  "Windy": [
+    "ValueReturnGap"
+  ],
+  "Connect4": [
+    "LatentVariance"
+  ],
+  "CartPole": [
+    "LatentVariance"
+  ],
+  "LunarLander": [
+    "Entropy",
+    "Margin",
+    "Confidence"
+  ],
+  "Pendulum": [
+    "CEMEntropy",
+    "RewardAnomaly"
+  ],
+  "Crafter": [
+    "PartialReturn"
+  ]
+}

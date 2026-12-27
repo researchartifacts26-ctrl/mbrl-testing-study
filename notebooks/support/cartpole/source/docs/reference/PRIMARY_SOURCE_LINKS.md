@@ -1,9 +1,9 @@
 # Additional primary sources and supplied-file distinctions
 
-The eighteen PDFs under frameworks are the user's supplied papers, preserved byte-for-byte under simpler filenames. Read the actual titles; a filename does not establish which publication/version it contains. The source contracts retain paper and author-artifact URLs for all eighteen methods. Pin the exact versions used and obtain the primary sources required by the new task.
+The source contracts identify paper and author-artifact references for the eighteen methods. The supplied MDPFuzz and MDPMorph PDFs concern different publications from the corresponding method research papers.
 
-- MDPFuzz_supplied_paper.pdf is the supplied ISSTA 2024 replicability study (DOI https://doi.org/10.1145/3650212.3680382), not the original method paper. Original MDPFuzz: https://doi.org/10.1145/3533767.3534388; author version https://arxiv.org/abs/2112.02807. Detailed Algorithms supplement: https://github.com/Qi-Pang/MDPFuzz/blob/main/Detailed%20Algorithms.pdf. Original repository: https://github.com/Qi-Pang/MDPFuzz.
-- MDPMorph_supplied_paper.pdf is the supplied tool paper. Read the full research paper's premises and relations before selecting a task adaptation: https://doi.org/10.1109/ISSRE66568.2025.00028; author-hosted paper https://valerio-terragni.github.io/assets/pdf/li-issre-2025.pdf.
-- F-Oracle's listed arXiv record is https://arxiv.org/abs/2406.19812. Do not describe an arXiv DOI alone as proof of journal peer review; verify any later publication or label the actual version accurately.
+- `MDPFuzz_supplied_paper.pdf` is the ISSTA 2024 replicability study (DOI https://doi.org/10.1145/3650212.3680382). The original MDPFuzz study is https://doi.org/10.1145/3533767.3534388; its author version is https://arxiv.org/abs/2112.02807. The [detailed algorithms](https://github.com/Qi-Pang/MDPFuzz/blob/main/Detailed%20Algorithms.pdf) and [original repository](https://github.com/Qi-Pang/MDPFuzz) are separate references.
+- `MDPMorph_supplied_paper.pdf` is the tool paper. The full research paper is https://doi.org/10.1109/ISSRE66568.2025.00028; an author-hosted copy is https://valerio-terragni.github.io/assets/pdf/li-issre-2025.pdf.
+- The supplied F-Oracle reference is the arXiv record https://arxiv.org/abs/2406.19812. This index does not assign a journal publication to that version.
 
-These additional primary-source documents are linked rather than copied into this package. Their contents were inspected in earlier source audits; the new conversation must retrieve/read the needed version rather than infer algorithms from this index. Never invent an author artifact, publication status, missing theorem premise or replication result.
+These additional primary-source documents are linked rather than copied into this package. Configuration evidence and source contracts document the implemented mechanisms, adaptations and limitations.

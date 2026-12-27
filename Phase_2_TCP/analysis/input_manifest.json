@@ -1,0 +1,548 @@
+{
+  "version": 1,
+  "datasets": [
+    {
+      "path": "data/observations/Taxi/phase1.csv",
+      "environment": "Taxi",
+      "phase": "Phase1",
+      "source_id": "Taxi_Phase1_full_csv_a5385902a118",
+      "reporting": "paired_signflip",
+      "expected_run_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "methods": [
+        "Confidence",
+        "Entropy",
+        "FIFO",
+        "Margin",
+        "QVariance",
+        "Random",
+        "StateNovelty",
+        "ValueReturnGap"
+      ],
+      "sha256": "a343fddc983c6a06c62f6ea8396472860779b14b8d6f63b968677a693d01a5b2",
+      "framework": "RandomPool"
+    },
+    {
+      "path": "data/observations/FrozenLake/phase1.csv",
+      "environment": "FrozenLake",
+      "phase": "Phase1",
+      "source_id": "FrozenLake_Phase1_full_csv_7c9e488ed31a",
+      "reporting": "paired_signflip",
+      "expected_run_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "methods": [
+        "Confidence",
+        "Entropy",
+        "FIFO",
+        "Margin",
+        "QVariance",
+        "Random",
+        "StateNovelty",
+        "ValueReturnGap"
+      ],
+      "sha256": "31d7b0d44a937a58f4101212cf164e5645f227e34a4af8d088fc512f9c1a7a3b",
+      "framework": "RandomPool"
+    },
+    {
+      "path": "data/observations/FourRooms/phase1.csv",
+      "environment": "FourRooms",
+      "phase": "Phase1",
+      "source_id": "FourRooms_Phase1_full_csv_e8bf394392ba",
+      "reporting": "paired_signflip",
+      "expected_run_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "methods": [
+        "Confidence",
+        "Entropy",
+        "FIFO",
+        "Margin",
+        "QVariance",
+        "Random",
+        "StateNovelty",
+        "ValueReturnGap"
+      ],
+      "sha256": "6271ec92eabf40046316cf381590baead03f4a4dbf0068ff66272dbd29344543",
+      "framework": "RandomPool"
+    },
+    {
+      "path": "data/observations/Windy/phase1.csv",
+      "environment": "Windy",
+      "phase": "Phase1",
+      "source_id": "StochasticWindy_Phase1_full_csv_ddf5f2d60bb6",
+      "reporting": "paired_signflip",
+      "expected_run_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "methods": [
+        "Confidence",
+        "Entropy",
+        "FIFO",
+        "Margin",
+        "QVariance",
+        "Random",
+        "StateNovelty",
+        "ValueReturnGap"
+      ],
+      "sha256": "479ac4f8e5b0f4b5c56d0ecf8bdc274dd4c3a7d94ada43ab64344955c4dc5413",
+      "framework": "RandomPool",
+      "reporting_environment": "StochasticWindy"
+    },
+    {
+      "path": "data/observations/Connect4/phase1.csv",
+      "environment": "Connect4",
+      "phase": "Phase1",
+      "source_id": "Connect4_Phase1_full_csv_784f9cdd49b8",
+      "reporting": "connect4",
+      "expected_run_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "methods": [
+        "LatentVariance",
+        "ValueVariance",
+        "ValueAbs",
+        "Entropy",
+        "Confidence",
+        "FIFO",
+        "Random"
+      ],
+      "sha256": "784f9cdd49b8d9704bc2c06e2336f6c27139f969fd4f92b1ad024b4dbd34d028",
+      "framework": "RandomPool"
+    },
+    {
+      "path": "data/observations/CartPole/phase1.csv",
+      "environment": "CartPole",
+      "phase": "Phase1",
+      "source_id": "CartPole_Phase1_full_csv_b8c7e79df640",
+      "reporting": "paired_signflip",
+      "expected_run_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "methods": [
+        "FIFO",
+        "Random",
+        "Entropy",
+        "Margin",
+        "Confidence",
+        "ValueMagnitude",
+        "ValueReturnGap",
+        "LatentNorm",
+        "LatentVariance",
+        "RewardPredError",
+        "RolloutDivergence"
+      ],
+      "sha256": "050e031853456e4b06d8fa2d2d421147f786a215f11cf39eec1750a8751e43f3",
+      "framework": "RandomPool"
+    },
+    {
+      "path": "data/observations/LunarLander/phase1.csv",
+      "environment": "LunarLander",
+      "phase": "Phase1",
+      "source_id": "LunarLander_Phase1_full_csv_ef04093de1de",
+      "reporting": "paired_signflip",
+      "expected_run_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "methods": [
+        "Random",
+        "FIFO",
+        "Entropy",
+        "Margin",
+        "Confidence",
+        "ValueMagnitude",
+        "ValueVariance",
+        "ValueSpread",
+        "LatentNorm",
+        "LatentVariance",
+        "RewardPredError",
+        "RolloutDivergence",
+        "SearchEffort"
+      ],
+      "sha256": "52b7f5f239fff94ea87342803d6246887532779001ac3d5d868d03662a249f4a",
+      "framework": "RandomPool"
+    },
+    {
+      "path": "data/observations/Crafter/phase1.csv",
+      "environment": "Crafter",
+      "phase": "Phase1",
+      "source_id": "Crafter_Phase1_corrected_probabilities",
+      "reporting": "crafter",
+      "expected_run_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "methods": [
+        "FIFO",
+        "Random",
+        "Entropy",
+        "Margin",
+        "Confidence",
+        "LatentNorm",
+        "DeltaZ",
+        "LatentNovelty",
+        "Steps",
+        "PartialReturn",
+        "EarlyReward",
+        "RewardVar",
+        "Hybrid_DeltaZ_RewardVar"
+      ],
+      "sha256": "0bbde9a2d16c85051396b92eed276c0f17f3eb52a91b0ddf7f423c1611351124",
+      "framework": "RandomPool"
+    },
+    {
+      "path": "data/observations/Pendulum/phase1.csv",
+      "environment": "Pendulum",
+      "phase": "Phase1",
+      "source_id": "Pendulum_Phase1_full_csv_d739038e67c1",
+      "reporting": "paired_signflip",
+      "expected_run_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "methods": [
+        "CEMEntropy",
+        "EnsembleVariance",
+        "FIFO",
+        "ModelError",
+        "Random",
+        "RewardAnomaly",
+        "StateNovelty"
+      ],
+      "sha256": "84e88190c477138f865e3cf5537837fcfbab3fe0173fbd46746037693dbecc25",
+      "framework": "RandomPool"
+    },
+    {
+      "path": "data/observations/Taxi/phase2.csv",
+      "environment": "Taxi",
+      "phase": "Phase2",
+      "source_id": "Taxi_Phase2_full_csv_f53d17bf6be2",
+      "reporting": "paired_signflip",
+      "expected_run_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "methods": [
+        "Confidence",
+        "Entropy",
+        "FIFO",
+        "Margin",
+        "QVariance",
+        "Random",
+        "StateNovelty",
+        "ValueReturnGap"
+      ],
+      "sha256": "b06aab596c8ccfc749af14355a654b5f69fce337ff874a4787b1e04d973a3828"
+    },
+    {
+      "path": "data/observations/FrozenLake/phase2.csv",
+      "environment": "FrozenLake",
+      "phase": "Phase2",
+      "source_id": "FrozenLake_Phase2_full_csv_e3fd5c103785",
+      "reporting": "paired_signflip",
+      "expected_run_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "methods": [
+        "Confidence",
+        "Entropy",
+        "FIFO",
+        "Margin",
+        "QVariance",
+        "Random",
+        "StateNovelty",
+        "ValueReturnGap"
+      ],
+      "sha256": "3cadedfce28081b56d24fc255f35b2323cfdbbbbd2c280109bfd34c065885fb0"
+    },
+    {
+      "path": "data/observations/FourRooms/phase2.csv",
+      "environment": "FourRooms",
+      "phase": "Phase2",
+      "source_id": "FourRooms_Phase2_full_csv_6e25c8072058",
+      "reporting": "paired_signflip",
+      "expected_run_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "methods": [
+        "Confidence",
+        "Entropy",
+        "FIFO",
+        "Margin",
+        "QVariance",
+        "Random",
+        "StateNovelty",
+        "ValueReturnGap"
+      ],
+      "sha256": "cced4ef128007de8cf331aa5d9aac1c5da533316f225cfd6b99c1a48fbe6d93b"
+    },
+    {
+      "path": "data/observations/Windy/phase2.csv",
+      "environment": "Windy",
+      "phase": "Phase2",
+      "source_id": "StochasticWindy_Phase2_full_csv_e01e96d09beb",
+      "reporting": "paired_signflip",
+      "expected_run_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "methods": [
+        "Confidence",
+        "Entropy",
+        "FIFO",
+        "Margin",
+        "QVariance",
+        "Random",
+        "StateNovelty",
+        "ValueReturnGap"
+      ],
+      "sha256": "19914d491d00e5246d72b455f87907b072522bc31d54636e02f279c55a189049"
+    },
+    {
+      "path": "data/observations/Connect4/phase2.csv",
+      "environment": "Connect4",
+      "phase": "Phase2",
+      "source_id": "Connect4_Phase2_full_csv_2eb7b54482a6",
+      "reporting": "paired_signflip",
+      "expected_run_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "methods": [
+        "Confidence",
+        "Entropy",
+        "FIFO",
+        "LatentVariance",
+        "Random"
+      ],
+      "sha256": "c304046e4f7f6c76ee733f225dd052ad32099be1d906c63b4916f70207d01c1d"
+    },
+    {
+      "path": "data/observations/CartPole/phase2.csv",
+      "environment": "CartPole",
+      "phase": "Phase2",
+      "source_id": "CartPole_Phase2_full_csv_65f41f35ea9c",
+      "reporting": "paired_signflip",
+      "expected_run_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "methods": [
+        "Confidence",
+        "Entropy",
+        "FIFO",
+        "LatentVariance",
+        "PolicyMargin",
+        "Random",
+        "ValueReturnGap"
+      ],
+      "sha256": "576588f6128403e1982e77b668bcab2a81314ad77b31e88e2bbe1b878d8c1bfa"
+    },
+    {
+      "path": "data/observations/Crafter/phase2.csv",
+      "environment": "Crafter",
+      "phase": "Phase2",
+      "source_id": "Crafter_Phase2_corrected_probabilities",
+      "reporting": "crafter",
+      "expected_run_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "methods": [
+        "FIFO",
+        "Random",
+        "Entropy",
+        "Margin",
+        "Confidence",
+        "LatentNorm",
+        "DeltaZ",
+        "LatentNovelty",
+        "Steps",
+        "PartialReturn",
+        "EarlyReward",
+        "RewardVar",
+        "Hybrid_DeltaZ_RewardVar"
+      ],
+      "sha256": "eb961f24c8cdfff640a8135ee291c4e3c9778eda39e487c5d1154f8d4104170c"
+    },
+    {
+      "path": "data/observations/Pendulum/phase2.csv",
+      "environment": "Pendulum",
+      "phase": "Phase2",
+      "source_id": "Pendulum_Phase2_full_csv_7ec35c81a6b2",
+      "reporting": "paired_signflip",
+      "expected_run_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "methods": [
+        "FIFO",
+        "Random",
+        "EnsembleVariance",
+        "CEMEntropy"
+      ],
+      "sha256": "c76b41bce6e852509e76f9f7436faffc06ecd6cd63bcdfb315276abb5ffa261a",
+      "unavailable_metrics": {
+        "TCP_time": "cached_order_recalculation",
+        "Per_test_overhead": "cached_order_recalculation"
+      }
+    }
+  ],
+  "framework_synthesis": {
+    "sources": {
+      "Taxi": "data/observations/Taxi/phase2.csv",
+      "FrozenLake": "data/observations/FrozenLake/phase2.csv",
+      "FourRooms": "data/observations/FourRooms/phase2.csv",
+      "Windy": "data/observations/Windy/phase2.csv",
+      "Connect4": "data/observations/Connect4/phase2.csv",
+      "CartPole": "data/observations/CartPole/phase2.csv",
+      "Crafter": "data/observations/Crafter/phase2.csv",
+      "Pendulum": "data/observations/Pendulum/phase2.csv"
+    },
+    "common_pool": "data/common_pool/corrected_per_run_metrics.csv",
+    "goal_directory": "data/common_pool"
+  }
+}

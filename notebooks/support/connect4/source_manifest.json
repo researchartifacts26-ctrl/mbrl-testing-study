@@ -2,22 +2,22 @@
   "archives": {
     "base": {
       "path": "source.zip",
-      "sha256": "f7bed70f58cff71c682925df5ff549954d4f1236c516d8dadf3a7bc0a91098eb",
+      "sha256": "167f3278e32b18c57111f146fbb2b30975b8e9670c52f5694cc25c8aa20df2c6",
       "root": "MuZero_Connect4_Complete_Package"
     },
     "targeted": {
       "path": "targeted.zip",
-      "sha256": "bcb55de2428861e425de7200029fad7be27344a7409849c792734c9143dbd1a6",
+      "sha256": "dab871143a2326c9719280ab1ffb1f80b52d807b2e4f7e92cced7d103f243d5a",
       "root": "targeted"
     },
     "starla": {
       "path": "starla.zip",
-      "sha256": "94f76dd85911cbf1c40e413fca99e03275253948c50d171dbb80772216ec54d1",
+      "sha256": "d443b933cdcfd6eda8ba8052bbb72b3199a9ff0f4309c28676030b686e697522",
       "root": "starla"
     },
     "verification": {
       "path": "verification.zip",
-      "sha256": "ed0c0dcbdc19cf360048c94496baa9e70834fa3e6cc2107603efec38acf9f7af",
+      "sha256": "ea7b50b50891cd7a2624ba8704d68c30faef997036ca12fdccdc104fbb5bdd6e",
       "root": "verification"
     }
   },
@@ -118,7 +118,7 @@
     "study_config.json": "428775f2477d09a65e6c176e34cac36b69e985b1830ca84f2dec440e41b32b0d",
     "required_inputs.json": "de589a1909ce12279a56f4c820aa0b70405421979dfb1e221e11a5e314d89ae4"
   },
-  "validation_scope": "source equality and software fixtures; retained 64-channel subject and pinned calibration records are not locally available",
+  "validation_scope": "Source equality and software-fixture checks are separate from input availability. The recorded 64-channel checkpoint and pinned calibration/native-preparation inputs are bundled under replication_inputs/Connect4. Runtime model loading was not performed by the recorded input check.",
   "dependency_availability": {
     "recorded_pins_verified_available": true,
     "source": "Official PyPI and PyTorch cu130 indexes",
