@@ -49,6 +49,21 @@ The [table source map](notebooks/support/replication/final_table_sources.csv) li
 
 The applicability study and TCP study have separate data and analysis directories. Agent files are under `agents/`; each notebook specifies its model and environment configuration.
 
+## Trained models
+
+| Model input | Location |
+| --- | --- |
+| Dyna-Q agents | [agents/dynaq/](agents/dynaq/) |
+| MuZero agents | [agents/muzero/](agents/muzero/) |
+| MuZero–LunarLander checkpoint | [model.checkpoint.zip](agents/muzero/lunalander/model.checkpoint.zip) |
+| DreamerV3–Crafter checkpoint bundle | [crafter_full_complete.zip on Zenodo](https://zenodo.org/records/18596385) |
+| DreamerV3–Crafter acting cache for the applicability study | [acting.npz on Drive](https://drive.google.com/file/d/1AIi_5DL8i9Ul652xbJh9lY9hc0CK4EEB/view?usp=sharing) |
+| PETS–Pendulum agent | [agents/pets/pendulum/pets_pendulum_base/](agents/pets/pendulum/pets_pendulum_base/) |
+
+For TCP Crafter execution, download `crafter_full_complete.zip` and place it at `agents/dreamerv3/crafter/crafter_full_complete.zip`. The bundle is approximately 35.8 GB. [Crafter execution](Phase_2_TCP/execution/crafter/README.md) lists its configuration, checkpoint and runtime requirements. The applicability study's acting-cache path is listed in [execution_inputs.md](notebooks/support/replication/execution_inputs.md).
+
+The LunarLander `model.checkpoint.zip` is a native PyTorch checkpoint. Pass the file directly to the loader. The directory name is `lunalander`, as shown in the linked path.
+
 ## References
 
 - [Citation](CITATION.md)

@@ -15,6 +15,14 @@ source is pinned to commit
 `b65cf81a6fb13625af8722127459283f899a35d9` from
 [danijar/dreamerv3](https://github.com/danijar/dreamerv3).
 
+## Checkpoint download
+
+Download [crafter_full_complete.zip](https://zenodo.org/records/18596385/files/crafter_full_complete.zip?download=1) from [Zenodo](https://zenodo.org/records/18596385).
+
+| File | Bytes | Zenodo MD5 |
+| --- | ---: | --- |
+| `crafter_full_complete.zip` | 35,775,519,463 | `8069b96af15bd877cc052c7a15854581` |
+
 Set `project_root` to the directory containing this bundle:
 
 ```text
@@ -28,9 +36,9 @@ The bundle must contain these two members:
 | `crafter_full/config.yaml` | 4,385 bytes | `2bc5b2422bda98a783c57a67873fe936fc189bb6ac8533dc8056841bbafaa040` |
 | `crafter_full/ckpt/20260214T194058F926616/agent.pkl` | 2,043,002,432 bytes | `1ac4920b838584f4827a4b622a19e21afeb03c0886ed41a986f8b0e809d40d2b` |
 
-The checkpoint bundle is an external input. The repository contains checkpoint
-metadata, but the bundle is required for full execution. The loader checks the
-selected files, parameter names, shapes, dtypes, and values.
+The loader extracts the two selected members from the downloaded bundle and
+checks their sizes and SHA-256 hashes. It also checks parameter names, shapes,
+dtypes and values.
 
 ## Execution
 

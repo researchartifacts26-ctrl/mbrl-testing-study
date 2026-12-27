@@ -48,6 +48,6 @@ The archived Pendulum Phase 2 cached-order calculation writes zero to `TCP_time`
 
 ## Execution inputs
 
-The notebooks specify their environments, model paths and execution settings. Dyna-Q uses the Q-tables supplied under `../agents/dynaq/`. MuZero Connect4 uses the 96-channel component files. The CartPole checkpoint is the PyTorch file named `model.checkpoint.zip`; it is loaded directly. LunarLander uses the explicit checkpoint selected in its notebook. Crafter's external model bundle and runtime are specified in `execution/crafter/README.md`. PETS uses `../agents/pets/pendulum/pets_pendulum_base/`.
+The notebooks specify their environments, model paths and execution settings. Dyna-Q uses the Q-tables supplied under `../agents/dynaq/`. MuZero Connect4 uses the 96-channel component files. The CartPole checkpoint is the PyTorch file named `model.checkpoint.zip`; it is loaded directly. LunarLander loads `../agents/muzero/lunalander/model.checkpoint.zip` directly as a PyTorch checkpoint; its notebook also requires the MuZero-General source directory. Crafter uses [crafter_full_complete.zip on Zenodo](https://zenodo.org/records/18596385). Its archive layout and runtime are specified in [execution/crafter/README.md](execution/crafter/README.md). PETS uses `../agents/pets/pendulum/pets_pendulum_base/`.
 
 Analysis of the saved CSV files uses `analysis/requirements.txt`. Full experiment execution uses the configuration-specific dependencies and trained assets listed in the notebooks.

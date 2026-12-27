@@ -64,6 +64,8 @@ Open the experiment notebook from the repository directory. Install its requirem
 
 The saved data contain ten repetitions per setting, except Pendulum Phase 2, which contains seven complete repetitions. Crafter metrics use each pool's actual size.
 
-Trained agents are under [`../agents/`](../agents/). TCP Connect4 uses the 96-channel components, and TCP FrozenLake uses the 4×4 Q-table. LunarLander requires the checkpoint path specified in its settings. Crafter requires the external `crafter_full_complete.zip` bundle; its required members, hashes and runtime are listed in [execution/crafter/README.md](execution/crafter/README.md).
+Trained agents are under [`../agents/`](../agents/). TCP Connect4 uses the 96-channel components, and TCP FrozenLake uses the 4×4 Q-table. LunarLander uses [`../agents/muzero/lunalander/model.checkpoint.zip`](../agents/muzero/lunalander/model.checkpoint.zip), which is passed directly to the PyTorch loader. Set `MUZERO_SOURCE` in the LunarLander notebook to the MuZero-General source directory.
+
+The Crafter checkpoint bundle is available on [Zenodo](https://zenodo.org/records/18596385). Download `crafter_full_complete.zip` to `../agents/dreamerv3/crafter/`. Its required members, hashes and runtime are listed in [execution/crafter/README.md](execution/crafter/README.md).
 
 The applicability study has its notebooks, data and analysis at the [repository root](../README.md).
