@@ -1,0 +1,210 @@
+{
+  "Taxi": {
+    "order": [
+      "FIFO",
+      "Random",
+      "Entropy",
+      "Margin",
+      "Confidence",
+      "ValueReturnGap",
+      "QVariance",
+      "StateNovelty"
+    ],
+    "colors": {
+      "FIFO": "#4D4D4D",
+      "Random": "#9E9E9E",
+      "Entropy": "#1F77B4",
+      "Margin": "#FF7F0E",
+      "Confidence": "#2CA02C",
+      "ValueReturnGap": "#9467BD",
+      "QVariance": "#8C564B",
+      "StateNovelty": "#A6CEE3"
+    }
+  },
+  "FrozenLake": {
+    "order": [
+      "FIFO",
+      "Random",
+      "Entropy",
+      "Margin",
+      "Confidence",
+      "ValueReturnGap",
+      "QVariance",
+      "StateNovelty"
+    ],
+    "colors": {
+      "FIFO": "#4D4D4D",
+      "Random": "#9E9E9E",
+      "Entropy": "#1F77B4",
+      "Margin": "#FF7F0E",
+      "Confidence": "#2CA02C",
+      "ValueReturnGap": "#9467BD",
+      "QVariance": "#8C564B",
+      "StateNovelty": "#A6CEE3"
+    }
+  },
+  "FourRooms": {
+    "order": [
+      "FIFO",
+      "Random",
+      "Entropy",
+      "Margin",
+      "Confidence",
+      "ValueReturnGap",
+      "QVariance",
+      "StateNovelty"
+    ],
+    "colors": {
+      "FIFO": "#4D4D4D",
+      "Random": "#9E9E9E",
+      "Entropy": "#1F77B4",
+      "Margin": "#FF7F0E",
+      "Confidence": "#2CA02C",
+      "ValueReturnGap": "#9467BD",
+      "QVariance": "#8C564B",
+      "StateNovelty": "#A6CEE3"
+    }
+  },
+  "Windy": {
+    "order": [
+      "FIFO",
+      "Random",
+      "Entropy",
+      "Margin",
+      "Confidence",
+      "ValueReturnGap",
+      "QVariance",
+      "StateNovelty"
+    ],
+    "colors": {
+      "FIFO": "#4D4D4D",
+      "Random": "#9E9E9E",
+      "Entropy": "#1F77B4",
+      "Margin": "#FF7F0E",
+      "Confidence": "#2CA02C",
+      "ValueReturnGap": "#9467BD",
+      "QVariance": "#8C564B",
+      "StateNovelty": "#A6CEE3"
+    }
+  },
+  "Connect4": {
+    "order": [
+      "FIFO",
+      "Random",
+      "Entropy",
+      "Confidence",
+      "LatentVariance"
+    ],
+    "colors": {
+      "FIFO": "#4D4D4D",
+      "Random": "#9E9E9E",
+      "Entropy": "#1F77B4",
+      "Confidence": "#2CA02C",
+      "LatentVariance": "#9467BD"
+    }
+  },
+  "CartPole": {
+    "order": [
+      "FIFO",
+      "Random",
+      "Entropy",
+      "Confidence",
+      "PolicyMargin",
+      "ValueReturnGap",
+      "LatentVariance"
+    ],
+    "colors": {
+      "FIFO": "#4D4D4D",
+      "Random": "#9E9E9E",
+      "Entropy": "#1F77B4",
+      "Confidence": "#2CA02C",
+      "PolicyMargin": "#FF7F0E",
+      "ValueReturnGap": "#9467BD",
+      "LatentVariance": "#8C564B"
+    }
+  },
+  "LunarLander": {
+    "order": [
+      "FIFO",
+      "Random",
+      "Entropy",
+      "Margin",
+      "Confidence",
+      "ValueMagnitude",
+      "ValueVariance",
+      "ValueSpread",
+      "LatentNorm",
+      "LatentVariance",
+      "RewardPredError",
+      "RolloutDivergence",
+      "SearchEffort"
+    ],
+    "colors": {
+      "FIFO": "#4D4D4D",
+      "Random": "#9E9E9E",
+      "Entropy": "#1F77B4",
+      "Margin": "#FF7F0E",
+      "Confidence": "#2CA02C",
+      "ValueMagnitude": "#D62728",
+      "ValueVariance": "#AEC7E8",
+      "ValueSpread": "#FF9896",
+      "LatentNorm": "#E377C2",
+      "LatentVariance": "#F781BF",
+      "RewardPredError": "#BCBD22",
+      "RolloutDivergence": "#8DD3C7",
+      "SearchEffort": "#FB8072"
+    }
+  },
+  "Crafter": {
+    "order": [
+      "FIFO",
+      "Random",
+      "Entropy",
+      "Margin",
+      "Confidence",
+      "LatentNorm",
+      "DeltaZ",
+      "LatentNovelty",
+      "Steps",
+      "PartialReturn",
+      "EarlyReward",
+      "RewardVar",
+      "Hybrid_DeltaZ_RewardVar"
+    ],
+    "colors": {
+      "FIFO": "#4D4D4D",
+      "Random": "#9E9E9E",
+      "Entropy": "#1F77B4",
+      "Margin": "#17BECF",
+      "Confidence": "#2CA02C",
+      "LatentNorm": "#9467BD",
+      "DeltaZ": "#E377C2",
+      "LatentNovelty": "#FF7F0E",
+      "Steps": "#8C564B",
+      "PartialReturn": "#BCBD22",
+      "EarlyReward": "#7F7F7F",
+      "RewardVar": "#D62728",
+      "Hybrid_DeltaZ_RewardVar": "#00B5AD"
+    }
+  },
+  "Pendulum": {
+    "order": [
+      "FIFO",
+      "Random",
+      "EnsembleVariance",
+      "CEMEntropy",
+      "ModelError",
+      "RewardAnomaly",
+      "StateNovelty"
+    ],
+    "colors": {
+      "FIFO": "#4D4D4D",
+      "Random": "#9E9E9E",
+      "EnsembleVariance": "#1F77B4",
+      "CEMEntropy": "#FF7F0E",
+      "ModelError": "#2CA02C",
+      "RewardAnomaly": "#9467BD",
+      "StateNovelty": "#A6CEE3"
+    }
+  }
+}

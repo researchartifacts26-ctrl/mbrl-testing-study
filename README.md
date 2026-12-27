@@ -1,106 +1,72 @@
-# Are Current RL Testing Frameworks Suitable for Model-Based RL? An Empirical Applicability Study
+# Research Artifacts for Testing Model-Based Reinforcement Learning Systems
 
-Replication package for the revised Empirical Software Engineering manuscript by Amal Sunba, Jameleddine Hassine and Moataz Ahmed.
+This repository contains code, notebooks, saved results and supplementary material for two studies:
 
-**Package revision: 27 December 2026.** This directory consolidates the seven revised experiment implementations, saved CSV records, eight notebooks, existing trained-agent files and final author-provided Online Resources 1 and 2. The manuscript PDF was used to identify the required outputs and is not included. The exact Crafter acting cache is available through the verified download linked below.
+1. **Are Current RL Testing Frameworks Suitable for Model-Based RL? An Empirical Applicability Study.** This study examines RL testing frameworks across seven MBRL agent–environment configurations.
+2. **Architecture-Aware Test Case Prioritization for Testing Model-Based Reinforcement Learning Systems.** This study evaluates prioritization signals for Dyna-Q, MuZero, DreamerV3 and PETS.
 
-The saved-data calculations and exact historical execution have separate verification scopes. N08 calculates measurements from the saved CSVs and retains unavailable outcomes explicitly. Fixed bootstrap calls can produce intervals that differ from the printed endpoints; the checks and caller limitations are documented in [VERIFICATION.md](VERIFICATION.md) and the [bootstrap note](notebooks/support/replication/bootstrap_variation.md). Selected historical experiment routes have additional input and runtime requirements. This package has not been published to the [existing repository](https://github.com/researchartifacts26-ctrl/mbrl-testing-study).
-
-## Files
+## Contents
 
 | Path | Contents |
-|---|---|
-| `notebooks/N01_DynaQ_Taxi.ipynb` | Revised Dyna-Q–Taxi experiment |
-| `notebooks/N02_DynaQ_FrozenLake.ipynb` | Revised slippery 8×8 FrozenLake experiment |
-| `notebooks/N03_MuZero_Connect4.ipynb` | Revised 64-channel MuZero–Connect4 experiment and corrected STARLA procedure |
-| `notebooks/N04_MuZero_Cartpole.ipynb` | CartPole policy-head and MCTS-25 profiles |
-| `notebooks/N05_MuZero_LunarLander.ipynb` | Recorded LunarLander implementation and retained native procedures |
-| `notebooks/N06_DreamerV3_Crafter.ipynb` | Crafter experiment with 250 policy actions after handover |
-| `notebooks/N07_PETS_Pendulum.ipynb` | Pendulum experiment and separately guarded native continuation |
-| `notebooks/N08_Aggregation.ipynb` | Saved-data analysis, statistical tests, tables and manuscript figures |
-| `notebooks/support/` | Scientific source, dependencies, CSV readers, reporting code, references and provenance |
-| `results/<configuration>/` | Saved observations and schemas for the seven configurations |
-| `results/Combined/` | Compact final-publication repetition vectors and figure input/reference CSVs |
-| `replication_inputs/` | Exact Connect4 inputs and selected verified Pendulum/LunarLander historical native inputs, with original-path manifests |
-| `supplementary/` | Final Online Resources 1 and 2; the existing separate TCP supplement is retained |
-| `agents/` | Existing trained-agent files, preserved from the repository, and verified Crafter metadata |
-| `Phase_2_TCP/`, `data/`, `envs/` | Existing separate-study files, retained unchanged |
+| --- | --- |
+| [notebooks/](notebooks/) | Applicability study: seven experiment notebooks and an aggregation notebook |
+| `notebooks/support/` | Experiment implementations, analysis code and dependency files for the applicability study |
+| [results/](results/) | Applicability study: saved observations and CSV analysis inputs |
+| `replication_inputs/` | Test inputs and execution records used by the applicability notebooks |
+| [supplementary/](supplementary/README.md) | Applicability study: Online Resources 1 and 2 |
+| [Phase_2_TCP/](Phase_2_TCP/README.md) | TCP study: experiment notebooks, aggregation, data and supplementary material |
+| [agents/](agents/) | Trained agents and model configurations |
 
-The eight notebooks under `notebooks/` are the revised EMSE entry points. The old `Phase_1_MBRL_Testing/` notebooks and their sample result files are superseded by these notebooks and saved CSVs. The separate TCP study is retained unchanged and is outside this EMSE verification.
+## Applicability study
 
-Keep the complete directory tree. The notebooks use companion source files and do not embed the experimental datasets. In Colab, mount or upload the complete tree and set the working directory to `mbrl-testing-study` before running a notebook.
+| Notebook | Configuration |
+| --- | --- |
+| [N01_DynaQ_Taxi.ipynb](notebooks/N01_DynaQ_Taxi.ipynb) | Dyna-Q–Taxi |
+| [N02_DynaQ_FrozenLake.ipynb](notebooks/N02_DynaQ_FrozenLake.ipynb) | Dyna-Q–FrozenLake, slippery 8×8 |
+| [N03_MuZero_Connect4.ipynb](notebooks/N03_MuZero_Connect4.ipynb) | MuZero–Connect4, 64-channel checkpoint |
+| [N04_MuZero_Cartpole.ipynb](notebooks/N04_MuZero_Cartpole.ipynb) | MuZero–CartPole |
+| [N05_MuZero_LunarLander.ipynb](notebooks/N05_MuZero_LunarLander.ipynb) | MuZero–LunarLander |
+| [N06_DreamerV3_Crafter.ipynb](notebooks/N06_DreamerV3_Crafter.ipynb) | DreamerV3–Crafter, 250-action horizon |
+| [N07_PETS_Pendulum.ipynb](notebooks/N07_PETS_Pendulum.ipynb) | PETS–Pendulum |
+| [N08_Aggregation.ipynb](notebooks/N08_Aggregation.ipynb) | Tables, figures and statistical analysis |
 
-## Reproduce the saved analysis
+Each experiment notebook uses the source and input files in the repository. Model paths and runtime requirements are listed in [execution_inputs.md](notebooks/support/replication/execution_inputs.md).
 
-Start with **N08_Aggregation.ipynb**. It reads the supplied CSVs and does not require trained agents, environment simulation, native learning, a GPU or the original Drive folders. It writes to a new output directory and leaves the saved observations unchanged.
-
-Use Python 3.12.16. The analysis dependencies are pinned in `notebooks/support/aggregation/requirements.txt`; the notebook installs them in a private `.analysis_env` environment. The same workflow can be run from a Linux terminal at the repository root:
+N08 reads the saved CSV files. Its analysis environment uses Python 3.12.16. From the repository root, in Linux or Colab:
 
 ```bash
 python -m venv .analysis_env
 .analysis_env/bin/python -m pip install -r notebooks/support/aggregation/requirements.txt
 .analysis_env/bin/python notebooks/support/aggregation/run.py check --repo .
-.analysis_env/bin/python notebooks/support/aggregation/run.py run --repo . --output analysis/reproduction
+.analysis_env/bin/python notebooks/support/aggregation/run.py run --repo . --output analysis/emse
 ```
 
-Use a new output folder for each calculation. Outputs include per-configuration tables, statistical results, figures, native outcomes and input-overlap calculations. `outputs.csv` lists generated files; `RQ_OUTPUTS.md` maps them to the seven research questions. `run_manifest.json` and the route receipts record the calculation scope and comparison results.
+The [table source map](notebooks/support/replication/final_table_sources.csv) lists the data and calculation route for each table. The [analysis notes](notebooks/support/replication/final_analysis_limits.md) describe analysis units, denominators and statistical comparisons.
 
-The manuscript's empirical figures are **Figures 3–7**. Figures 1–2 are study-design diagrams. N08 generates Figures 3–7 from saved observations, including all 42 means and 37 applicable Figure 3 interval pairs. The per-configuration output folders also contain the failure-label and matched-rate tables, run inputs, exclusions and native outcomes needed to interpret the figures.
+## TCP study
 
-Stored publication reference tables and hashes are comparison targets. Their endpoints are not inserted into calculated results. The original statistical functions are reused, with explicit current bootstrap calls and their provenance recorded in the route receipts. The [table source map](notebooks/support/replication/final_table_sources.csv) distinguishes current calculation status from the dated final-document audit. `run_manifest.json` records program completion and the declared reproduction scope separately.
+[Phase_2_TCP/README.md](Phase_2_TCP/README.md) lists the TCP notebooks, saved data, analysis commands and requirements. Phase 1 evaluates prioritization on random test pools. Phase 2 evaluates prioritization within six test-generation frameworks.
 
-## Research questions
+The applicability study and TCP study have separate data and analysis directories. Agent files are under `agents/`; each notebook specifies its model and environment configuration.
 
-| RQ | Analysis |
-|---|---|
-| RQ1 | Common task failure exposure, separate native outcomes and applicable comparisons |
-| RQ2 | First failure, physical-test budgets, censoring and eligible timing |
-| RQ3 | Variation across configurations and descriptive positions at 300 tests |
-| RQ4 | Recorded testing, setup, fitting, training and timing coverage |
-| RQ5 | Repetition-level common and native variation |
-| RQ6 | Observable task-failure types and separately reported symptoms |
-| RQ7 | MBRL-specific fault effects, matched task outcomes, native references and input selection |
+## Trained models
 
-The calculations retain the original analysis units, denominators, test families, interval rules and multiplicity corrections. Tester repetitions, native learning blocks, formal-property units and matched cases have separate meanings. A shared repetition number does not establish pairing. No pooled cross-configuration statistical test is added.
+| Model input | Location |
+| --- | --- |
+| Dyna-Q agents | [agents/dynaq/](agents/dynaq/) |
+| MuZero agents | [agents/muzero/](agents/muzero/) |
+| MuZero–LunarLander checkpoint | [model.checkpoint.zip](agents/muzero/lunalander/model.checkpoint.zip) |
+| DreamerV3–Crafter checkpoint bundle | [crafter_full_complete.zip on Zenodo](https://zenodo.org/records/18596385) |
+| DreamerV3–Crafter acting cache for the applicability study | [acting.npz on Drive](https://drive.google.com/file/d/1AIi_5DL8i9Ul652xbJh9lY9hc0CK4EEB/view?usp=sharing) |
+| PETS–Pendulum agent | [agents/pets/pendulum/pets_pendulum_base/](agents/pets/pendulum/pets_pendulum_base/) |
 
-FrozenLake input overlap uses the saved distinct-state counts and the 53-state domain. Exact intersections are reported only where that evidence establishes them. Its available matched outcomes have one repetition per framework/condition. CartPole's matched new-failure rate and interval for QD-Testing under dynamics-action-swap remain unavailable. These are reported evidence limits, not values to fill with zero.
+For TCP Crafter execution, download `crafter_full_complete.zip` and place it at `agents/dreamerv3/crafter/crafter_full_complete.zip`. The bundle is approximately 35.8 GB. [Crafter execution](Phase_2_TCP/execution/crafter/README.md) lists its configuration, checkpoint and runtime requirements. The applicability study's acting-cache path is listed in [execution_inputs.md](notebooks/support/replication/execution_inputs.md).
 
-## Run the experiments
+The LunarLander `model.checkpoint.zip` is a native PyTorch checkpoint. Pass the file directly to the loader. The directory name is `lunalander`, as shown in the linked path.
 
-N01–N07 run the original revised implementations. They include substantial computation and, where required by the recorded procedure, native learning. They are separate from the CSV-only analysis.
+## References
 
-This consolidated directory includes the existing tracked agent files from repository commit `2dd72d9f841dec46299aaf9c41742ce9e2aa35b4`. The large Crafter acting cache is an external download. Run each notebook's source, environment and input checks before its execution cells. New records are saved to separate output directories.
-
-| Configuration | Input and execution scope |
-|---|---|
-| Taxi | The recorded public Q table is used. Native training and tester repetitions retain separate units. |
-| FrozenLake | The revised 8×8 complete learner states are included in the original source archive. The old public 4×4 model is not the revised subject. |
-| Connect4 | The revised 64-channel checkpoint, five STARLA corpora and required native preparation inputs are included. A helper verifies hashes and binds the original paths. |
-| Cartpole | The recorded public checkpoint is used. Policy-head and MCTS-25 profiles remain separate. Historical continuation files are not required by N08 or the fresh main route. |
-| LunarLander | The recorded public checkpoint, deterministic environment and reward division by three are retained. Its five pinned amendment binaries and all eighteen original baseline files are included. The six historical event stores remain external; complete payload verification is required only for exact historical replay. |
-| Crafter | Four original cache metadata/configuration files are included under `agents/dreamerv3/crafter`. The exact 527,524,906-byte [acting.npz](https://drive.google.com/file/d/1AIi_5DL8i9Ul652xbJh9lY9hc0CK4EEB/view?usp=sharing) is supplied as an external download; its file hash and all 69 saved tensor identities were verified. Place it at the path specified in N06 before the original preflight. N08 needs only the saved CSVs. Native learning remains disabled in this profile. |
-| Pendulum | The recorded public deterministic ensemble and configuration are used. The fresh base route excludes RLMutation. The corrected route has its selected native files and compact seals bundled; its eleven committed record stores are externally linked. The original historical runtime and full-chain gates remain active. N08 reproduces recorded native outcomes separately. |
-
-Current recovered inputs and remaining historical requirements are listed in [execution_inputs.md](notebooks/support/replication/execution_inputs.md), [the availability receipt](notebooks/support/replication/input_availability_20261226.json) and `missing_resources.csv` in the same directory. These are not N08 requirements. Exact historical continuation must not be replaced with a different learner state or a newly generated history.
-
-Each experiment has its own dependency requirements. The analysis environment is not a replacement for those environments. Software and file checks do not establish CPU/GPU equivalence or reproduce historical wall time.
-
-## Saved CSVs
-
-The records include run measurements, eligible task outcomes, native decisions and score vectors, physical prefixes, fault observations, matching evidence and cost measurements. Larger collections are split into CSV shards. Companion schemas preserve typed nested fields and distinguish an absent value, JSON `null`, Boolean `false` and numeric zero.
-
-Use the configuration's supplied reader when a CSV contains grouped or typed records. Its schema describes ordering, factored constants and integrity checks. Format notes identify retained projections and omitted raw arrays. An unavailable or inconclusive procedure retains its status and reason. Empty eligible mutant populations, missing timing intervals and unresolved counterfactuals do not acquire numeric results.
-
-## Sources and verification
-
-The [framework references](notebooks/support/replication/framework_references.md) identify the original studies and implementations. The [fidelity index](notebooks/support/replication/fidelity_index.md) distinguishes original procedures, adaptations, restricted variants and unsupported operations. Scientific source files retain their original identities and licenses.
-
-No new study-wide license has been assigned. Upstream licenses remain in their supplied source archives. Citation information is in [CITATION.md](CITATION.md); a publication DOI can be added after it is assigned.
-
-Document identities, source checks, the file manifest and calculation receipts are under `notebooks/support/replication/`. The source map covers all 120 Online Resource 2 tables and the nine empirical manuscript tables. The [dated table audit](notebooks/support/replication/validation/final_or2/verification.json) retains its original checks; subsequent calculation and bootstrap reviews are recorded separately. Full RL experiments are not required to reproduce the saved analysis. Verify delivered files without executing experiments:
-
-```bash
-python notebooks/support/replication/verify_files.py --repo .
-```
-
-See [VERIFICATION.md](VERIFICATION.md) for the checked scope, bootstrap provenance and historical execution limits.
+- [Citation](CITATION.md)
+- [Framework references](notebooks/support/replication/framework_references.md)
+- [Framework implementations and adaptations](notebooks/support/replication/fidelity_index.md)
+- [File and analysis checks](VERIFICATION.md)

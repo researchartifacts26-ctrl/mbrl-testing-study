@@ -13,6 +13,6 @@ Source archives:
 - `LunarLander-20261221T012542Z-1-001.zip` supplies the exported identifiers/outcomes and coverage.
 - `RQ7_Account_3_Crafter_LunarLander_CartPole(1).ipynb` supplies the original retained count checks.
 - `EMSE_RQ7_Input_Selection_Export.zip` supplies the expected run identities, counts and source-head references.
-- `EMSE_Online_Resource_2_S85_verified.tex` supplies the working table definition and comparison target. It is not represented as the final supplement promised by the author.
+- `EMSE_Online_Resource_2_S85_verified.tex` supplies the working table definition and comparison target. The [final-document checks](../../replication/validation/final_or2/SCOPE.md) are recorded separately.
 
 No training, simulator call, agent inference or testing experiment was run. Selected-set overlap is not used to fill missing matched-failure results.

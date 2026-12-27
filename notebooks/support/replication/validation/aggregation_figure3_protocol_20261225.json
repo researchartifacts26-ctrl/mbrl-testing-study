@@ -11,7 +11,7 @@
     "--output-dir",
     "{validation_output}/figure_route"
   ],
-  "python_executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+  "python_executable": "{recorded_analysis_environment}/bin/python",
   "pinned_analysis_environment_matches": true,
   "actual_environment": {
     "python": "3.12.16",
@@ -89,7 +89,7 @@
     "recomputed_publication_values_match_within_display_precision": true,
     "full_final_publication_reproduction": false,
     "experiments_executed": false,
-    "interpretation": "Figures 3\u20137 are calculated from saved observations using the original plotting layouts. The eleven LunarLander/Crafter intervals use unchanged original mean-bootstrap functions with the seed and resample counts in final Online Resource 1 p.19. Their exact historical final caller was not retrieved. Remaining supplementary interval verification and R102 differences are separate; no fresh trace replay is performed."
+    "interpretation": "Figures 3–7 are calculated from saved observations using the original plotting layouts. The eleven LunarLander/Crafter intervals use unchanged original mean-bootstrap functions with the seed and resample counts in final Online Resource 1 p.19. Their exact historical final caller was not retrieved. Remaining supplementary interval verification and R102 differences are separate; no fresh trace replay is performed."
   },
   "figure03_status": {
     "status": "recomputed_with_original_functions_and_documented_settings",
@@ -895,5 +895,6 @@
   ],
   "full_final_publication_reproduction": false,
   "fresh_experiments_executed": false,
-  "limitation": "This receipt closes the R8/R11 and Figure 3 interval recalculation scope. It does not establish all other final supplementary interval applications, settle R102 differences, recover the historical final caller, or verify a new full 21-route execution."
+  "limitation": "This receipt closes the R8/R11 and Figure 3 interval recalculation scope. It does not establish all other final supplementary interval applications, settle R102 differences, recover the historical final caller, or verify a new full 21-route execution.",
+  "editorial_note": "The local executable path was replaced with a placeholder on 27 December 2026. Runtime versions, commands, results and scope are unchanged."
 }

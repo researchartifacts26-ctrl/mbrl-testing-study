@@ -1,7 +1,11 @@
 # Citation
 
-Amal Sunba, Jameleddine Hassine and Moataz Ahmed. **Are Current RL Testing Frameworks Suitable for Model-Based RL? An Empirical Applicability Study.** Revised manuscript submitted to Empirical Software Engineering.
+## Applicability study
 
-Replication repository: https://github.com/researchartifacts26-ctrl/mbrl-testing-study
+Amal Sunba, Jameleddine Hassine and Moataz Ahmed. **Are Current RL Testing Frameworks Suitable for Model-Based RL? An Empirical Applicability Study.** Empirical Software Engineering manuscript.
 
-This package is a review version dated 24 December 2026. A final publication year, version and DOI have not been assigned here.
+## TCP study
+
+Amal Sunba, Moataz Ahmed and Jameleddine Hassine. **Architecture-Aware Test Case Prioritization for Testing Model-Based Reinforcement Learning Systems.**
+
+Repository: https://github.com/researchartifacts26-ctrl/mbrl-testing-study

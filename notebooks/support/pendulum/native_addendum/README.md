@@ -20,4 +20,4 @@ The earlier and final evaluator wrappers have different subject IDs because exec
 
 The source Gaussian GLM retains its independent-group convention despite matched training seeds. The paired exact sign-flip value remains a separate diagnostic. Normal-tail probabilities stored as zero can reflect numerical underflow. These native comparisons do not extend the 342 common failure-rate comparison family or replace saved decisions.
 
-Only `reproduce.py`, `provenance.json`, this file, and `source/refit_native_scores.py` are required as public support. The `results/normalized` directory is the additional CSV input. `export_saved.py` is the preparation script used to extract the supplied review archive; it is not needed for analysis reproduction.
+The additional CSV inputs are under `results/Pendulum/native_addendum/normalized/`. The command above uses the accompanying reporting support and unchanged refit functions. The original extraction script is not required to reproduce this calculation.

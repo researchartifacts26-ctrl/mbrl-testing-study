@@ -1,5 +1,8 @@
-# Supplementary materials
+# Applicability study: supplementary material
 
-The final Supplementary Materials 1 and 2 will be placed here after the FrozenLake experiment is complete. The final revised manuscript will be added when supplied by the authors.
+- [Online Resource 1: Experimental Settings](Online_Resource_1_Experimental_Settings.pdf)
+- [Online Resource 2: Detailed Results](Online_Resource_2_Detailed_Results.pdf)
 
-No working draft is presented as a final supplementary document. N08 currently reproduces the available configuration reporting targets and the verified current input-selection and descriptive variation tables. Final document selection remains pending.
+File hashes are listed in [final_document_manifest.json](../notebooks/support/replication/final_document_manifest.json).
+
+The [TCP supplementary material](../Phase_2_TCP/supplementary/TCP_SupplementaryMaterial.pdf) is under `Phase_2_TCP/`.

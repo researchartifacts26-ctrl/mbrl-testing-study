@@ -34,4 +34,4 @@ The latest bounded public views list 50 entries in each event folder. Two previo
 
 The supplied [study root](https://drive.google.com/drive/folders/1QPIJYNtmKA7rTNAtorVAdivtjxe9bZf7) and [baseline folder](https://drive.google.com/drive/folders/1j8RXObaRDAA7RkzzljtChUfCxsLeujMA) are the recovery sources.
 
-This update changes historical input storage and inventories. Saved measurements and statistical procedures are unchanged; the separate R84/R108 interval alignment remains unresolved.
+Saved measurements and statistical procedures are unchanged. The current R84/R108 interval calculations retain differing endpoints and their documented [bootstrap-variation qualification](../../notebooks/support/replication/bootstrap_variation.md).

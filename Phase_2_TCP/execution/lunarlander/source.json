@@ -1,0 +1,18 @@
+{
+  "notebook": "TCP_Lunalander.ipynb",
+  "notebook_sha256": "5c40cb6afccd0a38948e567265d4eb18ff2c3032225683c30d738f604d3a64b3",
+  "definition_cells": [
+    17,
+    18,
+    19,
+    21,
+    25
+  ],
+  "execution_cell": 27,
+  "runs": 10,
+  "episodes_per_run": 200,
+  "base_seed": 2026,
+  "failure_rule": "episode return < 30",
+  "mcts_simulations": 25,
+  "upstream_project": "https://github.com/werner-duvaud/muzero-general"
+}
