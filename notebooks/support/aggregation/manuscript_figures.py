@@ -442,7 +442,7 @@ def reproduce(repo, output_dir, analysis_dir=None):
     receipt = {
         'status': 'manuscript_figures_recomputed_with_final_table_limits',
         'process_status': 'complete',
-        'scientific_reproduction_status': 'incomplete_final_interval_procedures',
+        'scientific_reproduction_status': 'complete_figure_calculations' if not len(limits) else 'incomplete_figure_calculations',
         'figures': [4, 5, 6, 7] if len(limits) else [3, 4, 5, 6, 7],
         'withheld_figures': [3] if len(limits) else [],
         'clean_group_means_recomputed': len(fr),
@@ -457,7 +457,7 @@ def reproduce(repo, output_dir, analysis_dir=None):
         'matched_rate_groups_recomputed': int(faults.status.eq('available').sum()),
         'recomputed_publication_values_match_within_display_precision': True,
         'full_final_publication_reproduction': False, 'experiments_executed': False,
-        'interpretation': 'Figures 3–7 are calculated from saved observations using original functions and plotting layouts. The eleven LunarLander/Crafter interval pairs use the final protocol settings. Their exact historical final caller was not retrieved. Remaining supplementary interval differences are separate. No fresh trace replay is performed.',
+        'interpretation': 'Figures 3–7 are calculated from saved observations using original functions and plotting layouts. The eleven LunarLander/Crafter interval pairs use the final protocol settings. Their exact historical final caller was not retrieved. Supplementary bootstrap differences and caller provenance are documented in notebooks/support/replication/bootstrap_variation.md. This receipt verifies the figure scope only. No fresh trace replay is performed.',
     }
     (output/'validation.json').write_text(json.dumps(receipt,indent=2)+'\n')
     (output/'LIMITATIONS.md').write_text(
@@ -467,7 +467,7 @@ def reproduce(repo, output_dir, analysis_dir=None):
         'comparison targets and are never inserted into calculated results. Taxi has no displayed interval.\n\n'
         'CartPole matched rates preserve eligible injected-test denominators and unresolved outcomes. FrozenLake matched '
         'outcomes retain their one-repetition scope. Other matched rates describe their verified saved panels. Remaining '
-        'supplementary interval differences are reported separately. No statistical procedure or saved observation is changed.\n')
+        'supplementary bootstrap differences are documented in notebooks/support/replication/bootstrap_variation.md. No statistical procedure or saved observation is changed.\n')
     return receipt
 
 

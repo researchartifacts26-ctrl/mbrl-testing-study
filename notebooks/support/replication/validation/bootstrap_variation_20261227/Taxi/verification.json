@@ -1,0 +1,23 @@
+{
+  "groups": 17,
+  "endpoints_per_set": 34,
+  "published_pointwise_compatible": 34,
+  "retained_pointwise_compatible": 34,
+  "published_simultaneous_compatible": 34,
+  "retained_simultaneous_compatible": 34,
+  "pointwise_exceptions": [],
+  "simultaneous_exceptions": [],
+  "source_zip_sha256": "83e11c3fdc0b0b412668df4d73149b4e611879f3a3b96ed3a0f06c5cb372b3fa",
+  "source_run_inputs_sha256": "5ed0e684e420c6fea18e95423aeebe2fcede5746cd1d50e4e9c3ed8533ef723f",
+  "source_interval_comparison_sha256": "3439271b232c9d2e12eda8d2be5a850914a9379b25ded751d5722286bfbc5f92",
+  "runtime": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "no_random_draws_generated": true,
+  "historical_caller_recovered": false,
+  "original_helper_executed": false,
+  "experimental_data_changed": false,
+  "replacement_intervals_adopted": false
+}

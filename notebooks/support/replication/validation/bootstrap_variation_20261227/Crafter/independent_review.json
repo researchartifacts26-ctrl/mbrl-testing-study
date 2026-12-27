@@ -1,0 +1,8 @@
+{
+  "independent_method": "Tenfold exact empirical convolution, independently of multinomial enumeration.",
+  "groups": 52,
+  "envelope_limits_matched": 416,
+  "mass_per_group": 10000000000,
+  "all_matches": true,
+  "run_input_sha256": "cf467fb6cebaa680708a13c7dd8f812d8e38797bfef92b00761f3bcfd5ffb697"
+}

@@ -1,0 +1,12 @@
+{
+  "independent_method": "Exact fivefold empirical convolution in each source, followed by independent source convolution; independent of multinomial enumeration.",
+  "groups": 19,
+  "envelope_limits_matched": 152,
+  "mass_per_group": 9765625,
+  "source_weights": {
+    "A": 0.5,
+    "B": 0.5
+  },
+  "all_matches": true,
+  "run_input_sha256": "1506527f2dbc0a884ee6e580088dab13a7fb196f3407203acd8d3c75404f7bb7"
+}

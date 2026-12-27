@@ -1,6 +1,6 @@
 # Verification
 
-Review date: 26 December 2026.
+Review date: 27 December 2026.
 
 This package preserves the original revised scientific implementations and the saved experimental observations. It adds the completed FrozenLake reporting inputs, the final CartPole matched-case ledger, the exact revised Connect4 execution inputs, the final author-provided Online Resources, and CSV-driven manuscript outputs.
 
@@ -16,9 +16,7 @@ The consolidated package includes the existing repository's original `agents/` f
 
 The configuration adapters retain the original statistical functions, analysis units, denominators, eligibility rules, planned comparison families, bootstrap settings where their code is available, and missing-data statuses. CSV transport preserves ordering, types and canonical record identities. Saved targets are checked against calculated outputs.
 
-In the 24 December saved-data review, all 21 routes passed their declared receipt checks. Nineteen routes ran through the common runner; the two additions (Taxi native references and selected manuscript tables) ran separately with the then-current CLI sources, saved inputs and verification rules. The 21-route configuration, dependencies and all 71 research-question index rows were then checked. The full sequence was not repeated merely to change its route count.
-
-The [24 December integration receipt](notebooks/support/replication/validation/aggregation.json) records that historical execution scope and its source identities. Its Figure 3 treatment predates the correction described below. The [26 December reporting receipt](notebooks/support/replication/validation/reporting_update_20261226.json) verifies the current calculation calls. The earlier figure receipt remains a dated record of its narrower scope. Other route receipts remain in the same validation directory. Earlier receipts describe their dated checks; their old pending-resource descriptions do not override current availability records.
+The current N08 runner contains 26 sequential reporting routes, including the explicit final failure-label and matched-rate calculations. Each route has its own receipt checks, and the generated research-question index requires every indexed output to exist. Process completion is recorded separately from exact historical-call reconstruction. Earlier receipts retain their dated scope and do not override the current calculation and availability records.
 
 ### Taxi native references
 
@@ -38,7 +36,7 @@ The count-based overlap calculation identifies exactly 71 of 250 comparisons, in
 
 The final 58,595-row case-disposition ledger was converted losslessly to typed CSV and checked after reconstruction. The original candidate index, 160-run inventory and four reporting/audit modules retain their recorded identities. Recalculation reproduces all six final report files byte-for-byte.
 
-The saved ledger contains 56,948 verified matches: 54,522 inherited failures and 2,426 new failures. The remaining 1,647 cases are in QD-Testing under dynamics-action-swap. That group's mean and confidence interval stay unavailable. The other 15 groups preserve their eligible-test denominators and original whole-run bootstrap. These checks reproduce the recorded verification; they do not repeat verification of the underlying raw trajectories.
+The saved ledger contains 56,948 verified matches: 54,522 inherited failures and 2,426 new failures. The remaining 1,647 cases are in QD-Testing under dynamics-action-swap. That group's matched new-failure rate and confidence interval stay unavailable. The other 15 groups preserve their eligible-test denominators and original whole-run bootstrap. These checks reproduce the recorded verification; they do not repeat verification of the underlying raw trajectories.
 
 ### Manuscript figures and tables
 
@@ -48,21 +46,23 @@ The dedicated manuscript table route checks Tables 3–5 and 8–11 against 275 
 
 Figure 7 shows means; its successful reproduction does not establish reproduction of the additional confidence intervals printed in the supplementary matched-outcome tables.
 
-All 120 Online Resource 2 table IDs received an explicit final-document review. Subsequent checks closed R8, R11 and R82 and the five-framework interval scope of R107. Nine table families retain unresolved final interval calculations, with R107 restricted to STARLA. R102 separately retains matching point values and seventeen differing interval cells. R2 received a qualitative scope review. The [final supplementary audit](notebooks/support/replication/validation/final_or2/verification.json) preserves these distinctions. The source map also covers the nine empirical manuscript tables. A verified count, mean or status does not imply that every confidence interval has been recalculated.
+All 120 Online Resource 2 table IDs received an explicit final-document review; R2 has a qualitative scope review. The source map also covers the nine empirical manuscript tables. The dated final-PDF audit is preserved, with separate current calculation and alignment fields. The additional interval review checks 273 groups and 1,214 scalar fields; all checked counts, denominators, repetition counts and means agree at publication precision.
 
-## Current consolidation check
+## Integrated analysis check
 
-The 26 December targeted check used the pinned analysis environment and unchanged saved observations. It re-executed the figure route and the added R82/R107 calculation functions. The original statistical source hashes and data identities match the earlier pinned receipts. All 41 R82 and 120 five-framework R107 checked fields matched. The full 21-route pipeline and RL experiments were not rerun. Earlier receipts describe their dated checks and do not establish execution of newly changed packaging calls.
+All 26 saved-data jobs passed on 27 December 2026 in the pinned Python 3.12.16 environment. The output index contains 751 generated CSV, PDF, PNG and SVG files; all 73 research-question index rows resolve to their requested files across RQ1–RQ7. Figures 3–7 were also inspected for readable labels and intact layouts.
 
-The consolidated directory preserves the existing trained-agent files and separate TCP study. Seven obsolete first-study notebooks and 162 sample-result files are superseded by the revised notebooks and saved CSVs. Two tracked Python cache files are omitted; their source files are preserved. The proposed file-level changes are recorded in `notebooks/support/replication/repository_changes.csv`. No remote repository was changed.
+The first execution completed the 22 configuration jobs and stopped when the combined-table consumer did not recognize FrozenLake's current successful verification status. The consumer's accepted-status set was corrected without changing any formula. The four remaining jobs then passed using the verified configuration outputs. The original failed-at-combined record was retained; this is not described as an uninterrupted first-pass execution. Entry-point identities, receipt checks and output scopes are recorded in [the integrated receipt](notebooks/support/replication/validation/aggregation_final_20261227.json). No RL experiment was run.
 
-## Remaining analysis item
+## Bootstrap intervals
 
-Final interval alignment remains unresolved for R83, R84, R87, R88, R105, R107 (STARLA), R108, R111 and R112. Their published protocol settings and saved observations are present. Applying the available original helpers with the documented settings does not reproduce all final interval endpoints. The documented method and available calling settings must be reconciled with the differing reported values. Original final calling code may help this check; the historical caller itself is not required when the documented calculation can be faithfully reproduced. This is not a request for a new experiment or a replacement random seed.
+The current routes calculate 196 nonconstant interval pairs in R83, R84, R87, R88, R102, R105, R107, R108, R111 and R112. Of these, 105 pairs differ from the printed endpoints at publication precision. All reviewed published and current endpoints are compatible with finite bootstrap variation under the original estimators and saved observations, using the predeclared simultaneous diagnostic within each configuration. The 77 remaining descriptive groups retain their no-interval scope.
 
-R102 has a separate concrete difference: seventeen non-clean CartPole interval cells differ from the retained original group-seeded calculation, while the means and actual denominators agree. For example, the final CureFuzz dynamics-swap interval is [31.56, 44.40]%, whereas the available calculation gives [31.80, 44.12]%. Both are preserved in the check record. No different bootstrap seed was selected to force agreement.
+This is a conditional numerical check, not proof that the exact historical calling code was recovered or that randomness was the unique cause of every discrepancy. Pointwise exceptions are retained: six published and seven current endpoints are outside their pointwise envelopes across Connect4, Cartpole and LunarLander. All are inside their respective configuration-level simultaneous envelopes. No scientific confidence interval, test or multiplicity family is replaced by the diagnostic.
 
-The affected table families and reporting sources are listed in [remaining_final_reporting.csv](notebooks/support/replication/remaining_final_reporting.csv). See also [final_analysis_limits.md](notebooks/support/replication/final_analysis_limits.md) and [final_table_sources.csv](notebooks/support/replication/final_table_sources.csv).
+Pendulum R112 retains a specific seed-binding qualification. Its original helper derives an RNG seed from a version and label; the historical final matched label is unavailable. The relation between that binding and the general seed printed in Online Resource 1 is not established. The route declares one current matched-rate label, chosen before checking the output, and preserves the original independent five-run A/five-run B resampling and sensitivity interpretation. All 216 R112 scalar fields match, and its three differing interval pairs pass both pointwise and simultaneous checks. The nine-run STARLA group remains descriptive.
+
+The [bootstrap note](notebooks/support/replication/bootstrap_variation.md) gives exact calls, tables, rounding rules, endpoint exceptions and the discrete-tail Taxi example. Compact evidence is in [validation/bootstrap_variation_20261227](notebooks/support/replication/validation/bootstrap_variation_20261227/). Historical caller provenance remains qualified; no alternative seeds or labels were searched to fit the publication.
 
 ## Crafter input verification
 
@@ -84,12 +84,12 @@ The remaining LunarLander event-store requirement applies only when replaying th
 
 ## Preservation check
 
-An independent comparison with the restored reviewed archives found all 558 saved-result files unchanged, including the 519 CSVs. All 41 existing upstream agent files, all 45 reviewed agent-tree files and all nine separate TCP notebooks remain unchanged. All 51 code cells in N01–N07 are unchanged; the N05/N07 updates concern input-preparation prose only.
+The saved observations, original revised scientific sources and existing trained assets are preserved. N01–N07 retain their original code cells. Added reporting entry points read saved CSVs and invoke original statistical functions; the final figure/table wrapper changes concern reporting metadata and scope notes. N08 contains short execution cells and no embedded experimental data.
 
-Across the seven configuration support directories, 1,202 previously delivered files remain byte-identical. The two changed reporting adapters are the declared FrozenLake and Connect4 final-interval additions. The Pendulum preparation README has an availability-only documentation update. The separate aggregation figure wrapper is also updated. Original statistical functions, experiment algorithms, oracles, budgets and fault injections are unchanged. The preservation receipt records this file-comparison scope; it is not a rerun of the experiments.
+The [file-level preservation receipt](notebooks/support/replication/validation/preservation_update_20261227.json) records the comparison against the verified package after the LunarLander update: all 558 result files (519 CSVs), 45 agent files, 2,389 execution-input files and 1,205 existing configuration-support files are unchanged. N01–N07 are byte-identical, including their 51 code cells; all four N08 code cells are unchanged. This is a source and file comparison, not an RL rerun. The complete file manifest can be checked with `notebooks/support/replication/verify_files.py`.
 
 ## Release status
 
-The two Online Resource PDFs are included byte-for-byte. The manuscript PDF is a reference for the selected outputs and is not distributed in this package. The repository has not been published or overwritten.
+The two Online Resource PDFs are included byte-for-byte. The manuscript PDF is a reference for selected outputs and is not distributed. Original source licenses are retained; no new study-wide license or publication DOI is assigned.
 
-This remains a review package while the final interval calculations are unresolved. Optional exact historical replay resources have a separate declared scope and do not block the saved-CSV analysis. No new study-wide license or publication DOI has been assigned. Original source licenses are preserved.
+The package supplies the recorded experiments and saved-data calculations with explicit bootstrap provenance and historical-execution limits. Exact reproduction of every printed interval and recovery of every historical caller are not claimed. Optional full historical replay resources remain separate from N08 requirements. The final integrated execution and local-update checks are recorded in their validation receipts. The repository has not been published or overwritten.

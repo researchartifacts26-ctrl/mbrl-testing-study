@@ -92,6 +92,7 @@ def reproduce(analysis_dir, output_dir):
         validation = json.loads((folder / 'validation.json').read_text())
         if validation['status'] not in {'matched_saved_outputs', 'matched_saved_reporting_outputs',
                                         'matched_numeric_outputs_image_bytes_differ',
+                                        'matched_saved_csv_recalculations',
                                         'matched_saved_csv_recalculations_with_final_alignment_limit'}:
             raise ValueError('Configuration calculation was not verified: ' + configuration)
         path = folder / relative

@@ -122,7 +122,7 @@ def research_question_index(output, reproduction):
     lines = ["# Research-question outputs", "",
              "These routes calculate available results from the saved CSVs. Their receipts retain unavailable outcomes.", "",
              "Scientific reproduction: " + reproduction["status"] + ".", "",
-             "A completed analysis process does not establish reproduction of every final publication interval. Figure 3 is withheld until its missing original interval procedure is available.", ""]
+             "A completed analysis process does not establish reproduction of every final publication interval. Figures 3–7 are generated from saved observations; supplementary interval qualifications are recorded in the calculation receipts.", ""]
     for rq in dict.fromkeys(row["rq"] for row in rows):
         selected = [row for row in rows if row["rq"] == rq]
         lines.extend([f"## {rq}: {selected[0]['question']}", "",

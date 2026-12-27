@@ -16,7 +16,7 @@
       "pypdf": "6.21.4"
     }
   },
-  "document_target_scope": "Author-provided final manuscript Figures 3\u20137 and final Online Resources 1 and 2; source and calculation limits are recorded in each route receipt.",
+  "document_target_scope": "Author-provided final manuscript Figures 3–7 and final Online Resources 1 and 2; source and calculation limits are recorded in each route receipt.",
   "jobs": [
     {
       "name": "taxi_publication",
@@ -114,6 +114,32 @@
       }
     },
     {
+      "name": "taxi_final_matched_rates",
+      "configuration": "Taxi",
+      "route": "final_matched",
+      "command": [
+        "{python}",
+        "{repo}/notebooks/support/taxi/reporting/final_matched_rates.py",
+        "--repo",
+        "{repo}",
+        "--output",
+        "{output}/Taxi/final_matched"
+      ],
+      "receipt": "Taxi/final_matched/validation.json",
+      "scope": "R105 matched counts, mean run fractions, ranges and original-helper percentile intervals. Finite Monte Carlo differences from the final publication remain documented.",
+      "receipt_check": {
+        "accepted_status": [
+          "calculated_from_saved_run_counts"
+        ],
+        "equal_fields": [
+          [
+            "input_records",
+            "accounted_run_records"
+          ]
+        ]
+      }
+    },
+    {
       "name": "frozenlake_publication",
       "configuration": "FrozenLake",
       "route": "publication",
@@ -126,7 +152,7 @@
         "{output}/FrozenLake/publication"
       ],
       "receipt": "FrozenLake/publication/validation.json",
-      "scope": "Original reporting, native outcomes and overlap calculations; R82 intervals use the original helper with final protocol arguments.",
+      "scope": "Original run-level analysis, statistical tests, native procedure outcomes, final-stage muPRL, count-identified input overlaps and the final R82 intervals.",
       "receipt_check": {
         "accepted_status": [
           "matched_saved_csv_recalculations"
@@ -153,7 +179,7 @@
         "{repo}/notebooks/support/connect4/reporting/reference"
       ],
       "receipt": "Connect4/publication/validation.json",
-      "scope": "Original reporting and native amendments, plus the explicitly documented five-framework R107 intervals. STARLA final interval additions remain unresolved.",
+      "scope": "Original revised common/native reporting and five-framework final matched intervals; the corrected STARLA and tactical-label final intervals are calculated by connect4_final_intervals.",
       "receipt_check": {
         "accepted_status": [
           "matched_saved_reporting_outputs"
@@ -206,6 +232,26 @@
       "receipt_check": {
         "accepted_status": [
           "verified"
+        ]
+      }
+    },
+    {
+      "name": "connect4_final_intervals",
+      "configuration": "Connect4",
+      "route": "final_intervals",
+      "command": [
+        "{python}",
+        "{repo}/notebooks/support/connect4/reporting/final_intervals.py",
+        "--repo",
+        "{repo}",
+        "--out",
+        "{output}/Connect4/final_intervals"
+      ],
+      "receipt": "Connect4/final_intervals/receipt.json",
+      "scope": "R83 failure labels and R107 matched rates from saved observations, including corrected STARLA; original interval helpers with documented settings.",
+      "receipt_check": {
+        "accepted_status": [
+          "recomputed_from_saved_csv_observations"
         ]
       }
     },
@@ -298,6 +344,26 @@
       }
     },
     {
+      "name": "lunarlander_final_intervals",
+      "configuration": "LunarLander",
+      "route": "final_intervals",
+      "command": [
+        "{python}",
+        "{repo}/notebooks/support/lunarlander/reporting/final_intervals.py",
+        "--repo",
+        "{repo}",
+        "--out",
+        "{output}/LunarLander/final_intervals"
+      ],
+      "receipt": "LunarLander/final_intervals/receipt.json",
+      "scope": "R84 failure types and R108 matched rates from saved eligible observations. Ordinary task and intervention strata remain separate; partial coverage and descriptive SBF groups are retained.",
+      "receipt_check": {
+        "accepted_status": [
+          "recomputed_from_saved_csv_observations"
+        ]
+      }
+    },
+    {
       "name": "crafter_publication",
       "configuration": "Crafter",
       "route": "publication",
@@ -316,6 +382,31 @@
       "receipt_check": {
         "accepted_status": [
           "matched_saved_outputs"
+        ]
+      }
+    },
+    {
+      "name": "crafter_final_intervals",
+      "configuration": "Crafter",
+      "route": "final_intervals",
+      "depends_on": [
+        "crafter_publication"
+      ],
+      "command": [
+        "{python}",
+        "{repo}/notebooks/support/crafter/reporting/final_intervals.py",
+        "--repo",
+        "{repo}",
+        "--publication-output",
+        "{output}/Crafter/publication",
+        "--output",
+        "{output}/Crafter/final_intervals"
+      ],
+      "receipt": "Crafter/final_intervals/receipt.json",
+      "scope": "R87 failure labels, R88 episode symptoms and R111 matched rates from freshly regenerated original H250 tables. Constant and nine-run groups remain descriptive; DLBT suffix and discovery-selected subsets stay separate.",
+      "receipt_check": {
+        "accepted_status": [
+          "calculated_from_saved_CSVs_and_original_reducers"
         ]
       }
     },
@@ -413,6 +504,26 @@
       }
     },
     {
+      "name": "pendulum_final_intervals",
+      "configuration": "Pendulum",
+      "route": "final_intervals",
+      "command": [
+        "{python}",
+        "{repo}/notebooks/support/pendulum/reporting/final_intervals.py",
+        "--repo",
+        "{repo}",
+        "--output",
+        "{output}/Pendulum/final_intervals"
+      ],
+      "receipt": "Pendulum/final_intervals/receipt.json",
+      "scope": "R112 selected matched-case rates and original within-batch sensitivity estimator. Current label-derived RNG binding is declared; historical matched caller and exact general-seed binding remain unverified. Constant groups and incomplete STARLA remain descriptive.",
+      "receipt_check": {
+        "accepted_status": [
+          "recomputed_from_saved_csv_observations"
+        ]
+      }
+    },
+    {
       "name": "combined_variation",
       "configuration": "Combined",
       "route": "combined",
@@ -467,7 +578,7 @@
         "{output}/Manuscript/figures"
       ],
       "receipt": "Manuscript/figures/validation.json",
-      "scope": "Figures 3\u20137 from saved observations using unchanged original functions and published interval settings. Remaining supplementary interval differences are separate.",
+      "scope": "Figures 3–7 from saved observations; all 42 means and 37 applicable Figure 3 interval pairs are recalculated with the original functions and declared final protocol settings.",
       "receipt_check": {
         "accepted_status": [
           "manuscript_figures_recomputed_with_final_table_limits"
@@ -493,7 +604,7 @@
         "{output}/Manuscript/tables"
       ],
       "receipt": "Manuscript/tables/validation.json",
-      "scope": "Selected final manuscript Tables 3\u20135 and 8\u201311; Table 6 is generated by the figure route and Table 7 by the stability route. Original statistics, cohorts and denominators are retained.",
+      "scope": "Selected final manuscript Tables 3–5 and 8–11; Table 6 is generated by the figure route and Table 7 by the stability route. Original statistics, cohorts and denominators are retained.",
       "receipt_check": {
         "accepted_status": [
           "matched_final_manuscript_tables_with_source_qualifications"
@@ -505,37 +616,37 @@
     }
   ],
   "final_alignment_limits": [
-    "Final Online Resource 1 supplies interval methods, seeds and resample counts. R8, R11, R82 and the documented five-framework R107 scope are recalculated with unchanged original helpers. Remaining final caller scopes are R83, R84, R87, R88, R105, R107 STARLA, R108, R111, R112.",
-    "R102 retains 17 non-clean CartPole interval cells that differ under the unchanged original group-seeded calculation. Means and denominators agree.",
-    "Figures 3\u20137 are generated from saved CSV observations. Figure 3 recalculates 42 means and 37 interval pairs. Publication endpoints are comparison targets and are not inserted into calculated outputs."
+    "Calculated counts, denominators and means match the reviewed final-document fields. Some finite-bootstrap endpoints differ at publication precision; all reviewed endpoints pass the predeclared simultaneous Monte Carlo diagnostic within each configuration. Pointwise exceptions and rounding rules remain explicit in bootstrap_variation.md.",
+    "The exact historical final callers are not recovered. Current calls reuse the original statistical estimators with explicit RNG bindings. For Pendulum R112, the original label-derived RNG cannot be reconciled exactly with the general seed printed in Online Resource 1; the declared current matched-rate label and this provenance limitation are retained.",
+    "Unavailable, inconclusive, unsupported and incomplete outcomes retain their original scopes. No RL experiment or native learning is run, and publication endpoints are comparison targets only."
   ],
   "scientific_reproduction": {
-    "status": "incomplete_final_interval_procedures",
+    "status": "complete_saved_analysis_with_bootstrap_provenance_limits",
+    "all_requested_calculation_routes_available": true,
     "full_final_publication_reproduction": false,
-    "missing_final_interval_tables": [
+    "full_final_publication_reproduction_definition": "Exact reconstruction of every printed interval and historical final caller is not established.",
+    "exact_reproduction_of_every_printed_interval": false,
+    "historical_final_callers_retrieved": false,
+    "missing_final_interval_tables": [],
+    "documented_finite_bootstrap_variation_tables": [
       "R83",
       "R84",
       "R87",
       "R88",
+      "R102",
       "R105",
       "R107",
       "R108",
       "R111",
       "R112"
     ],
-    "differing_final_interval_tables": [
-      "R102"
+    "qualified_current_seed_binding_tables": [
+      "R112"
     ],
     "withheld_manuscript_figures": [],
     "publication_reference_values_are_comparison_targets_only": true,
-    "protocol_recalculated_interval_tables": [
-      "R8",
-      "R11",
-      "R82"
-    ],
-    "published_interval_seed_settings_available": true,
-    "protocol_recalculated_interval_subscopes": {
-      "R107": "15 non-STARLA pairs under the explicit five-framework setting; all three STARLA interval additions remain unresolved."
-    }
+    "original_statistical_estimators_changed": false,
+    "source_note": "notebooks/support/replication/bootstrap_variation.md",
+    "published_protocol_seed_binding_fully_verified": false
   }
 }

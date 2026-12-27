@@ -1,0 +1,53 @@
+{
+  "tables": [
+    "R87",
+    "R88",
+    "R111"
+  ],
+  "groups": 61,
+  "variable_groups": 52,
+  "constant_descriptive_groups": 7,
+  "partial_nine_run_groups": 2,
+  "scalar_checks": 174,
+  "scalar_matches": 174,
+  "prior_bounds_checked": 104,
+  "prior_bounds_matched": 104,
+  "maximum_prior_call_difference_pp": 1.4210854715202004e-14,
+  "displayed_interval_pairs_differing": 24,
+  "endpoints_per_set": 104,
+  "simultaneous_endpoint_family": 208,
+  "source_sha256": {
+    "/mnt/data/mbrl_finalization_20261227/baseline/mbrl-testing-study/notebooks/support/replication/validation/additional_intervals_20261225/bounds.csv": "1871b3fd5e84b8b49adcc718a2e32cfa85a77dadb98d50d102965e6877cb4970",
+    "work/taxi_variation_review_20261227/publication_sources/EMSE_Online_Resource_2_Final.tex": "e010dce4350d241d641db5d166a117175643b4d18eff9946cdd555c212036699",
+    "work/taxi_variation_review_20261227/publication_sources/Online_Resource_2_Detailed_Results.pdf": "dc204dd90eb5c032b076b3a92e7ba20a134a3c225f1e2cc76609e0c545c386bd",
+    "/workspace/scratch/0fb784e53d3d/work/package_finalization_20261227/crafter_review/diagnostic_plan.json": "46108c27eb9a1c85ecaa34007fab7b4f35ba81de20c2ea9d703ddabb4bef5d12",
+    "work/package_finalization_20261227/crafter_review/reporting_route/run_inputs.csv": "cf467fb6cebaa680708a13c7dd8f812d8e38797bfef92b00761f3bcfd5ffb697",
+    "work/package_finalization_20261227/crafter_review/reporting_route/receipt.json": "c9e0869eff810bde22260f23225ccb193f891c959e8eb47026120eb27493774b",
+    "work/package_finalization_20261227/crafter_review/reporting_route/R87.csv": "ca0b0bbb5b9603785ba16f629879d4e06dce55b7cdb2fc19c5f97b19a3003df8",
+    "work/package_finalization_20261227/crafter_review/reporting_route/R88.csv": "84d488cd90276d40e6466cafcc1b69912247e243ae363d28ccf5ffb21c066ee8",
+    "work/package_finalization_20261227/crafter_review/reporting_route/R111.csv": "459232a2fd04a39ea8279a0323b7b91ed918a1c9b08b361ea87ebe4b2eda4840"
+  },
+  "script_sha256": "4c299744116381952b384301cc303a3a1623df8857e4aba0d23af093c5644797",
+  "runtime": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "prior_call_reproduced_with_fixed_current_invocation": true,
+  "historical_final_caller_retrieved": false,
+  "historical_fixed_plan_file_retrieved": false,
+  "diagnostic_random_draws_generated": false,
+  "alternative_seeds_orders_labels_tested": false,
+  "original_helper_changed": false,
+  "saved_observations_unchanged": true,
+  "scientific_intervals_replaced": false,
+  "H250_preserved": true,
+  "no_native_learning": true,
+  "rl_experiments_run": false,
+  "published_pointwise_compatible": 104,
+  "retained_pointwise_compatible": 104,
+  "pointwise_exceptions": [],
+  "published_simultaneous_compatible": 104,
+  "retained_simultaneous_compatible": 104,
+  "simultaneous_exceptions": []
+}

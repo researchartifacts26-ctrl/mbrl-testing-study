@@ -371,7 +371,7 @@ def reproduce(repo,output_dir,analysis_dir=None):
     failures=checks[checks.status.ne('match')]
     adastop_status=tables[10].loc[tables[10].framework.eq('AdaStop'),'independent_reference_status'].unique()
     require(len(adastop_status)==1,'Mixed AdaStop reference-audit statuses')
-    limits=['This route checks selected final manuscript table values. It does not establish unreported raw-trajectory verification or missing final supplement confidence-interval recipes.']
+    limits=['This route checks selected final manuscript table values. Supplementary bootstrap variation and caller provenance are documented separately in notebooks/support/replication/bootstrap_variation.md. It does not establish fresh raw-trajectory verification.']
     if adastop_status[0]!='recalculated_from_saved_exhaustive_censuses':
         limits.append('Table 10 AdaStop counts reproduce source-recorded native references. Run the Taxi native-truth audit and supply --analysis-dir to validate them against saved exhaustive reference censuses.')
     receipt={'status':'matched_final_manuscript_tables_with_source_qualifications' if failures.empty else 'generated_with_final_table_mismatches',

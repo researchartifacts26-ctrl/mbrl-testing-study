@@ -1,0 +1,20 @@
+table,framework,condition,runs,matched_pairs,ci_label,ci_seed_hex,reported_lower_percent,reported_upper_percent,calculated_lower_percent,calculated_upper_percent,within_published_rounding_bin
+R112,AdaStop,cem_low_elites,10,100,"[""matched_new_failure_rate"", ""cem_low_elites"", ""AdaStop""]",f3421ecf56dc09b06694385a1a06dae0,67.00,85.00,66.0,85.00000000000001,False
+R112,AdaStop,member_lock_0,10,120,"[""matched_new_failure_rate"", ""member_lock_0"", ""AdaStop""]",fd85d98875e86658ae93b6e3e03b9aaa,0.00,5.83,0.0,5.833333333333333,True
+R112,CureFuzz,cem_low_elites,10,120,"[""matched_new_failure_rate"", ""cem_low_elites"", ""CureFuzz""]",da608a9cac094a6004b0f6699d8c5f5c,70.00,86.67,70.0,86.66666666666667,True
+R112,CureFuzz,member_lock_0,10,120,"[""matched_new_failure_rate"", ""member_lock_0"", ""CureFuzz""]",5c8c906798114bd1515af1a057b98f69,0.00,5.00,0.0,5.0,True
+R112,DLBT,cem_low_elites,10,120,"[""matched_new_failure_rate"", ""cem_low_elites"", ""DLBT""]",2a9fa6601e65f148e23df6a5ffd46a3d,62.50,75.83,62.5,75.83333333333334,True
+R112,DLBT,member_lock_0,10,120,"[""matched_new_failure_rate"", ""member_lock_0"", ""DLBT""]",4d483a176762d43773fc0422de25eae8,0.00,2.50,0.0,2.5,True
+R112,FS,cem_low_elites,10,120,"[""matched_new_failure_rate"", ""cem_low_elites"", ""FS""]",4247da8463e43ee66898d027f9972033,60.00,67.50,59.16666666666668,67.5,False
+R112,GMBT,cem_low_elites,10,120,"[""matched_new_failure_rate"", ""cem_low_elites"", ""GMBT""]",d521b02cdfd56801e34c834a6c158763,68.33,75.83,68.33333333333333,75.83333333333333,True
+R112,GMBT,member_lock_0,10,120,"[""matched_new_failure_rate"", ""member_lock_0"", ""GMBT""]",5de569a2ab0c37732b420a0834261aa1,0.00,5.00,0.0,5.0,True
+R112,Indago,cem_low_elites,10,120,"[""matched_new_failure_rate"", ""cem_low_elites"", ""Indago""]",fd1f1b63719edbea29c63b82500a75ad,0.83,5.83,0.8333333333333334,5.833333333333333,True
+R112,Indago,member_lock_0,10,120,"[""matched_new_failure_rate"", ""member_lock_0"", ""Indago""]",544a46c59b160384e8e559ced4b62afd,0.00,2.50,0.0,2.5,True
+R112,MDPFuzz,cem_low_elites,10,120,"[""matched_new_failure_rate"", ""cem_low_elites"", ""MDPFuzz""]",c6cd30f27f00533b45748797f286198c,55.00,80.00,54.99999999999999,80.0,True
+R112,MDPFuzz,member_lock_0,10,120,"[""matched_new_failure_rate"", ""member_lock_0"", ""MDPFuzz""]",45cf8979df481abc30412c06c4d134cb,0.00,5.00,0.0,5.0,True
+R112,MDPMorph,cem_low_elites,10,120,"[""matched_new_failure_rate"", ""cem_low_elites"", ""MDPMorph""]",890b93acfcc3f6c2cf99e6487ac8da95,65.00,94.17,64.99999999999999,95.0,False
+R112,QD-Testing,cem_low_elites,10,120,"[""matched_new_failure_rate"", ""cem_low_elites"", ""QD-Testing""]",8c895fac8cacc394b353e36cf7aa3230,55.00,71.67,55.00000000000001,71.66666666666669,True
+R112,QD-Testing,member_lock_0,10,120,"[""matched_new_failure_rate"", ""member_lock_0"", ""QD-Testing""]",9ecb38251a2c8bd31b73daa63677b902,1.67,8.33,1.6666666666666667,8.333333333333332,True
+R112,STARLA,cem_low_elites,10,120,"[""matched_new_failure_rate"", ""cem_low_elites"", ""STARLA""]",e91b8ba10a89035e6af4a4763bbfacff,65.83,77.50,65.83333333333331,77.49999999999999,True
+R112,pi-Fuzz,cem_low_elites,10,120,"[""matched_new_failure_rate"", ""cem_low_elites"", ""pi-Fuzz""]",f02f6d30d2d4c736e8f59535b29bdbda,45.83,86.67,45.833333333333336,86.66666666666667,True
+R112,pi-Fuzz,member_lock_0,10,120,"[""matched_new_failure_rate"", ""member_lock_0"", ""pi-Fuzz""]",36fdd3b03be3ac112d1e9a00dae2e77b,0.00,5.00,0.0,5.0,True

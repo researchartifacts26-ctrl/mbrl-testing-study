@@ -1,0 +1,38 @@
+{
+  "scope": "All36 R112 groups; 19 variable 5+5 groups,16 constant descriptive,1 incomplete STARLA group.",
+  "before_bootstrap_group_counts": {
+    "nonconstant_interval": 19,
+    "constant_descriptive": 16,
+    "incomplete_descriptive": 1
+  },
+  "run_records": 359,
+  "label_recipe": [
+    "matched_new_failure_rate",
+    "<condition>",
+    "<framework>"
+  ],
+  "helper_sha256": "866c795ca7d8506f95aebc34b46ff91030f9ca343b706833e055462e55c545b3",
+  "bootstrap_resamples": 10000,
+  "source_order": [
+    "A",
+    "B"
+  ],
+  "within_source_order": "numeric tester repetition",
+  "source_weights": {
+    "A": "1/2",
+    "B": "1/2"
+  },
+  "statistical_unit": "Eligible selected matched-case failure fraction per tester run.",
+  "seed_qualification": "OR1 pp19-20 specifies within-batch sensitivity intervals; p21 gives general seed20261222. The retained helper derives its RNG seed from SHA256([VERSION,label]). The matched label is a declared current binding, not a recovered historical caller. Exact compliance with the printed general seed is not established.",
+  "pointwise_alpha": 0.05,
+  "simultaneous_alpha": 0.05,
+  "simultaneous_endpoint_checks": 76,
+  "simultaneous_rule": "Bonferroni over19groups x2bounds x2sets; no independence assumption.",
+  "exact_distribution": "Independent126 five-draw multinomial count compositions per batch; mass5^10.",
+  "publication_comparison": "Closed +/-0.005pp rounding bins intersect the MC envelope.",
+  "current_comparison": "Raw current endpoints with1e-12pp arithmetic allowance.",
+  "historical_final_caller_retrieved": false,
+  "general_protocol_seed_binding_verified": false,
+  "alternate_labels_seeds_orders_tried": false,
+  "rl_experiments_rerun": false
+}

@@ -1,0 +1,27 @@
+{
+  "framework": "DLBT",
+  "condition": "model_reward_sign",
+  "run_fractions": [
+    "0",
+    "2/405",
+    "0",
+    "0",
+    "0",
+    "1/415",
+    "0",
+    "0",
+    "4/413",
+    "0"
+  ],
+  "zero_rate_runs": 7,
+  "bootstrap_mean_zero_probability_exact": "282475249/10000000000",
+  "bootstrap_mean_zero_probability": 0.0282475249,
+  "expected_zero_means_among_B10000": 282.475249,
+  "probability_250th_order_statistic_zero": 0.9783172468774654,
+  "probability_251st_order_statistic_zero": 0.9748496502669781,
+  "probability_linear_025_quantile_exactly_zero": 0.9748496502669781,
+  "probability_linear_025_quantile_strictly_positive": 0.025150349733021916,
+  "published_lower_percent": "0.00",
+  "retained_lower_percent": "0.024096385542168676",
+  "note": "A published 0.00 is a rounded value and need not be exactly zero. The calculation here concerns an exactly zero mathematical sample quantile, not a hypothesis test of the population rate."
+}

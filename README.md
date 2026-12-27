@@ -2,9 +2,9 @@
 
 Replication package for the revised Empirical Software Engineering manuscript by Amal Sunba, Jameleddine Hassine and Moataz Ahmed.
 
-**Review version: 26 December 2026.** This directory consolidates the seven revised experiment implementations, saved CSV records, eight notebooks, existing trained-agent files and final author-provided Online Resources 1 and 2. The manuscript PDF was used to identify the required outputs and is not included. The exact Crafter acting cache is available through the verified download linked below.
+**Package revision: 27 December 2026.** This directory consolidates the seven revised experiment implementations, saved CSV records, eight notebooks, existing trained-agent files and final author-provided Online Resources 1 and 2. The manuscript PDF was used to identify the required outputs and is not included. The exact Crafter acting cache is available through the verified download linked below.
 
-Complete numerical alignment with the final statistical outputs remains unresolved for the intervals listed in [VERIFICATION.md](VERIFICATION.md). N08 calculates the supported outputs and reports remaining differences and unavailable outputs explicitly. Selected historical experiment routes have additional execution-input requirements; these do not block the saved-CSV analysis. This review copy has not been published to the [existing repository](https://github.com/researchartifacts26-ctrl/mbrl-testing-study).
+The saved-data calculations and exact historical execution have separate verification scopes. N08 calculates measurements from the saved CSVs and retains unavailable outcomes explicitly. Fixed bootstrap calls can produce intervals that differ from the printed endpoints; the checks and caller limitations are documented in [VERIFICATION.md](VERIFICATION.md) and the [bootstrap note](notebooks/support/replication/bootstrap_variation.md). Selected historical experiment routes have additional input and runtime requirements. This package has not been published to the [existing repository](https://github.com/researchartifacts26-ctrl/mbrl-testing-study).
 
 ## Files
 
@@ -45,9 +45,9 @@ python -m venv .analysis_env
 
 Use a new output folder for each calculation. Outputs include per-configuration tables, statistical results, figures, native outcomes and input-overlap calculations. `outputs.csv` lists generated files; `RQ_OUTPUTS.md` maps them to the seven research questions. `run_manifest.json` and the route receipts record the calculation scope and comparison results.
 
-The manuscript's empirical figures are **Figures 3–7**. Figures 1–2 are study-design diagrams. The current route generates Figures 3–7 from saved observations. Figure 3 recalculates all 42 means and 37 applicable confidence-interval pairs. The original LunarLander and Crafter interval functions are called with the settings documented in final Online Resource 1. FrozenLake Table R82 and the five added Connect4 frameworks in R107 also reproduce their final intervals with the documented settings. Other supplementary interval differences remain explicit in the final table audit.
+The manuscript's empirical figures are **Figures 3–7**. Figures 1–2 are study-design diagrams. N08 generates Figures 3–7 from saved observations, including all 42 means and 37 applicable Figure 3 interval pairs. The per-configuration output folders also contain the failure-label and matched-rate tables, run inputs, exclusions and native outcomes needed to interpret the figures.
 
-Stored publication reference tables and hashes are comparison targets. Their interval endpoints are not copied into calculated Figure 3 fields. Missing procedures are not replaced by a newly chosen estimator, seed or zero. `run_manifest.json` distinguishes completed program execution from incomplete scientific reproduction.
+Stored publication reference tables and hashes are comparison targets. Their endpoints are not inserted into calculated results. The original statistical functions are reused, with explicit current bootstrap calls and their provenance recorded in the route receipts. The [table source map](notebooks/support/replication/final_table_sources.csv) distinguishes current calculation status from the dated final-document audit. `run_manifest.json` records program completion and the declared reproduction scope separately.
 
 ## Research questions
 
@@ -63,7 +63,7 @@ Stored publication reference tables and hashes are comparison targets. Their int
 
 The calculations retain the original analysis units, denominators, test families, interval rules and multiplicity corrections. Tester repetitions, native learning blocks, formal-property units and matched cases have separate meanings. A shared repetition number does not establish pairing. No pooled cross-configuration statistical test is added.
 
-FrozenLake input overlap uses the saved distinct-state counts and the 53-state domain. Exact intersections are reported only where that evidence establishes them. Its available matched outcomes have one repetition per framework/condition. CartPole retains the unresolved QD-Testing dynamics-action-swap group, whose mean rate and interval remain unavailable. These are reported evidence limits, not values to fill with zero.
+FrozenLake input overlap uses the saved distinct-state counts and the 53-state domain. Exact intersections are reported only where that evidence establishes them. Its available matched outcomes have one repetition per framework/condition. CartPole's matched new-failure rate and interval for QD-Testing under dynamics-action-swap remain unavailable. These are reported evidence limits, not values to fill with zero.
 
 ## Run the experiments
 
@@ -97,10 +97,10 @@ The [framework references](notebooks/support/replication/framework_references.md
 
 No new study-wide license has been assigned. Upstream licenses remain in their supplied source archives. Citation information is in [CITATION.md](CITATION.md); a publication DOI can be added after it is assigned.
 
-The document identities, source checks, file manifest and calculation receipts are under `notebooks/support/replication/`. All 120 final Online Resource 2 table IDs were reviewed. The [dated table audit](notebooks/support/replication/validation/final_or2/verification.json) and [26 December calculation receipt](notebooks/support/replication/validation/reporting_update_20261226.json) distinguish matching values, subsequently recalculated intervals and the remaining differences. The preserved configuration analysis routes were previously validated from saved records. The corrected manuscript-figure route was checked again on the saved CSVs in the pinned analysis environment; this was not a full pipeline or RL rerun. Verify delivered files without executing experiments:
+Document identities, source checks, the file manifest and calculation receipts are under `notebooks/support/replication/`. The source map covers all 120 Online Resource 2 tables and the nine empirical manuscript tables. The [dated table audit](notebooks/support/replication/validation/final_or2/verification.json) retains its original checks; subsequent calculation and bootstrap reviews are recorded separately. Full RL experiments are not required to reproduce the saved analysis. Verify delivered files without executing experiments:
 
 ```bash
 python notebooks/support/replication/verify_files.py --repo .
 ```
 
-See [VERIFICATION.md](VERIFICATION.md) for the checked scope and remaining release items.
+See [VERIFICATION.md](VERIFICATION.md) for the checked scope, bootstrap provenance and historical execution limits.

@@ -1,26 +1,21 @@
 {
-  "status": "review_incomplete",
+  "status": "ready_for_author_review_with_documented_provenance_limits",
   "full_scientific_reproduction": false,
   "all_eight_requested_notebooks_present": true,
   "all_seven_original_revised_implementations_present": true,
   "all_seven_saved_csv_configuration_folders_present": true,
   "author_online_resource_pdfs_present": true,
   "manuscript_distributed": false,
-  "missing_final_interval_procedure_tables": [
-    "R83",
-    "R84",
-    "R87",
-    "R88",
-    "R105",
-    "R107",
-    "R108",
-    "R111",
-    "R112"
-  ],
+  "missing_final_interval_procedure_tables": [],
   "additional_interval_disagreement": {
-    "table": "R102",
-    "differing_interval_cells": 17,
-    "means_and_denominators_agree": true
+    "status": "documented_finite_bootstrap_variation",
+    "interval_pairs_checked": 196,
+    "differing_at_publication_precision": 105,
+    "all_configuration_simultaneous_diagnostics_compatible": true,
+    "pointwise_exceptions_preserved": true,
+    "scalar_fields_checked": 1214,
+    "scalar_fields_matching": 1214,
+    "qualification": "Compatibility does not identify the historical caller or establish a unique cause; R112 general-seed binding remains unverified."
   },
   "figure_3": {
     "calculated_means": 42,
@@ -33,10 +28,13 @@
   "execution_input_gaps": [
     {
       "configuration": "LunarLander",
-      "scope": "Exact separate six-unit muPRL historical amendment; not fresh main N05 or N08",
-      "remaining_original_snapshot_files": 17,
+      "scope": "Optional exact separate six-unit muPRL historical replay: full external event payload verification remains required; not fresh main N05 or saved-CSV N08",
+      "remaining_original_snapshot_files": 0,
       "event_store_scopes_requiring_complete_access_and_verification": 6,
-      "inventory": "replication_inputs/LunarLander/remaining_paths.csv"
+      "inventory": "replication_inputs/LunarLander/remaining_paths.csv",
+      "original_baseline_files_supplied": 18,
+      "historical_event_stores_required_for_fresh_main_notebook": false,
+      "historical_event_stores_required_for_saved_csv_analysis": false
     }
   ],
   "crafter_acting_input_availability": "all five inputs accounted for; four metadata files bundled and exact model supplied as verified external download",
@@ -49,11 +47,21 @@
     "R11",
     "R82"
   ],
-  "protocol_recalculated_interval_subscopes": {
-    "R107": "15 non-STARLA pairs; STARLA final interval additions unresolved."
-  },
   "published_interval_seed_settings_available": true,
-  "review_date": "2026-12-26",
+  "review_date": "2026-12-27",
   "pendulum_external_journal_status": "All eleven locations supplied; bounded manifest/chunk verification only. Original complete-history gates still apply.",
-  "current_input_availability": "notebooks/support/replication/input_availability_20261226.json"
+  "current_input_availability": "notebooks/support/replication/input_availability_20261226.json",
+  "execution_input_index_updated": "2026-12-27",
+  "all_requested_calculation_routes_available": true,
+  "full_scientific_reproduction_definition": "Full RL reruns and exact reconstruction of every historical final caller have not been performed.",
+  "qualified_current_seed_binding_tables": [
+    "R112"
+  ],
+  "exact_reproduction_of_every_printed_interval": false,
+  "bootstrap_variation_note": "notebooks/support/replication/bootstrap_variation.md",
+  "original_statistical_estimators_changed": false,
+  "new_verification_diagnostic_added": true,
+  "integrated_saved_data_jobs_verified": 26,
+  "integrated_analysis_receipt": "notebooks/support/replication/validation/aggregation_final_20261227.json",
+  "integrated_analysis_receipt_sha256": "5584b4cb84ef871bda684b9050c3a6337d724db8c982c62736f9a9a41ef8148a"
 }

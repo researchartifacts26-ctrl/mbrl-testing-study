@@ -1,0 +1,513 @@
+{
+  "review_date": "2026-12-27",
+  "status": "all_26_saved_data_jobs_verified_after_interface_repair",
+  "runtime": {
+    "python": "3.12.16",
+    "packages": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scipy": "1.17.0",
+      "matplotlib": "3.10.8",
+      "reportlab": "4.4.10",
+      "Pillow": "13.0.0",
+      "pyparsing": "3.3.2",
+      "fonttools": "4.61.1",
+      "contourpy": "1.3.3",
+      "kiwisolver": "1.4.9",
+      "pypdf": "6.21.4"
+    }
+  },
+  "pipeline_sha256": "0ff655147e98156e0fec68dda369107e52c8f403346631366b9b6950c1dcfbe6",
+  "runner_sha256": "d9909047bd41c60de5bd6df6140932a2e8fcd2b8664eecb29beba1224532e059",
+  "rq_index_sha256": "b2436db3fbe6fabe6e398e833d3ecea6ab7f6bf5fc6852dea8e7b22dfa320146",
+  "verified_jobs": 26,
+  "initial_completed_jobs": 22,
+  "continued_final_jobs": 4,
+  "first_attempt": {
+    "status": "failed_at_combined_variation",
+    "manifest_sha256": "ccd4f2156fb87daa122b5faf85e65672ad7d4f3d1ec1757e4ca3e02c47d477e6",
+    "reason": "The consumer did not accept the verified FrozenLake status matched_saved_csv_recalculations.",
+    "record_retained_unchanged": true
+  },
+  "continuation_manifest_sha256": "76a92722458aa4a0bb5d0b21913dfaf16d9ea0a0e87ea4c80f8e3bf54995e017",
+  "repair": {
+    "path": "notebooks/support/aggregation/combined.py",
+    "previous_sha256": "887637b53c1c1095fafb89579569464481ee40c058b9882ce8ffdd4b81175ea5",
+    "current_sha256": "f0abdc89cb8a4cb92b074855cf822c21c43d23e23ab29584d3c770ed8eead3d3",
+    "change": "Accept the current verified FrozenLake receipt status in the existing status set.",
+    "scientific_formula_changes": false
+  },
+  "jobs": [
+    {
+      "name": "taxi_publication",
+      "configuration": "Taxi",
+      "route": "publication",
+      "status": "complete",
+      "entry_point_sha256": "1a90de75c5b83955afcc22cc83c3eb5d645ba3efacc2455212d3ed3b0365ad1e",
+      "receipt": "Taxi/publication/validation.json",
+      "receipt_sha256": "5ca0b4ea807c2d472e1e5b455ab0cbdf0a39e455152001f0bbd1126a93446c29",
+      "reported_status": "generated_not_target_compared",
+      "receipt_checks": {
+        "status": "generated_not_target_compared"
+      }
+    },
+    {
+      "name": "taxi_target_comparison",
+      "configuration": "Taxi",
+      "route": "publication",
+      "status": "complete",
+      "entry_point_sha256": "499faeb67bb56257b184e3b81e957e85e2a2a9ba667d5129235b685375f57283",
+      "receipt": "Taxi/publication/target_comparison.json",
+      "receipt_sha256": "192ee3cfa81d9314b2176f07bdbd5ec04904d666d43a04f6c79e89960ff20b4b",
+      "reported_status": "match",
+      "receipt_checks": {
+        "status": "match"
+      }
+    },
+    {
+      "name": "taxi_input_selection",
+      "configuration": "Taxi",
+      "route": "input_selection",
+      "status": "complete",
+      "entry_point_sha256": "6d16f3d96873a32611294e65281e89a2f58105429470029b0d533768b61a72e3",
+      "receipt": "Taxi/input_selection/csv_reproduction.json",
+      "receipt_sha256": "79cdf1b7f18c4fe43b7988dce21651ab18c5d9a1093cfb759160c1dbec3c0cb6",
+      "reported_status": "completed",
+      "receipt_checks": {
+        "status": "completed"
+      }
+    },
+    {
+      "name": "taxi_native_truth",
+      "configuration": "Taxi",
+      "route": "native_truth_audit",
+      "status": "complete",
+      "entry_point_sha256": "ca0e2225b6bab302117c8401fa761cfc93004d5ff29a54707500d351a6bb17f3",
+      "receipt": "Taxi/native_truth_audit/audit_receipt.json",
+      "receipt_sha256": "e53527a6baaaab39bd93ddc3c3e1edb3f06b7b9923af50bae3b674bbcfe5dca8",
+      "reported_status": "passed",
+      "receipt_checks": {
+        "status": "passed",
+        "comparison_count": 40,
+        "truth_bits_matching_saved_records": 40
+      }
+    },
+    {
+      "name": "taxi_final_matched_rates",
+      "configuration": "Taxi",
+      "route": "final_matched",
+      "status": "complete",
+      "entry_point_sha256": "3ee25e30aeb354436ab5dfde9e8a6542ea8c72a1eec512e10dd7bf16b1de57d9",
+      "receipt": "Taxi/final_matched/validation.json",
+      "receipt_sha256": "703222e4757e2241daed81b2b310e8d01ff099c5efa0a6e90e9ab2840366e92e",
+      "reported_status": "calculated_from_saved_run_counts",
+      "receipt_checks": {
+        "status": "calculated_from_saved_run_counts",
+        "input_records": 900,
+        "accounted_run_records": 900
+      }
+    },
+    {
+      "name": "frozenlake_publication",
+      "configuration": "FrozenLake",
+      "route": "publication",
+      "status": "complete",
+      "entry_point_sha256": "fb403a4c933dbce2181875e6603b36d998645cdd59165830eca20bb86062392a",
+      "receipt": "FrozenLake/publication/validation.json",
+      "receipt_sha256": "d896f4c4188555c95f651832c2c5ade778c30c7638084919961f01accb3502b3",
+      "reported_status": "matched_saved_csv_recalculations",
+      "receipt_checks": {
+        "status": "matched_saved_csv_recalculations",
+        "R82_unavailable_supported_interval_pairs": 0
+      }
+    },
+    {
+      "name": "connect4_publication",
+      "configuration": "Connect4",
+      "route": "publication",
+      "status": "complete",
+      "entry_point_sha256": "8b64abaf1affc474659023a60df08e189d8eef92e663d51fc1bf23cf5b2dc82c",
+      "receipt": "Connect4/publication/validation.json",
+      "receipt_sha256": "d96299b31b1b18e28220af96be33474283e68b562c995bb53bc8aef8449417f2",
+      "reported_status": "matched_saved_reporting_outputs",
+      "receipt_checks": {
+        "status": "matched_saved_reporting_outputs",
+        "final_interval_additions.unavailable_supported_interval_pairs": 0
+      }
+    },
+    {
+      "name": "connect4_input_selection",
+      "configuration": "Connect4",
+      "route": "input_selection",
+      "status": "complete",
+      "entry_point_sha256": "59fc0ac2137dc7d775970fbd9b3f29d621ae25bdc3cbd2e6c65587bd02aae84e",
+      "receipt": "Connect4/input_selection/csv_reproduction_validation.json",
+      "receipt_sha256": "4559d529d48ef96b35a3cfc370bc4d2f72c86aa87b4341a8c248a67b058551c9",
+      "reported_status": "match",
+      "receipt_checks": {
+        "status": "match"
+      }
+    },
+    {
+      "name": "connect4_starla_inputs",
+      "configuration": "Connect4",
+      "route": "starla_verified",
+      "status": "complete",
+      "entry_point_sha256": "f4a53334692bab36156febc65130e5fdcff52a2750e9c5f6497115350baf246d",
+      "receipt": "Connect4/starla_verified/validation.json",
+      "receipt_sha256": "b31d8bca6a2cd1629e0f3e98a370213bfec213560db3fa0578b0743ec08992c2",
+      "reported_status": "verified",
+      "receipt_checks": {
+        "status": "verified"
+      }
+    },
+    {
+      "name": "connect4_final_intervals",
+      "configuration": "Connect4",
+      "route": "final_intervals",
+      "status": "complete",
+      "entry_point_sha256": "98dd3312eacccbb384ff63d714cd4b162cf6a6b8d7118e509e51f9d6d3b4521d",
+      "receipt": "Connect4/final_intervals/receipt.json",
+      "receipt_sha256": "55b9f1dd044952e9e8df2866b0e9fded1f4b0f3a3322970cf68fdef4992b4601",
+      "reported_status": "recomputed_from_saved_csv_observations",
+      "receipt_checks": {
+        "status": "recomputed_from_saved_csv_observations"
+      }
+    },
+    {
+      "name": "cartpole_publication",
+      "configuration": "Cartpole",
+      "route": "publication",
+      "status": "complete",
+      "entry_point_sha256": "43f6de5a9f4ccd4ee1481ae157dc14fbd546504ec174ca46ea91dd64cbe3ad54",
+      "receipt": "Cartpole/publication/validation.json",
+      "receipt_sha256": "74a7bc40bc5f4b911f861dc4ee83b0c8d9c50abe45cadd771fc1c2e3aaf94f70",
+      "reported_status": "matched_saved_outputs",
+      "receipt_checks": {
+        "status": "matched_saved_outputs"
+      }
+    },
+    {
+      "name": "cartpole_matched_audit",
+      "configuration": "Cartpole",
+      "route": "matched_audit",
+      "status": "complete",
+      "entry_point_sha256": "78798921cf11a15d7f8253e13d7cf1e12edff31eeca33977c3de6d4cd06839d4",
+      "receipt": "Cartpole/matched_audit/replication_validation.json",
+      "receipt_sha256": "3eda0b59d0c27da58c6cfb3e38a6b2b8b31dc315ec853ac9a8b1ce940cebb1b7",
+      "reported_status": "exact_final_matched_results_reproduced",
+      "receipt_checks": {
+        "status": "exact_final_matched_results_reproduced"
+      }
+    },
+    {
+      "name": "lunarlander_publication",
+      "configuration": "LunarLander",
+      "route": "publication",
+      "status": "complete",
+      "entry_point_sha256": "aa2fd91d5adb6f044138d5cfbebf98e63235394ac810878963fc4b4424daf329",
+      "receipt": "LunarLander/publication/validation.json",
+      "receipt_sha256": "6ebc0317792d9b01a195a5be4998caa1898b3bfb2f9cf189471d274f29dc5e98",
+      "reported_status": "matched_saved_outputs",
+      "receipt_checks": {
+        "status": "matched_saved_outputs"
+      }
+    },
+    {
+      "name": "lunarlander_input_selection",
+      "configuration": "LunarLander",
+      "route": "input_selection",
+      "status": "complete",
+      "entry_point_sha256": "fa8620c326e4cbb96f38e69d5a1413947a6b3fc0a751b7caf901a1a586853a52",
+      "receipt": "LunarLander/input_selection/validation.json",
+      "receipt_sha256": "c6dea7752d9e09906fba9c972a8b46a09d745ef0edebc6ed57b8a3d879354ec7",
+      "reported_status": "recorded_input_id_overlap_reproduced",
+      "receipt_checks": {
+        "status": "recorded_input_id_overlap_reproduced"
+      }
+    },
+    {
+      "name": "lunarlander_final_intervals",
+      "configuration": "LunarLander",
+      "route": "final_intervals",
+      "status": "complete",
+      "entry_point_sha256": "35cb9ebe4247b4fd9e05293dd9fa75b4d2f3e1a97c826d7916004164f8b78d21",
+      "receipt": "LunarLander/final_intervals/receipt.json",
+      "receipt_sha256": "a0e56acf74cb0b35c610261429e3e24420ae736ed9386b4bc2347839a7223db3",
+      "reported_status": "recomputed_from_saved_csv_observations",
+      "receipt_checks": {
+        "status": "recomputed_from_saved_csv_observations"
+      }
+    },
+    {
+      "name": "crafter_publication",
+      "configuration": "Crafter",
+      "route": "publication",
+      "status": "complete",
+      "entry_point_sha256": "531b7ef9a1cb45ec80549f43b45adf25f2c6908320575ca1d94b76386d96fad0",
+      "receipt": "Crafter/publication/validation.json",
+      "receipt_sha256": "a9e4852d87a79f184d31bfbed45c71d1c9796a999644e937a407e0ed6d9946ec",
+      "reported_status": "matched_saved_outputs",
+      "receipt_checks": {
+        "status": "matched_saved_outputs"
+      }
+    },
+    {
+      "name": "crafter_final_intervals",
+      "configuration": "Crafter",
+      "route": "final_intervals",
+      "status": "complete",
+      "entry_point_sha256": "a5b285abb62806eb23cbfb89ca5695b4adec0dbd3e8b80a633d20b848d2c0400",
+      "receipt": "Crafter/final_intervals/receipt.json",
+      "receipt_sha256": "6e690588e2679a1393f660065bd6bb7355248950e4f95f092e8e78bdc890ff2a",
+      "reported_status": "calculated_from_saved_CSVs_and_original_reducers",
+      "receipt_checks": {
+        "status": "calculated_from_saved_CSVs_and_original_reducers"
+      }
+    },
+    {
+      "name": "crafter_input_selection",
+      "configuration": "Crafter",
+      "route": "input_selection",
+      "status": "complete",
+      "entry_point_sha256": "b87af6a90c8a412f9849580b024bc2caa3c4b4bbcf56adb2f6d152aeb176540a",
+      "receipt": "Crafter/input_selection/validation.json",
+      "receipt_sha256": "bd16b31b6eec1779262049fd9c9ec2b90e90a6c1730ce46cca453c0c12850d7e",
+      "reported_status": "recorded_input_id_overlap_reproduced",
+      "receipt_checks": {
+        "status": "recorded_input_id_overlap_reproduced"
+      }
+    },
+    {
+      "name": "pendulum_publication",
+      "configuration": "Pendulum",
+      "route": "publication",
+      "status": "complete",
+      "entry_point_sha256": "4c4d64cd49362137257ef1474c42a6089cc9e60419fd272e0152fb9d80764d38",
+      "receipt": "Pendulum/publication/validation.json",
+      "receipt_sha256": "0b9121a5ead98e8ae824d2cdcb7a62df622ad69a3a241992473251e7dbd7c6ed",
+      "reported_status": "matched_saved_outputs",
+      "receipt_checks": {
+        "status": "matched_saved_outputs"
+      }
+    },
+    {
+      "name": "pendulum_input_selection",
+      "configuration": "Pendulum",
+      "route": "input_selection",
+      "status": "complete",
+      "entry_point_sha256": "e3a3c6118e529b77f85f390101b5e1ec90cfc78cc94d69a3d42d32a0968ce1b5",
+      "receipt": "Pendulum/input_selection/validation.json",
+      "receipt_sha256": "0d23ec1ae01afee306eb6148f600a206fd1f15960de4a8bb29c9601a6a6af779",
+      "reported_status": "recorded_input_id_overlap_reproduced",
+      "receipt_checks": {
+        "status": "recorded_input_id_overlap_reproduced"
+      }
+    },
+    {
+      "name": "pendulum_native_addendum",
+      "configuration": "Pendulum",
+      "route": "native_addendum",
+      "status": "complete",
+      "entry_point_sha256": "fb08b55d0aa5a29493d158117e6d3229890b6f23044d131382f4d515c5eba2da",
+      "receipt": "Pendulum/native_addendum/validation.json",
+      "receipt_sha256": "50ecf59264e26ed6f492767153ec4907ce3d5fa65794e0c06a40131aaf2e0d0d",
+      "reported_status": null,
+      "receipt_checks": {
+        "summary.tests_with_mismatch": 0,
+        "summary.field_mismatches": 0,
+        "summary.tests_matching_saved": 38,
+        "summary.native_kill_matches": 38
+      }
+    },
+    {
+      "name": "pendulum_final_intervals",
+      "configuration": "Pendulum",
+      "route": "final_intervals",
+      "status": "complete",
+      "entry_point_sha256": "f049603013d02115ddf2ffffcbf1442f1c0c728393346d043837261b8eb11b8f",
+      "receipt": "Pendulum/final_intervals/receipt.json",
+      "receipt_sha256": "22f7749538895556fc37115ed6c121af848f6a370f70e48c8e533cd0d5a60d17",
+      "reported_status": "recomputed_from_saved_csv_observations",
+      "receipt_checks": {
+        "status": "recomputed_from_saved_csv_observations"
+      }
+    },
+    {
+      "name": "combined_variation",
+      "configuration": "Combined",
+      "route": "combined",
+      "status": "complete",
+      "entry_point_sha256": "f0abdc89cb8a4cb92b074855cf822c21c43d23e23ab29584d3c770ed8eead3d3",
+      "receipt": "combined/validation.json",
+      "receipt_sha256": "6f15365303fe8f533db066f4749deccb184793ceafc3c5f4f303020db0eeeb42",
+      "reported_status": "final_supplement_variation_table_reproduced",
+      "receipt_checks": {
+        "status": "final_supplement_variation_table_reproduced"
+      }
+    },
+    {
+      "name": "final_stability",
+      "configuration": "Combined",
+      "route": "stability",
+      "status": "complete",
+      "entry_point_sha256": "d4ce93d1c834cc9f1f7cfedf8bb7a5d7284a0c91315071318de4768f4b4b281e",
+      "receipt": "Combined/stability/validation.json",
+      "receipt_sha256": "b58029cae0f79531bcd0e4d336d253bbb66a38847ed8fd9bf5ea2eaab674f5e5",
+      "reported_status": "matched_final_saved_repetition_summaries",
+      "receipt_checks": {
+        "status": "matched_final_saved_repetition_summaries"
+      }
+    },
+    {
+      "name": "manuscript_figures",
+      "configuration": "Manuscript",
+      "route": "figures",
+      "status": "complete",
+      "entry_point_sha256": "e71ae26392906ec4a106489d783ff4a58837a6c79da275ee25e55a106c51b0a3",
+      "receipt": "Manuscript/figures/validation.json",
+      "receipt_sha256": "0b596feb0273132d86755b87fee23b6cb8575642546512064bccf66e63d59aa1",
+      "reported_status": "manuscript_figures_recomputed_with_final_table_limits",
+      "receipt_checks": {
+        "status": "manuscript_figures_recomputed_with_final_table_limits",
+        "recorded_interval_pairs_used_as_calculated_outputs": 0,
+        "unavailable_interval_pairs": 0
+      }
+    },
+    {
+      "name": "manuscript_tables",
+      "configuration": "Manuscript",
+      "route": "tables",
+      "status": "complete",
+      "entry_point_sha256": "671795ddf16a99834ea462aadb88f77f557b655a4f97a76bb288a5a0fb49c131",
+      "receipt": "Manuscript/tables/validation.json",
+      "receipt_sha256": "5c4add2b1ae4548fe9237a5393865efbbc20177e167e25e7e021fb0c6816379d",
+      "reported_status": "matched_final_manuscript_tables_with_source_qualifications",
+      "receipt_checks": {
+        "status": "matched_final_manuscript_tables_with_source_qualifications",
+        "mismatched_or_unavailable_cells": 0
+      }
+    }
+  ],
+  "output_index": {
+    "entries": 751,
+    "sha256": "a12150d1c71fde5adc10deaf69092e1eef4ba35b13c12487464c0cec722c1bcf",
+    "all_requested_outputs_present": true
+  },
+  "research_question_index": {
+    "rows": 73,
+    "research_questions": [
+      "RQ1",
+      "RQ2",
+      "RQ3",
+      "RQ4",
+      "RQ5",
+      "RQ6",
+      "RQ7"
+    ],
+    "all_paths_resolve": true,
+    "sha256": "b2436db3fbe6fabe6e398e833d3ecea6ab7f6bf5fc6852dea8e7b22dfa320146"
+  },
+  "final_route_receipts": {
+    "combined_variation": {
+      "status": "final_supplement_variation_table_reproduced",
+      "available_configurations": 6,
+      "configuration_framework_means": 33,
+      "publication_rows": 6,
+      "saved_display_values_equal": true,
+      "scope": "Observed minimum and maximum of clean common mean task failure rates across six non-Taxi configurations; descriptive only. FrozenLake GMBT is retained as descriptive.",
+      "lunarlander_scope": "All ten observed clean fixed-subject runs and their actual eligible denominators. Complete-run inferential and head-complete sensitivity cohorts remain separate original outputs.",
+      "inference": "No new confidence intervals, hypothesis tests, pooled episode proportions or cross-configuration causal claims.",
+      "reference_status": "Final author-provided Online Resource 2, Table R55, page 29. Reference values are used only for comparison.",
+      "new_experiments": false
+    },
+    "final_stability": {
+      "status": "matched_final_saved_repetition_summaries",
+      "reference_cells_checked": 1652,
+      "common_repetition_rows": 840,
+      "native_binary_repetition_rows": 661,
+      "native_numeric_repetition_rows": 320,
+      "common_groups": 84,
+      "scope": "Sample SD and descriptive summaries of the final saved repetition vectors. Native unresolved outcomes do not enter resolved-outcome rates.",
+      "source_scope": "Final publication repetition exports; this route does not repeat original raw-event extraction.",
+      "new_experiments": false
+    },
+    "manuscript_figures": {
+      "status": "manuscript_figures_recomputed_with_final_table_limits",
+      "process_status": "complete",
+      "scientific_reproduction_status": "complete_figure_calculations",
+      "figures": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "withheld_figures": [],
+      "clean_group_means_recomputed": 42,
+      "original_confidence_intervals_recomputed": 37,
+      "interval_pairs_from_documented_final_protocol": 11,
+      "historical_final_interval_caller_retrieved": false,
+      "unavailable_interval_pairs": 0,
+      "unavailable_interval_configurations": [],
+      "recorded_interval_pairs_used_as_calculated_outputs": 0,
+      "budget_groups_recomputed": 83,
+      "positions_recomputed": 42,
+      "timing_runs_recomputed": 140,
+      "matched_rate_groups_recomputed": 118,
+      "recomputed_publication_values_match_within_display_precision": true,
+      "full_final_publication_reproduction": false,
+      "experiments_executed": false,
+      "interpretation": "Figures 3–7 are calculated from saved observations using original functions and plotting layouts. The eleven LunarLander/Crafter interval pairs use the final protocol settings. Their exact historical final caller was not retrieved. Supplementary bootstrap differences and caller provenance are documented in notebooks/support/replication/bootstrap_variation.md. This receipt verifies the figure scope only. No fresh trace replay is performed."
+    },
+    "manuscript_tables": {
+      "status": "matched_final_manuscript_tables_with_source_qualifications",
+      "tables": [
+        3,
+        4,
+        5,
+        8,
+        9,
+        10,
+        11
+      ],
+      "reference_cells_checked": 275,
+      "matching_cells": 275,
+      "mismatched_or_unavailable_cells": 0,
+      "table_rows": {
+        "3": 8,
+        "5": 8,
+        "9": 16,
+        "10": 10,
+        "4": 42,
+        "8": 20,
+        "11": 5
+      },
+      "inference_recomputed": false,
+      "statistical_scope": "Table 3 preserves original recalculated tests and multiplicity families; no new test is introduced.",
+      "new_experiments": false,
+      "table10_adastop_reference_status": "recalculated_from_saved_exhaustive_censuses",
+      "source_limits": [
+        "This route checks selected final manuscript table values. Supplementary bootstrap variation and caller provenance are documented separately in notebooks/support/replication/bootstrap_variation.md. It does not establish fresh raw-trajectory verification."
+      ]
+    }
+  },
+  "figure_layout_inspection": {
+    "figures": [
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "readable_labels_and_intact_layouts": true
+  },
+  "experiments_executed": false,
+  "original_statistical_formulas_changed": false,
+  "exact_reproduction_of_every_printed_interval": false,
+  "historical_final_callers_recovered": false,
+  "qualified_current_seed_binding_tables": [
+    "R112"
+  ],
+  "bootstrap_note": "notebooks/support/replication/bootstrap_variation.md"
+}

@@ -1,0 +1,8 @@
+{
+  "independent_method": "Exact empirical convolution, repeated ten times, independently of multinomial enumeration.",
+  "groups": 22,
+  "envelope_limits_matched": 176,
+  "mass_per_group": 10000000000,
+  "all_matches": true,
+  "run_input_sha256": "28637f223702cfce1fb8c22d60e37e9da5e1d3f7ad2f4ac95e16083cc5fc4d26"
+}

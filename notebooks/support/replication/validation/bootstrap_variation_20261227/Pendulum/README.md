@@ -1,0 +1,9 @@
+# Pendulum matched intervals
+
+R112 is recalculated from the saved matched-case CSV with the unchanged source-stratified helper. The 36 rows retain 359 run records and 4,228 matched cases. All 216 scalar fields agree with the final resource. Of 19 interval pairs, 16 agree at publication precision; the three differing bounds are AdaStop elite-order lower 67.00 to 66.00, FS elite-order lower 60.00 to 59.1666666667, and MDPMorph elite-order upper 94.17 to 95.00. All 38 published and 38 current endpoints satisfy both pointwise and prespecified simultaneous finite Monte Carlo checks. Independent exact convolution verified all 152 diagnostic envelope limits.
+
+Each complete group resamples five repetitions within source A and five within source B, with equal source weights and 10,000 resamples. The source helper derives its RNG seed from SHA256([VERSION, label]); the declared current label is ["matched_new_failure_rate", condition, framework]. No alternative label, seed or order was tried.
+
+Online Resource 1 specifies the Pendulum within-batch sensitivity procedure on pp19–20 and a general seed 20261222 for additional intervals on p21. The historical matched caller and its label were not recovered, so exact agreement with that historical binding or the printed general seed is not established. Finite Monte Carlo compatibility does not resolve this provenance limitation. Sensitivity intervals retain the assumption that execution conditions do not affect outcomes.
+
+Sixteen constant groups remain descriptive. STARLA fixed-member retains four source-A and five source-B repetitions, 108 pairs and no interval. Repetition 3 from source A has no eligible saved case; it is not replaced by a zero. Repeated input IDs remain distinct selected matched cases. Publication targets are not inputs to the reporting calculation.

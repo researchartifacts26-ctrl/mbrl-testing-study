@@ -315,6 +315,7 @@ added,notebooks/support/connect4/reporting/baseline_source/evidence_audit.py,Rev
 added,notebooks/support/connect4/reporting/baseline_source/tables.py,Revised EMSE replication package
 added,notebooks/support/connect4/reporting/csv_io.py,Revised EMSE replication package
 added,notebooks/support/connect4/reporting/csv_transport.py,Revised EMSE replication package
+added,notebooks/support/connect4/reporting/final_intervals.py,"Final saved-data reporting, protocol provenance or validation record"
 added,notebooks/support/connect4/reporting/identity.json,Revised EMSE replication package
 added,notebooks/support/connect4/reporting/interface.json,Revised EMSE replication package
 added,notebooks/support/connect4/reporting/metadata/base/audit/audit_numeric_summary.json,Revised EMSE replication package
@@ -476,6 +477,7 @@ added,notebooks/support/crafter/reporting/CSV_FORMAT.md,Revised EMSE replication
 added,notebooks/support/crafter/reporting/adapter.py,Revised EMSE replication package
 added,notebooks/support/crafter/reporting/csv_io.py,Revised EMSE replication package
 added,notebooks/support/crafter/reporting/evaluated_source.zip,Revised EMSE replication package
+added,notebooks/support/crafter/reporting/final_intervals.py,"Final saved-data reporting, protocol provenance or validation record"
 added,notebooks/support/crafter/reporting/identity.json,Revised EMSE replication package
 added,notebooks/support/crafter/reporting/interface.json,Revised EMSE replication package
 added,notebooks/support/crafter/reporting/reference/episode_audit/S27_full_row_activation.csv,Revised EMSE replication package
@@ -755,6 +757,7 @@ added,notebooks/support/lunarlander/provenance/runtime.json,Revised EMSE replica
 added,notebooks/support/lunarlander/provenance/study_manifest.json,Revised EMSE replication package
 added,notebooks/support/lunarlander/reporting/adapter.py,Revised EMSE replication package
 added,notebooks/support/lunarlander/reporting/csv_io.py,Revised EMSE replication package
+added,notebooks/support/lunarlander/reporting/final_intervals.py,"Final saved-data reporting, protocol provenance or validation record"
 added,notebooks/support/lunarlander/reporting/identity.json,Revised EMSE replication package
 added,notebooks/support/lunarlander/reporting/interface.json,Revised EMSE replication package
 added,notebooks/support/lunarlander/reporting/metadata/amendment_provenance.json,Revised EMSE replication package
@@ -979,6 +982,7 @@ added,notebooks/support/pendulum/provenance/successful_recovery_receipts/validat
 added,notebooks/support/pendulum/reporting/CSV_FORMAT.md,Revised EMSE replication package
 added,notebooks/support/pendulum/reporting/adapter.py,Revised EMSE replication package
 added,notebooks/support/pendulum/reporting/csv_io.py,Revised EMSE replication package
+added,notebooks/support/pendulum/reporting/final_intervals.py,"Final saved-data reporting, protocol provenance or validation record"
 added,notebooks/support/pendulum/reporting/identity.json,Revised EMSE replication package
 added,notebooks/support/pendulum/reporting/interface.json,Revised EMSE replication package
 added,notebooks/support/pendulum/reporting/metadata/HARDWARE_OVERLAP_CONTRACT.md,Revised EMSE replication package
@@ -1223,6 +1227,7 @@ added,notebooks/support/pendulum/source/tests/test_learning_methods.py,Revised E
 added,notebooks/support/pendulum/source/tests/test_merge_exports.py,Revised EMSE replication package
 added,notebooks/support/pendulum/source/tests/test_release_contracts.py,Revised EMSE replication package
 added,notebooks/support/pendulum/source_manifest.json,Revised EMSE replication package
+added,notebooks/support/replication/bootstrap_variation.md,"Final saved-data reporting, protocol provenance or validation record"
 added,notebooks/support/replication/configuration_checks.json,Revised EMSE replication package
 added,notebooks/support/replication/configuration_fidelity.csv,Revised EMSE replication package
 added,notebooks/support/replication/execution_inputs.md,Revised EMSE replication package
@@ -1259,6 +1264,39 @@ added,notebooks/support/replication/validation/aggregation_20261221.json,Revised
 added,notebooks/support/replication/validation/aggregation_available_outputs_20261225.json,Revised EMSE replication package
 added,notebooks/support/replication/validation/aggregation_environment_20261226.json,Revised EMSE replication package
 added,notebooks/support/replication/validation/aggregation_figure3_protocol_20261225.json,Revised EMSE replication package
+added,notebooks/support/replication/validation/aggregation_final_20261227.json,"Final saved-data reporting, protocol provenance or validation record"
+added,notebooks/support/replication/validation/bootstrap_variation_20261227/Cartpole/diagnostic_plan.json,"Final saved-data reporting, protocol provenance or validation record"
+added,notebooks/support/replication/validation/bootstrap_variation_20261227/Cartpole/endpoint_compatibility.csv,"Final saved-data reporting, protocol provenance or validation record"
+added,notebooks/support/replication/validation/bootstrap_variation_20261227/Cartpole/independent_review.json,"Final saved-data reporting, protocol provenance or validation record"
+added,notebooks/support/replication/validation/bootstrap_variation_20261227/Cartpole/interval_comparison.csv,"Final saved-data reporting, protocol provenance or validation record"
+added,notebooks/support/replication/validation/bootstrap_variation_20261227/Cartpole/verification.json,"Final saved-data reporting, protocol provenance or validation record"
+added,notebooks/support/replication/validation/bootstrap_variation_20261227/Connect4/diagnostic_plan.json,"Final saved-data reporting, protocol provenance or validation record"
+added,notebooks/support/replication/validation/bootstrap_variation_20261227/Connect4/endpoint_compatibility.csv,"Final saved-data reporting, protocol provenance or validation record"
+added,notebooks/support/replication/validation/bootstrap_variation_20261227/Connect4/independent_review.json,"Final saved-data reporting, protocol provenance or validation record"
+added,notebooks/support/replication/validation/bootstrap_variation_20261227/Connect4/interval_comparison.csv,"Final saved-data reporting, protocol provenance or validation record"
+added,notebooks/support/replication/validation/bootstrap_variation_20261227/Connect4/verification.json,"Final saved-data reporting, protocol provenance or validation record"
+added,notebooks/support/replication/validation/bootstrap_variation_20261227/Crafter/README.md,"Final saved-data reporting, protocol provenance or validation record"
+added,notebooks/support/replication/validation/bootstrap_variation_20261227/Crafter/diagnostic_plan.json,"Final saved-data reporting, protocol provenance or validation record"
+added,notebooks/support/replication/validation/bootstrap_variation_20261227/Crafter/endpoint_compatibility.csv,"Final saved-data reporting, protocol provenance or validation record"
+added,notebooks/support/replication/validation/bootstrap_variation_20261227/Crafter/independent_review.json,"Final saved-data reporting, protocol provenance or validation record"
+added,notebooks/support/replication/validation/bootstrap_variation_20261227/Crafter/interval_comparison.csv,"Final saved-data reporting, protocol provenance or validation record"
+added,notebooks/support/replication/validation/bootstrap_variation_20261227/Crafter/verification.json,"Final saved-data reporting, protocol provenance or validation record"
+added,notebooks/support/replication/validation/bootstrap_variation_20261227/LunarLander/diagnostic_plan.json,"Final saved-data reporting, protocol provenance or validation record"
+added,notebooks/support/replication/validation/bootstrap_variation_20261227/LunarLander/endpoint_compatibility.csv,"Final saved-data reporting, protocol provenance or validation record"
+added,notebooks/support/replication/validation/bootstrap_variation_20261227/LunarLander/independent_review.json,"Final saved-data reporting, protocol provenance or validation record"
+added,notebooks/support/replication/validation/bootstrap_variation_20261227/LunarLander/interval_comparison.csv,"Final saved-data reporting, protocol provenance or validation record"
+added,notebooks/support/replication/validation/bootstrap_variation_20261227/LunarLander/verification.json,"Final saved-data reporting, protocol provenance or validation record"
+added,notebooks/support/replication/validation/bootstrap_variation_20261227/Pendulum/README.md,"Final saved-data reporting, protocol provenance or validation record"
+added,notebooks/support/replication/validation/bootstrap_variation_20261227/Pendulum/diagnostic_plan.json,"Final saved-data reporting, protocol provenance or validation record"
+added,notebooks/support/replication/validation/bootstrap_variation_20261227/Pendulum/endpoint_compatibility.csv,"Final saved-data reporting, protocol provenance or validation record"
+added,notebooks/support/replication/validation/bootstrap_variation_20261227/Pendulum/independent_review.json,"Final saved-data reporting, protocol provenance or validation record"
+added,notebooks/support/replication/validation/bootstrap_variation_20261227/Pendulum/interval_comparison.csv,"Final saved-data reporting, protocol provenance or validation record"
+added,notebooks/support/replication/validation/bootstrap_variation_20261227/Pendulum/verification.json,"Final saved-data reporting, protocol provenance or validation record"
+added,notebooks/support/replication/validation/bootstrap_variation_20261227/Taxi/diagnostic_plan.json,"Final saved-data reporting, protocol provenance or validation record"
+added,notebooks/support/replication/validation/bootstrap_variation_20261227/Taxi/dlbt_zero_endpoint.json,"Final saved-data reporting, protocol provenance or validation record"
+added,notebooks/support/replication/validation/bootstrap_variation_20261227/Taxi/endpoint_compatibility.csv,"Final saved-data reporting, protocol provenance or validation record"
+added,notebooks/support/replication/validation/bootstrap_variation_20261227/Taxi/independent_review.json,"Final saved-data reporting, protocol provenance or validation record"
+added,notebooks/support/replication/validation/bootstrap_variation_20261227/Taxi/verification.json,"Final saved-data reporting, protocol provenance or validation record"
 added,notebooks/support/replication/validation/configuration_checks_20261221.json,Revised EMSE replication package
 added,notebooks/support/replication/validation/consolidation_20261225.json,Revised EMSE replication package
 added,notebooks/support/replication/validation/final_or2/SCOPE.md,Revised EMSE replication package
@@ -1279,9 +1317,11 @@ added,notebooks/support/replication/validation/pendulum_metadata_preparation_202
 added,notebooks/support/replication/validation/pipeline_executed_19_20261224.json,Revised EMSE replication package
 added,notebooks/support/replication/validation/preservation_20261226.json,Revised EMSE replication package
 added,notebooks/support/replication/validation/preservation_hashes_20261226.csv,Revised EMSE replication package
+added,notebooks/support/replication/validation/preservation_update_20261227.json,"Final saved-data reporting, protocol provenance or validation record"
 added,notebooks/support/replication/validation/reporting_environment.json,Revised EMSE replication package
 added,notebooks/support/replication/validation/reporting_environment_20261221.json,Revised EMSE replication package
 added,notebooks/support/replication/validation/reporting_update_20261226.json,Revised EMSE replication package
+added,notebooks/support/replication/validation/reporting_update_20261227.json,"Final saved-data reporting, protocol provenance or validation record"
 added,notebooks/support/replication/validation/route_receipts_20261224/cartpole_matched_audit.json,Revised EMSE replication package
 added,notebooks/support/replication/validation/route_receipts_20261224/cartpole_publication.json,Revised EMSE replication package
 added,notebooks/support/replication/validation/route_receipts_20261224/combined_variation.json,Revised EMSE replication package
@@ -1324,6 +1364,7 @@ added,notebooks/support/taxi/framework_sources.csv,Revised EMSE replication pack
 added,notebooks/support/taxi/native_truth_audit/README.md,Revised EMSE replication package
 added,notebooks/support/taxi/native_truth_audit/recalculate.py,Revised EMSE replication package
 added,notebooks/support/taxi/reporting/compare_targets.py,Revised EMSE replication package
+added,notebooks/support/taxi/reporting/final_matched_rates.py,"Final saved-data reporting, protocol provenance or validation record"
 added,notebooks/support/taxi/reporting/integration_manifest.json,Revised EMSE replication package
 added,notebooks/support/taxi/reporting/metadata/configuration/inputs/revised/tables/muprl_scores.csv,Revised EMSE replication package
 added,notebooks/support/taxi/reporting/metadata/configuration/inputs/validation/gmbt/d12e7ffac9716743/gmbt_gradient_diagnostic.json,Revised EMSE replication package
@@ -1337,6 +1378,7 @@ added,notebooks/support/taxi/reporting/metadata/identity.json,Revised EMSE repli
 added,notebooks/support/taxi/reporting/metadata/input_layout.json,Revised EMSE replication package
 added,notebooks/support/taxi/reporting/metadata/study_registry.json,Revised EMSE replication package
 added,notebooks/support/taxi/reporting/publication_reference_sha256.json,Revised EMSE replication package
+added,notebooks/support/taxi/reporting/r105_protocol.json,"Final saved-data reporting, protocol provenance or validation record"
 added,notebooks/support/taxi/reporting/report_adapter.py,Revised EMSE replication package
 added,notebooks/support/taxi/reporting/saved_statistics/statistics_audit_summary.json,Revised EMSE replication package
 added,notebooks/support/taxi/reporting/saved_statistics/statistics_native_inference_summary.csv,Revised EMSE replication package

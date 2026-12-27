@@ -10,26 +10,15 @@ The final manuscript table route checks the selected values for Tables 3–5 and
 
 ## Interval procedures
 
-Final Online Resource 1 supplies the interval methods, seeds and resample counts. R8 and R11 are now recalculated using the unchanged original LunarLander and Crafter functions with those settings. All 42 Figure 3 means and 37 applicable interval pairs agree at publication precision, and Figures 3–7 are generated. The exact historical final calling script has not been retrieved; this verification uses the recorded observations, original functions and published protocol.
+The current routes calculate all mapped additional interval scopes from the saved observations and unchanged original estimators. FrozenLake R82, the Figure 3 intervals and the previously matching five-framework R107 scope retain their original verification. The current additional review covers R83, R84, R87, R88, R102, R105, R107, R108, R111 and R112.
 
-The same approach reproduces all ten R82 failure-label interval pairs and the fifteen R107 pairs for QD-Testing, Indago, MDPFuzz, GMBT and CureFuzz. Their actual eligible denominators are preserved, including 499 matched MDPFuzz cases per repetition. The 26 December targeted check reproduced 41 R82 fields and 120 fields for the five-framework R107 scope. The recorded endpoints are comparison targets, not inputs to the calculation.
+Across these current checks, all 1,214 scalar fields match the final publication at their reported precision. Of 196 nonconstant interval pairs, 105 differ at publication precision. All reviewed published and current endpoints are compatible with the predeclared finite-bootstrap diagnostic at the simultaneous level within each configuration. The [bootstrap note](bootstrap_variation.md) records all pointwise exceptions and the exact scope of that conclusion. Compatible sampling variability does not establish the historical caller or prove a unique cause for every discrepancy.
 
-The following final intervals remain numerically unresolved. The documented method and available calling settings must be reconciled with the reported endpoints. Final executed calling code may help establish provenance, but the historical caller itself is not required when the documented calculation can be faithfully reproduced:
+The source functions, observations, analysis units, denominators and scientific test families remain unchanged. Fixed current calls and source hashes are explicit in the calculation receipts. Publication endpoints are comparison targets and never calculated-data inputs. The 77 descriptive groups retain their no-interval treatment.
 
-| Configuration | Online Resource 2 tables | Unresolved scope |
-|---|---|---|
-| Taxi | R105 | Matched newly failing-rate intervals |
-| Connect4 | R83; R107, STARLA only | Tactical-label intervals and the three corrected STARLA matched intervals |
-| Cartpole | R102 | Seventeen non-clean interval cells differ under the retained original group-seeded procedure |
-| LunarLander | R84; R108 | Failure-type and matched newly failing-rate intervals |
-| Crafter | R87; R88; R111 | Failure-type, symptom and matched newly failing-rate intervals |
-| Pendulum | R112 | Matched-rate resampling within execution batches, including the original caller's label/seed binding |
+Pendulum R112 has a specific provenance qualification. Its original helper uses within-batch resampling and derives its RNG seed from a version and label. The historical matched-rate label is unavailable, and its relation to the general seed stated on Online Resource 1 page 21 is not established. The current route declares one matched-rate label before calculating, reuses the original estimator, and records this limitation in every output row and its receipt. It is not an exact historical-seed reconstruction. The two execution batches and the incomplete STARLA group remain separate.
 
-The compact CSVs retain the observations, means, counts and denominators. The earlier fixed-procedure audit checked 159 interval pairs: 184 of 318 displayed bounds matched and 134 differed. Those checks are preserved in `validation/additional_intervals_20261225/`. They are not a search over alternative random seeds, row orders or estimators. R102's seventeen differing interval cells are a separate check. For R112, the source helper derives its random state from a version and caller label; the final matched-rate caller is still missing, so a new label or replacement seed is not introduced.
-
-N08 reports process completion separately from full scientific reproduction. A route can finish its supported calculations while final supplementary interval differences remain. Figure 7 uses matched counts and means; generating it does not establish reproduction of all supplementary matched-rate intervals.
-
-`final_table_sources.csv` retains the dated final-PDF audit columns and adds current protocol-update columns. Historical receipt counts describe their original scope. The current calculation receipt is `validation/reporting_update_20261226.json`; the affected table families and reporting sources are listed in `remaining_final_reporting.csv`. Additional final calling code may help reconcile the differing values. No new experiment or large episode upload is required for this analysis item.
+`final_table_sources.csv` preserves the dated final-PDF audit fields and records current calculation/alignment fields separately. `validation/bootstrap_variation_20261227/` contains the current diagnostic evidence. `remaining_final_reporting.csv` records the disposition of the formerly unresolved interval scopes; the exact historical callers remain optional provenance for stricter historical reconstruction. No new RL experiment or large episode upload is required for the current saved-data calculations.
 
 ## Evidence and eligibility
 

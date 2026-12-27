@@ -1,0 +1,11 @@
+{
+  "method": "Independent tenfold exact discrete convolution of empirical per-run distribution; no multinomial composition enumeration or Monte Carlo draws.",
+  "groups": 42,
+  "envelope_limits_matched": 336,
+  "total_mass_each": 10000000000,
+  "all_matches": true,
+  "pointwise_exceptions_preserved": 2,
+  "independent_reviewer": "root",
+  "interpretation": "Conditional finite bootstrap variation compatible, not exact historical RNG/caller recovery.",
+  "source_sha256": "6f3e3fa576607c54ad23a710fa723ecbf42bfdc85b335fe69184a58b5ce31056"
+}
