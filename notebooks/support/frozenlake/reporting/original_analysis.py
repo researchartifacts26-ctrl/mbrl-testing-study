@@ -866,10 +866,9 @@ def analyze(extraction_root, output_root, *, style_path=None, bootstrap_draws=10
     gaps.extend([
         {"metric": "APFD_APFDc_distinct_fault_count", "availability": "undefined", "reason": "no validated distinct-fault denominator and detection matrix; the four injections are not automatically four externally observable positives"},
         {"metric": "cross_framework_Friedman_or_paired_run_test", "availability": "not_applicable", "reason": "frozen v2 plan specifies independent framework-specific tester runs; equal repetition IDs do not establish matching"},
-        {"metric": "cross_configuration_RQ3", "availability": "deferred", "reason": "this package contributes FrozenLake only; combine seven verified agent-task contributions later"},
+        {"metric": "cross_configuration_RQ3", "availability": "deferred", "reason": "This module analyses FrozenLake; cross-configuration aggregation is separate."},
         {"metric": "cross_configuration_causal_algorithm_comparison", "availability": "not_supported", "reason": "algorithm and task differences are confounded"},
-        {"metric": "reviewer_comments_and_manuscript_alignment", "availability": "not_checked_here", "reason": "analysis code does not infer contents of unprovided manuscript/reviewer files"},
-        {"metric": "new_training_or_repair", "availability": "not_requested_not_run", "reason": "existing-evidence analysis only; no GMBT repair, MDPMorph additions, policy training, or model-free baseline"},
+        {"metric": "new_training_or_repair", "availability": "not_requested_not_run", "reason": "Analysis uses saved evidence. It includes no separate GMBT variant, additional MDPMorph relations, policy training or model-free baseline."},
     ])
     for name in ("native_records", "costs", "faults", "validation_records", "populations"):
         if not (source / "normalized" / (name + ".jsonl.gz")).is_file():

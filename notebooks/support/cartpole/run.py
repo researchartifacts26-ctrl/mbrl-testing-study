@@ -1,4 +1,4 @@
-"""Paths and commands for the unchanged CartPole implementation."""
+"""Paths and commands for the CartPole implementation."""
 from pathlib import Path
 import argparse
 import dataclasses

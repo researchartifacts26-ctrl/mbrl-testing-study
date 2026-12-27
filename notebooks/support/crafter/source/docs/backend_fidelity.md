@@ -9,22 +9,17 @@ across episodes, always sets `is_first=False`, and does not feed back a modified
 executed action. Its results cannot establish that a real checkpoint was tested
 without separate historical execution evidence.
 
-A previous loader record identified author commit
-`cdf570902b1eaba193cc8ef69426cd4edde1b0bc` (11 April 2025). This release supplies a
-source hash lock for that exact implementation and its JAX 0.4.33 runtime.
-Checkpoint compatibility is verified against actual tensors and computation; the
-hash lock does not itself prove that the historical training used this commit.
+The loader record identifies author commit
+`cdf570902b1eaba193cc8ef69426cd4edde1b0bc` (11 April 2025). The source hash lock covers
+that implementation and its JAX 0.4.33 runtime. Compatibility checks compare checkpoint
+tensors and computation; the source lock alone does not establish the training version.
 Primary source: <https://github.com/danijar/dreamerv3/tree/cdf570902b1eaba193cc8ef69426cd4edde1b0bc>.
-The author `embodied` API version is 2.0.0, which explains the notebook's ambiguous
-version label. Author requirements pin JAX and name minimum Ninjax/Elements
-versions; `config/backend_lock.json` pins the tested compatible versions exactly.
-The hash lock covers the relevant learner, optimizer, distribution, replay,
-selector, stream, environment-wrapper and configuration sources, as well as the
-acting model. CUDA plugin/PJRT versions are checked separately from CPU JAX. A
-missing unused dependency can be installed without restarting a compatible
-already-imported NumPy. A changed imported dependency requests one restart after
-installation; the setup receipt records the reason, and mixed loaded stacks
-cannot proceed to the experiment.
+The author `embodied` API version is 2.0.0. Author requirements pin JAX and give minimum
+Ninjax/Elements versions; `config/backend_lock.json` pins the compatible versions used
+here. The lock covers acting, learner, optimizer, distribution, replay, selector, stream,
+environment-wrapper and configuration sources. CUDA plugin/PJRT versions are checked
+separately from CPU JAX. Installing a dependency that is already imported with another
+version requires a runtime restart. The setup receipt records this condition.
 
 ## Checkpoint restoration and inference reuse
 
@@ -86,18 +81,13 @@ the instrumented clean policy with the unchanged source policy under identical
 carry and PRNG, checks image-dependent actor probabilities, verifies repeated
 carry reset, and reports the trained update counter and loaded tensor identity.
 
-For source bfloat16 computation, 1.0.2 compares detached host copies in a standard
-NumPy comparison dtype, preserving the source model's compute dtype and the
-original `rtol=1e-5`, `atol=1e-6`. This repairs NumPy's unsupported promotion of
-the extension dtype in `allclose`. Both the initial-observation and recurrent
-executed-action checks require the same pytree structure, leaf shapes and
-original dtypes; integer and boolean leaves use exact equality. Nonfinite leaves
-fail verification. These are verification-only operations: actual inference,
-recurrent state, parameters, sampling and checkpoint contents retain their
-original representation. The regression evidence includes the pinned author's
-model with actual bfloat16 recurrent leaves, in addition to the earlier float32
-development tests. These fixtures cannot establish the user's checkpoint or
-production results.
+For source bfloat16 computation, verification compares detached host copies in a
+standard NumPy comparison dtype with `rtol=1e-5` and `atol=1e-6`. Initial-observation
+and recurrent executed-action checks require matching pytree structure, leaf shapes
+and original dtypes. Integer and Boolean leaves use exact equality; nonfinite leaves
+fail. Inference, recurrent state, parameters, sampling and checkpoint contents keep
+their source representations. Development tests cover float32 fixtures and the pinned
+author model with bfloat16 recurrent leaves.
 
 `verify_restore()` also compares a noninitial recurrent step after replacing the previous action
 with the actual executed action. The current probe obtains 16 authentic images
@@ -248,19 +238,11 @@ counted separately rather than invented as complete learning epochs.
 
 ## Verification status
 
-Local backend tests use actual author code, actual Crafter, and explicitly marked
-small development tensors. They validate executable restoration, policy/carry
-semantics, component hooks, gradients, native full learner updates, and recovery.
-They do not establish that the user's external trained checkpoint was restored or
-that any production repetition ran. The notebook's real checkpoint preflight and
-first-repetition review are required before reporting study outcomes.
+Backend tests use the pinned author code, Crafter and small development tensors. They
+cover restoration, policy/carry semantics, component hooks, gradients, full learner
+updates and recovery. Experiment runs use their own checkpoint, controller and replay
+checks before producing study outcomes.
 
-`validation/run_backend_source_checks.py` provides a reproducible, optional CPU
-check using the real pinned source and a clearly marked small untrained fixture.
-Its fixture update counter is zero. `--native-resume` additionally executes real
-full learner updates and compares all model and optimizer tensors after a forced
-postcommit interruption with an uninterrupted matched control. The saved
-`validation/backend_native_resume.json` records a successful development check:
-four genuine optimizer updates, ten physical steps and identical final native
-tensors/counters. These checks are not rerun automatically in the user's Colab
-campaign and do not consume the user's saved agent or training budget.
+The included runtime tests are `tests/test_backend_contract.py`,
+`tests/test_native_runtime_integration.py` and `tests/test_native_v2.py`.
+They cover backend contracts and native orchestration with fixture inputs.

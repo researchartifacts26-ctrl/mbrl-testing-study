@@ -213,7 +213,7 @@ def build(data_dir, output_dir, reference_dir=None, support_dir=None):
             'boundary_arithmetic_checks': native_result['native_boundary_search_arithmetic_checks'],
             'full_native_training_reexecuted': False},
         'saved_projection_scope': 'All retained projected events are recalculated; the original omission markers remain. Full trajectories and omitted training assets are not reconstructed.',
-        'figure_scope': 'Current saved Pendulum v2 outputs; final manuscript selection is pending.'}
+        'figure_scope': 'Saved Pendulum v2 analysis tables and figures.'}
     if reference:
         phase = time.perf_counter()
         validation['comparison'] = compare(output, reference, mod['recompute_native_tables'])

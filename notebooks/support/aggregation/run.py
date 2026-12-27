@@ -120,9 +120,9 @@ def research_question_index(output, reproduction):
                 raise FileNotFoundError("Missing indexed analysis output: " + relative)
     (output / "rq_outputs.csv").write_bytes((HERE / "rq_outputs.csv").read_bytes())
     lines = ["# Research-question outputs", "",
-             "These routes calculate available results from the saved CSVs. Their receipts retain unavailable outcomes.", "",
-             "Scientific reproduction: " + reproduction["status"] + ".", "",
-             "A completed analysis process does not establish reproduction of every final publication interval. Figures 3–7 are generated from saved observations; supplementary interval qualifications are recorded in the calculation receipts.", ""]
+             "Tables and figures are calculated from the saved CSV measurements. Each linked file states its configuration and scope.", "",
+             "Calculation status: " + reproduction["status"] + ".", "",
+             "Figures 3–7 use saved observations. Calculation receipts state the sampling units, unavailable endpoints and limits of supplementary interval comparisons.", ""]
     for rq in dict.fromkeys(row["rq"] for row in rows):
         selected = [row for row in rows if row["rq"] == rq]
         lines.extend([f"## {rq}: {selected[0]['question']}", "",

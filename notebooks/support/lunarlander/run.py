@@ -1,4 +1,4 @@
-"""Public commands for the unchanged LunarLander source."""
+"""Public commands for the LunarLander implementation."""
 from pathlib import Path
 import argparse
 import copy

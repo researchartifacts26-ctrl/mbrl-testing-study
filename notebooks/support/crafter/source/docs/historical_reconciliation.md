@@ -1,8 +1,8 @@
-# Historical/new-result reconciliation
+# Crafter controller and oracle profiles
 
-The supplied `N06_Dreamerv3_Crafter.ipynb` is historical evidence, not a certified trained-controller loader. It sets `USE_REAL_DREAMER=False`; its observation-agnostic stochastic policy cannot establish tested Dreamer behaviour. The disabled real branch did not verify learned tensors and carried recurrent state with incorrect constant episode flags. Its version comment did not pin the cloned source.
+The historical `N06_Dreamerv3_Crafter.ipynb` uses a fallback controller. It sets `USE_REAL_DREAMER=False`; its observation-agnostic stochastic policy cannot establish tested Dreamer behaviour. The disabled real branch did not verify learned tensors and carried recurrent state with incorrect constant episode flags. Its version comment did not pin the cloned source.
 
-| Historical issue | Corrected implementation | Consequence |
+| Historical profile | Source implementation | Interpretation |
 |---|---|---|
 | Stochastic fallback used by default | Real source checkpoint and author-policy/tensor gate | Do not pool old fallback outcomes with new Dreamer outcomes |
 | Global carry/constant flags | Episode-private recurrent state, proper first/terminal flags, executed-action feedback | New controller identity |
@@ -19,5 +19,5 @@ The supplied `N06_Dreamerv3_Crafter.ipynb` is historical evidence, not a certifi
 
 The historical checkpoint is preserved as a source artifact. Demonstrating load compatibility does not recover its missing historical source/training provenance. A source/config correction, genuinely restored checkpoint, new continuation-window condition and revised oracle receive separate identities and interpretation.
 
-This implementation supports responses to the reviewer concerns with auditable evidence. It does not establish that all original claims have already been corrected in the manuscript, supply missing experiments for other six subjects, or guarantee reviewer acceptance.
+The H540 profile described in this table is separate from the H250 profile specified in `crafter_revision.config.overnight_settings`. Controller, horizon and oracle identities determine which records can be compared.
 

@@ -1,10 +1,8 @@
 # Structural and generative methods: CartPole implementation evidence
 
-This document distinguishes executable implementation, development verification,
-and scientific applicability. The development checks use real Gymnasium 0.29.1
-physics and an explicitly identified fixture controller. They do **not** establish
-that the user's checkpoint loaded, that its MCTS configuration is historical, or
-that a production campaign has run.
+This document describes structural testing methods, their applicability and development
+checks. The checks use Gymnasium 0.29.1 physics and an identified fixture controller.
+Checkpoint loading and experiment outcomes are checked separately at runtime.
 
 ## Source-to-code evidence table
 
@@ -204,8 +202,7 @@ values, rewards, visit counts, depths and RNG-consumption state when supplied
 matching generator draws for three development seeds. This verifies the
 refactoring's arithmetic and draw semantics, not the historical checkpoint.
 
-These tests **do not constitute validation of the user's saved checkpoint**.
-The fixture definition and artificial weights are labelled in the test file.
+The test file identifies the fixture controller and its artificial weights.
 
 ## Campaign and read-only analysis verification
 

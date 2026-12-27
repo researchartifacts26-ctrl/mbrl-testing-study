@@ -94,11 +94,6 @@
       "sha256": "13a66ad60167952b1d892468b6a10be44a4f3ea9c685060eea9f2b894c7460b3"
     },
     {
-      "path": "protocol/reviewer_comment_map.json",
-      "bytes": 49073,
-      "sha256": "1387b9c1b0816433c3a4fb6814bf1536f2b217f703eacc83dce906ef82475ee4"
-    },
-    {
       "path": "protocol/semantics.json",
       "bytes": 21591,
       "sha256": "5a76a56b9c392ced8f3ece72d68a832abfc16623d5cbd0404fe68f13e8df50ef"

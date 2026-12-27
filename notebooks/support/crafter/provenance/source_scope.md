@@ -1,13 +1,13 @@
-# Source profile
+# Crafter source profile
 
-The saved H250 study manifest and `crafter_revision.config.overnight_settings` define this experiment. The public launcher compares their complete scientific configurations before execution.
+The experiment uses the H250 configuration in `crafter_revision.config.overnight_settings` and the saved study manifest. The launcher compares their complete scientific settings before execution. The source package also contains a separate H540 profile; N06 and its saved results use H250.
 
-The unchanged release also contains legacy H540 defaults, compatibility tests and generic documentation, including `source/docs/experimental_protocol.md`. Those files remain only because the original release integrity gate hashes the complete package. They do not override the H250 manifest or the public notebook settings. No H540 results are imported.
+`runtime/continuation_launcher.py` refreshes per-run reports after 100 records or 600 seconds. It refreshes the combined report after 900 seconds at a between-job opportunity. Execution commits and final reporting use the source package's execution functions.
 
-The later continuation notebook retained the same 74-file release and scientific configuration. Its operational changes refresh per-run derived reports after 100 records or 600 seconds, and the combined report after 900 seconds at a between-job opportunity. Durable execution commits and final reporting remain unchanged. The exact observational launcher is retained under `runtime/continuation_launcher.py`.
+The R2.1 setup amendment applies to saved-evidence reporting. The H250 experiment requires its specified Dreamer/JAX runtime. Native learning is disabled; missing native prerequisites have explicit statuses.
 
-The R2.1 setup amendment applies to saved-evidence reporting. It does not authorize upgrading the executed Dreamer/JAX runtime or modifying the frozen scientific source. Native learning remains disabled in this H250 execution profile; missing native prerequisites remain explicit.
+The Dreamer model identity includes the source-root path `/content/dreamerv3-pinned`. Use that path for the specified subject identity. Moving the source tree changes the identity even when the files are identical.
 
-The original Dreamer model identity hashes the pinned source-root path before the public study descriptor removes that field. Exact identity therefore requires `/content/dreamerv3-pinned`, as in the executed configuration. The public notebook preserves this path and the original identity function; a relocated source tree would identify a different subject.
+The default acting-cache route checks the cache metadata and binds file paths on a copy. It uses `DreamerSubject.load`, `Campaign.preflight` through `Campaign.execute`, and the execution loop. Source, device-tensor, policy, carry-reset, observation, replay and study-identity checks apply. This route provides no native archive audit or native learning. The archive route is selectable separately.
 
-The default public acting-cache route authenticates the original cache metadata and relocates only file paths on a copy. It calls unchanged `DreamerSubject.load`, `Campaign.preflight` through `Campaign.execute`, and the complete original execution loop. The source, device-tensor, policy, carry-reset, observation, replay and frozen-study gates still apply. No archive inventory is synthesized. Native archive audit remains unavailable in this route, and native learning remains disabled. The original archive route remains selectable. Historical setup/import timing is not reproduced by the new cache-binding adapter.
+Cache loading and archive setup have different timing scopes. The cache adapter does not measure the setup/import time recorded for the archive execution.

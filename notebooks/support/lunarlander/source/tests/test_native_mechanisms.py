@@ -1,4 +1,4 @@
-"""Development fixtures. These never certify the user's missing checkpoint."""
+"""Development tests of native mechanisms using fixture data."""
 import copy
 import json
 from pathlib import Path

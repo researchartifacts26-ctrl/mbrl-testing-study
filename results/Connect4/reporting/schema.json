@@ -342,8 +342,10 @@
       "path": "receipts/audit_return.csv",
       "kind": "dict",
       "rows": 1,
-      "sha256": "f22bb33c8cf2fe4b5495681cf3a626a2867844778eb784335a76ae2fe5da078d",
-      "canonical_sha256": "391aa73f9effd0c42dd14a058a0ebb68afebc73b408b1df7b858b74821a8ad3a"
+      "sha256": "e7165f412190bf46b7777bdf0272edcaa9e77b677745cf2f486b8ac6f857a218",
+      "canonical_sha256": "9dc562e608f4f9936133298a03af85e8a11c71324ebcf29965bb20e3e66ba7c2",
+      "recorded_canonical_sha256": "391aa73f9effd0c42dd14a058a0ebb68afebc73b408b1df7b858b74821a8ad3a",
+      "content_scope": "Execution and verification fields"
     },
     "receipts/checkpoint": {
       "path": "receipts/checkpoint.csv",

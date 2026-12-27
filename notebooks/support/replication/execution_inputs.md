@@ -1,32 +1,32 @@
 # Execution inputs
 
-The notebooks use the accompanying `support` directories, saved configurations and dependency files. Preserve these files when copying a notebook. The trained-agent files are retained in the shared `agents/` directory.
+The notebooks use the accompanying `support` directories, configurations and dependency files. Copy these directories with each notebook. Trained-agent files are in `agents/`.
 
-N08 reads saved CSV files and does not require the trained agents or old execution journals. N01–N07 have the following input scopes.
+N08 reads saved CSV files. It does not load trained agents or execution journals. N01–N07 use the following inputs.
 
-| Configuration | Inputs for the preserved execution route | Historical continuation scope |
+| Configuration | Experiment inputs | Additional replay inputs |
 | --- | --- | --- |
-| Taxi | Existing `agents/dynaq/taxi/dynaq_q.npy`; the notebook trains its own matched subjects | Old episode and cost indexes support additional original-record audits. They are not prerequisites for fresh training. |
-| FrozenLake | The source archive includes the revised 8×8 learner states, condition states and auxiliary history. Existing 4×4 agent files are checked for provenance only. | The default single-worker execution does not require the optional acceleration profile. Acceleration retains its original evidence gate. |
-| Connect4 | The recorded 64-channel checkpoint, five STARLA calibration corpora and native reference preparation are included in `replication_inputs/Connect4`. N03 verifies their original hashes and binds recorded paths. | Final optimizer/replay checkpoint47 is not needed by the lean preparation verifier. Required midpoint checkpoint23 and native corpus episodes are included. |
-| CartPole | Existing `agents/muzero/cartpole/model.checkpoint.zip`; fresh native learning is enabled through the original source | Old native final weights and parallel-resume state are needed only to reuse or audit those historical execution states. Missing Indago history remains a declared procedure limit. |
-| LunarLander | Existing `agents/muzero/lunalander/model.checkpoint.zip`, vendored source and recorded runtime | Five pinned binaries and all eighteen original baseline files are bundled. The six external event stores support exact replay of the separate six-unit μPRL allowance; complete payload verification remains pending. These historical inputs are optional for the fresh main route and are not needed by N08. |
-| Crafter | Four original metadata/configuration files are included under `agents/dreamerv3/crafter`. Download the verified [acting.npz](https://drive.google.com/file/d/1AIi_5DL8i9Ul652xbJh9lY9hc0CK4EEB/view?usp=sharing) and place it beside the cache manifest and `source_config.yaml`, preserving the path in `notebooks/support/crafter/provenance/required_subject_assets.json`. | The exact 527,524,906-byte model payload is an external download. Its whole-file hash and all 69 saved tensor identities were verified. Original runtime and live preflight gates still apply. The complete fixed-subject input set needs about 528 MB; the full historical training archive is not required. |
-| Pendulum | Existing `agents/pets/pendulum/pets_pendulum_base/checkpoint/ensemble.pt`, `config.json` and `env_spec.json` support the original first/A/B/native routes | The selected original binaries, all 99 original imported manifests, native indexes, recovered MSU evidence and compact sealed receipts are bundled or referenced in `replication_inputs/Pendulum/files.csv`. The eleven committed journals remain external inputs with supplied links. The fresh base wrapper excludes RLMutation. |
+| Taxi | `agents/dynaq/taxi/dynaq_q.npy`; the notebook trains ten matched subjects. | Episode and cost indexes support audits of the recorded execution. They are not required for training. |
+| FrozenLake | The source archive contains the 8×8 learner states, condition states and auxiliary history. The 4×4 agent files identify a separate configuration. | Single-worker execution does not require an acceleration profile. Acceleration requires its speed profile and equality check. |
+| Connect4 | The 64-channel checkpoint, five STARLA calibration corpora and native reference inputs are in `replication_inputs/Connect4`. N03 verifies their hashes and binds the recorded paths. | Midpoint checkpoint23 and native corpus episodes are included. The preparation verifier does not require final optimizer/replay checkpoint47. |
+| CartPole | `agents/muzero/cartpole/model.checkpoint.zip`; the source supports native learning. | Resuming the recorded parallel execution requires its final weights, active state and journals. Indago requires matched training history. |
+| LunarLander | `agents/muzero/lunalander/model.checkpoint.zip`, source and declared runtime. | Five native binaries and eighteen baseline files are included. Exact replay of the separate six-unit μPRL allowance also requires six external event stores. Complete event-payload verification is unavailable. These replay inputs are optional for the main route. |
+| Crafter | Four metadata/configuration files are under `agents/dreamerv3/crafter`. Download [acting.npz](https://drive.google.com/file/d/1AIi_5DL8i9Ul652xbJh9lY9hc0CK4EEB/view?usp=sharing) and place it beside the cache manifest and `source_config.yaml`, using the path in `notebooks/support/crafter/provenance/required_subject_assets.json`. | The 527,524,906-byte payload has a verified whole-file hash and 69 verified saved tensor identities. Execution also requires the specified runtime and live preflight checks. The fixed-subject input set is about 528 MB; it does not require the full training archive. |
+| Pendulum | `agents/pets/pendulum/pets_pendulum_base/checkpoint/ensemble.pt`, `config.json` and `env_spec.json`. | Native binaries, 99 imported manifests, native indexes, MSU evidence and sealed receipts are listed in `replication_inputs/Pendulum/files.csv`. Eleven journal stores are external inputs. The base wrapper excludes RLMutation. |
 
-## Prepare the historical inputs
+## Verify and stage replay inputs
 
-The two native-input manifests preserve original paths and hashes. Use the standard-library helper to verify the delivered bytes:
+The input manifests list file paths, sizes and hashes. Verify the supplied bytes from the repository root:
 
 ```bash
 python notebooks/support/replication/prepare_native_inputs.py --configuration Pendulum
 python notebooks/support/replication/prepare_native_inputs.py --configuration LunarLander
 ```
 
-Each input folder's README explains preview and staging. The helper refuses conflicting existing files and does not execute experiments. Original absolute paths remain required by the historical continuation; staging under a different temporary root does not change those scientific guards.
+The [Pendulum input instructions](../../../replication_inputs/Pendulum/README.md) and [LunarLander input instructions](../../../replication_inputs/LunarLander/README.md) describe staging. The helper checks for conflicts before copying and does not execute experiments. Exact continuation requires the recorded absolute paths; staging under a temporary root does not change those requirements.
 
-Pendulum's original imported manifests are now available as raw bytes. The older serializer and its dated check remain provenance for the earlier metadata-only preparation, but are not needed for the current bundle. Large journals are supplied as external resources; they have not been fully byte-verified or replayed. Their recorded statuses remain unchanged.
+Pendulum includes all 99 imported manifests. The eleven journal stores are linked external inputs; their full contents have not been byte-verified or replayed. The evidence commit records `complete: false`.
 
-LunarLander's eighteen original six-unit pre-amendment snapshot files are included and match their pinned sizes and hashes. Their original commit references are verified; full verification of the 6,954 referenced event payloads remains pending. The six external event stores and their verification scope are listed in `replication_inputs/LunarLander/remaining_paths.csv`. Full payload verification is required only for exact historical replay.
+LunarLander includes eighteen baseline snapshot files for the six-unit allowance. Their sizes, hashes and commit references have been checked. The six event stores contain 6,954 referenced payloads whose complete contents have not been verified. Their paths and verification scope are in `replication_inputs/LunarLander/remaining_paths.csv`.
 
-The current availability receipt is `input_availability_20261226.json`. Historical dependency inventories and dated receipts retain their original scope; their older missing-file labels do not override this receipt.
+`input_availability_20261226.json` records the supplied inputs and external requirements. The dated source inventories describe the files available at the time of those inventories.

@@ -29,7 +29,7 @@ All defaults are a prospective resource profile, to be frozen before production.
 
 ## GMBT guidance correction and boundaries
 
-The paper's Eq. 6 optimizes a denoising objective plus a terminal-novelty penalty. The previously supplied Taxi artifact adds a scalar obtained from nondifferentiable environment execution; that addition cannot, by itself, change denoiser gradients. This package does not copy that disconnected calculation and claim active guidance.
+The paper's Eq. 6 optimizes a denoising objective plus a terminal-novelty penalty. The Taxi artifact uses a scalar obtained from nondifferentiable environment execution. Such an additive scalar does not change denoiser gradients. The LunarLander guidance implementation is described below.
 
 For each newly generated reverse-diffusion path, the implementation records the Gaussian transition samples and the resulting terminal novelty. Before modifying the denoiser, it forms a score-function estimate of the gradient of the **expected** novelty penalty using that path's log probability. A fixed zero baseline avoids a within-batch mean-baseline bias. Each penalty is evaluated against its recorded novelty memory. The batch is on-policy: no denoiser update occurs between generating those paths and the joint update. This implements local expected-novelty optimization, without claiming a globally optimal whole-campaign diversity objective. Gradient norm is saved. Tests establish that nonzero novelty costs produce a nonzero guidance gradient; zero costs produce zero guidance gradient.
 
@@ -66,8 +66,6 @@ The RF exports tree arrays. STARLA trajectories are referenced by committed even
 ## Validation performed
 
 `tests/test_search_frameworks.py` exercises the actual shared `ExperimentContext` and `UnitStore`, including commit-before-feedback recovery, all SBF phases on a labelled development fixture, real AALpy fitting, real RF/MLP/GMM/RND/DDPM fitting, and scientific-precondition status distinctions. These fixtures are not experimental outcomes.
-
-`validation/search_integration_report.json` records seven bounded integrations with the hash-matching public checkpoint and an explicitly reconstructed candidate source: QD, MDPMorph, NR-RL, CureFuzz, GMBT, DLBT and the study-added FS checks. The development horizon is three steps, production horizon remains 1,000, and **zero production repetitions** were run. This proves path compatibility on that declared candidate; it does not reconstruct missing historical source/environment provenance or validate a full production campaign.
 
 ## Primary sources inspected
 

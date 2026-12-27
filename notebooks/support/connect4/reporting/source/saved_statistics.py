@@ -194,7 +194,7 @@ def _assemble_runs(old_rows, starla_rows, starla_hardware):
         unique = _integer(row.get("unique_start_cases"), "STARLA distinct start cases")
         unique_fail = _integer(row.get("unique_failing_start_cases"), "STARLA distinct failing start cases")
         for key in ("elapsed_TTF_seconds", "wall_seconds"):
-            _require(_missing(row.get(key)), "Corrected STARLA elapsed time must not be inferred from this handoff")
+            _require(_missing(row.get(key)), "STARLA elapsed time is unavailable in these input records")
         selected.append({"job_id": row.get("job_id"), "framework": "STARLA",
             "condition": row["condition"], "tester_rep": rep, "source_cohort": CORRECTED,
             "source_record": row.get("source_member", "starla_cohort_summary.json/jobs"),

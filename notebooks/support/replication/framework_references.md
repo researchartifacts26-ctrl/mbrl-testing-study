@@ -1,8 +1,8 @@
 # Framework references
 
-These are the original studies and inspected implementation references used in the seven configuration reviews. A reference identifies a method; it does not classify the whole executable study variant as an unchanged reproduction. Configuration-specific mechanisms, adaptations, restrictions, unsupported operations and native units are in [fidelity_index.md](fidelity_index.md).
+This table lists the studies and implementation references for the seven configurations. [fidelity_index.md](fidelity_index.md) describes each configuration's mechanisms, adaptations, restrictions, unsupported operations and native units.
 
-The full recorded or inspected pins are in [framework_references.csv](framework_references.csv). Pins were checked as source identities, not imposed retroactively on configurations that did not record them. No historical pin is invented for a paper-based implementation.
+Full source commits are in [framework_references.csv](framework_references.csv). The table distinguishes recorded commits, inspected author code and implementations based on papers. An inspected reference does not establish which commit an experiment used.
 
 | Framework | Original study | Implementation reference |
 |---|---|---|
@@ -25,16 +25,27 @@ The full recorded or inspected pins are in [framework_references.csv](framework_
 | MDPMorph | [MDPMorph: An MDP-Based Metamorphic Testing Framework for Deep Reinforcement Learning Agents](https://valerio-terragni.github.io/assets/pdf/li-issre-2025.pdf) | Paper-based reference; no recorded author pin; [additional inspected author source](https://github.com/tissten/MDPMorph/tree/350cc853fc2fcca393a2b114dd6b6be57966e89e) |
 | μPRL | [μPRL: A Mutation Testing Pipeline for Deep Reinforcement Learning based on Real Faults](https://arxiv.org/abs/2408.15150) | [testingautomated-usi/muPRL](https://github.com/testingautomated-usi/muPRL/tree/3fcf3c5c22b4e6b1cea0a51cf28352cf743ad93d) |
 
+## Environment documentation
+
+The environment class descriptions in OpenAI Gym 0.26.2 cover the tasks, actions, observations and rewards.
+
+| Environment | Official source documentation |
+|---|---|
+| Taxi | [Gym 0.26.2: Taxi](https://github.com/openai/gym/blob/0.26.2/gym/envs/toy_text/taxi.py#L25) |
+| FrozenLake | [Gym 0.26.2: FrozenLake](https://github.com/openai/gym/blob/0.26.2/gym/envs/toy_text/frozen_lake.py#L76) |
+| CartPole | [Gym 0.26.2: CartPole](https://github.com/openai/gym/blob/0.26.2/gym/envs/classic_control/cartpole.py#L18) |
+| LunarLander | [Gym 0.26.2: LunarLander](https://github.com/openai/gym/blob/0.26.2/gym/envs/box2d/lunar_lander.py#L76) |
+
 ## Source distinctions
 
-- MDPFuzz has separate original-author and independent-replication artifacts. Taxi references the latter; later configurations record their own source choices. The replicability study is [Policy Testing with MDPFuzz](https://doi.org/10.1145/3650212.3680382).
-- GMBT's inspected released-artifact gradient behavior and the explicitly revised connected-guidance variants are different implementations. The package preserves their distinct descriptions.
-- RLMutation and μPRL require configuration-specific statistical and population accounting. Original-source diagnostic columns do not establish that the entire author pipeline was executed unchanged.
-- The MDPMorph research paper, tool paper and selected relation subsets are distinguished. The source pin shown here is an additionally inspected author reference; it is not an invented Taxi historical pin.
-- FS's inspected Scala source is an additional reference. The archived Python property procedures and study-added learned-model checks retain their own scope. The inspected repository is not asserted to be the exact archived 2023 artifact.
-- The F-Oracle preprint and author artifact are identified without asserting an unverified publication venue. No pinned SBF author repository was established in the reviewed contracts.
+- MDPFuzz has separate author and independent-replication artifacts. Taxi references the latter; the other configurations specify their own sources. The replicability study is [Policy Testing with MDPFuzz](https://doi.org/10.1145/3650212.3680382).
+- GMBT's released-artifact gradient behavior and connected-guidance variants are different implementations. Their scope tables describe these distinctions.
+- RLMutation and μPRL use configuration-specific statistical units and populations. Their scope tables specify the implemented pipeline stages; source diagnostic columns alone do not establish complete pipeline execution.
+- MDPMorph has separate research-paper, tool-paper and relation-subset references. The listed commit identifies the inspected author source. Taxi has no recorded source commit for this method.
+- FS's Scala source is an inspected reference. The Python property procedures and learned-model checks have their own scope. The records do not establish that this repository is the exact 2023 artifact.
+- F-Oracle is linked through its preprint and author artifact. SBF has no recorded author-repository commit in the source contracts.
 - [AALpy](https://github.com/DES-Lab/AALpy/tree/da5612c31c0c40a62eb371e0997e3b26f71bdbe0) is a separately identified dependency for applicable automata-learning procedures, not a nineteenth testing framework.
 
 ## Verification boundary
 
-The source reviews authenticated recorded repository identities and selected defining source files, then compared material procedure distinctions with the supplied papers and actual execution records. They did not establish exhaustive algorithmic or numerical equivalence for every original framework. Missing results, ineligible native inference and unsupported procedures remain distinct statuses. Linking an external repository does not incorporate its license into the study or grant a new license for this package. The external audit downloads are not included here.
+The source checks cover recorded repository identities, selected implementation files and procedure distinctions documented in the papers and execution records. They do not establish complete algorithmic or numerical equivalence for every framework. Missing results, ineligible native inference and unsupported procedures have separate labels. External repositories have their own licenses. Reference-source downloads used for inspection are not included in this directory.

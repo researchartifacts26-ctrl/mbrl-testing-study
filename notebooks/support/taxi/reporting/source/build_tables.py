@@ -1,7 +1,7 @@
-"""Publication tables from recorded Taxi evidence; no new hypothesis tests.
+"""Publication tables from recorded Taxi evidence.
 
-PDF and LaTeX use the same table objects. Numbers are selected or explicitly
-summarized by code, never typed from an assistant's narrative.
+PDF and LaTeX tables use the same values calculated from the saved records.
+This module does not run hypothesis tests.
 """
 from __future__ import annotations
 
@@ -95,8 +95,8 @@ def build_tables(config_dir, output_dir):
 
     rows = [[r["agent"], r["task"], "Included here" if r["id"] == "dynaq_taxi" else "Not processed here",
              spec["environment"] if r["id"] == "dynaq_taxi" else "Verify from that campaign"] for r in registry["configurations"]]
-    table("T1", "Study configurations and evidence coverage", ["Agent", "Task", "This release", "Version evidence"], rows,
-          "Only Taxi is populated. Other entries define the planned structure, not verified results or execution status. Do not copy Taxi settings to them.",
+    table("T1", "Study configurations and evidence coverage", ["Agent", "Task", "Coverage", "Version evidence"], rows,
+          "This table reports Taxi. Other configurations are listed as analysis categories without results or execution status.",
           ["study_registry.json", "inputs/revised/provenance/campaign_manifest.json"], "main", [1.0,1.1,1.1,1.8])
 
     design = [["Subject", "Dyna-Q on " + spec["environment"]], ["Environment version", "Gymnasium " + spec["gymnasium"]],
@@ -113,7 +113,7 @@ def build_tables(config_dir, output_dir):
       ["Execution order", "Baseline first; shuffled framework-condition units within each training block"],
       ["Recorded complete units", num(int(runs.complete.sum())) + "; each unit is a framework-condition-repetition record"]]
     table("T2", "Taxi design and settings", ["Item", "Recorded setting"], design,
-          "Settings come from the revised campaign manifest, not the submitted manuscript. A top-level budget is not proof of equal physical work across all 18 native workflows.",
+          "Settings come from the campaign manifest. Physical work depends on each native workflow and its auxiliary costs.",
           ["inputs/revised/provenance/campaign_manifest.json", "run_metrics"], "main", [1.3,3.7])
 
     rows=[]
@@ -241,9 +241,9 @@ def build_tables(config_dir, output_dir):
           ["Maximum parameter difference",str(diagnostic["archived_max_parameter_difference"])],
           ["Updates per synthetic fit",str(diagnostic["synthetic_optimizer_updates_per_fit"])],
           ["Policy executions in diagnostic",str(diagnostic["policy_executions"])],
-          ["Reporting decision","Retain revised artifact-derived results; do not claim an effectively novelty-guided paper method"]]
+          ["Reporting decision","The evaluated artifact variant had identical parameters when novelty changed in the saved diagnostic"]]
     table("S10", "GMBT artifact limitation", ["Item","Evidence or decision"],rows,
-          "This is a saved bounded software diagnostic, not a new detection experiment. The user-supplied upstream code has the same detached scalar pattern, but pinned upstream byte identity was not reverified. No guidance correction or replacement campaign is included.",
+          "The saved software diagnostic tests the evaluated artifact variant. The supplied upstream code has the same detached scalar pattern; its pinned byte identity was not reverified. The diagnostic does not measure fault detection.",
           ["inputs/validation/gmbt", "protocol/gmbt_retention_decision.json"], widths=[1.6,4.2])
 
     stats=load_json(stage_file(config_dir,"statistics","statistics_audit_summary.json"))

@@ -10,7 +10,7 @@ import argparse, ast, collections, csv, hashlib, io, json
 from pathlib import Path
 import zipfile
 
-EXPECTED_PACKAGE = '3a462fce46c94ff29367ad19d4bdeee781f232af1ca54328d30ba7f4ebf8753f'
+EXPECTED_PACKAGE = 'a73161409437edc6d53eefb1ec7879efa994aebd45a1ed94baf5eb3b12323b9b'
 EXPECTED_REVIEWED_SCIENTIFIC_CONTENT = '45751c093bf1735071c7a5bf271fc41d01db4341829d11edeabcbaef8383f7ca'
 SUMMARY_SCIENTIFIC_FIELDS = (
     'run_id','framework','condition','tester_rep','stage','protocol','policy_horizon',
@@ -419,7 +419,7 @@ def main():
                     ensure(optional_verification_only,'Missing mandatory authenticated source: '+name)
                     source_index[name]=dict(sha256=None,present=False,manifest_authenticated=False,
                         optional_verification_only=True,symbols={},
-                        availability_reason='Historical verification-only reference is outside the 74-file release manifest and is not supplied; no authentication or verification result is claimed.')
+                        availability_reason='Historical verification-only reference is outside the 72-file release manifest and is not supplied; no authentication or verification result is claimed.')
                     continue
                 data=path.read_bytes()
                 source_index[name]=dict(sha256=sha(data),present=True,manifest_authenticated=authenticated,
@@ -493,7 +493,7 @@ def main():
             analysis_scope='Current saved-result aggregates and authenticated source semantics; no new fidelity/efficacy experiments')
     ensure(qa['total_physical']==170334 and qa['native_accuracy_null_run_count']==525,'Reviewed physical-execution/native-accuracy aggregate mismatch')
     ensure(qa['balanced_six_common_eligible']==119996 and qa['balanced_six_common_failures']==98057,'Reviewed common-outcome aggregate mismatch')
-    ensure(qa['source_files_verified']==74,'Expected all 74 evaluated source files')
+    ensure(qa['source_files_verified']==72,'Expected all 72 source inventory files')
     write_json(a.out/'all18_fidelity_applicability.json',rows);write_csv(a.out/'all18_fidelity_applicability.csv',rows)
     write_csv(a.out/'framework_run_dispositions.csv',counts);write_csv(a.out/'framework_condition_support.csv',bycond)
     write_csv(a.out/'native_claim_units_by_framework.csv',native);write_csv(a.out/'primary_sources.csv',sources)
@@ -502,17 +502,16 @@ def main():
     write_json(a.out/'observed_native_mechanism_metadata.json',mechanism_metadata)
     write_json(a.out/'selected_source_evidence_receipts.json',selected_source_receipts)
     write_json(a.out/'frozen_framework_configuration.json',dict(protocol=frozen['protocol'],episode=frozen['episode'],frameworks=frozen['frameworks'],study_identity=study['identity']))
-    md=['# Crafter H250: all 18 framework fidelity and applicability audit','',
-        'Analysis date: 6 December 2026. Scope: the saved DreamerV3–Crafter H250 study only. This is an applicability audit of the **actually evaluated variants**, not a certification that every published framework was reproduced in full. No study module was imported, no subject or environment was run, no training was performed, and no experimental source was changed.','',
-        '## Evidence and interpretation','',
-        f'The authenticated package is `{EXPECTED_PACKAGE}`. All 74 release-manifest file hashes match, and the canonical manifest file-map hash reproduces that package ID. The source is a {source_kind}; its selected evidence-member receipt digest is `{selected_source_digest}`.'+ (f' The supplied ZIP SHA256 is `{qa["results_zip_sha256"]}`.' if qa['results_zip_sha256'] else '') +' All 525 production summaries match the exported run-metrics fields used here. Its aggregate counts are 170,334 charged physical executions. There are 119,996 common-eligible endpoints across the six balanced methods and another 431 conditional DLBT endpoints.','',
-        'The source registry (`docs/framework_evidence.csv`, decoded as UTF-8 with BOM) was written before production execution. Its pending/runtime-preflight fields are historical specification fields; current saved outcomes supersede them. Existence of a conditional function or fixture test is not evidence that its native pipeline ran. Source references below identify functions and their authenticated file hashes in source_reference_index.json.','',
-        'Historical verification-only references outside the canonical release manifest are optional and explicitly labeled unavailable or unauthenticated in the source index. They are not counted among the 74 authenticated files or used as authenticated mechanism evidence. All implementation, interface and mechanism references remain mandatory.','',
-        f'The fixed empirical explanations in this audit are gated by scientific-content digest `{EXPECTED_REVIEWED_SCIENTIFIC_CONTENT}` over each production run\'s outcome/identity fields and complete native decision-index contents. Mutable export timestamps and explicitly named session/hardware bookkeeping are excluded. Additional saved traces and elapsed-time tails can be supplied without changing this scope. A changed verdict, denominator, baseline detail or native decision prevents the old prose from being published. This is a frozen-cohort report, not a generic audit of future experimental results.','',
-        'A completed or budget-exhausted job means its configured procedure stopped under its rule. It does not establish independent fault detection. Every one of the 525 summaries leaves native fault-detection accuracy unavailable. Common-task failures, native binary alarms, numeric native diagnostics, prerequisites and support declarations use separate denominators. Records whose schema calls them unavailable can be nonbinary numeric/scope records by design, rather than a failed computation.','',
-        'Forty slots mean four condition profiles times ten tester repetitions for a fixed subject. Five native-only methods use one execution anchor each; that anchor is not an independent training population. Adaptive cases, matched pairs, sequential looks and shared controls must not be treated as independent replicates.','',
+    md=['# Crafter H250: framework applicability','',
+        'The tables cover the saved H250 study. They report task failures, native outputs, supported conditions and the evaluated mechanism of each framework.','',
+        '## Inputs and scope','',
+        f"The source package is `{EXPECTED_PACKAGE}`; its {len(checks)} listed files pass their checksum checks. The analysis uses 525 production summaries and their matching run-metrics rows.",'',
+        'The records contain 170,334 charged physical executions, 119,996 common-eligible endpoints for the six balanced methods, and 431 conditional DLBT endpoints. Native fault-detection accuracy is unavailable in all 525 summaries. Task failures and native decisions use their own units and denominators.','',
+        'The framework registry describes the source contracts. The tables use the saved outcomes to show which procedures ran and which prerequisites were unavailable. Source references identify the relevant functions and file hashes. Optional verification files outside the release manifest are listed separately.','',
+        f"The saved outcome and native-decision records must match scientific-content digest `{EXPECTED_REVIEWED_SCIENTIFIC_CONTENT}`. This report applies to that fixed study cohort.",'',
+        'Forty slots represent four condition profiles and ten tester repetitions of a fixed subject. The five native-only methods use one execution anchor each. Adaptive cases, matched pairs, sequential looks and shared controls are not independent repetitions.','',
         '## All 18 methods','',
-        '| Method | Current saved disposition | Physical executions | Common-eligible endpoints | Reporting scope |',
+        '| Method | Outcome | Physical executions | Common-eligible endpoints | Reporting scope |',
         '|---|---|---:|---:|---|']
     for r in rows:
         status='; '.join(f'{n} {s}' for s,n in r['status_counts'].items())

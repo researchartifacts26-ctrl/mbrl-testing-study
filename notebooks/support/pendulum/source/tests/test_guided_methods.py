@@ -1,9 +1,7 @@
-"""Bounded algorithm fixtures; NOT a validation of the user's ensemble checkpoint.
+"""Development tests of guided methods using a small analytic Pendulum fixture.
 
-Tests exercise feedback, native fits, action channel semantics, monitor logic,
-physical trace replay and interrupted/resumed method boundaries. A small analytic
-Pendulum fixture avoids launching scientific production or subject learning.
-"""
+Tests cover feedback, native fits, action channels, monitor logic, physical trace
+replay and interruption recovery."""
 import contextlib
 import copy
 import json

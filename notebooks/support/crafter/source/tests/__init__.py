@@ -1,1 +1,1 @@
-"""Development tests; these do not run the user's production campaign."""
+"""Development tests using fixture data."""

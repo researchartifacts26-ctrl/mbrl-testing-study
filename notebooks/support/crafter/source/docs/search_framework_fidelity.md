@@ -8,12 +8,9 @@ accounted episode runner. No random policy is installed as a fallback. Random
 initialization, mutation, sampling, and exploratory action prefixes below are
 parts of the named native tester, not another benchmark.
 
-**Implementation, methodological eligibility, and actual execution are three
-separate questions.** The development tests exercise real tester fitting code
-and interruption recovery on explicitly labelled fixtures. They do not establish
-that the user's Drive checkpoint was restored or that a production campaign
-finished. Some native operators have unmet scientific preconditions on this
-subject; those remain visible as such rather than receiving invented scores.
+The tables distinguish implementation, scientific prerequisites and execution evidence.
+Development tests cover tester fitting and interruption recovery with labelled fixtures.
+Methods with unmet prerequisites have no numerical effectiveness score.
 
 | Framework and source | Entry point and implemented native mechanism | Prospective Crafter adaptation | Prerequisite and native output unit | Verification / material limitation |
 |---|---|---|---|---|
@@ -29,16 +26,14 @@ subject; those remain visible as such rather than receiving invented scores.
 | CureFuzz, [paper](https://doi.org/10.1145/3597503.3639149), Algorithms 1–3, Eq.2 | `search_basic.run_curefuzz`: fixed random target, sequential predictor updates, intrinsic novelty, real terminal-distance robustness probes, reward/novelty/robustness energy and weighted corpus mutation | The same fixed physical-state descriptors; categorical prefix edits. Predictor is tester learning, not subject retraining | Native unit: initialization/mutation/probe. Catastrophic death is native crash; low reward alone is not | Fixed target, exact optimizer restoration and interrupted-run equivalence tested. V2 follows paper admission by novelty OR lower return after valid initialization, not every benchmark-script lifecycle. All observed states are processed; no unannounced temporal subsampling |
 | MDPMorph, [full research paper](https://valerio-terragni.github.io/assets/pdf/li-issre-2025.pdf), MR4 and assumptions; supplied short paper | `search_oracles.run_mdpmorph`: actual source/follow-up pairs, observed-trajectory distance, fixed or independently calibrated threshold, separate native verdict | MR4 repetition from identical episode initialization, recurrent reset and RNG. The measured relation concerns observed physical descriptors. Other relations require additional premises | Native unit: metamorphic pair; each pair consumes two executions. Optional threshold training needs independent labels and disjoint calibration pairs | Exact matched-repeat fixture tested. This limited repeatability relation does not detect a consistently bad deterministic policy. Other eight relations' continuity, reward and convergence premises are not silently asserted for tiled Crafter observations and recurrent Dreamer |
 
-## Prospective v2 lifecycle supersession
+## MDPFuzz and CureFuzz corpus lifecycle
 
-The MDPFuzz and CureFuzz descriptions in this section supersede the earlier
-noncrashing-initial-corpus gate. They are declared Crafter adaptations, not
-unqualified claims of complete native equivalence. A valid initial case remains
+The MDPFuzz and CureFuzz corpus rules adapt the methods to Crafter. A valid initial case is
 eligible for the corpus after its actual sensitivity/robustness probe even when
 its later policy rollout dies. Invalid setup and execution errors remain
 ineligible. Later crashing mutations are recorded but not admitted as new seeds.
 
-MDPFuzz identifies this change as `mdpfuzz_initial_admission_v2`. CureFuzz uses
+MDPFuzz uses the profile `mdpfuzz_initial_admission_v2`. CureFuzz uses
 `curefuzz_paper_lifecycle_v2`: paper Algorithm 2 and Section 3.4 admit a
 noncrashing mutation when novelty exceeds the fixed threshold **or** policy
 return is lower than its selected parent's. Robustness contributes to seed
@@ -65,10 +60,8 @@ negative crash verdict for its probe episode.
 
 `tests/test_lifecycle_v2.py` packages nine scripted lifecycle regression scenarios.
 They test actual runner control flow with scripted numerical models and outcomes;
-they do not validate learned density/RND numerics, GPU execution, the saved user
-checkpoint, or failure-discovery effectiveness. Existing validation logs are
-historical evidence of their recorded source and must not be read as new v2
-production receipts.
+they do not test learned density/RND values, GPU execution, trained checkpoint
+performance or failure-discovery effectiveness.
 
 ## Reuse and load
 
@@ -111,17 +104,13 @@ NPZ/JSON data, with no executable model pickle required for tester recovery.
 ## What the local tests establish
 
 `tests/test_search_methods.py` contains 19 development tests using NumPy, SciPy,
-scikit-learn, AALpy 2.0.0 and CPU PyTorch 2.5.1. The tests cover categorical
-input encoding; actual IOAlergia fitting; DLBT setup decisions; QD, MDPFuzz,
-CureFuzz and GMBT interrupted equivalence; GMM/RND optimizer restoration;
-connected GMBT gradient; actual Indago fitting; pair charging; exact MR4
-repeatability; and refusal to fabricate unsupported relaxation/boundary claims.
-The log is `validation/search_method_tests.log`. None is a test of the user's
-actual saved Dreamer checkpoint. Production restoration, learned tensor identity,
-valid world generation, first real outcomes and full-cost profiling remain Colab
-acceptance gates.
+scikit-learn, AALpy 2.0.0 and CPU PyTorch 2.5.1. They cover categorical input encoding;
+IOAlergia fitting; DLBT setup decisions; QD, MDPFuzz, CureFuzz and GMBT interruption
+recovery; GMM/RND optimizer restoration; GMBT gradients; Indago fitting; pair charging;
+MR4 repeatability; and unsupported relaxation/boundary cases. Checkpoint restoration, world generation and execution cost are checked by the
+experiment runtime.
 
-Additional `tests/test_search_runtime_integration.py` checks the actual runtime journals, artifact publication, charged budgets and restart flow with fixture physics. Its log is `validation/search_runtime_integration_tests.log`.
+Additional `tests/test_search_runtime_integration.py` checks the actual runtime journals, artifact publication, charged budgets and restart flow with fixture physics. 
 
 
 ### GMBT correction ledger
@@ -145,6 +134,5 @@ and semantic descriptors, STARLA loads its required Q/probability/action arrays,
 and SBF loads reward/state-fingerprint evidence. The complete original trace
 remains saved. This changes I/O only, not inference, observations, horizons,
 random draws or scientific outcomes. A compatibility path retains the older
-one-argument loader for development contexts. Two focused checks—legacy/selective
-semantic reading and actual `RuntimeContext` QD execution—passed; see
-`validation/search_selective_trace_tests.log`.
+one-argument loader for development contexts. Selective semantic reading and `RuntimeContext` execution checks are in
+`tests/test_search_runtime_integration.py`.

@@ -1,11 +1,9 @@
-"""Independent regression of intervention auditing and unchanged policy behavior.
+"""Regression tests for intervention auditing and policy behavior.
 
-All weights and checkpoints here are development fixtures. A deliberately
-shape-sensitive forward pass exposes the previous batch-one audit bug on CPU;
-it does not claim to reproduce the user's unavailable GPU residual magnitudes.
-Full-episode checks retain 200 simulator steps and compare against a separate
-transcription of the pre-fix numerical planner and scalar diagnostic probe.
-"""
+Weights and checkpoints are development fixtures. A shape-sensitive forward pass
+tests batch-one behavior on CPU. Full-episode checks use 200 simulator steps and
+compare with a separate implementation of the reference numerical planner and
+scalar diagnostic probe."""
 from __future__ import annotations
 
 import copy

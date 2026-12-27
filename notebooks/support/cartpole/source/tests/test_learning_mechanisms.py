@@ -1,4 +1,4 @@
-"""Development mechanism fixtures; never evidence about the user's checkpoint."""
+"""Development tests of learning mechanisms using fixture data."""
 from copy import deepcopy
 from dataclasses import replace
 from pathlib import Path

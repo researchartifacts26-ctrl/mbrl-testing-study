@@ -26,12 +26,14 @@ The original source treats original and mutant training-score groups as independ
 
 Normal-tail p-values stored as 0 are numerical underflow, not exact zero probabilities. Native power diagnostics are not a substitute for uncertainty in the common-FR comparison. No eligible nontrivial first-order set and no higher-order results remain completed algorithmic dispositions, not missing experiments.
 
-## Portable replay
+## Running the calculation
 
-Keep `refit_native_scores.py` next to `FROZEN_NATIVE_SCORE_VECTORS.json` and run:
+[N08_Aggregation.ipynb](../../../../N08_Aggregation.ipynb) runs the Pendulum reporting adapter. From the repository root, the adapter can also be run directly:
 
 ```bash
-python refit_native_scores.py --inputs FROZEN_NATIVE_SCORE_VECTORS.json --output native_score_refit_output
+python notebooks/support/pendulum/reporting/adapter.py --data-dir results/Pendulum --output-dir analysis/Pendulum
 ```
 
-The output directory must be new. NumPy and SciPy are needed; no experimental packages are imported. The frozen-input SHA256 is `a7145afe40a9bff23a3f5f91f0c3115bc4334a381256e72f556da17599d1c742`. Runtime versions are recorded. The outputs include all 80 score-derived refits and all 38 held refit slots with explicit reasons.
+The output directory must be new. The adapter reads the normalized CSV records, reconstructs `FROZEN_NATIVE_SCORE_VECTORS.json` in a temporary directory and verifies its SHA-256 before fitting. The recorded input hash is `a7145afe40a9bff23a3f5f91f0c3115bc4334a381256e72f556da17599d1c742`.
+
+The output includes 80 score-derived refits and 38 unavailable refit slots with their reasons. Runtime versions are recorded. Dependencies for the reporting adapter are listed in `../requirements.txt`.

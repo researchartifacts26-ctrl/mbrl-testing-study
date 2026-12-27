@@ -5,17 +5,18 @@ This repository contains code, notebooks, saved results and supplementary materi
 1. **Are Current RL Testing Frameworks Suitable for Model-Based RL? An Empirical Applicability Study.** This study examines RL testing frameworks across seven MBRL agent–environment configurations.
 2. **Architecture-Aware Test Case Prioritization for Testing Model-Based Reinforcement Learning Systems.** This study evaluates prioritization signals for Dyna-Q, MuZero, DreamerV3 and PETS.
 
-## Contents
+## Study files
 
-| Path | Contents |
-| --- | --- |
-| [notebooks/](notebooks/) | Applicability study: seven experiment notebooks and an aggregation notebook |
-| `notebooks/support/` | Experiment implementations, analysis code and dependency files for the applicability study |
-| [results/](results/) | Applicability study: saved observations and CSV analysis inputs |
-| `replication_inputs/` | Test inputs and execution records used by the applicability notebooks |
-| [supplementary/](supplementary/README.md) | Applicability study: Online Resources 1 and 2 |
-| [Phase_2_TCP/](Phase_2_TCP/README.md) | TCP study: experiment notebooks, aggregation, data and supplementary material |
-| [agents/](agents/) | Trained agents and model configurations |
+| Resource | Applicability study | TCP study |
+| --- | --- | --- |
+| Notebooks | [Experiment notebooks](notebooks/) · [Aggregation](notebooks/N08_Aggregation.ipynb) | [Notebook list](Phase_2_TCP/README.md#notebooks) · [Aggregation](Phase_2_TCP/10_TCP_Aggregation.ipynb) |
+| Experiment code | [Source and support files](notebooks/support/) | [Execution code](Phase_2_TCP/execution/) and the [experiment notebooks](Phase_2_TCP/README.md#notebooks) |
+| Analysis code | [Analysis](notebooks/support/aggregation/) | [Analysis](Phase_2_TCP/analysis/) |
+| Saved data | [CSV records](results/) · [Execution inputs](replication_inputs/) | [Observations](Phase_2_TCP/data/observations/) · [Common-pool records](Phase_2_TCP/data/common_pool/) |
+| Tables and figures | [N08](notebooks/N08_Aggregation.ipynb) writes the analysis outputs | [Tables and figures](Phase_2_TCP/results/analysis/) |
+| Supplementary material | [Online Resource 1](supplementary/Online_Resource_1_Experimental_Settings.pdf) · [Online Resource 2](supplementary/Online_Resource_2_Detailed_Results.pdf) | [TCP supplementary material](Phase_2_TCP/supplementary/TCP_SupplementaryMaterial.pdf) |
+
+Trained models and their download links are listed [below](#trained-models).
 
 ## Applicability study
 
@@ -30,9 +31,9 @@ This repository contains code, notebooks, saved results and supplementary materi
 | [N07_PETS_Pendulum.ipynb](notebooks/N07_PETS_Pendulum.ipynb) | PETS–Pendulum |
 | [N08_Aggregation.ipynb](notebooks/N08_Aggregation.ipynb) | Tables, figures and statistical analysis |
 
-Each experiment notebook uses the source and input files in the repository. Model paths and runtime requirements are listed in [execution_inputs.md](notebooks/support/replication/execution_inputs.md).
+The notebooks use the accompanying source and input files. [Execution inputs](notebooks/support/replication/execution_inputs.md) lists model paths, external inputs and runtime requirements.
 
-N08 reads the saved CSV files. Its analysis environment uses Python 3.12.16. From the repository root, in Linux or Colab:
+N08 calculates tables and figures from the saved CSV files. Use Python 3.12.16 and the packages in `notebooks/support/aggregation/requirements.txt`. From the repository root, in Linux or Colab:
 
 ```bash
 python -m venv .analysis_env
@@ -41,11 +42,11 @@ python -m venv .analysis_env
 .analysis_env/bin/python notebooks/support/aggregation/run.py run --repo . --output analysis/emse
 ```
 
-The [table source map](notebooks/support/replication/final_table_sources.csv) lists the data and calculation route for each table. The [analysis notes](notebooks/support/replication/final_analysis_limits.md) describe analysis units, denominators and statistical comparisons.
+Use a new output folder for each analysis run. The [table source map](notebooks/support/replication/final_table_sources.csv) lists the data and calculation for each table. The [analysis notes](notebooks/support/replication/final_analysis_limits.md) explain units, denominators and statistical comparisons.
 
 ## TCP study
 
-[Phase_2_TCP/README.md](Phase_2_TCP/README.md) lists the TCP notebooks, saved data, analysis commands and requirements. Phase 1 evaluates prioritization on random test pools. Phase 2 evaluates prioritization within six test-generation frameworks.
+[TCP instructions](Phase_2_TCP/README.md) list the notebooks, analysis commands and experiment requirements. Phase 1 evaluates prioritization on random test pools. Phase 2 evaluates prioritization within six test-generation frameworks. [METHODS.md](Phase_2_TCP/METHODS.md) describes metrics, pairing and statistical comparisons.
 
 The applicability study and TCP study have separate data and analysis directories. Agent files are under `agents/`; each notebook specifies its model and environment configuration.
 

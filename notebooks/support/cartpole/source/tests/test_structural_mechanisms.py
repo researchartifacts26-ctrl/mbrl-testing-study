@@ -1,8 +1,6 @@
-"""Development verification only: no user checkpoint or production result.
+"""Development tests with Gymnasium physics and bounded tester-fitting budgets.
 
-Use real Gymnasium physics and small explicit tester-fitting budgets. These
-tests check method mechanisms, accounting and resumption, not scientific power.
-"""
+These checks cover method mechanisms, accounting and resumption using fixtures."""
 import copy
 import math
 import numpy as np
@@ -19,7 +17,7 @@ torch.set_num_threads(1)
 
 
 def fixture_policy(obs):
-    """Independent development controller, never substituted for user's model."""
+    """Independent controller fixture for development tests."""
     return int(obs[2]+.18*obs[3]+.015*obs[0]+.03*obs[1] >= 0)
 
 

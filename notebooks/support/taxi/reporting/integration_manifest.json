@@ -1,7 +1,7 @@
 {
   "files": {
     "report_adapter.py": {
-      "sha256": "1a90de75c5b83955afcc22cc83c3eb5d645ba3efacc2455212d3ed3b0365ad1e",
+      "sha256": "6f07653ebb5c5c3306f86fca8e0d3589535a84d58c97251150e314e2532b3d2d",
       "source": "Public presentation adapter revision; original scientific/reporting sources remain unchanged."
     },
     "source/drive_provenance.py": {
@@ -21,7 +21,7 @@
       "source": "work/taxi_reporting/source/drive_reporting.py"
     },
     "source/build_tables.py": {
-      "sha256": "6e02ef28247831dcd18d61e209c6ef7325f45a4645df9c719e18a95e047afa70",
+      "sha256": "cf5b778b687cf356bfabe380ce19a40f3a124060abefc94644a64e9c82a87819",
       "source": "work/taxi_reporting/source/build_tables.py"
     },
     "metadata/study_registry.json": {
@@ -33,7 +33,7 @@
       "source": "work/taxi_reporting/metadata/input_layout.json"
     },
     "metadata/identity.json": {
-      "sha256": "85dec2645b6045bb82fd2aa9ab001c358abcc48903d26165657c899b69c41237",
+      "sha256": "53edee959c1db26730592337a496fb6fd89297ac4652c95f49b96a00765821de",
       "source": "Public presentation adapter revision; original scientific/reporting sources remain unchanged."
     },
     "metadata/configuration/protocol/framework_scope.json": {
@@ -83,7 +83,7 @@
       "note": "Retained historical output of the unchanged audit; the current public adapter does not read this file for calculation."
     },
     "publication_reference_sha256.json": {
-      "sha256": "dcd4c85927dad977e2dcb6532ea73e012642b6877f0152c140f65184b845d42d",
+      "sha256": "0aba534a929da524b4ab5f5c0bfd9a830c063ab4c072faa40c3bc0396fb2654a",
       "source": "Computed from original supplied publication CSV/PDF/PNG files and unchanged prepare_figures(configuration) output."
     },
     "compare_targets.py": {

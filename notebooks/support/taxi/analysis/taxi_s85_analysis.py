@@ -1102,7 +1102,7 @@ def analyze(package_root):
         f"{complete_pairs} fault comparisons have complete saved counterfactual coverage, {partial_pairs} have partial saved coverage, "
         f"{incomplete_pairs} have saved validation marked incomplete, and {unavailable_pairs} are unavailable (including {invalid_pairs} with inconsistent saved evidence). "
         "Unavailable comparisons and absent sham replays remain explicitly labelled. The saved records do not replace a fresh reference-episode audit.\n\n"
-        "No conclusion about framework superiority, causal mechanisms, native-alarm accuracy or manuscript acceptance follows from these bookkeeping checks.\n")
+        "These checks cover recorded counts, matching and evidence availability. Framework comparisons and native-alarm accuracy require their respective analyses.\n")
     with (output / "OBSERVED_SUMMARY.md").open("x", encoding="utf-8") as stream:
         stream.write(observed)
     inventory = []

@@ -635,13 +635,6 @@ def build(*, export_root, reporting_source, binding_root, continuation_zip, outp
         if row["framework"] == "μPRL":
             tables["S17"][i] = pooled_by_key[tuple(row.get(k) for k in keys)]
     tables["S18"] = [r for r in populations if r["framework"] == "μPRL"]
-    for row in tables["S19"]:
-        if row["item"] == "Full original reviewer/manuscript reconciliation":
-            row.update(status="reviewed_manuscript_and_current_editor_reviews_recovered",
-                       effect="Current source documents support the separately supplied reviewer crosswalk; this is not a fresh full-text audit of all18 framework papers")
-        if row["item"] == "Combined root integration":
-            row.update(status="signature_compatible_additive_adapter_supplied",
-                       effect="Observed shared Taxi contract checked; registry remains unchanged and explicit additive installation is supplied")
     tables["S19"].append({"item": "Export-based amendment scope", "status": "conditional_snapshot",
                          "effect": "Six final μPRL units and native cache binding resolution are integrated; omitted large native datasets and824 live heads were not reread"})
     tables["S20"] = [

@@ -19,7 +19,7 @@ def _fixture_subject(full_config=False,normalization=None):
 
 
 def _historical_plan(subject,obs,rng):
-    # Direct transcription of the user-supplied original notebook's controller.
+    # Direct transcription of the reference notebook controller.
     # Retain single member/population, FP32 reward sum, NumPy FP64 draws/elites.
     cfg=subject.cfg
     mean=np.zeros((cfg.horizon,1),np.float32)

@@ -1,6 +1,8 @@
 # Native fidelity and feasibility in the prospective Crafter profile
 
-This package is an explicitly scoped applicability implementation. Code presence, a successfully restored inference runtime, and a method's native alarm are different facts. None establishes that all 18 published frameworks have been reproduced faithfully or that an injected fault has been correctly detected. The original archive and historical results are not rewritten by this revision.
+This document lists the implemented Crafter variants, their prerequisites and the
+meaning of their outputs. Implementation checks, checkpoint restoration, native alarms
+and confirmed fault detections are recorded separately.
 
 ## DLBT correction actually used by the runner
 
@@ -46,7 +48,9 @@ The report separates these cases:
 | DLBT | Corrected bounded controller with explicit abstraction limitations | Report the declared variant and setup outcomes; no corrected FR follows from setup-only execution |
 | Other implemented methods | Declared subsets/variants and runtime preconditions are recorded individually | Mechanical and live evidence, not registry membership, determine what was actually evaluated |
 
-CUSUM is explicitly held in planning. The v2 execution dispatcher must honor the same contract gate. Merely setting `markov_state_verified=True` or supplying a chronological path is not a validation of the different time axis. No speculative within-trajectory rewrite is introduced in this revision.
+CUSUM is held by the planner and execution dispatcher until its time-axis contract is
+validated. Setting `markov_state_verified=True` or supplying a chronological path does
+not establish within-trajectory time semantics.
 
 ## Genuine native learning and reuse
 
@@ -64,10 +68,10 @@ The supplied restoration output authenticates the pinned inference package/confi
 
 The bounded native learner can be attempted only when an appropriate origin is explicitly declared, required manifests are linked, file identity is authenticated by the backend, full-tree restore/replay checks succeed, positive step/update caps are set, and exact job IDs or a declared family are selected. `source_training_manifest` uses `checkpoint_dir`; `replay_manifest` uses `directory`. Each contains a `files` list of paths, sizes, and SHA-256 hashes covering all required checkpoint/replay files. A metadata-ready report intentionally leaves `payload_content_authenticated=False` until actual backend checks occur.
 
-`allow_new_learning=False` means new learning is disabled in this invocation. It does not mean the user never authorized research work or that the framework cannot run. Missing manifest links mean the selected origin has not been established. The diagnostic searches only declared manifests and exact job IDs; it never claims to have searched an entire machine or archive. Independent supported methods can continue while native prerequisites remain pending.
+`allow_new_learning=False` disables new learning for the invocation. Native execution requires an established origin, linked manifests and exact job IDs. The diagnostic checks those declared inputs. Methods with satisfied prerequisites can run independently.
 
 If native execution is enabled after real provenance recovery, set positive `steps`, `max_updates`, `max_new_jobs_this_invocation`, explicit `allowed_training_job_ids` (preferred) or `allowed_job_families`, and `blocks_this_invocation`. Do not change `origin_kind` to bypass a failed continuation check: source-random `from_start` is a different experiment and may be much more expensive. The notebook should preserve default inference-only execution while these inputs are unresolved and export the precise pending reasons.
 
 ## Verification scope
 
-The new synthetic tests verify finite-horizon policy mechanics, live setup gates, exact current-horizon integration, source integrity, zero-subject-test exclusion, honest artifact attribution, CUSUM's held contract, unique-job accounting, and missing-FS-evidence behavior. Native reuse/runtime tests check the real orchestration paths using explicitly synthetic subjects. They do not establish real GPU execution, native-method effectiveness, fault activation, or all published assumptions.
+The synthetic tests verify finite-horizon policy mechanics, live setup gates, exact current-horizon integration, source integrity, zero-subject-test exclusion, honest artifact attribution, CUSUM's held contract, unique-job accounting, and missing-FS-evidence behavior. Native reuse/runtime tests check the real orchestration paths using explicitly synthetic subjects. They do not establish real GPU execution, native-method effectiveness, fault activation, or all published assumptions.

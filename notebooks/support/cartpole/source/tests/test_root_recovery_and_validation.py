@@ -1,4 +1,4 @@
-"""Development fixtures, never evidence from the user's historical checkpoint."""
+"""Development tests of recovery and validation using fixture data."""
 import copy,gzip,json,time
 from pathlib import Path
 import pytest

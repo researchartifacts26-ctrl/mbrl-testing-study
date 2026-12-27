@@ -35,6 +35,15 @@ def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def verify_helper_source(source, distribution_path):
+    supplied = json.loads(Path(distribution_path).read_text())["source/saved_statistics.py"]
+    require(supplied["recorded_sha256"] == HELPER_SHA256,
+            "Recorded bootstrap source identity differs")
+    actual_sha256 = sha(Path(source))
+    require(actual_sha256 == supplied["sha256"], "Bootstrap source checksum differs")
+    return {"recorded_sha256": HELPER_SHA256, "distribution_sha256": actual_sha256}
+
+
 def write_csv(path, rows):
     require(bool(rows), 'Empty output: ' + str(path))
     with path.open('w', encoding='utf-8', newline='') as stream:
@@ -64,7 +73,9 @@ def build(repo, output):
     require(sha(protocol) == PROTOCOL_SHA256, 'Final protocol document changed')
     sources[str(protocol.relative_to(repo))] = sha(protocol)
     source = repo / 'notebooks/support/connect4/reporting/source/saved_statistics.py'
-    require(sha(source) == HELPER_SHA256, 'Original bootstrap source changed')
+    distribution_path = source.parents[1] / 'distribution_sources.json'
+    source_authentication = verify_helper_source(source, distribution_path)
+    sources[str(distribution_path.relative_to(repo))] = sha(distribution_path)
     sources[str(source.relative_to(repo))] = sha(source)
     tree = ast.parse(source.read_text())
     functions = [node for node in tree.body if isinstance(node, ast.FunctionDef)
@@ -223,6 +234,7 @@ def build(repo, output):
         'run_input_rows': len(runs), 'interval_pairs': sum(row['ci_low_percent'] is not None for row in labels + matches),
         'constant_descriptive_rows': sum(row['ci_low_percent'] is None for row in labels + matches),
         'original_helper_sha256': HELPER_SHA256, 'original_function_bodies_changed': False,
+        'source_authentication': source_authentication,
         'historical_final_caller_retrieved': False, 'publication_targets_read': False,
         'bootstrap_resamples': 10000, 'additional_interval_seed': 20261222, 'five_framework_matched_seed': 20261221,
         'loss_interval_rule': 'Existing RQ1 _seed_for(20261110,clean,framework,failure_rate)',

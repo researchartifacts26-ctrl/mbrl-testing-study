@@ -405,9 +405,9 @@ def make_tables(input_dir, audit_dir, protocol_dir, output_dir, evidence):
         {'item':'Combined seven-subject synthesis','status':'pending','reason':'Other subject evidence is not processed in this contribution.'},
         {'item':'Controlled model-free RL versus MBRL','status':'requires_future_experimental_work','reason':'Not present; task-confounded comparisons or literature context do not replace a controlled experiment.'},
         {'item':'Historical action-exact reproduction','status':'unverified','reason':'Historical checkout/complete training lineage/opponent remain unresolved; repaired evaluation is prospective.'},
-        {'item':'Additional MDPMorph relations / GMBT repair','status':'not_performed','reason':'No experimental change authorized; retain evaluated variants and document limits.'}]
+        {'item':'Additional MDPMorph relations / GMBT repair','status':'not_performed','reason':'The saved evidence covers the evaluated variants; additional method variants were not run.'}]
     add('S19',[('item','Item'),('status','Status'),('reason','Evidence or missing prerequisite')],gapsrows,
-        'Statuses are distinct, not collapsed into a single validated flag. Absence of an optional metric is reconciled with the legacy manuscript and reviewer comments.',
+        'Each row states the evidence available for its metric and the applicable limitation.',
         details=['S19_saved_outcome_sensitivity.csv','S19_opponent_sensitivity.csv','../audit/oracle_sensitivity_saved_outcomes.csv'])
     s20=[{'identity':'Campaign','value':receipt['campaign_id'],'verification':'analysis manifest / indexes'},
         {'identity':'Framework source','value':receipt['framework_source_verification'].get('framework_source_id'),'verification':'local source fingerprint matches indexed source'},

@@ -38,7 +38,7 @@ One observation per group can still contribute to a conditional label-permutatio
 
 ## Remaining interpretation boundary
 
-Hardware stratification controls the recorded runtime ID, not every unmeasured runtime or scheduling effect, and excludes mixed-hardware transitions only from this inferential subset. The analysis cannot establish deterministic numerical equality across GPUs, reconstruct lost timing tails, or convert adaptation/fidelity proxies into native-equivalent implementations. These limitations can be finalized as manuscript restrictions without launching experiments solely to obtain smaller p-values.
+Hardware stratification controls the recorded runtime ID, not every unmeasured runtime or scheduling effect, and excludes mixed-hardware transitions only from this inferential subset. The analysis cannot establish deterministic numerical equality across GPUs, reconstruct lost timing tails, or convert adaptation/fidelity proxies into native-equivalent implementations. 
 
 ## Primary method sources
 

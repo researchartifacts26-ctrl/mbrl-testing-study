@@ -1,6 +1,6 @@
 {
   "schema": "taxi_publication_reference_sha256_v1",
-  "target": "Saved Taxi publication_v1 outputs; final supplement and manuscript selection pending",
+  "target": "Taxi tables, figure data and rendered figures",
   "recorded_reporting_code_sha256": {
     "build_tables.py": "6e02ef28247831dcd18d61e209c6ef7325f45a4645df9c719e18a95e047afa70",
     "generate_figures.py": "438a6845434f551122f083fcf78ca295bdba7741d40ab9fedb6da1e67eeee4ea",
@@ -15,8 +15,8 @@
     },
     {
       "path": "tables/S10.csv",
-      "sha256": "dc74916dac6813df92216c4510de0f8207b0708d669e923bc6388d3e1dfffb7b",
-      "bytes": 403,
+      "sha256": "3aa123ec2ee96493aace5faceb1d12e829cc57f817385c214834c3c8cf0dcb48",
+      "bytes": 407,
       "kind": "table_csv"
     },
     {
@@ -147,8 +147,8 @@
     },
     {
       "path": "tables/T1.csv",
-      "sha256": "366468774c798d4d99f1669ea78cf457c2287b0a71774a2552d109f909b0308a",
-      "bytes": 456,
+      "sha256": "b4d0689331d86814683de8afeb1f9a3351f0ba13737a01dfe09d7a953ba4492b",
+      "bytes": 452,
       "kind": "table_csv"
     },
     {

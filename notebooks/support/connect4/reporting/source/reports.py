@@ -626,25 +626,10 @@ def references_story(sources,warning,st,allowed=None):
     return story
 
 
-def reviewer_story(protocol_dir,st):
-    p=Path(protocol_dir)/'reviewer_comment_map.json'
-    if not p.is_file():return [PageBreak(),heading("Reviewer-comment mapping",st['h1']),paragraph("The actual comment map was not supplied to this renderer. No comment IDs or resolution claims are invented.",st['body'])]
-    obj=json.loads(p.read_text());comments=obj.get('comments',[])
-    rows=[{"id":r.get('comment_id'),"focus":r.get('comment_focus_paraphrase'),
-           "status":human(r.get('local_status','pending')),
-           "slots":", ".join(r.get('reporting_slots',[])),"page":r.get('source_pdf_page')} for r in comments]
-    story=[PageBreak(),heading("Historical reviewer-comment crosswalk",st['h1'],'reviewer-map'),
-           paragraph('This preserved original issue map is a locator, not a newly adjudicated closure statement. The RQ and native-verification amendments above supersede affected scientific interpretation; final response-letter decisions require author review.',st['note']),
-           paragraph(f"The supplied response document contains {number(len(comments))} mapped IDs. This is a configuration-scoped issue map, not a completed response letter. Full local contributions, missing evidence and deferred combined-manuscript changes are in protocol/reviewer_comment_map.json. Source page numbers refer to the supplied reviewer-response PDF.",st['body'])]
-    columns=[{'key':'id','label':'ID'},{'key':'focus','label':'Comment focus (paraphrased)'},{'key':'status','label':'Local scope status'},{'key':'slots','label':'Working slots'},{'key':'page','label':'Page'}]
-    story.append(render_grid(columns,rows,'reviewers',st))
-    return story
-
-
 def mapping_story(tables,st):
     rows=[{"id":t['id'],"mapping":t.get('unified_contract_mapping'),"status":human(t.get('status'))} for t in tables]
     return [PageBreak(),heading("Working-ID and unified-contract map",st['h1'],'reporting-map'),
-            paragraph("Working T/S identifiers follow the approved Taxi publication inventory. Unified-contract counterparts are a crosswalk, not interchangeable final manuscript table numbers. Combined placement and numbering remain deferred.",st['body']),
+            paragraph("T/S identifiers label this report's tables. The crosswalk lists the corresponding table categories used by the shared reporting schema.",st['body']),
             render_grid([{'key':'id','label':'Working ID'},{'key':'mapping','label':'Unified-contract counterpart'},{'key':'status','label':'Contribution status'}],rows,'mapping',st)]
 
 
@@ -810,7 +795,7 @@ def build_reports(tables,data,figures,output_dir,protocol_dir):
     supp.append(PageBreak())
     for tid in [f'S{i}' for i in range(1,24)]:supp.extend(table_story(tablemap[tid],data,sources,st))
     for fid in ['SF1','SF2','SF3','SF4']:supp.extend(figure_story(flookup[fid],out,st))
-    supp.extend(mapping_story(tables,st));supp.extend(references_story(sources,source_warning,st));supp.extend(reviewer_story(protocol_dir,st))
+    supp.extend(mapping_story(tables,st));supp.extend(references_story(sources,source_warning,st))
     supp_name='Connect4_Supplementary.pdf';sdoc=C4Document(out/supp_name,'Supplementary evidence')
     sdoc.build(supp)
     tex=tex_fragments(tables,data,sources,out)

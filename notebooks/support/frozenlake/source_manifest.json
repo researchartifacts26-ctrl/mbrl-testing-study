@@ -1,7 +1,7 @@
 {
   "source_archive": "DynaQ_FrozenLake_Source.zip",
-  "source_archive_sha256": "f9792d9f6d9d2394837970ac79c33fcef3fc3acad9df08da6fa82cf231715aaa",
-  "release_manifest_sha256": "13463d2bc01487bba643a7ebce938babe0e959772d01e6c1cad734849cb5b450",
+  "source_archive_sha256": "d3337c952059858bec3bad25fdd51a2eec123cbe06943d3602478bf18a3087b9",
+  "release_manifest_sha256": "a98a7a8b415f542186d764e48192605e4cda75835718b2a62f0b66ea0a4da9ad",
   "release_id": "dynaq_frozenlake_complete_protocols_v2",
   "source_identity": {
     "__init__.py": "924183f9ec43dfd8828a787d9e07a5933ca2687920e13c2f3075019982b9601c",

@@ -13,4 +13,4 @@ Cost,parent invocation and child execution/native-training views,measured timer 
 Failure diversity,observable crash/out-of-bounds labels and declared behavioral groups,eligible episodes/runs with available fields,not distinct root causes; labels may overlap
 Budget sensitivity,saved physical prefixes at 300 and 500,actual reached prefix of same frozen run,not a separately configured 300-budget method or independent run
 APFD / APFD-time,requires fixed independently justified fault catalogue and ordered test-fault mapping,not supplied,unavailable; failure rate is not APFD
-Combined configuration analysis,requires compatible completed per-configuration contributions,only LunarLander is handled here,deferred; no combined seven-configuration Results/Discussion
+Combined configuration analysis,requires compatible completed per-configuration contributions,only LunarLander is handled here,This module analyses LunarLander; cross-configuration aggregation is separate.
