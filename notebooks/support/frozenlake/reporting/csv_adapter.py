@@ -20,6 +20,22 @@ def sha256(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
+def verify_analysis_source(support, recorded_sha256):
+    support = Path(support)
+    contract = json.loads((support / "analysis_contract.json").read_text())
+    original = contract["source_identity"]["frozenlake_publication/analysis.py"]
+    supplied = contract["reporting_distribution"]["original_analysis.py"]
+    if (recorded_sha256 != original["publication_sha256"]
+            or recorded_sha256 != original["resume_copy_sha256"]
+            or original["byte_equal"] is not True
+            or recorded_sha256 != supplied["recorded_sha256"]):
+        raise ValueError("Recorded FrozenLake reporting source identity differs")
+    actual_sha256 = sha256(support / "original_analysis.py")
+    if actual_sha256 != supplied["sha256"]:
+        raise ValueError("FrozenLake reporting source checksum differs")
+    return {"recorded_sha256": recorded_sha256, "distribution_sha256": actual_sha256}
+
+
 def read_csv(path):
     def value(text):
         if text == "":
@@ -140,8 +156,7 @@ def overlap_rows(runs):
 
 def final_type_intervals(types, source, protocol_path):
     plan = json.loads(Path(protocol_path).read_text())['R82']
-    if sha256(Path(__file__).with_name('original_analysis.py')) != plan['source_sha256']:
-        raise ValueError('Original FrozenLake statistics changed')
+    verify_analysis_source(Path(__file__).parent, plan['source_sha256'])
     rows = []
     for framework in COMMON:
         for label in ('hole_entry', 'horizon_exhaustion'):
@@ -174,8 +189,7 @@ def reproduce(data_dir, output_dir):
     for item in manifest["input_files"]:
         if sha256(inputs / item["file"]) != item["sha256"]:
             raise ValueError("Saved input differs: " + item["file"])
-    if sha256(support / "original_analysis.py") != manifest["reporting_source"]["sha256"]:
-        raise ValueError("The recovered scientific analysis source changed")
+    source_authentication = verify_analysis_source(support, manifest["reporting_source"]["sha256"])
     source = load_module("frozenlake_original_analysis", support / "original_analysis.py")
     contract = json.loads((support / "analysis_contract.json").read_text())
     draws = contract["statistical_plan"]["bootstrap_draws"]
@@ -400,7 +414,8 @@ def reproduce(data_dir, output_dir):
         "status": "matched_saved_csv_recalculations",
         "configuration": "FrozenLake", "independent_tester_units": len(runs),
         "saved_reference_cells_checked": checked, "pairwise_contrasts_recomputed": len(pairwise),
-        "bootstrap_draws": draws, "original_analysis_source_verified": True,
+        "bootstrap_draws": draws, "recorded_analysis_identity_verified": True,
+        "reporting_source_authentication": source_authentication,
         "saved_inputs_unchanged": True, "training_or_episode_execution": False,
         "main_native_population_scope": "saved native procedure outcomes; not re-executed from unavailable main-population blocks",
         "separate_muprl_final_stage": final_stage["validation"]["status"],

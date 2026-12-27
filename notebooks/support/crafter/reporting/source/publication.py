@@ -1400,10 +1400,8 @@ def statistical_sections(data, concise=False):
             'The original zero-policy catalogue sensitivity remains separate. Its row-level verification limits remain in '
             'statistical_reconciliation.json and the original sensitivity table. The reconstructed comparison tests use the original saved endpoints. '
             'Physical costs and adaptive search histories are retained.',
-            'Reviewer coverage: MBRL Testing_Responses(4).pdf, E.C5 page 2; R1.C2 page 5; R4.C6 page 15; '
-            'R5.C1 page 17; R5.C8 page 20. The earlier S11-only report did not provide a between-framework test family. '
-            'This separate addition supplies every supported comparable pair under the retained family definition. '
-            'Unavailable native units and deferred cross-configuration synthesis remain explicit.'])]
+            'The comparison tests include every supported framework pair under the declared family definition. '
+            'Native units outside the common endpoint have no pooled comparison. Cross-configuration aggregation is separate.'])]
     return sections
 
 def statistical_p(value):

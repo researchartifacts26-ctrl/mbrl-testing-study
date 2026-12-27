@@ -1,21 +1,24 @@
-# Final Online Resource 2 checks
+# Online Resource 2 table checks
 
-This directory contains the final table review, not experimental input data. Expected PDF values are validation targets only; they are not used to calculate the analysis outputs.
+This directory contains table-validation records. Expected PDF values are comparison targets; analysis outputs are calculated from their source data.
 
-`verification.json` combines three disjoint numerical/protocol reviews and the qualitative review of R2. Together they cover Tables R1–R120. `table_checks.csv` records the scope and result for each table. `cell_checks.csv` identifies the table, row, field, expected displayed value, actual value, comparison rule and source for every checked item. `scope_checks.csv` preserves R2's five qualitative applicability reviews.
+`verification.json` combines three disjoint numerical/protocol checks and the qualitative R2 check, covering R1–R120. `table_checks.csv` records each table's scope and result. `cell_checks.csv` lists the table, row, field, expected value, calculated value, comparison rule and source. `scope_checks.csv` contains R2's five qualitative applicability checks.
 
 ## Check units
 
-Check counts are not counts of unique numeric scalars or independent observations. The configuration review checks individual interval bounds and includes denominator and row-coverage checks. The framework review checks complete displayed fields, including identifiers, native units, status labels and a displayed interval pair as one cell. The cross-table review checks selected numbers, ranks and availability labels. `check_kind` preserves these distinctions. Source records can support more than one table.
+Check counts are not counts of independent observations or unique scalar values. Configuration checks include individual interval bounds, denominators and row coverage. Framework checks include displayed fields such as identifiers, native units, statuses and interval pairs. Cross-table checks include selected values, ranks and availability labels. `check_kind` identifies these units. One source record can support several tables.
 
-`match` means the named field agrees under the stated exact or displayed-precision comparison. `recorded_interval_only` means an existing recorded interval bound agrees with the PDF but was not independently recalculated. `interval_not_recomputed` identifies an exact final interval procedure that is unavailable. `interval_difference` identifies a displayed R102 interval cell that differs from the available original calculation; each such cell contains two bounds.
+- `match`: agreement under the stated exact or displayed-precision rule.
+- `recorded_interval_only`: a saved interval bound matches the PDF without independent recalculation in this check.
+- `interval_not_recomputed`: the exact final interval procedure is unavailable in this check.
+- `interval_difference`: a displayed R102 interval cell differs from the available calculation; each cell contains two bounds.
 
-All checked non-interval values, denominators and native statuses match. Twelve table families retain missing final interval-procedure limits. R102 separately has seventeen differing interval cells. These values were not silently accepted, overwritten or replaced with another bootstrap seed. The existing source procedures remain unchanged.
+All checked non-interval values, denominators and native statuses match. These records identify twelve table families with unavailable final interval procedures and seventeen differing R102 interval cells. [Bootstrap variation](../../bootstrap_variation.md) describes the saved-data interval calculations, endpoint comparisons and unresolved historical-caller scope.
 
-## Sources and scope
+## Sources
 
-`source_manifest.csv` resolves the source IDs and preserves SHA-256 hashes for the checked files. Paths are relative to the repository, or use `{analysis_output}` for the output directory selected in N08. A directory reference is used only for qualitative scope review and has no file hash. If more than one hashed file shares an output label, its source ID identifies the particular checked bytes.
+`source_manifest.csv` lists source IDs and SHA-256 hashes. Paths are repository-relative or use `{analysis_output}` for the directory selected in N08. Directory references occur only in qualitative scope checks and have no file hash. When several files share an output label, their source IDs identify the checked bytes.
 
-The review preserves each configuration's analysis unit, eligibility, controller, native claim and timing scope. Matched percentages retain their correct per-run denominators. Unsupported procedures, missing measurements and inconclusive decisions are not converted to zeros. Structural native controls remain distinct from independently revalidated empirical truth. The Taxi native truth audit compares saved exhaustive reference censuses; it does not replay policies or full historical journals.
+Each comparison uses its configuration's analysis unit, eligibility rules, controller, native claim and timing scope. Matched percentages use per-run denominators. Unsupported procedures, missing measurements and inconclusive decisions have separate labels. Structural native controls differ from independently checked empirical truth. The Taxi native-truth calculation compares saved reference censuses without replaying policies or complete journals.
 
-The original experiments, trained policies, trajectories and scientific procedures were not rerun or changed for this review. Internal review scripts and intermediate PDF-extraction files are not included here. The per-configuration analysis code and N08 remain the calculation routes.
+N08 and the configuration analysis code calculate the outputs. These table checks do not execute experiments, train policies or replay trajectories.

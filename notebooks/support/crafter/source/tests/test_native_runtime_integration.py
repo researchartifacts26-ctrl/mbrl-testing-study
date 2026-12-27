@@ -1,8 +1,6 @@
-"""Native methods against actual RuntimeContext/Journal/ArtifactStore.
+"""Native-method tests with RuntimeContext, Journal and ArtifactStore.
 
-Physics and checkpoint tensors below are marked development fixtures. The tests
-exercise production orchestration contracts, not the user's real GPU agent.
-"""
+Physics and checkpoint tensors are development fixtures used to test orchestration."""
 from __future__ import annotations
 from copy import deepcopy
 from contextlib import redirect_stdout

@@ -16,7 +16,7 @@
       "pypdf": "6.21.4"
     }
   },
-  "document_target_scope": "Author-provided final manuscript Figures 3–7 and final Online Resources 1 and 2; source and calculation limits are recorded in each route receipt.",
+  "document_target_scope": "Manuscript Figures 3–7 and Online Resources 1 and 2. Route receipts specify the source data and calculation limits.",
   "jobs": [
     {
       "name": "taxi_publication",
@@ -37,7 +37,7 @@
         "{output}/Taxi/publication"
       ],
       "receipt": "Taxi/publication/validation.json",
-      "scope": "Original run/native summaries, statistical procedures, saved reporting measurements, tables and figures.",
+      "scope": "Run and native summaries, statistical procedures, tables and figures from saved reporting measurements.",
       "receipt_check": {
         "accepted_status": [
           "generated_not_target_compared"
@@ -57,7 +57,7 @@
         "{output}/Taxi/publication/target_comparison.json"
       ],
       "receipt": "Taxi/publication/target_comparison.json",
-      "scope": "Exact saved Taxi numerical, definition and rendered-figure targets.",
+      "scope": "Comparison against saved Taxi numerical results, definitions and rendered figures.",
       "receipt_check": {
         "accepted_status": [
           "match"
@@ -79,7 +79,7 @@
         "{output}/Taxi/input_selection"
       ],
       "receipt": "Taxi/input_selection/csv_reproduction.json",
-      "scope": "Saved input selection and matched-decision evidence, with original missing raw-reference limitations.",
+      "scope": "Input-selection and matched-decision evidence, including missing raw-reference limits.",
       "receipt_check": {
         "accepted_status": [
           "completed",
@@ -100,7 +100,7 @@
         "{output}/Taxi/native_truth_audit"
       ],
       "receipt": "Taxi/native_truth_audit/audit_receipt.json",
-      "scope": "AdaStop native reference classifications from saved exhaustive census returns, with the original default-reset return comparison. No policy or trajectory replay.",
+      "scope": "AdaStop native reference classifications from exhaustive census returns and default-reset return comparisons. This calculation uses saved returns without policy or trajectory replay.",
       "receipt_check": {
         "accepted_status": [
           "passed"
@@ -126,7 +126,7 @@
         "{output}/Taxi/final_matched"
       ],
       "receipt": "Taxi/final_matched/validation.json",
-      "scope": "R105 matched counts, mean run fractions, ranges and original-helper percentile intervals. Finite Monte Carlo differences from the final publication remain documented.",
+      "scope": "R105 matched counts, mean run fractions, ranges and percentile intervals from the source helper. Finite Monte Carlo differences from the publication are documented.",
       "receipt_check": {
         "accepted_status": [
           "calculated_from_saved_run_counts"
@@ -152,7 +152,7 @@
         "{output}/FrozenLake/publication"
       ],
       "receipt": "FrozenLake/publication/validation.json",
-      "scope": "Original run-level analysis, statistical tests, native procedure outcomes, final-stage muPRL, count-identified input overlaps and the final R82 intervals.",
+      "scope": "Run-level analysis, statistical tests, native procedure outcomes, final-stage muPRL, count-identified input overlaps and R82 intervals.",
       "receipt_check": {
         "accepted_status": [
           "matched_saved_csv_recalculations"
@@ -179,7 +179,7 @@
         "{repo}/notebooks/support/connect4/reporting/reference"
       ],
       "receipt": "Connect4/publication/validation.json",
-      "scope": "Original revised common/native reporting and five-framework final matched intervals; the corrected STARLA and tactical-label final intervals are calculated by connect4_final_intervals.",
+      "scope": "Common and native reporting, plus matched intervals for five frameworks. STARLA selector-v2 and tactical-label intervals use connect4_final_intervals.",
       "receipt_check": {
         "accepted_status": [
           "matched_saved_reporting_outputs"
@@ -204,7 +204,7 @@
         "{output}/Connect4/input_selection"
       ],
       "receipt": "Connect4/input_selection/csv_reproduction_validation.json",
-      "scope": "Original saved input-selection and matched-outcome calculations.",
+      "scope": "Input-selection and matched-outcome calculations from saved records.",
       "receipt_check": {
         "accepted_status": [
           "match"
@@ -228,7 +228,7 @@
         "{output}/Connect4/starla_verified"
       ],
       "receipt": "Connect4/starla_verified/validation.json",
-      "scope": "Later saved STARLA payload identity verification; native alarms remain separate.",
+      "scope": "STARLA payload identity verification. Native alarms have a separate scope.",
       "receipt_check": {
         "accepted_status": [
           "verified"
@@ -248,7 +248,7 @@
         "{output}/Connect4/final_intervals"
       ],
       "receipt": "Connect4/final_intervals/receipt.json",
-      "scope": "R83 failure labels and R107 matched rates from saved observations, including corrected STARLA; original interval helpers with documented settings.",
+      "scope": "R83 failure labels and R107 matched rates from saved observations, including STARLA selector-v2, using source interval helpers with documented settings.",
       "receipt_check": {
         "accepted_status": [
           "recomputed_from_saved_csv_observations"
@@ -272,7 +272,7 @@
         "{repo}/notebooks/support/cartpole/reporting/reference/final_review"
       ],
       "receipt": "Cartpole/publication/validation.json",
-      "scope": "Original common/native/fixed-panel analyses and current physical-input overlap.",
+      "scope": "Common, native and fixed-panel analyses, with physical-input overlap.",
       "receipt_check": {
         "accepted_status": [
           "matched_saved_outputs"
@@ -292,7 +292,7 @@
         "{output}/Cartpole/matched_audit"
       ],
       "receipt": "Cartpole/matched_audit/replication_validation.json",
-      "scope": "Final saved matched-case results; original denominators and bootstrap. QD-Testing dynamics-action-swap remains unresolved.",
+      "scope": "Matched-case results with their recorded denominators and bootstrap procedure. The QD-Testing dynamics-action-swap issue is unresolved.",
       "receipt_check": {
         "accepted_status": [
           "exact_final_matched_results_reproduced"
@@ -314,7 +314,7 @@
         "{repo}/notebooks/support/lunarlander/reporting/reference"
       ],
       "receipt": "LunarLander/publication/validation.json",
-      "scope": "Original current reporting reductions, including qualified native grouped measurements.",
+      "scope": "Reporting calculations from saved measurements, including native grouped results with their stated limits.",
       "receipt_check": {
         "accepted_status": [
           "matched_saved_outputs"
@@ -336,7 +336,7 @@
         "{output}/LunarLander/input_selection"
       ],
       "receipt": "LunarLander/input_selection/validation.json",
-      "scope": "Recorded input-ID overlaps and crosscheck against saved run measurements; full reset payloads remain unavailable.",
+      "scope": "Input-ID overlaps checked against saved run measurements. Full reset payloads are unavailable.",
       "receipt_check": {
         "accepted_status": [
           "recorded_input_id_overlap_reproduced"
@@ -356,7 +356,7 @@
         "{output}/LunarLander/final_intervals"
       ],
       "receipt": "LunarLander/final_intervals/receipt.json",
-      "scope": "R84 failure types and R108 matched rates from saved eligible observations. Ordinary task and intervention strata remain separate; partial coverage and descriptive SBF groups are retained.",
+      "scope": "R84 failure types and R108 matched rates from eligible observations. Task and intervention strata are separate. Coverage is partial and SBF groups are descriptive.",
       "receipt_check": {
         "accepted_status": [
           "recomputed_from_saved_csv_observations"
@@ -378,7 +378,7 @@
         "{repo}/notebooks/support/crafter/reporting/reference"
       ],
       "receipt": "Crafter/publication/validation.json",
-      "scope": "Original H250 balanced common, native, replay and recorded-cost procedures.",
+      "scope": "H250 balanced common, native, replay and recorded-cost analyses.",
       "receipt_check": {
         "accepted_status": [
           "matched_saved_outputs"
@@ -403,7 +403,7 @@
         "{output}/Crafter/final_intervals"
       ],
       "receipt": "Crafter/final_intervals/receipt.json",
-      "scope": "R87 failure labels, R88 episode symptoms and R111 matched rates from freshly regenerated original H250 tables. Constant and nine-run groups remain descriptive; DLBT suffix and discovery-selected subsets stay separate.",
+      "scope": "R87 failure labels, R88 episode symptoms and R111 matched rates from H250 tables calculated by the reporting route. Constant and nine-run groups are descriptive. DLBT suffix and discovery-selected subsets have separate scopes.",
       "receipt_check": {
         "accepted_status": [
           "calculated_from_saved_CSVs_and_original_reducers"
@@ -423,7 +423,7 @@
         "{output}/Crafter/input_selection"
       ],
       "receipt": "Crafter/input_selection/validation.json",
-      "scope": "Recorded input-ID overlap with retained world/agent seeds and prefix lengths; full action payload limits retained.",
+      "scope": "Input-ID overlap using recorded world seeds, agent seeds and prefix lengths, subject to documented action-payload limits.",
       "receipt_check": {
         "accepted_status": [
           "recorded_input_id_overlap_reproduced"
@@ -445,7 +445,7 @@
         "{repo}/notebooks/support/pendulum/reporting/reference"
       ],
       "receipt": "Pendulum/publication/validation.json",
-      "scope": "Original saved v2 procedures, physical prefixes and source/runtime inference; original projection limits retained.",
+      "scope": "Saved-data v2 calculations, physical prefixes and source/runtime inference, subject to the recorded projection limits.",
       "receipt_check": {
         "accepted_status": [
           "matched_saved_outputs"
@@ -465,7 +465,7 @@
         "{output}/Pendulum/input_selection"
       ],
       "receipt": "Pendulum/input_selection/validation.json",
-      "scope": "Actual saved start identities and physical-state overlap using the main ordered-event CSVs.",
+      "scope": "Start identities and physical-state overlap from the ordered-event CSVs.",
       "receipt_check": {
         "accepted_status": [
           "recorded_input_id_overlap_reproduced"
@@ -489,7 +489,7 @@
         "{output}/Pendulum/native_addendum"
       ],
       "receipt": "Pendulum/native_addendum/validation.json",
-      "scope": "Separate recovered source-recorded native vectors; historical v2 publication targets remain unchanged.",
+      "scope": "Native calculations from source-recorded score vectors, with a separate scope from the v2 publication comparison targets.",
       "receipt_check": {
         "zero_fields": [
           "summary.tests_with_mismatch",
@@ -516,7 +516,7 @@
         "{output}/Pendulum/final_intervals"
       ],
       "receipt": "Pendulum/final_intervals/receipt.json",
-      "scope": "R112 selected matched-case rates and original within-batch sensitivity estimator. Current label-derived RNG binding is declared; historical matched caller and exact general-seed binding remain unverified. Constant groups and incomplete STARLA remain descriptive.",
+      "scope": "R112 selected matched-case rates and within-batch sensitivity estimates. The label-derived RNG binding is documented; the historical matched caller and exact general-seed binding are unverified. Constant groups and incomplete STARLA are descriptive.",
       "receipt_check": {
         "accepted_status": [
           "recomputed_from_saved_csv_observations"
@@ -536,7 +536,7 @@
         "{output}/combined"
       ],
       "receipt": "combined/validation.json",
-      "scope": "Final Online Resource 2 Table R55 from six configuration analyses; descriptive, without pooled inference.",
+      "scope": "Online Resource 2 Table R55 from six configuration analyses. Descriptive results only; no pooled inference.",
       "receipt_check": {
         "accepted_status": [
           "final_supplement_variation_table_reproduced"
@@ -556,7 +556,7 @@
         "{output}/Combined/stability"
       ],
       "receipt": "Combined/stability/validation.json",
-      "scope": "Final common and native repetition summaries; original sample SD and resolved-outcome denominators.",
+      "scope": "Common and native repetition summaries using sample SD and resolved-outcome denominators.",
       "receipt_check": {
         "accepted_status": [
           "matched_final_saved_repetition_summaries"
@@ -578,7 +578,7 @@
         "{output}/Manuscript/figures"
       ],
       "receipt": "Manuscript/figures/validation.json",
-      "scope": "Figures 3–7 from saved observations; all 42 means and 37 applicable Figure 3 interval pairs are recalculated with the original functions and declared final protocol settings.",
+      "scope": "Figures 3–7 from saved observations: 42 means and 37 applicable Figure 3 interval pairs, calculated with source functions and documented protocol settings.",
       "receipt_check": {
         "accepted_status": [
           "manuscript_figures_recomputed_with_final_table_limits"
@@ -604,7 +604,7 @@
         "{output}/Manuscript/tables"
       ],
       "receipt": "Manuscript/tables/validation.json",
-      "scope": "Selected final manuscript Tables 3–5 and 8–11; Table 6 is generated by the figure route and Table 7 by the stability route. Original statistics, cohorts and denominators are retained.",
+      "scope": "Manuscript Tables 3–5 and 8–11, using their specified statistics, cohorts and denominators. The figure route produces Table 6; the stability route produces Table 7.",
       "receipt_check": {
         "accepted_status": [
           "matched_final_manuscript_tables_with_source_qualifications"
@@ -616,9 +616,9 @@
     }
   ],
   "final_alignment_limits": [
-    "Calculated counts, denominators and means match the reviewed final-document fields. Some finite-bootstrap endpoints differ at publication precision; all reviewed endpoints pass the predeclared simultaneous Monte Carlo diagnostic within each configuration. Pointwise exceptions and rounding rules remain explicit in bootstrap_variation.md.",
-    "The exact historical final callers are not recovered. Current calls reuse the original statistical estimators with explicit RNG bindings. For Pendulum R112, the original label-derived RNG cannot be reconciled exactly with the general seed printed in Online Resource 1; the declared current matched-rate label and this provenance limitation are retained.",
-    "Unavailable, inconclusive, unsupported and incomplete outcomes retain their original scopes. No RL experiment or native learning is run, and publication endpoints are comparison targets only."
+    "Calculated counts, denominators and means match the document comparison fields. Some finite-bootstrap endpoints differ at publication precision; all assessed endpoints pass the predeclared simultaneous Monte Carlo diagnostic within each configuration. bootstrap_variation.md lists pointwise exceptions and rounding rules.",
+    "Historical final calls are unavailable. Calculations use the source statistical estimators with explicit RNG bindings. For Pendulum R112, the source label-derived RNG cannot be reconciled exactly with the general seed printed in Online Resource 1. The matched-rate label and this provenance limit are documented.",
+    "Each route distinguishes unavailable, inconclusive, unsupported and incomplete outcomes. The routes read saved data without executing RL experiments or native learning. Publication endpoints serve as comparison targets."
   ],
   "scientific_reproduction": {
     "status": "complete_saved_analysis_with_bootstrap_provenance_limits",

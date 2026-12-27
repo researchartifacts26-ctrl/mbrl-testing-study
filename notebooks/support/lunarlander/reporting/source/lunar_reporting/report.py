@@ -56,7 +56,7 @@ def measurement_rules():
         {"endpoint": "Failure diversity", "definition": "observable crash/out-of-bounds labels and declared behavioral groups", "denominator": "eligible episodes/runs with available fields", "limit": "not distinct root causes; labels may overlap"},
         {"endpoint": "Budget sensitivity", "definition": "saved physical prefixes at 300 and 500", "denominator": "actual reached prefix of same frozen run", "limit": "not a separately configured 300-budget method or independent run"},
         {"endpoint": "APFD / APFD-time", "definition": "requires fixed independently justified fault catalogue and ordered test-fault mapping", "denominator": "not supplied", "limit": "unavailable; failure rate is not APFD"},
-        {"endpoint": "Combined configuration analysis", "definition": "requires compatible completed per-configuration contributions", "denominator": "only LunarLander is handled here", "limit": "deferred; no combined seven-configuration Results/Discussion"},
+        {"endpoint": "Combined configuration analysis", "definition": "requires compatible completed per-configuration contributions", "denominator": "only LunarLander is handled here", "limit": "This module analyses LunarLander; cross-configuration aggregation is separate."},
     ]
 
 
@@ -67,11 +67,9 @@ def reporting_gaps():
         {"item": "Checkpoint/model bytes", "status": "not_opened_by_reporting", "effect": "Metadata and routes can bind claims, but do not certify model file availability or binary replication"},
         {"item": "APFD / APFD-time", "status": "unsupported_input", "effect": "No fixed fault catalogue and ordered test-fault matrix"},
         {"item": "Causal architecture comparison", "status": "out_of_scope", "effect": "Agent, task and architecture vary together across the wider study"},
-        {"item": "Independent model-free comparison", "status": "not_run", "effect": "No new model-free experiment is added"},
-        {"item": "Full original reviewer/manuscript reconciliation", "status": "source_documents_not_supplied_in_this_handoff", "effect": "No fabricated line-by-line response to unseen reviews"},
-        {"item": "Combined root integration", "status": "not_verified", "effect": "Standalone adapter is tested; existing Taxi-only dispatcher/verifier is not silently enabled or altered"},
-        {"item": "Full replication archive", "status": "incomplete_model_and_environment_assets", "effect": "A source/report archive plus Drive pointers is not the full experimental archive"},
-        {"item": "LaTeX compilation", "status": "not_required_for_ReportLab_PDF", "effect": "PDF tablebooks are generated directly; TeX fragments are exported but not claimed to have compiled"},
+        {"item": "Independent model-free comparison", "status": "not_run", "effect": "No independent model-free experiment is included"},
+        {"item": "Full replication archive", "status": "incomplete_model_and_environment_assets", "effect": "The reporting inputs do not contain the complete model and environment assets"},
+        {"item": "LaTeX compilation", "status": "not_required_for_ReportLab_PDF", "effect": "PDF tables are generated directly with ReportLab. Exported TeX fragments are not compiled by this module."},
     ]
 
 

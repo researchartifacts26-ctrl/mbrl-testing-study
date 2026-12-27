@@ -1,4 +1,4 @@
-"""Development tests; fixtures are not the user's restored MuZero checkpoint."""
+"""Development tests of search mechanisms using MuZero fixture weights."""
 import copy
 import json
 import math

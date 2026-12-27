@@ -1,6 +1,8 @@
 # Native statistical, learning and specification frameworks
 
-This document describes implemented executable paths. It does **not** claim that the user's Dreamer checkpoint, native learner state or native populations have been executed in this workspace. Development fixtures exercise mechanics and recovery; their receipts are marked `development_fixture` and are rejected by the production path.
+This document describes native learning and statistical procedures. Development tests
+cover their mechanics and recovery with `development_fixture` receipts, which the
+experiment path rejects.
 
 ## Preserved scientific units
 
@@ -46,7 +48,7 @@ The continuation-window profile requires full learner tensors, optimizer/slow-ta
 
 The population count is a distinct declared setting, `native_learning.training_blocks`. `blocks_this_invocation` determines which independent blocks may be built, including F-Oracle reward-policy instances and AlphaTest continuation restarts. Exact completed assets can still be reused outside that creation selector. The first review can contain one genuine block with a pending population verdict. `max_new_jobs_this_invocation` is global across framework contexts rather than reset for each method. When multiple workers are used, only the declared preparation owner creates shared native dependencies; other workers read completed immutable artifacts without Drive locks.
 
-Native physical evaluation caps belong in each framework's `native_evaluation_cap`; they are not hidden additions to the common 500-execution budget. Example maximum planning caps for the delivered default profiles are 1,000 for AlphaTest and 12,000 for each mutation pipeline, covering complete populations and calibration. These are maximum safeguards, not predictions of time or promises that every possible boundary search fits. A smaller cap leaves an explicit incomplete result. Exact costs are measured; runtime and disk forecasts remain unknown until profiling the user's source.
+Native physical evaluation caps belong in each framework's `native_evaluation_cap`; they are not hidden additions to the common 500-execution budget. Example maximum planning caps for the delivered default profiles are 1,000 for AlphaTest and 12,000 for each mutation pipeline, covering complete populations and calibration. These are maximum safeguards, not predictions of time or promises that every possible boundary search fits. A smaller cap leaves an explicit incomplete result. Exact costs are measured; runtime and disk estimates require profiling the selected source and hardware.
 
 ### Prospective native operator profile
 
@@ -60,7 +62,7 @@ The delivered comparison uses a selected, explicitly listed operator profile. It
 | RLMutation | R | Repeated preceding reward/observation with current input/action context at the declared learning-data site |
 | RLMutation | MTS | Missing intrinsic-terminal signal in real learner data; never treat a Colab disconnect as termination |
 | RLMutation | MSU | Missing state update at the declared learning-data site; source-order/alignment checks are required |
-| RLMutation | NDF, NR, ILF, PAC, POC | Outside this selected profile. This is not a claim of scientific inapplicability: some have real neural source targets, but their transformations are not claimed by this release. |
+| RLMutation | NDF, NR, ILF, PAC, POC | Outside this selected profile. This is not a claim of scientific inapplicability: some have real neural source targets, but their transformations are outside this implementation profile. |
 | μPRL | SDF | Source discount represented by the real agent horizon parameter; a finite compatible discount is explicit |
 | μPRL | NEI | Genuine shorter matching exposure prefix, with matching source/init/seed/data-stream identity |
 | μPRL | SEC | Actual imagination actor entropy coefficient `agent.imag_loss.actent` |

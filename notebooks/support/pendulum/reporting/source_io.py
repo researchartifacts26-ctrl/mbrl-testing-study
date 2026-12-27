@@ -89,7 +89,7 @@ def analysis_from_csv(data_dir, mod, score_input=None, emit=print):
         if (i + 1) % 100 == 0:
             emit('Calculated ordered-record summaries: %d/%d stores' % (i + 1, len(reader.stores)))
     # Original generate_reports numerical construction, before rendering/export.
-    namespace = original_statements(mod['publication_reports'], 495, 518, {'summaries': summaries})
+    namespace = original_statements(mod['publication_reports'], 492, 515, {'summaries': summaries})
     analysis = namespace['analysis']
     analysis['summary']['episode_scalar_rows_exported'] = counts['episode']
     figure_defs = []

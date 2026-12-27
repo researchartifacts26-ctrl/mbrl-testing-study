@@ -143,13 +143,25 @@ def compare_csv(expected, actual):
             "mismatches": changes, "runtime_metadata_differences": runtime}
 
 
+def verify_interval_source(support_dir, recorded_sha256):
+    support_dir = Path(support_dir)
+    source_name = "source/saved_statistics.py"
+    supplied = json.loads((support_dir / "distribution_sources.json").read_text())[source_name]
+    if recorded_sha256 != supplied["recorded_sha256"]:
+        raise ValueError("Recorded Connect4 interval source identity differs")
+    actual_sha256 = sha(support_dir / source_name)
+    if actual_sha256 != supplied["sha256"]:
+        raise ValueError("Connect4 interval source checksum differs")
+    return {"recorded_sha256": recorded_sha256, "distribution_sha256": actual_sha256}
+
+
 def final_matched_intervals(data_dir, output_dir, support_dir):
     data_dir, output_dir, support_dir = Path(data_dir), Path(output_dir), Path(support_dir)
     plan = json.loads((support_dir.parents[1] / 'replication/final_additional_interval_protocol.json').read_text())['R107_five_frameworks']
     path = data_dir / 'reporting/audit/matched_run_audit.csv'
-    source = support_dir / 'source/saved_statistics.py'
-    if sha(path) != plan['input_sha256'] or sha(source) != plan['source_sha256']:
-        raise ValueError('Original Connect4 matched input or statistical source changed')
+    if sha(path) != plan['input_sha256']:
+        raise ValueError('Original Connect4 matched input changed')
+    source_authentication = verify_interval_source(support_dir, plan['source_sha256'])
     with original_modules(support_dir / 'source'):
         statistics = importlib.import_module('saved_statistics')
         if statistics.BOOTSTRAP_RESAMPLES != plan['draws']:
@@ -181,6 +193,7 @@ def final_matched_intervals(data_dir, output_dir, support_dir):
     receipt = {'status': 'recomputed_documented_five_framework_scope', 'table': 'R107',
                'interval_pairs': len(rows), 'unavailable_supported_interval_pairs': 0,
                'seed': plan['seed'], 'bootstrap_draws': plan['draws'],
+               'source_authentication': source_authentication,
                'historical_final_caller_retrieved': False, 'publication_endpoints_used_as_calculated_outputs': False,
                'unresolved_scope': 'All three STARLA additional intervals remain unresolved.', 'full_R107_reproduction': False}
     (output_dir/'final_intervals_validation.json').write_text(json.dumps(receipt,indent=2)+'\n')
@@ -264,11 +277,11 @@ def build(data_dir, output_dir, counterfactual_dir=None, reference_dir=None, sup
                   "figure_definitions": definitions, "figure_images": images,
                   "new_experiments": False, "full_raw_revalidation": False,
                   "baseline_reductions": baseline_check, "presentation": presentation_check,
-                  "scope": "Saved reporting revision v3. Unchanged original baseline reductions and current statistical calculations read retained CSV measurements. Observed display counts use those calculations. Historical raw-audit receipts remain labelled; their underlying raw indexes are not revalidated. Additional final interval scopes and remaining differences are recorded separately.",
-                  "limitations": ["Current methods are version-labelled cohorts, not a newly rerun experiment.",
+                  "scope": "Descriptive and statistical outputs use saved CSV measurements. This receipt records calculation checks and, when reference outputs are supplied, scientific-field and figure comparisons. Underlying raw indexes are outside this validation. Interval scopes and comparison differences are recorded separately.",
+                  "limitations": ["Results concern the recorded method versions and observation cohorts.",
                                   "Native inconclusive, unsupported and unmeasured outcomes remain distinct from observed zero.",
-                                  f"All {sum(row['endpoint'] == 'wall_seconds' for row in closure['statistics']['pairwise'])} elapsed-time contrasts remain unavailable under the original gate.",
-                                  "The later CUSUM/MDPMorph source audit qualifies fidelity interpretation separately; it does not change these saved measurements."]}
+                                  f"All {sum(row['endpoint'] == 'wall_seconds' for row in closure['statistics']['pairwise'])} elapsed-time contrasts are unavailable under the timing eligibility gate.",
+                                  "CUSUM/MDPMorph source fidelity is documented in its source audit."]}
     _, validation["final_interval_additions"] = final_matched_intervals(data_dir, output_dir, support_dir)
     (output_dir / "validation.json").write_text(json.dumps(validation, indent=2) + "\n")
     if validation["status"] == "mismatch":

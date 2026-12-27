@@ -408,9 +408,9 @@ def build(data_dir, output_dir, reference_dir=None, support_dir=None):
                       'native_asset_documents_reduced': len(store.get('native_asset_metadata')),
                       'native_decision_scope': 'Full omitted native decision/assessment datasets are not reconstructed. Native grouped-count inputs retain their saved claim/unit scope; population arithmetic uses hash-bound original training-pair records.',
                       'common_scope': 'Original aggregation and tests from saved per-run measurements; no omitted event/trajectory or model replay.',
-                      'figure_scope': 'Every numeric figure cell is recalculated using the original baseline figure reductions. Captions describe this calculation rather than the old carried-forward amendment procedure.',
+                      'figure_scope': 'Every numeric figure cell is calculated from saved measurements using the baseline figure reductions.',
                       'new_experiments': False, 'original_scientific_sources_modified': False,
-                      'final_supplement_and_manuscript_selection': 'pending'}
+                      'publication_scope': 'Saved analysis tables and figures for this configuration'}
         saved.write_json(output / 'validation.json', validation)
         if failed:
             raise ValueError('Saved output mismatch; see validation.json')

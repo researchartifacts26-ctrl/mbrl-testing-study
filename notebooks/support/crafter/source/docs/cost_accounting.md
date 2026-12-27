@@ -64,7 +64,7 @@ times remain diagnostic values rather than campaign elapsed time.
 
 ## Setup, verification and interruptions
 
-Each restore invocation now saves a unique receipt in
+Each restore invocation saves a unique receipt in
 `metadata/cost_invocations/setup_restore`. Boundaries distinguish inventory and
 staging, checkpoint load and synchronization, and inference-cache publication.
 The compatible `restore_receipt.json` remains a latest pointer containing the
@@ -74,7 +74,7 @@ Preflight records each verification invocation separately. Reusing its in-memory
 gate preserves the original `verification_seconds` and
 `verification_initial_seconds`; `verification_call_seconds` measures the current
 call and `verification_reused` identifies the cache hit. Physical verification
-probes are counted only when they actually run. The unchanged replay check now
+probes are counted only when they actually run. The replay check
 reports the measured action count for both trials explicitly.
 
 Receipts are published before a stage starts and after its observed boundary. A
@@ -97,4 +97,4 @@ inventory calls retain visible missing-coverage reasons.
 The cost contracts use bounded development fixtures and synthetic monotonic
 clocks. They verify double-count exclusions, latest-snapshot deduplication,
 interruption handling, setup segmentation, preserved verification timing, and
-explicit validation idle scopes. They do not execute or retrain the user's agent.
+explicit validation idle scopes. They use fixtures rather than experiment checkpoints.

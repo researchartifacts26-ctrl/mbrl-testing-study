@@ -1,10 +1,8 @@
-"""Bounded development verification; no user's checkpoint or production claim.
+"""Development tests of learning methods.
 
-Statistical tests use analytically specified synthetic distributions. Pipeline
-fixtures deliberately replace physical execution/training and only verify
-dispatch, native prerequisites, population units and episode-boundary recovery.
-The root integration suite separately exercises real task/trainer fixtures.
-"""
+Statistical tests use specified synthetic distributions. Pipeline fixtures replace
+physical execution and training to check dispatch, prerequisites, population units
+and episode-boundary recovery. Integration tests separately use task/trainer fixtures."""
 from __future__ import annotations
 import copy
 from contextlib import nullcontext

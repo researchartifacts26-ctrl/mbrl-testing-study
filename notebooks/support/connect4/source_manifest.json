@@ -2,22 +2,22 @@
   "archives": {
     "base": {
       "path": "source.zip",
-      "sha256": "167f3278e32b18c57111f146fbb2b30975b8e9670c52f5694cc25c8aa20df2c6",
+      "sha256": "b166ad5f8b42716cced20212b86218511c573fd50047eea82347eca379526561",
       "root": "MuZero_Connect4_Complete_Package"
     },
     "targeted": {
       "path": "targeted.zip",
-      "sha256": "dab871143a2326c9719280ab1ffb1f80b52d807b2e4f7e92cced7d103f243d5a",
+      "sha256": "b5900175266979f09dcd6aab08a05800ef4c5bbc2a7b4fec6f434a63a61cda32",
       "root": "targeted"
     },
     "starla": {
       "path": "starla.zip",
-      "sha256": "d443b933cdcfd6eda8ba8052bbb72b3199a9ff0f4309c28676030b686e697522",
+      "sha256": "09f6331bb13ef8d72b2a190fd6b278ca2be794f2f6ddd5803958847c285e2e7b",
       "root": "starla"
     },
     "verification": {
       "path": "verification.zip",
-      "sha256": "ea7b50b50891cd7a2624ba8704d68c30faef997036ca12fdccdc104fbb5bdd6e",
+      "sha256": "79fc655c6a6e0494e700c09811bc542daa7ec0fa2e395daa3497be3831eb860d",
       "root": "verification"
     }
   },

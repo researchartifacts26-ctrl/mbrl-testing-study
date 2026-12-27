@@ -1,9 +1,7 @@
-"""Campaign/evidence integration with explicit MuZero development fixtures.
+"""Campaign integration tests using MuZero development fixtures.
 
-These checks execute the real vendored model and CartPole-v1 horizon of 500.
-Small tester caps and fit updates keep development inexpensive. They are not
-observations from the user's trained checkpoint or production repetitions.
-"""
+The checks use the vendored model and CartPole-v1 horizon of 500 with bounded
+tester budgets. Fixture weights and test runs are separate from study repetitions."""
 import csv
 import time
 from pathlib import Path

@@ -188,8 +188,8 @@
       "bytes": 281
     },
     "run.py": {
-      "sha256": "8671d9233ce899c66cd1b2f3e8f8c047dd7f0b699d35dccef7ebeb881333dd64",
-      "bytes": 9183
+      "sha256": "4e01c72c0a35156f741729d157e3f9af1fec259d34ebfa3bfe5730dc6a62b2ad",
+      "bytes": 9186
     },
     "scientific_config.json": {
       "sha256": "6bbfd267ffd59dcc14bf9afad44c670ec531dd0d07892f3b3aac2bfbe8ead24d",
@@ -352,8 +352,8 @@
       "bytes": 934
     },
     "source/tests/test_activation_audit.py": {
-      "sha256": "8cacee4684c084619b48da92b934d458415ff203682de041fb1d77b40b1fb1b8",
-      "bytes": 19569
+      "sha256": "022dd18417487b73b446915c44e6f6213b931cd0426717e0df1188515263a3be",
+      "bytes": 19433
     },
     "source/tests/test_analysis_contract.py": {
       "sha256": "38bd9c4966bcc3da0c5b54a5994f259eb7b742b42076fc0704531dc55bac0ade",
@@ -368,8 +368,8 @@
       "bytes": 11944
     },
     "source/tests/test_core_review.py": {
-      "sha256": "90feef384ee8e7d7cd9fa5adc2cd13e6b5d06018d6e387076c0b497afdc2a0ba",
-      "bytes": 7394
+      "sha256": "c16d6a3f3dc3883f9932c416ca283d8305f5c9b5123babedad171c93fafff025",
+      "bytes": 7379
     },
     "source/tests/test_counterfactual_matching.py": {
       "sha256": "5403fc251d647bbafc63202495a8f65f1b2f8b80b0fe8ccad8c271d4e76d069b",
@@ -380,24 +380,24 @@
       "bytes": 11001
     },
     "source/tests/test_fuzz_methods.py": {
-      "sha256": "21b9a01d35a4b65eb4567904f413028eae1148c77f325149f698553a81da4c06",
-      "bytes": 11946
+      "sha256": "d6d83d2dcb36535154b091c4a45a6ab05d8a336baec6ef639ae48f6cfc4583f9",
+      "bytes": 11930
     },
     "source/tests/test_guided_integration.py": {
       "sha256": "28f1839983f6a27ffe1255f69251038ae102d9539e3e9d0e8ba9d5be41522309",
       "bytes": 15695
     },
     "source/tests/test_guided_methods.py": {
-      "sha256": "f2eaf531533cbe77b5d140b5625a221c1530815a9d48c0a9d9bc2b1d6c68b341",
-      "bytes": 14700
+      "sha256": "8986be3614b4548275c70941bcdb8bbdb21ef8845c4359a694abd003f78ac7f5",
+      "bytes": 14574
     },
     "source/tests/test_learning_integration.py": {
       "sha256": "06c2d7dcedac3e3743b81f2ed7fb18f6c104bee00a6a7f78daa73ec997282060",
       "bytes": 16662
     },
     "source/tests/test_learning_methods.py": {
-      "sha256": "092bacd801755de9a2f455687c1f57cae1c1c65305dc446d5968adad2141fc18",
-      "bytes": 19456
+      "sha256": "468b669e7e6b747a5111386dc7393405ed44db565c3ec53ccd6e9c912dbc2bf5",
+      "bytes": 19362
     },
     "source/tests/test_merge_exports.py": {
       "sha256": "9f62dc7447283ffca2b180f3b5e833c0a8e0df35759af63517401d997b581f13",

@@ -1,4 +1,4 @@
-"""Bounded development fixtures, not validation of the user's saved checkpoint."""
+"""Development tests of fuzzing methods using bounded fixtures."""
 import copy
 import contextlib
 import math

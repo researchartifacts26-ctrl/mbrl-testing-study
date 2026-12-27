@@ -16,7 +16,7 @@ projection's manifest entry, byte count, SHA256, identity and sequence. Review
 uses this method and never calls `restore()` or unpickles a resume state; hashing
 resume bytes for integrity does not load their objects or import Torch.
 
-The new commit manifest schema is version 2. Older commits without a projection
+The commit manifest schema is version 2. Older commits without a projection
 remain resumable by the experiment runner but are explicitly marked
 `unsupported_analysis_state_schema` by lightweight review. There is no silent
 pickle/Torch fallback and no read-only migration that rewrites experiment files.

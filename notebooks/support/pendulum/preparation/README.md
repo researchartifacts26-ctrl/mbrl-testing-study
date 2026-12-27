@@ -1,23 +1,23 @@
-# Imported native manifests
+# Pendulum manifest preparation
 
-The current package supplies all 99 original manifest files through `replication_inputs/Pendulum/files.csv`. Use `notebooks/support/replication/prepare_native_inputs.py` for current preparation. The serializer below is retained only with its earlier metadata-preparation verification; no manifest reconstruction is needed for the current bundle.
+The 99 input manifests are listed in [`replication_inputs/Pendulum/files.csv`](../../../../replication_inputs/Pendulum/files.csv). Use `notebooks/support/replication/prepare_native_inputs.py` to verify and stage those files.
 
-The two original native indexes are retained in `retained_native_indexes.zip`. Their exact bytes match the protected input hashes in `../provenance/handoff_manifest.json`. The archive contains metadata only.
+## Index serialization utility
 
-The helper serializes the 99 imported native manifest entries selected by `../provenance/final_c_minimum_native_inputs.csv`: 16 from A and 83 from OLD_C. It preserves every entry value and copies both complete indexes without changing their bytes. The full indexes are needed because the original continuation pins their complete file hashes.
+This directory also contains a utility that writes metadata from native indexes. `retained_native_indexes.zip` contains two indexes whose hashes are specified in `../provenance/handoff_manifest.json`.
 
-## Prepare
+`prepare_imported_manifests.py` serializes the 99 entries selected by `../provenance/final_c_minimum_native_inputs.csv`: 16 from A and 83 from OLD_C. It copies the two complete indexes and writes the selected entries as `manifest.json` files. The complete indexes are needed because the continuation checks their file hashes.
 
-From the repository root, choose a new directory outside the repository and the original execution roots:
+Choose an output directory outside the repository and execution directories:
 
 ```bash
 python notebooks/support/pendulum/preparation/prepare_imported_manifests.py --output /tmp/pendulum_imported_metadata
 ```
 
-The output contains `A/` and `OLD_C/` trees with the original index files and selected `manifest.json` files. `SERIALIZATION_PROVENANCE.json` maps every staged file to its original path and records its source index and serialization hash. Existing output directories are refused. The helper uses only Python's standard library.
+The output contains `A/` and `OLD_C/` trees. `SERIALIZATION_PROVENANCE.json` maps each file to its recorded path, source index and serialization hash. The utility uses Python's standard library and requires a new output directory.
 
-The generated manifest files are **serializations of retained index values, not recovered original manifest bytes**. Keep this provenance with the files. If restoring an archived execution tree, use the recorded paths and fill only missing files; preserve any existing originals.
+These generated manifests serialize index values. They are not the original manifest bytes and can have different file hashes. Use the original files listed in `replication_inputs/Pendulum/files.csv` when exact bytes are required.
 
 ## Scope
 
-This prepares metadata only. It does not start or modify the continuation, load a model, or create experimental records, audit seals or cost receipts. The current input bundle supplies the recovered block-10 MSU manifest, selected binaries, compact seals and recovered training evidence. The eleven committed record stores remain external resources. Current availability is recorded in `../../replication/input_availability_20261226.json`; the original inventory retains its historical labels.
+The utility writes metadata only. It does not load models, execute experiments or create audit seals and cost receipts. The input bundle includes the block-10 MSU manifest, native binaries, compact seals and training evidence. Eleven committed journal stores are external resources. [input_availability_20261226.json](../../replication/input_availability_20261226.json) lists input availability.

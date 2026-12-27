@@ -64,7 +64,7 @@ def fresh_config(options):
     config = StudyConfig(**values).validate()
     expected = json.loads((HERE / 'provenance/executed_manifest.json').read_text())
     if config.scientific_id != expected['scientific_config_id']:
-        raise RuntimeError('Scientific settings do not match the executed revision.')
+        raise RuntimeError('Scientific settings do not match the experiment configuration.')
     return config
 
 
@@ -77,7 +77,7 @@ def inspect(options):
     for name, pin in expected['historical_subject']['hashes'].items():
         path = config.source_dir / name
         if not path.is_file() or hashlib.sha256(path.read_bytes()).hexdigest() != pin:
-            raise RuntimeError('The retained subject is missing or differs: ' + str(path))
+            raise RuntimeError('The subject file is missing or differs: ' + str(path))
     plan = build_workload_plan(config)
     return {'source_id': expected['source_id'], 'scientific_config_id': config.scientific_id,
         'retained_subject_bytes_verified': True, 'model_loaded': False, 'environment_executed': False,

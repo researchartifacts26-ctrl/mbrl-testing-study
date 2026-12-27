@@ -1,4 +1,4 @@
-"""Development fixtures only: never evidence that the user's weights were run."""
+"""Development tests of subject-runtime behavior using fixture weights."""
 from __future__ import annotations
 import copy
 import importlib.util

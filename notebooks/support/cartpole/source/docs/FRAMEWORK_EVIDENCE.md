@@ -1,11 +1,9 @@
 # Framework evidence register — MuZero CartPole
 
-This register covers exactly the eighteen names and ordering in `config.FRAMEWORKS`.
-It records executable mechanisms and declared adaptations, **not completed production
-results**. Development checks do not establish that the user's saved checkpoint,
-its observed performance, or the new planner profile has been validated on Colab.
-The complete source locations, prerequisites, output paths and limitations are in
-[framework_evidence.csv](framework_evidence.csv) and the linked detailed evidence.
+This register covers the eighteen frameworks in `config.FRAMEWORKS`. It lists their
+implemented mechanisms, adaptations and prerequisites. Development tests use fixture
+weights. Source locations, output paths and limitations are in
+[framework_evidence.csv](framework_evidence.csv) and the linked method documents.
 
 **Controller and storage conventions.** H means the recovered historical policy-head
 controller, eligible for the clean baseline. P means the separately accepted
@@ -45,12 +43,10 @@ base training is needed for the reusable historical inference subject.
 
 The module prefixes below mean `cartpole_revision.frameworks.search`,
 `cartpole_revision.frameworks.structural`, and `cartpole_revision.frameworks.learning`.
-The CSV contains full callable paths and exact test references. All checks below
-use development fixtures. Synthetic feedback tests do not become physical
-experiments; real Gym/vendored-MuZero integration uses deliberately constructed
-fixture weights, not the user's historical checkpoint. The shared native learner
-also has a real Gym/MCTS continuation test; bounded scheduler tests do not
-establish full population results or validate every operator empirically.
+The CSV contains full callable paths and test references. These tests use fixtures,
+including constructed weights for Gym/MuZero integration and a Gym/MCTS continuation
+check. They test implementation behavior; population results require the corresponding
+experiment records.
 
 | Framework | Entry point | Native analysis unit | Focused development verification |
 |---|---|---|---|

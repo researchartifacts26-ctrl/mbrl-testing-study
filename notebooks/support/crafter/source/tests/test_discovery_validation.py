@@ -1,8 +1,6 @@
-"""Independent discovery validation with real runtime journals, fixture physics.
+"""Discovery validation with runtime journals and fixture physics.
 
-These tests exercise evidence classification and durable execution accounting.
-They never load the user's checkpoint and do not assert production fault exposure.
-"""
+These tests cover evidence classification and durable execution accounting."""
 from __future__ import annotations
 
 from collections import Counter

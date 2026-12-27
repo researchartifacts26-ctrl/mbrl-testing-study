@@ -1,4 +1,4 @@
-"""Development fixtures only: no user's checkpoint is loaded by this suite."""
+"""Development tests of native methods using fixture checkpoints."""
 from copy import deepcopy
 from pathlib import Path
 from types import SimpleNamespace

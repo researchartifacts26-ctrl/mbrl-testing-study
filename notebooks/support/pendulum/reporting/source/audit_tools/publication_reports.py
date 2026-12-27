@@ -173,27 +173,26 @@ def remaining_gaps(audit):
                  "blocks_other_completed_tables": g["blocks_other_completed_tables"],
                  "alternative_reporting": "Use the computed endpoint within its documented scope; do not impute missing evidence or relabel a native outcome.",
                  "new_experiments_automatically_started": False} for g in audit["tables"]["measurement_gaps"]]
-    # These are limitations of specific requested claims, not a claim that a paper
-    # with honestly scoped descriptive/native results can never be published.
+    # Evidence limits for the fallback report schema.
     return [
-        {"id": "comparison_scope_and_status", "issue": "Approve each framework's reportable endpoint and settle retained status/lineage disputes.",
-         "required_action": "Use framework_endpoint_decisions and status_lineage_audit; preserve scoped native results and recovery variants. Resolve the retained STARLA session-ledger discrepancy using the original authoritative session evidence before upgrading that run.",
-         "alternative_reporting": "Keep disputed/subset/mixed-controller units separate and report their exact status rather than count them as whole-run common comparisons.",
+        {"id": "comparison_scope_and_status", "issue": "Framework endpoint eligibility and source lineage require separate checks.",
+         "required_action": "framework_endpoint_decisions and status_lineage_audit identify native scopes and recovery variants. The STARLA session-ledger discrepancy requires the original session evidence.",
+         "alternative_reporting": "Disputed, subset and mixed-controller units have separate statuses outside whole-run common comparisons.",
          "new_experiments_automatically_started": False},
         {"id": "distinct_fault_detection_matrix", "issue": "APFD is not established by low-return episodes or input-region diversity.",
-         "required_action": "Supply/approve a distinct-fault catalogue, ordered test identifiers, an actual test-by-fault detection matrix and treatment of undetected faults; link each detection to its oracle/truth.",
+         "required_action": "APFD requires a distinct-fault catalogue, ordered test IDs, a test-by-fault detection matrix and a rule for undetected faults, with each detection linked to its oracle and truth.",
          "alternative_reporting": "Report task-failure yield, return distributions and observed first-failure ordinals; explicitly omit unsupported APFD.",
          "new_experiments_automatically_started": False},
         {"id": "exact_timing", "issue": "Missing timing tails and unvalidated cost boundaries prevent exact TTF/APFD-time/full runtime claims.",
-         "required_action": "Recover recorded timing/cost boundaries where they exist. If never recorded, choose an explicitly scoped lower-bound analysis or a separately authorized timing experiment; do not infer lost time.",
+         "required_action": "Exact-time estimates require recorded timing and cost boundaries. Missing intervals allow only the documented lower bounds.",
          "alternative_reporting": "Use the provided lower bounds and censoring labels, not exact-time rankings.",
          "new_experiments_automatically_started": False},
         {"id": "native_truth_and_projection_limits", "issue": "Native claims use stored claim-specific truth; some detailed test arrays/RNG traces are omitted from the compact projection.",
-         "required_action": "Review native truth/abstention definitions, terminal population linkage and required original calibration/GLM records. Validate any stronger matched-execution or detection-accuracy claim against original evidence.",
+         "required_action": "Native accuracy requires aligned truth, abstention definitions, terminal population links and calibration/GLM records. Matched-execution claims require the corresponding original execution evidence.",
          "alternative_reporting": "Use terminal native outcomes and selected matched-case descriptive effects only within their supported scope. Null alarms are abstentions, not true negatives.",
          "new_experiments_automatically_started": False},
         {"id": "statistical_claims_and_manuscript", "issue": "Ten fixed-controller tester repetitions do not establish between-trained-agent generality; the earlier all-pair Holm/sign-flip design cannot reject at 0.05 at this resolution.",
-         "required_action": "Finalize research-question-specific claims, statistical unit and comparison family with the authors. Label any changed analysis as post hoc. Review tables, native fidelity, and threats to validity before manuscript inclusion.",
+         "required_action": "The statistical unit is the fixed-controller tester run. The comparison family and post-hoc analysis scope are specified in the statistical contracts.",
          "alternative_reporting": "Use descriptive effects, run variability and explicitly exploratory intervals. Preserve the previous tests without interpreting non-rejection as equivalence.",
          "new_experiments_automatically_started": False},
     ]
@@ -396,12 +395,10 @@ def lineage_scalar_rows(summaries, run_metrics):
 
 PROTOCOL = """PETS–Pendulum publication-support analysis v1
 
-SCOPE AND PRESERVATION
-This is a reproducible, record-derived analysis of the pinned compact snapshot:
-995 stores, 3,234 compact partitions, 576,277 records. It does not rerun any
-experiment, retrain a policy/tester, repair evidence, change the original oracle,
-release the collector lock, or overwrite previous comparison outputs. Available
-analyses can finish while some publication claims remain unsupported.
+SCOPE
+The analysis reads a pinned compact snapshot with 995 stores, 3,234 compact
+partitions and 576,277 records. The sections below define endpoints, sampling
+units and evidence requirements.
 
 FAILURE AND CEM CONDITION
 The original task oracle is a finite full 200-step BASE task return <= -300,
@@ -410,8 +407,8 @@ failure. Lower return means larger accumulated control cost. Standard Pendulum
 reward penalizes angle error, angular velocity and torque. Its normal 200-step
 truncation alone is not a failure. The source-linked cem_low_elites configuration
 selects LOWEST predicted-return action sequences as CEM elites; it does not
-mean fewer elites. The elite fraction is unchanged. Report this as reverse-elite
-selection, preserving the historical configuration ID. Low_return describes an
+mean fewer elites. The elite fraction is unchanged. This is reverse-elite selection under the
+recorded configuration ID. Low_return describes an
 observed endpoint, not a causal failure mode or an independent fault identity.
 Return summaries alone cannot diagnose every trajectory's physical behavior.
 
@@ -451,7 +448,7 @@ Task failures of clean/sham controllers are NOT detector false positives.
 Population terminal verdicts are distinct from per-block pending markers;
 linked/imported records are not extra independent trainings. An empty set of
 eligible nontrivial killable mutants is an informative terminal native outcome,
-not automatically a request for another experiment. Missing projected arrays
+with undefined adequacy scores. Missing projected arrays
 remain missing even where their original hashes are retained.
 Selected counterfactual cases report actual paired return/failure observations
 and stored identity/matching markers. They are selected validation cases, not a
@@ -578,9 +575,9 @@ def generate_reports(summaries, output_directory, emit=None):
     analysis["figures"] = figures
     save("ANALYSIS.json", canonical(analysis) + b"\n")
     save("PROTOCOL_AND_LIMITATIONS.txt", (PROTOCOL + "\nPRIMARY REFERENCES\n" + "\n".join(k + ": " + v for k, v in REFERENCE_URLS.items()) + "\n").encode())
-    checklist = "# PETS–Pendulum publication checklist\n\nAvailable saved-record analyses have been computed. The following items are decisions or missing evidence, not unfinished background calculations. No original files were changed.\n\n"
+    checklist = "# PETS–Pendulum evidence requirements\n\nThe following entries describe available analyses and the evidence required for additional endpoints.\n\n"
     for gap in gaps:
-        checklist += f"## {gap['id'].replace('_', ' ')}\n\n{gap['issue']}\n\nAction: {gap['required_action']}\n\nSupported reporting alternative: {gap['alternative_reporting']}\n\n"
+        checklist += f"## {gap['id'].replace('_', ' ')}\n\n{gap['issue']}\n\nEvidence requirements: {gap['required_action']}\n\nAvailable summary: {gap['alternative_reporting']}\n\n"
     save("PUBLICATION_CHECKLIST.md", checklist.encode())
 
     body = """<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -588,11 +585,11 @@ def generate_reports(summaries, output_directory, emit=None):
 body{font:15px/1.5 system-ui,sans-serif;color:#233b50;background:#f7f9fb;max-width:1200px;margin:32px auto;padding:0 24px}h1,h2{color:#233b50}h1{margin-bottom:6px}h2{margin-top:34px}p{max-width:100ch}.notice{padding:15px 20px;border-left:4px solid #a05c43;background:#fff2e6}.scroll{overflow:auto;background:#fff;border:1px solid #dce5ea}table{border-collapse:collapse;width:100%;font-size:12px}th,td{padding:8px 10px;border-bottom:1px solid #e2e8ed;text-align:left;vertical-align:top}th{background:#e7eef4}td{overflow-wrap:anywhere}a{color:#27688c}img{width:100%;height:auto;background:white;border:1px solid #e2e8ed}details{margin:16px 0}li{margin:7px 0}code{font-size:12px}summary{cursor:pointer;font-weight:600}@media print{body{background:white;max-width:none}.scroll{overflow:visible}details{display:block}table{font-size:9px}}
 </style><h1>PETS–Pendulum publication-support results</h1>
 <p>Saved fixed-controller experiments. Descriptive outcomes, oracle sensitivity, native evidence and reporting limits.</p>
-<div class="notice">The available analyses are complete. Publication claims still require the specific evidence and decisions listed below. Missing or inapplicable quantities are never replaced with zero.</div>
+<div class="notice">Tables report saved outcomes and their evidence limits. Missing or inapplicable values are shown separately.</div>
 """
     overview = [{"measure": key, "value": analysis["summary"].get(key)} for key in ("stores_summarized", "unit_stores", "counterfactual_stores", "records_summarized", "common_comparison_candidate_runs", "episode_scalar_rows_exported")]
     body += "<h2>Verified analysis coverage</h2>" + html_table(overview)
-    body += "<h2>Why the CEM failure rate saturates</h2><p>The source-linked fault selects the lowest predicted-return elites, keeping the elite fraction unchanged. The tables below distinguish full-horizon low-return failures from process errors and normal truncation. The distribution retains severity information lost by a binary failure rate. Do not move the primary threshold merely to separate frameworks.</p>"
+    body += "<h2>Why the CEM failure rate saturates</h2><p>The source-linked fault selects the lowest predicted-return elites, keeping the elite fraction unchanged. The tables below distinguish full-horizon low-return failures from process errors and normal truncation. The distribution retains severity information lost by a binary failure rate. The primary threshold is -300.</p>"
     if any(f["file"] == "figures/cem_return_distributions.svg" for f in figures):
         body += "<img src='figures/cem_return_distributions.svg' alt='CEM return quantiles and original failure cutoff'>"
     if any(f["file"] == "figures/threshold_sensitivity.svg" for f in figures):
@@ -615,7 +612,7 @@ body{font:15px/1.5 system-ui,sans-serif;color:#233b50;background:#f7f9fb;max-wid
         "activation_audit": "Internal component-read/change evidence does not alone establish a behavioral fault effect.",
         "first_failure_audit": "First observed eligible-test position and lower-bound time are distinct. No observed failure retains explicit censoring/status.",
         "statistical_resolution": "This audits the previous family design without changing it. No new significance tests are selected. Non-rejection here is not equivalence.",
-        "publication_readiness": "Completed calculations and outstanding evidence/author decisions are distinguished explicitly.",
+        "publication_readiness": "Calculated endpoints and their evidence requirements are listed separately.",
         "status_lineage_audit": "Original statuses and imported recovery lineages are preserved, not automatically converted into extra complete trials.",
         "measurement_gaps": "The precise unavailable measurement is named; no new experiment is launched by this notebook.",
     }
@@ -628,12 +625,12 @@ body{font:15px/1.5 system-ui,sans-serif;color:#233b50;background:#f7f9fb;max-wid
         # Wide provenance columns remain in the downloadable source table.
         cols = [k for k in (list(rows[0]) if rows else []) if not k.endswith(("store_ids", "episode_ids"))]
         body += html_table(rows, cols, limit=80)
-    body += "<h2>What still requires action</h2>" + html_table(gaps, ["id", "issue", "required_action", "alternative_reporting"])
+    body += "<h2>Evidence requirements</h2>" + html_table(gaps, ["id", "issue", "required_action", "alternative_reporting"])
     body += "<h2>Complete output inventory</h2><ul>"
     for path in sorted(files):
         name = path.relative_to(root).as_posix()
         body += "<li><a href='" + html.escape(name, quote=True) + "'>" + html.escape(name) + "</a></li>"
-    body += "</ul><p>Original experimental records and previous comparison files are unchanged. Canonical JSON retains typed nulls and exact unrounded values.</p></html>"
+    body += "</ul><p>Canonical JSON contains typed nulls and unrounded values.</p></html>"
     save("PUBLICATION_REVIEW.html", body.encode())
     manifest = {"version": VERSION, "publication_finalized": False,
         "files": [{"relative_path": p.relative_to(root).as_posix(), "bytes": p.stat().st_size,

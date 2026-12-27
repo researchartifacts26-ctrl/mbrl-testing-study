@@ -2,13 +2,13 @@
 
 This is a documented, post-hoc design correction, not a preregistered analysis and not a change to the experimental outcomes. It replaces the earlier paired sign-flip interpretation for common-endpoint comparisons. The earlier 342-row comparison file remains an immutable archived input.
 
-**Status amendment before hardware-overlap p-values were computed:** the recovered original session receipts establish known within-A/B hardware heterogeneity. Consequently, the A/B-only calculations described below are retained solely as an assumption-dependent mixed-runtime-workflow sensitivity. They are not the final unqualified framework inference. The controlling hardware-overlap analysis is specified in `HARDWARE_OVERLAP_CONTRACT.md`; all 350 original runs remain in the main descriptive results.
+Original session receipts show hardware heterogeneity within A/B. The A/B-only calculations below are an assumption-dependent sensitivity analysis of mixed-runtime workflows. The controlling hardware-overlap analysis is specified in `HARDWARE_OVERLAP_CONTRACT.md`; all 350 original runs remain in the main descriptive results.
 
 ## Why the common comparisons are not paired
 
 The hash-bound original execution source constructs a separate RNG from `seed_from(study_config.seed, framework, condition, rep, stage)` (`context.py`, `MethodContext.__init__`; `util.py`, `seed_from`). Thus framework and condition participate in the random-stream identity. Equal repetition numbers do not identify shared test inputs, fitted nuisance blocks, or a common controller draw tape across frameworks. QD-Testing fixes controller draws *within* its trial using the complete job identity; this does not create cross-framework matching. GMBT explicitly starts from a shared deterministic fit and then uses independent tester sampling streams. Indago likewise conditions on a saved fit and uses its method-context RNG for search.
 
-The original `statistics.py:compare_independent` and `analysis.py:analyze` already specify independent run-label permutation comparisons. The source's optional `paired_blocks` refuses to proceed without a verified genuine-matching manifest. The previous reporting addendum's paired sign-flip calculation therefore did not follow the verified design and is superseded, not presented as corroborating evidence.
+`statistics.py:compare_independent` and `analysis.py:analyze` specify independent run-label permutation comparisons. The optional `paired_blocks` mode requires a verified matching manifest. A paired sign-flip test is unsupported by this design.
 
 ## Statistical unit and scope
 
@@ -21,11 +21,11 @@ The original `statistics.py:compare_independent` and `analysis.py:analyze` alrea
 
 ## Source strata
 
-A supplied repetitions 1–5 and B supplied repetitions 6–10 for every included method/condition. The scientific configuration ID is the same. The initial compact projection did not expose complete session hardware information, motivating A/B source strata. The recovered metadata now establish five runtime hardware IDs and 11 of the 350 candidate runs spanning multiple hardware IDs. Hardware mixes differ by framework within A/B; source stratification alone does not absorb this known imbalance.
+A supplied repetitions 1–5 and B supplied repetitions 6–10 for every included method/condition. The scientific configuration ID is the same. The initial compact projection did not expose complete session hardware information, motivating A/B source strata. The metadata establish five runtime hardware IDs and 11 of the 350 candidate runs spanning multiple hardware IDs. Hardware mixes differ by framework within A/B; source stratification alone does not absorb this known imbalance.
 
 Within each source stratum, the two compared frameworks contribute five independently randomized tester runs. The statistical analysis pools no episodes and does not pair equal-numbered repetitions. A/B receive fixed weights 1/2 each. These weights recover the ordinary mean across ten runs because the design is balanced.
 
-Source stratification was a provenance safeguard selected before calculating its p-values, not an outcome-selected adjustment. It does not eliminate the now-known numerical-runtime confound. These source-only p-values and empirical bootstrap intervals require the additional unverified assumption that mixed hardware does not change the relevant outcome distributions and are clearly labeled assumption-dependent. No unqualified framework-superiority claim may rely on them.
+Source stratification was a provenance safeguard selected before calculating its p-values, not an outcome-selected adjustment. It does not eliminate the recorded numerical-runtime confound. These source-only p-values and empirical bootstrap intervals require the additional unverified assumption that mixed hardware does not change the relevant outcome distributions and are clearly labeled assumption-dependent. No unqualified framework-superiority claim may rely on them.
 
 The recovered original campaign manifest has SHA-256 `af8e44c0e1884c55ee655f795a908ca9572c7fedc4fb0570f41cdcdea34a1599`. Its canonical scientific configuration recomputes to the saved ID `ed0625b39bc06c051cd9356ecdcf23105eaa34aeaa38657b8719c5cdb8d2c82b`; the root seed is `20261110`. The source-derived context seeds for the 350 candidates are checked for collisions. This binds the intended seed construction to the effective saved configuration, but is not a complete runtime RNG-trace readback. The source deliberately excludes device/thread selectors from the scientific configuration ID; therefore equal IDs alone cannot certify hardware homogeneity.
 

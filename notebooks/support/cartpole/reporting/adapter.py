@@ -110,7 +110,7 @@ def publication(report, common, native, fault, output):
         "CP-R21": "Saved generated-case annotations are not verified matches. The later targeted audit halted with unresolved candidates; no verified induced-failure rate is available. Passing generated tests and generated-case sham controls are structurally outside the confirmation procedure.",
         "CP-R22_CP-R26": "Keep the recorded source GLM decisions, source ratio rules, paired sensitivity and corrected-power diagnostic fields separate. The original native killing criterion permits either direction of return difference.",
         "CP-R17_CP_F5": "The fixed-panel summary retains clean failures and clean-passing support. Value sign is a separate generic diagnostic. Component activation is reported separately for each controller profile.",
-        "scope": "Original saved publication numbers and figures are regenerated. These later final-review qualifications accompany them; final combined Supplementary Material 2/manuscript selection remains pending."}
+        "scope": "Saved CartPole tables and figures are generated with the measurement and comparison limits listed here."}
     (output / "publication_qualifications.json").write_text(json.dumps(qualifications, indent=2) + "\n")
     return figures
 

@@ -253,7 +253,7 @@ def apply(product, analysis, prefix, evidence, native, guidance, statistics_resu
     if rejected:
         note = note.replace('No hardware-overlap contrast passes', f'{rejected} hardware-overlap contrasts pass')
     note = substitute(note, r'\d+-slot Holm correction', f'{family}-slot Holm correction')
-    note = substitute(note, r'Retain all \d+ runs', f'Retain all {total} runs')
+    note = substitute(note, r'All \d+ runs contribute descriptive results', f'All {total} runs contribute descriptive results')
     row(tables['S19'], 'INFERENCE_SCOPE')[2] = note
     note = row(tables['S19'], 'COUNTERFACTUAL_SCOPE')[2]
     row(tables['S19'], 'COUNTERFACTUAL_SCOPE')[2] = substitute(note, r'All [\d,]+ selected cases', f'All {len(cases):,} selected cases')

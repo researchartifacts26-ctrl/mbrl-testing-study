@@ -120,9 +120,9 @@ def build(data_dir, source_dir, statistics_dir, aggregation_path, output_dir,
     for relative, expected in identity["files"].items():
         if sha256(support_dir / relative) != expected:
             raise ValueError(f"Reporting source/metadata changed: {relative}")
-    for name, expected in identity["recorded_reporting_code_sha256"].items():
+    for name, expected in identity["distribution_reporting_code_sha256"].items():
         if sha256(support_dir / "source" / name) != expected:
-            raise ValueError(f"Reporting code differs from the saved publication manifest: {name}")
+            raise ValueError(f"Reporting code checksum differs: {name}")
     layout = json.loads((metadata / "input_layout.json").read_text())
     input_hashes = {row["name"]: sha256(data_dir / row["name"]) for row in layout}
     for row in layout:
@@ -214,7 +214,7 @@ def build(data_dir, source_dir, statistics_dir, aggregation_path, output_dir,
         "inference": inference["status"], "ttf": ttf_status, "costs": cost_status,
         "saved_inputs_unchanged": unchanged, "input_sha256": input_hashes,
         "reporting_code_byte_identity": True, "experiments_executed": False,
-        "statistics_summary_source": "Fresh unchanged statistics_audit.py on recalculated CSV tables",
+        "statistics_summary_source": "statistics_audit.py applied to recalculated CSV tables",
         "statistics_audit_receipt": "statistics_audit/statistics_audit_summary.json",
         "statistics_raw_chronology_audited": statistics_summary["raw_chronology_audited_by_this_module"],
         "historical_statistics_summary_used_for_calculation": False,
@@ -224,7 +224,7 @@ def build(data_dir, source_dir, statistics_dir, aggregation_path, output_dir,
             "Fault-observability counts use saved per-block evidence; underlying source/model/census receipts were not rerun.",
             "Native decision coverage and model/reference receipts retain their saved audit scope.",
             "Missing historical timers, full raw indexes and native reference validity are not reconstructed.",
-            "Targets are the saved Taxi publication outputs; final supplement/manuscript selection is pending.",
+            "Targets are the saved Taxi publication tables and figures.",
         ],
     }
     (output_dir / "validation.json").write_text(json.dumps(validation, ensure_ascii=False, indent=2, allow_nan=False) + "\n")

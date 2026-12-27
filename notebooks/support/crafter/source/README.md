@@ -1,83 +1,76 @@
-# DreamerV3–Crafter applicability study: prospective v2, H=250
+# DreamerV3–Crafter: H250 study profile
 
-This package accompanies `DreamerV3_Crafter_Overnight_v2_H250.ipynb`. Open that notebook in your restored Python 3.12 / NVIDIA L4 Colab runtime, choose **Run all**, and approve the ordinary Google Drive mount if requested. The notebook contains this complete source package, verifies its hashes, installs/reuses pinned dependencies in a separate Python process, checks the real checkpoint and CUDA, and proceeds automatically into the declared campaign. No source ZIP upload is needed. The separately supplied ZIP is for inspection and reproducibility.
+This directory contains the Crafter controller, testing methods, analysis code and development tests. Use [N06_DreamerV3_Crafter.ipynb](../../../N06_DreamerV3_Crafter.ipynb) to configure and run the study. Source and dependency versions are specified in the configuration and manifests.
 
-The default output directory is:
+## Experiment settings
 
-`/content/drive/MyDrive/mbrl-testing-revision/dreamerv3_crafter/dreamerv3_crafter_revision_v2_h250`
+The H250 profile uses `crafter_revision.config.overnight_settings`, all registered frameworks, four conditions and ten planned tester repetitions where repetitions are the applicable unit. Learning populations and chronological datasets have their own units and are not counted as repeated tester runs.
 
-The original attachment and old 540-step campaign are preserved. Scientific identities, source hashes, calibration split, and seeds distinguish this new profile. This release is an implementation revision, not evidence that the study or all eighteen native methods are already complete.
+The common comparison budget is **500 charged physical executions per run**. Setup, calibration, probes, validation, native evaluations and learning have separate roles and budgets in the records. Interrupted physical executions are charged. Completed executions can be reused when their request identities match.
 
-## What runs
+The observation horizon is **250 subject-policy actions after setup**. DLBT setup has a 150-action cap. Other native setup histories have a 250-action bound; ordinary action prefixes have a separate 32-action bound. A test with setup can therefore execute more than 250 environment actions. Crafter's environment time limit is 10,000 actions.
 
-The default is `MODE='continue_campaign'`, all registered frameworks, all four conditions, and ten planned tester repetitions where tester repetitions are the correct unit. Each framework's prerequisites are checked; missing prerequisites remain visible. Independent native learning populations and chronological datasets are not copied ten times and presented as ten independent repetitions.
+H250 is a short-horizon profile informed by a clean calibration mean of 245.075 under H540. It uses separate seeds. The calibration informed the design, so H250 is not an independent confirmation of that calibration. Prefix outcomes at 100, 150, 200 and 250 actions come from the same trajectories; they are not separately executed adaptive search campaigns. A living trajectory at the cap is recorded as censored.
 
-The common comparison budget remains **500 charged physical executions per run**. Setup, calibration, probes, validation, native evaluations and genuine learning have their own recorded roles and budgets. An interrupted physical execution is charged; a committed execution is reused by its exact request identity when the notebook resumes. A completed invocation is not automatically a complete study. A Colab disconnection can require another invocation; the notebook does not promise that the entire declared study fits into one night.
+## Outcomes
 
-The new cap is **250 subject-policy actions** after setup. DLBT setup is capped at **150 actions**; other native setup histories have an explicit bound of 250, while ordinary action prefixes retain their separate 32-action bound. Consequently a test with setup can execute more than 250 total environment actions. All of these costs remain counted. The native Crafter environment time limit stays 10,000, distinct from this study's observation horizon.
+The common task endpoint is death or failure to obtain at least one new achievement after policy handover. Records also contain survival, achievement shortfall, policy return, health losses, food/drink/energy depletion, achievement stagnation and repeated actions without observed progress. Numerical errors, invalid actions, missing evidence, setup-only attempts and unreached setup targets have separate execution and eligibility fields.
 
-The 250 choice is a prospective short-horizon profile informed by the earlier capped clean calibration mean of 245.075 under H=540. It is neither a literature-standard failure deadline nor a proof of an ideal horizon. Earlier data informed this design choice, so it is not an independent confirmation of those earlier findings. New seeds are used. Prefix outcomes at 100, 150, 200 and 250 actions are derived from the same trajectories; they do not reproduce the different adaptive search campaigns that would have resulted from independently running each horizon. A capped living trajectory is not labelled dead.
+Event traces describe the timing and co-occurrence of observations. They do not identify a cause of death from endpoint inventory or health alone. The event arrays are stored in NPZ trajectories, with episode summaries in the journal.
 
-## Failure evidence and the seven RQs
-
-The original common task endpoint, death or failure to obtain the declared minimum of one new achievement after policy handover, remains separately identified. Additional evidence includes survival/death/censoring, achievement attainment and shortfall, policy return, health losses, food/drink/energy depletion, achievement stagnation and repeated actions without observed progress. Numerical/action-domain errors, missing evidence, setup-only attempts and unachieved setup targets have separate execution/eligibility fields. These are not all asserted to be additional task failures.
-
-The trace records temporal co-occurrence and progression. It does **not** infer that starvation, thirst, exhaustion or combat caused a death from endpoint inventory or health alone; death cause remains unresolved. The small event arrays are included in each NPZ trajectory and sufficient statistics are committed with each episode. No extra environment reset, policy action or random draw is introduced for this classification.
-
-| RQ | Integrated evidence and interpretation |
+| Question | Recorded evidence |
 |---|---|
-| RQ1 | Common-task failures and framework-native claim/decision units are separate. An alarm is not an automatically correct fault detection. |
-| RQ2 | Discovery progression by charged executions and observed environment steps, plus recorded time where covered. Setup/probe executions are visible. |
-| RQ3 | This notebook supplies the DreamerV3–Crafter configuration. Cross-configuration conclusions require the other tested configurations; algorithm-only attribution is unsupported. |
-| RQ4 | Recorded execution time per test and matched milliseconds per environment step, with separate parent timing scopes and explicit missing tails. Nested measurements are not added twice. |
-| RQ5 | Completed tester-run counts and descriptive between-run spread; no pooled-episode confidence interval pretending adaptive episodes are independent trials. |
-| RQ6 | Observable primary outcomes, precursor symptoms and execution issues are separate; categories are not counted as distinct underlying defects. |
-| RQ7 | Independent replay/clean/sham/component validation and recorded fault activation/component effects precede interpretations of missing behavioral failures or alarms. |
+| RQ1 | Common-task outcomes and framework-native decisions, with their respective units and eligibility rules |
+| RQ2 | Discovery progression by charged executions, environment steps and measured time |
+| RQ3 | Results for DreamerV3–Crafter; cross-configuration analysis requires the other configurations |
+| RQ4 | Execution time per test and milliseconds per environment step, with timing coverage and nesting |
+| RQ5 | Completed tester runs and between-run variation |
+| RQ6 | Primary outcomes, precursor symptoms and execution issues |
+| RQ7 | Replay, clean/sham controls, fault activation and component validation |
 
-## Framework fidelity and limitations
+Adaptive episodes are not treated as independent repetitions. Observed failure categories do not establish distinct underlying defects. Timing totals exclude duplicate nested measurements and identify missing intervals.
 
-The registry retains all eighteen requested methods. This package does **not** claim that all eighteen now execute their full original native experiments on this checkpoint. `metadata/native_readiness_worker_0.json`, `metadata/workload_plan.json`, and `reviews/live_v2/framework_availability.csv` identify the implementation profile, prerequisites and observed execution status. Read these alongside `docs/native_fidelity_v2.md` and `docs/search_framework_fidelity.md`.
+## Testing methods
 
-| Method or group | Treatment in this release |
+The registry contains eighteen methods. Their implementation profiles and prerequisites are described in [native_fidelity_v2.md](docs/native_fidelity_v2.md), [search_framework_fidelity.md](docs/search_framework_fidelity.md) and the framework evidence tables. Runtime status is recorded in `metadata/native_readiness_worker_0.json`, `metadata/workload_plan.json` and `reviews/live_v2/framework_availability.csv`.
+
+| Method | Scope and requirements |
 |---|---|
-| DLBT | Corrected finite-remaining-horizon controller, Bellman/replay mechanics checks, live positive-health/physical-clock gates, and explicit setup target eligibility. Unsupported abstract transitions stop inconclusively. A setup-only or target-unreached attempt is not a subject test or native effectiveness result. Abstraction and finite-budget scope remain declared. |
-| MDPFuzz, CureFuzz | Corrected prospective paper-lifecycle adaptations: valid initial cases can enter after their probes even if the policy later dies. Later crashes are recorded but not admitted as corpus entries. CureFuzz restores novelty **or lower return** for noncrashing mutation admission. Representation and input-domain adaptations remain declared. |
-| FS | Observed actor probabilities, proposed/executed actions and independent initial-health/clock/time-limit evidence. A missing witness yields unknown, not an assumed pass. |
-| STARLA | Current actor/scalar-value interface lacks the native all-action Q contract and the selected deterministic-policy contract. This is an evaluated-profile/interface limitation, not a universal claim about MBRL. |
-| pi-Fuzz | A justified nontrivial Crafter relaxation contract is not supplied. This is an adapter/domain-contract gap. |
-| Indago | Requires genuine identified training-history configurations/outcomes. Calibration rollouts are not substituted for learning history. |
-| CUSUM-RL | Native result held: the retained adapter uses episode order, whereas source within-trajectory time semantics have not been validated; state/Markov representation and action-support requirements also remain. Supplying a history path cannot cure this implementation gap. |
-| F-Oracle | Genuine fuzzy-reward policy training and its learning trajectories are required. Ordinary old reward logs or a frozen inference checkpoint are not replacements. |
-| RLMutation, μPRL | Genuine learner-program mutations and independent learning blocks are retained. Exact compatible saved assets can be reused. Default new-learning gate is off because authenticated full learner/replay origins and a validated exposure are not supplied. |
-| AlphaTest | Tests its baseline-success requirement and bounded domain before any adaptation claim. An unsuccessful baseline yields an inconclusive native premise, not proof that all MBRL agents are incompatible. |
-| Other executable procedures | Source-derived, explicitly scoped Crafter adaptations; observation/relational subsets and fixed-checkpoint statistical units remain visible. No full-author-benchmark equivalence is implied. |
+| DLBT | Finite-remaining-horizon controller with Bellman/replay checks, positive-health and physical-clock gates. Unsupported abstract transitions are inconclusive. Setup-only and target-unreached attempts are outside native effectiveness denominators. |
+| MDPFuzz, CureFuzz | Valid initial cases enter after their probes; later crashes are recorded outside the corpus. CureFuzz admits noncrashing mutations for novelty or lower return. Both use declared Crafter input and state representations. |
+| FS | Checks actor probabilities, proposed/executed actions, initial health, the physical clock and time limit. Missing witnesses yield unknown results. |
+| STARLA | The actor/scalar-value interface lacks the selected all-action Q and deterministic-policy contracts. |
+| pi-Fuzz | Requires a justified nontrivial Crafter relaxation relation. |
+| Indago | Requires identified training configurations and outcomes. Calibration rollouts do not supply training history. |
+| CUSUM-RL | Held because episode order in the adapter has not been validated against the source within-trajectory time semantics. State/Markov and action-support requirements also apply. |
+| F-Oracle | Requires policy learning under fuzzy reward functions and the corresponding learning trajectories. |
+| RLMutation, μPRL | Use learner-program mutations and independent learning blocks. Compatible assets can be reused by identity. New learning is disabled by default because authenticated learner/replay origins and validated exposure are required. |
+| AlphaTest | Checks baseline success and the declared domain before adaptation. An unsuccessful baseline leaves the native premise inconclusive. |
+| Other procedures | Task-specific implementations with the selected observations, relations and statistical units listed in the method documents. |
 
-The MDPFuzz/CureFuzz implementation uses eight recorded physical-state descriptors and authentic reset-plus-action-history cases. Those descriptors do not prove a Markov state. Categorical prefix edit distance is not physical distance between world seeds. CureFuzz follows the declared paper-lifecycle rule; some author benchmark scripts contain additional benchmark-specific admission/corpus rules, so exact script equivalence is not claimed. Its native crash mapping remains observed death, separately from the richer common-task diagnostics.
+MDPFuzz and CureFuzz use eight physical-state descriptors and reset-plus-action-history inputs. The descriptors do not establish a Markov state, and categorical prefix edit distance is not a physical distance between world seeds. CureFuzz uses its declared paper-lifecycle rule; benchmark-specific author-script rules may differ. Its crash endpoint is observed death.
 
-## Resource optimizations that preserve the declared units
+## Execution and recovery
 
-- One resident Dreamer checkpoint per process; real restore and replay verification are reused within that process.
-- The original acting-only cache can be reused only after its inventory, selection, metadata and copied payload hashes agree. Only the checkpoint artifact is reused across studies, not old scientific outcomes.
-- Tester networks use the pinned Torch 2.5.1 CPU build when installation is needed; an already matching build is reused. Two CPU threads and one GPU subject worker avoid oversubscription.
-- Exact compatible tester preparations and learning artifacts are reused by identity. The standard mutation population plan is 130 unique genuine jobs (10 shared originals, 60 RLMutation, 60 μPRL), not a new population for every tester repetition. This count is not a promise that those jobs can now run or are cheap.
-- No inference-only weight noise is relabelled as a training mutation. No update count, learning origin, population size or scientific budget is silently reduced.
-- Compact run reports refresh every 25 new episodes or approximately 120 seconds at safe checkpoints, plus close. Leader rollups read compact summaries, not every trajectory.
-- Registered worker ownership supports disjoint jobs on separately provisioned resources. Default is one worker. Shared preparation must be produced by the preparation worker first; do not run duplicate owners or assume Google Drive provides a distributed lock. Multi-GPU batching in one process has not been validated.
+- One Dreamer checkpoint is resident per process. The acting cache is used after checking its inventory, selection, metadata and payload hashes.
+- Tester networks use Torch 2.5.1 CPU when installation is required. The default is two CPU threads and one GPU subject worker.
+- Tester preparations and learning assets are reused by identity. The mutation plan contains 130 unique jobs: 10 shared originals, 60 RLMutation and 60 μPRL. Prerequisites and execution budgets still apply to each job.
+- Reports refresh every 25 new episodes or about 120 seconds at safe checkpoints, and at close.
+- Worker ownership assigns disjoint jobs to separately provisioned resources. The default is one worker. Shared inputs must be prepared before their consumers run; Google Drive is not a distributed lock. Multi-GPU batching within one process has not been validated.
 
-## Reading results without rerunning experiments
+After interruption, resume with the same notebook settings and study directory. Different horizons, seeds or method settings require a different study identity. `metadata/launch_worker_0.json` records invocation status and stopping reason. Missing prerequisites, unsupported contracts and partial runs have explicit statuses.
 
-`reviews/live_v2/` contains `report.json`, framework availability, run metrics, common primary failure types, observed outcomes, precursor symptoms/events, execution issues, achievement attainment, native claims, horizon outcomes, activation, stability/cost tables, and descriptive figures. Per-run subdirectories retain episode metrics, discovery progress and complete native-decision details. Raw journals and NPZ traces remain the evidence source for additional CPU-only analyses.
+## Analysis
 
-Set `MODE='analyze_only'` to refresh compact reports without environment execution. Full legacy forensic analysis is available explicitly through `crafter_revision.analysis.review(CONFIG, ...)` after the run; it reads saved evidence and does not require rerunning tests. Its heavier trace scans are not the automatic default. Reported live times have stated coverage/boundaries; missing timing tails are not filled with guesses. The old 179.84-hour lower bound is not imported into this new campaign.
+`reviews/live_v2/` contains framework availability, run metrics, task outcomes, precursor events, execution issues, achievements, native claims, horizon summaries, activation, stability and cost tables. Per-run directories contain episode metrics, discovery progress and native decisions. Journals and NPZ traces provide the underlying records.
 
-If execution stops, rerun **the same notebook with the same controls**. Do not change scientific options inside a started study directory. Use a new study identity for changed horizons, seeds, or framework semantics. Pending prerequisites, unsupported contracts, errors and partial runs remain visible rather than being filled with zeros. `metadata/launch_worker_0.json` reports the latest invocation's status and stopping reason.
+`MODE='analyze_only'` produces reports from saved records without environment execution. `crafter_revision.analysis.review(CONFIG, ...)` provides additional trace analysis. Runtime reports state their timing coverage; missing intervals are not imputed.
 
-## Validation boundary and primary sources
+`validation_v2/` contains mechanical and synthetic development checks. Experiment outcomes require the runtime's checkpoint, CUDA, controller and replay checks and the corresponding execution records.
 
-`validation_v2/` contains offline mechanical/synthetic checks of this release. No user weights, real Colab GPU or live Crafter campaign were run during notebook construction. The actual runtime performs its own checkpoint, CUDA, controller and replay gates before production. Generated tables/figures are provisional until their trial completion, eligibility and provenance are checked.
+## Sources
 
-Crafter's documented native time limit and termination semantics: https://pypi.org/project/crafter/1.2.2/
-
-Crafter benchmark paper: https://arxiv.org/abs/2109.06780
-
-Framework source URLs, selected revisions and adaptation boundaries are recorded in `docs/framework_evidence.json`, `docs/search_framework_evidence.json`, and `docs/native_framework_evidence.json`. The supplied original notebook is the historical implementation reference, not proof that each retained adapter is a complete native reproduction.
+- [Crafter 1.2.2](https://pypi.org/project/crafter/1.2.2/): environment time limit and termination behavior.
+- [Crafter benchmark paper](https://arxiv.org/abs/2109.06780).
+- Framework references, source revisions and adaptations: `docs/framework_evidence.json`, `docs/search_framework_evidence.json` and `docs/native_framework_evidence.json`.
+- [Controller and oracle profiles](docs/historical_reconciliation.md): distinctions between the fallback, H540 and H250 profiles.

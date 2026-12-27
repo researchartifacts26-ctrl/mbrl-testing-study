@@ -76,7 +76,130 @@ def value(text):
         return text
 
 
-def compare_csv(saved, actual, relative):
+
+
+RECORDED_PACKAGE_ID = '3a462fce46c94ff29367ad19d4bdeee781f232af1ca54328d30ba7f4ebf8753f'
+DISTRIBUTION_PACKAGE_ID = 'a73161409437edc6d53eefb1ec7879efa994aebd45a1ed94baf5eb3b12323b9b'
+SOURCE_PACKAGE_INVENTORY = 'tables/tables/source_package_file_checks.csv'
+
+
+def source_package_inventory(path, package_id, count):
+    """Authenticate a complete CSV file-hash map against its package ID."""
+    with Path(path).open(encoding='utf-8-sig', newline='') as stream:
+        reader = csv.DictReader(stream)
+        rows = list(reader)
+        fields = reader.fieldnames
+    expected_fields = {'file', 'expected_sha256', 'actual_sha256', 'matches'}
+    if not fields or len(fields) != 4 or set(fields) != expected_fields or len(rows) != count:
+        raise ValueError('Source-package inventory columns or row count differ')
+    files = {}
+    for row in rows:
+        name = row.get('file', '')
+        expected = row.get('expected_sha256', '')
+        if (set(row) != expected_fields or not name or name in files
+                or not isinstance(expected, str) or re.fullmatch(r'[0-9a-f]{64}', expected) is None
+                or row.get('actual_sha256') != expected or value(row.get('matches', '')) is not True):
+            raise ValueError('Invalid or duplicate source-package inventory entry: ' + str(name))
+        files[name] = expected
+    canonical = json.dumps(files, ensure_ascii=False, sort_keys=True, separators=(',', ':')).encode()
+    if digest(canonical) != package_id:
+        raise ValueError('Source-package inventory does not match its package ID')
+    return files
+
+
+def verified_source_package_inventories(saved, actual, support_dir=None):
+    """Check the recorded inventory and the supplied source archive independently."""
+    recorded = source_package_inventory(saved, RECORDED_PACKAGE_ID, 74)
+    current = source_package_inventory(actual, DISTRIBUTION_PACKAGE_ID, 72)
+    support = Path(support_dir) if support_dir else Path(__file__).resolve().parent
+    archive = (support / 'evaluated_source.zip').read_bytes()
+    identity = json.loads((support / 'identity.json').read_text())
+    if digest(archive) != identity['evaluated_source.zip']:
+        raise ValueError('Evaluated source archive checksum differs')
+    with zipfile.ZipFile(io.BytesIO(archive)) as zipped:
+        names = [item.filename for item in zipped.infolist() if not item.is_dir()]
+        manifests = [name for name in names if PurePosixPath(name).name == 'release_manifest.json']
+        if len(names) != len(set(names)) or len(manifests) != 1:
+            raise ValueError('Source archive has duplicate files or ambiguous manifests')
+        manifest_name = manifests[0]
+        manifest = json.loads(zipped.read(manifest_name))
+        if (manifest.get('package_id') != DISTRIBUTION_PACKAGE_ID
+                or manifest.get('recorded_package_id') != RECORDED_PACKAGE_ID
+                or manifest.get('files') != current):
+            raise ValueError('Source-package inventory differs from the current release manifest')
+        prefix = manifest_name[:-len('release_manifest.json')]
+        expected_names = {prefix + name for name in current} | {manifest_name}
+        if set(names) != expected_names:
+            raise ValueError('Source archive has missing or extra files')
+        for name, expected in current.items():
+            if digest(zipped.read(prefix + name)) != expected:
+                raise ValueError('Source archive member checksum differs: ' + name)
+    return {
+        'saved_package_id': RECORDED_PACKAGE_ID,
+        'current_package_id': DISTRIBUTION_PACKAGE_ID,
+        'saved_files': len(recorded), 'current_files': len(current),
+        'changed_files': [{'file': name, 'saved': recorded[name], 'calculated': current[name]}
+                          for name in sorted(recorded.keys() & current.keys())
+                          if recorded[name] != current[name]],
+        'removed_files': sorted(recorded.keys() - current.keys()),
+        'added_files': sorted(current.keys() - recorded.keys()),
+        'current_archive_files_verified': len(current),
+    }
+
+
+def compare_source_package_inventory(saved, actual, relative, support_dir=None):
+    authentication = verified_source_package_inventories(saved, actual, support_dir)
+    return {
+        'file': relative, 'rows': authentication['current_files'],
+        'byte_equal': Path(saved).read_bytes() == Path(actual).read_bytes(),
+        'mismatches': [],
+        'runtime_or_inventory_differences': [
+            {'field': 'package_id', 'saved': authentication['saved_package_id'],
+             'calculated': authentication['current_package_id']},
+            {'field': 'row_count', 'saved': authentication['saved_files'],
+             'calculated': authentication['current_files']},
+        ],
+        'source_package_authentication': authentication,
+    }
+
+
+def verify_source_inventory_export(left, right, saved, actual, support_dir=None):
+    """Require the export inventory to describe its authenticated CSV exactly."""
+    inventory_name = 'tables/source_package_file_checks.csv'
+    saved_csv = Path(saved).with_name('source_package_file_checks.csv')
+    actual_csv = Path(actual).with_name('source_package_file_checks.csv')
+    verified_source_package_inventories(saved_csv, actual_csv, support_dir)
+    for rows, path, count in ((left, saved_csv, 74), (right, actual_csv, 72)):
+        matching = [row for row in rows if row.get('file') == inventory_name]
+        data = path.read_bytes()
+        expected = {'file': inventory_name, 'rows': str(count), 'columns': '4',
+                    'sha256': digest(data), 'bytes': str(len(data))}
+        if len(matching) != 1 or matching[0] != expected:
+            raise ValueError('Source-package export inventory does not match its CSV')
+
+
+def distribution_lineage_change(saved, actual, field, relative):
+    """Recognize the two source-package inventory values for this distribution."""
+    if not relative.endswith('S20_lineage.csv') or field != 'value':
+        return False
+    identity = saved.get('identity_type')
+    if identity != actual.get('identity_type'):
+        return False
+    expected = {
+        'package_id': (
+            '3a462fce46c94ff29367ad19d4bdeee781f232af1ca54328d30ba7f4ebf8753f',
+            'a73161409437edc6d53eefb1ec7879efa994aebd45a1ed94baf5eb3b12323b9b'),
+        'source_package_authentication': (
+            {'listed_files': 74, 'matching_files': 74},
+            {'listed_files': 72, 'matching_files': 72}),
+    }
+    pair = expected.get(identity)
+    return pair is not None and value(saved.get(field, '')) == pair[0] and value(actual.get(field, '')) == pair[1]
+
+
+def compare_csv(saved, actual, relative, support_dir=None):
+    if relative == SOURCE_PACKAGE_INVENTORY:
+        return compare_source_package_inventory(saved, actual, relative, support_dir)
     with Path(saved).open(encoding='utf-8-sig', newline='') as stream:
         reader = csv.DictReader(stream)
         left = list(reader)
@@ -85,6 +208,9 @@ def compare_csv(saved, actual, relative):
         reader = csv.DictReader(stream)
         right = list(reader)
         right_fields = reader.fieldnames
+    source_inventory_export = relative == 'tables/tables/S22_export_inventory.csv'
+    if source_inventory_export:
+        verify_source_inventory_export(left, right, saved, actual, support_dir)
     differences, metadata = [], []
     if set(left_fields or []) != set(right_fields or []):
         differences.append({'field': 'columns', 'saved': left_fields, 'calculated': right_fields})
@@ -97,7 +223,11 @@ def compare_csv(saved, actual, relative):
             item = {'row': index, 'field': key, 'saved': a.get(key), 'calculated': b.get(key)}
             runtime = relative.endswith('S21_environments.csv') and a.get('environment') == 'reporting_runtime'
             inventory = relative.endswith('S22_export_inventory.csv') and key in ('sha256', 'bytes')
-            if runtime or inventory:
+            distribution = distribution_lineage_change(a, b, key, relative)
+            package_rows = (source_inventory_export and key == 'rows'
+                            and a.get('file') == b.get('file') == 'tables/source_package_file_checks.csv'
+                            and a.get('rows') == '74' and b.get('rows') == '72')
+            if runtime or inventory or distribution or package_rows:
                 metadata.append(item)
             else:
                 differences.append(item)
@@ -161,10 +291,10 @@ def build(data_dir, output_dir, reference_dir=None, support_dir=None):
                 resources.main()
         replay_check = replay_tables(replay, reader, output / 'replay_audit')
 
-    return render_and_compare(output, reference_dir, reader, provenance, publication, replay_check)
+    return render_and_compare(output, reference_dir, reader, provenance, publication, replay_check, support)
 
 
-def render_and_compare(output, reference_dir, reader, provenance, publication, replay_check):
+def render_and_compare(output, reference_dir, reader, provenance, publication, replay_check, support_dir=None):
     book = publication.Book(output / 'tables')
     resource_data = publication.load_resource_audit(output / 'resource_audit')
     first = book.get('S13')
@@ -193,7 +323,7 @@ def render_and_compare(output, reference_dir, reader, provenance, publication, r
                 target = reference / relative
                 if not target.is_file():
                     raise FileNotFoundError('Missing saved comparison target: ' + relative)
-                comparisons.append(compare_csv(target, path, relative))
+                comparisons.append(compare_csv(target, path, relative, support_dir))
         expected = json.loads((reference / 'figures/figure_inventory.json').read_text())
         figure_difference = not equal(expected, figures)
         for row in figures:
@@ -226,7 +356,7 @@ def render_and_compare(output, reference_dir, reader, provenance, publication, r
                   'raw_replay_scope': reader.schema['raw_trace_export_audit']['measurement_scope'],
                   'analysis_scope': 'Original table, bootstrap, permutation, Holm, episode and resource reductions. Historical snapshot presence and hashes are distinct from the smaller public CSV transport. No unavailable native result is filled with zero.',
                   'new_experiments': False, 'original_scientific_sources_modified': False,
-                  'final_supplement_and_manuscript_selection': 'pending'}
+                  'publication_scope': 'Saved analysis tables and figures for this configuration'}
     write_json(output / 'validation.json', validation)
     if failed:
         raise ValueError('Saved output comparison failed; inspect validation.json')

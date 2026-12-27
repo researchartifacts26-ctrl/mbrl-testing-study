@@ -1,64 +1,64 @@
 # Bootstrap variation
 
-Review date: 27 December 2026.
+Saved-data calculations match the checked published counts, denominators, repetition counts and means. Some calculated confidence-interval endpoints differ from the printed endpoints. Both sets of endpoints are compatible with finite-bootstrap sampling under the estimators and observations, using the simultaneous diagnostic below. The exact historical calling code is unavailable, so this compatibility does not establish that randomness is the only cause of every difference.
 
-The additional saved-data checks found matching counts, denominators, repetition counts and means in the reviewed final-table fields. Some recalculated confidence-interval endpoints differ from the printed endpoints. All reviewed published and current endpoints are compatible with finite bootstrap sampling under the original estimators and saved observations, using the simultaneous diagnostic defined below. This supports retaining the observations and calculations with this qualification. It does not identify the unrecovered historical calling code or prove that randomness was the only cause of every difference.
-
-## Checked tables
+## Tables
 
 | Configuration | Online Resource 2 tables | Groups | Nonconstant interval pairs | Pairs differing at publication precision | Matching scalar fields |
-|---|---|---:|---:|---:|---:|
+| --- | --- | ---: | ---: | ---: | ---: |
 | Taxi | R105 | 56 | 17 | 13 | 336 |
 | Connect4 | R83, R107 | 48 | 42 | 17 | 168 |
-| Cartpole | R102 | 24 | 22 | 17 | 72 |
+| CartPole | R102 | 24 | 22 | 17 | 72 |
 | LunarLander | R84, R108 | 48 | 44 | 31 | 248 |
 | Crafter | R87, R88, R111 | 61 | 52 | 24 | 174 |
 | Pendulum | R112 | 36 | 19 | 3 | 216 |
 | Total | | 273 | 196 | 105 | 1,214 |
 
-A scalar check refers to a count, denominator, repetition count or displayed point estimate, as applicable to that table. It is not an independent experiment. The other 77 groups have their documented descriptive or unavailable-interval scope; no interval was added to make the table complete. FrozenLake R82 and the manuscript Figure 3 intervals already reproduce at publication precision and retain their separate verification records.
+A scalar field is a count, denominator, repetition count or displayed point estimate. It is not an independent experiment. The other 77 groups have descriptive or unavailable-interval status. FrozenLake R82 and manuscript Figure 3 match at publication precision and have separate verification records.
 
-The compact per-configuration evidence is in [validation/bootstrap_variation_20261227](validation/bootstrap_variation_20261227/). Each folder contains the declared diagnostic plan, endpoint comparisons and independent exact-distribution review. `final_table_sources.csv` points to the calculation code and generated run inputs. The older `final_pdf_*` audit fields retain their original dated scope; current calculation/alignment fields record this review.
+[validation/bootstrap_variation_20261227](validation/bootstrap_variation_20261227/) contains the diagnostic plans, endpoint comparisons and exact-distribution checks. `final_table_sources.csv` identifies the calculation code and generated run inputs. Its `final_pdf_*` fields record document comparisons; calculation/alignment fields record the calculations described here.
 
 ## Calculation calls
 
-N08 reads the saved observations and invokes the original statistical functions. Published endpoints are comparison targets, never calculation inputs. No replacement observation, estimator, fault definition, denominator or scientific test is introduced.
+N08 reads saved observations and calls the statistical functions listed below. Published endpoints are comparison targets only.
 
-| Configuration | Current invocation |
-|---|---|
-| Taxi | Original `_bootstrap`, 10,000 resamples, seed 20261222; numeric run order and original pairing settings. |
-| Connect4 | Original `_bootstrap_mean`; source-derived loss seeds, seed 20261222 for additional tactical labels and corrected STARLA matches, and seed 20261221 for the five other matched frameworks. Exact labels and source hashes are in the receipt. |
-| Cartpole | Existing original group-seeded bootstrap, base seed 20261221, 10,000 resamples and original source-row order. No new reporting estimator. |
-| LunarLander | Original `bootstrap_mean`, 10,000 resamples, seed 20261222 and numeric tester-repetition order. |
-| Crafter | Original `bootstrap_mean`, 10,000 resamples, seed 20261222 and numeric tester-repetition order; original H250 reducers supply the run inputs. |
-| Pendulum | Original `bootstrap_group`, 10,000 resamples, separate five-run A/B resampling and equal source weights; the declared current label is `["matched_new_failure_rate", condition, framework]`. See the qualification below. |
+| Configuration | Invocation |
+| --- | --- |
+| Taxi | `_bootstrap`, 10,000 resamples, seed 20261222, numeric run order and the source pairing settings. |
+| Connect4 | `_bootstrap_mean`; source-derived loss seeds, seed 20261222 for additional tactical labels and the selected STARLA matches, and seed 20261221 for the five other matched frameworks. Labels and source hashes are in the receipt. |
+| CartPole | Group-seeded bootstrap, base seed 20261221, 10,000 resamples and source-row order. |
+| LunarLander | `bootstrap_mean`, 10,000 resamples, seed 20261222 and numeric tester-repetition order. |
+| Crafter | `bootstrap_mean`, 10,000 resamples, seed 20261222 and numeric tester-repetition order. H250 reducers supply the run inputs. |
+| Pendulum | `bootstrap_group`, 10,000 resamples, separate five-run A/B resampling and equal source weights. The label is `["matched_new_failure_rate", condition, framework]`. |
 
-For Taxi, Connect4, Cartpole, LunarLander and Crafter, the retained fixed-call outputs were reproduced without trying alternative seeds, labels or row orders. The exact historical final caller is not claimed to have been recovered. Repeating the declared current calls in the pinned environment produces the same current analysis; it does not guarantee bitwise identity with every printed interval.
+The Taxi, Connect4, CartPole, LunarLander and Crafter checks repeated these fixed calls without testing alternative seeds, labels or row orders. These calls are deterministic in the specified environment. They do not establish the historical final caller or guarantee bitwise equality with every printed interval.
 
 ### Pendulum seed binding
 
-Online Resource 1 pages 19–20 specifies Pendulum sensitivity intervals obtained by resampling within the two execution batches. Page 21 also gives a general seed of 20261222 for additional matched/failure-type intervals. The retained Pendulum helper accepts a label and derives its seed from `SHA256([VERSION, label])`; it has no explicit integer-seed argument. The historical final matched label has not been recovered. The documents do not explicitly resolve this seed-binding difference.
+Online Resource 1 pages 19–20 specifies within-batch resampling for Pendulum sensitivity intervals. Page 21 gives a general seed of 20261222 for additional matched/failure-type intervals. The Pendulum helper instead derives its seed from `SHA256([VERSION, label])` and has no integer-seed argument. The historical matched-rate label is unavailable. The documents do not resolve the relationship between these seed specifications.
 
-The package therefore declares one current matched-rate label, specified before checking the results, and runs the unchanged original helper. Exact agreement with the historical call or the printed general seed is **not established**. This is a reproducible current invocation of the original estimator, not a claim that the historical binding was recovered. Its 216 checked scalar fields match, and all 38 published and 38 current endpoints pass both pointwise and simultaneous finite-bootstrap diagnostics. Three reversed-elite interval pairs differ: AdaStop's lower endpoint is 66.00% rather than 67.00%, FS's lower endpoint is 59.17% rather than 60.00%, and MDPMorph's upper endpoint is 95.00% rather than 94.17%.
+The analysis uses the single label above, declared before the results were checked. Agreement with the historical call or the printed general seed is not established. All 216 scalar fields match. All 38 published and 38 calculated endpoints pass both pointwise and simultaneous finite-bootstrap diagnostics.
 
-These are conditional sensitivity intervals: the original interpretation assumes that the different execution conditions do not affect outcomes. STARLA's fixed-member row remains descriptive with nine repetitions, 108 pairs and missing repetition 3 from source A. No missing run is replaced by zero or by a new execution.
+Three reversed-elite interval pairs differ: AdaStop's calculated lower endpoint is 66.00%, compared with 67.00% in the publication; FS's lower endpoint is 59.17%, compared with 60.00%; MDPMorph's upper endpoint is 95.00%, compared with 94.17%.
 
-## Verification diagnostic
+These sensitivity intervals assume that execution conditions do not affect outcomes. STARLA's fixed-member row is descriptive: nine repetitions, 108 pairs and no eligible case from source-A repetition 3. A missing run is not a zero outcome.
 
-The diagnostic assesses the Monte Carlo variability of the finite bootstrap calculation. It does not replace the study's confidence intervals, hypothesis tests or multiplicity corrections.
+## Diagnostic method
 
-For each complete nonconstant ten-run group, the empirical bootstrap-mean distribution was enumerated exactly with integer multiplicities. Pendulum instead uses the independent five-draw distribution in each recorded batch and their 50:50 combination. Distribution mass and moments were checked. Independent review checked the endpoint calculations. A second implementation used repeated exact convolution for all reviewed groups in Connect4, Cartpole, LunarLander, Crafter and Pendulum, and for the Taxi DLBT example. The Taxi review also checked all of its endpoint computations separately.
+The diagnostic measures Monte Carlo variability in the finite-bootstrap calculation. It is separate from the study's confidence intervals, hypothesis tests and multiplicity corrections.
 
-The original 10,000-resample, linear-percentile calculation uses adjacent order statistics 250/251 and 9750/9751. Beta order-statistic bounds give conservative Monte Carlo envelopes. The check reports pointwise 95% envelopes and a predeclared simultaneous 95% envelope family for each configuration, including both the published and current endpoints. The six family sizes are 68, 168, 88, 176, 208 and 76 endpoints respectively. This is not one study-wide 95% family. No random draws, alternate seeds or candidate-label searches were used for the diagnostic.
+For each complete, nonconstant ten-run group, the empirical bootstrap-mean distribution was enumerated exactly using integer multiplicities. Pendulum uses independent five-draw distributions within each batch, combined with equal weights. Distribution mass and moments were checked. A second implementation used exact convolution for all groups in Connect4, CartPole, LunarLander, Crafter and Pendulum, and for the Taxi DLBT example. Taxi's endpoint calculations also have separate checks.
 
-A printed two-decimal endpoint represents a rounding bin of plus or minus 0.005 percentage points. Compatibility means that this bin intersects the diagnostic envelope; it does not locate the unknown unrounded historical endpoint. Current unrounded endpoints were checked directly, with only a 1e-12 percentage-point arithmetic tolerance.
+The 10,000-resample linear-percentile calculation uses adjacent order statistics 250/251 and 9750/9751. Beta order-statistic bounds give conservative Monte Carlo envelopes. The diagnostic reports pointwise 95% envelopes and a declared simultaneous 95% family for each configuration, covering published and calculated endpoints. Family sizes are 68, 168, 88, 176, 208 and 76 endpoints, respectively. These are configuration-level families, not one study-wide 95% family. The diagnostic uses no random draws or searches over seeds or labels.
 
-All endpoints pass their configuration's simultaneous check. Pointwise exceptions remain visible: Connect4 has one published and two current endpoints outside its pointwise envelopes, Cartpole has three published endpoints, and LunarLander has two published and five current endpoints. Taxi, Crafter and Pendulum have none. The full endpoint records identify every exception; none was removed or fitted to the manuscript.
+A printed two-decimal endpoint represents a rounding interval of ±0.005 percentage points. It is compatible when this rounding interval intersects the diagnostic envelope. This does not identify the unknown unrounded published endpoint. Calculated unrounded endpoints are checked directly with a tolerance of 1e-12 percentage points.
 
-Taxi's DLBT reward-sign lower endpoint illustrates the discrete-tail issue. Seven of its ten run proportions are zero, so an empirical bootstrap mean is exactly zero with probability 0.7^10. In a 10,000-resample calculation, the probability that its linear 2.5th percentile is strictly positive is about 2.515%. Both the printed 0.00% and the retained 0.02% lower endpoint are compatible with those same observations. This probability is a verification calculation, not a new scientific p-value.
+All endpoints pass their configuration's simultaneous check. Pointwise exceptions are listed in the endpoint records: Connect4 has one published and two calculated exceptions; CartPole has three published exceptions; LunarLander has two published and five calculated exceptions. Taxi, Crafter and Pendulum have none.
 
-## Preserved qualifications
+Taxi's DLBT reward-sign lower endpoint illustrates discrete-tail variability. Seven of ten run proportions are zero, so a bootstrap mean is exactly zero with probability `0.7^10`. With 10,000 resamples, the probability of a strictly positive linear 2.5th percentile is about 2.515%. Both the printed 0.00% and calculated 0.02% lower endpoint are compatible with these observations. This probability describes the bootstrap calculation; it is not a scientific p-value.
 
-Unavailable, unsupported, inconclusive and unresolved outcomes retain their original statuses. Measured zero counts are used only where the original evidence establishes a zero. Constant distributions and incomplete-run groups retain their original descriptive treatment.
+## Scope
 
-The corrected Connect4 STARLA records are kept separate from superseded records. Cartpole controller profiles remain separate, and its QD-Testing action-swap matched comparison remains unresolved. LunarLander retains conditional verified-match denominators and distinct intervention strata. Crafter retains overlapping primary labels, episode-level symptoms, its conditional DLBT suffix, two nine-run matched groups, 42 unresolved replay cases and 17 inseparable composite cases. These scope limits are part of the analysis and are not repaired by the interval diagnostic.
+Unavailable, unsupported, inconclusive and unresolved outcomes have separate statuses. Measured zero counts require evidence of zero outcomes. Constant distributions and incomplete groups use their specified descriptive treatment.
+
+Connect4 STARLA uses its selected cohort; other cohorts are excluded from that comparison. CartPole controller profiles are separate, and QD-Testing's action-swap matched comparison is unresolved. LunarLander uses conditional verified-match denominators and separate intervention strata. Crafter has overlapping primary labels, episode-level symptoms, a conditional DLBT suffix, two nine-run matched groups, 42 unresolved replay cases and 17 inseparable composite cases. These limits also apply to the interval calculations.

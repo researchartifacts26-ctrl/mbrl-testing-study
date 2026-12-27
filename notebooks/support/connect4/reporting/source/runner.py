@@ -1,10 +1,9 @@
-"""Versioned, reporting-only revision of already saved Connect Four evidence.
+"""Calculate Connect Four tables, statistical comparisons and figures.
 
-Inputs are byte-pinned publication objects and completed amendment handoffs.
-The original raw-index audit, experiments, policies and learning are NOT rerun.
-The old snapshot is preserved separately. Supported descriptive STARLA views
-are replaced and the original eligible inferential families are recomputed from
-saved independent tester runs; old STARLA inference is never carried forward.
+Inputs are saved observations verified against their recorded file hashes.
+Eligible comparisons use independent tester runs. STARLA selector-v2
+observations form a separate cohort from the initialization trials.
+Raw-index auditing and experiment execution are outside this reporting route.
 """
 from __future__ import annotations
 
@@ -443,8 +442,10 @@ def build_revision(base_publication_dir, starla_zip, native_zip, muprl_zip, outp
     (out/'history/publication_data_original.json').write_bytes(values['publication_data.json'])
     (out/'history/publication_tables_original.json').write_bytes(values['tables/publication_tables.json'])
     for name,raw in values.items():
+        if name == 'protocol/reviewer_comment_map.json':
+            continue
         if name.startswith('protocol/'):
-            dest=(out/name if name in {'protocol/primary_source_ledger.json','protocol/reviewer_comment_map.json'}
+            dest=(out/name if name == 'protocol/primary_source_ledger.json'
                   else out/'history'/name)
             dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(raw)
         elif name.startswith('audit/') and name.endswith(('.json','.csv')):

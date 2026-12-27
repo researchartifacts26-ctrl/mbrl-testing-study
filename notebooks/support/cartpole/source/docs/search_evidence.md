@@ -1,10 +1,8 @@
 # CartPole search and robustness: source-to-code evidence
 
 Implementation: `cartpole_revision/frameworks/search.py`, version `cartpole_search_v1`.
-These are independent implementations of named, task-adapted variants. They are
-not claims that the author's entire benchmark portfolio or every optional variant
-has been reproduced. No production result from the user's checkpoint has been
-executed locally. Development fixtures are explicitly separated in the tests.
+The implemented variants adapt the named methods to CartPole. The tables below specify
+the selected operators and their limits. Development tests use fixtures.
 
 ## Six-framework evidence table
 
@@ -96,12 +94,11 @@ archives belong to their individual tester trial.
 
 ## Local verification record
 
-`tests/search_mechanisms.py` contains 16 tests. They cover all six method paths,
+`tests/test_search_mechanisms.py` contains 16 tests. They cover all six method paths,
 native mathematical mechanisms, actual CartPole reflection semantics,
 independent predictor gradient verification, and outstanding-request recovery.
-Executed command: `PYTHONPATH=package python -m pytest -q tests/search_mechanisms.py`.
-Observed result: **16 passed**. All policy/Q/training-history fixtures in those
-tests are development fixtures, not reconstructed production evidence.
+Run from the source directory: `PYTHONPATH=. python -m pytest -q tests/test_search_mechanisms.py`.
+The tests use policy, Q-value and training-history fixtures.
 
 The original MDPFuzz paper was retrieved on 12 November 2026 from its author's
 arXiv record, version 4 (11 April 2023), including Algorithms 1–3 and the density

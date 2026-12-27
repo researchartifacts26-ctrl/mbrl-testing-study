@@ -1,8 +1,4 @@
-"""Publication adapter for the completed saved-data PETS evidence.
-
-All original inputs remain immutable. The adapter replaces outdated v1 claim
-boundaries, preserving the shared T1-T5/S1-S23 and seven-figure layout.
-"""
+"""Build PETS-Pendulum T1-T5, S1-S23 and seven figures from saved evidence."""
 from __future__ import annotations
 
 from collections import Counter, defaultdict
@@ -74,25 +70,25 @@ def closure_limits():
     return [
         dict(id="APFD_BY_DESIGN", classification="CLOSED_NOT_ESTIMABLE_BY_DESIGN",
              issue="A fixed 12-start fault-observability panel exists, but a common ordered test-by-distinct-fault detection matrix across frameworks does not.",
-             required_action="Report APFD/APFD-time as not estimable for this assay. Use observed FR, committed first-failure counts and prefix-budget results; do not relabel repeated low-return episodes as distinct faults."),
+             required_action="APFD/APFD-time are not estimable for this assay. Available endpoints are observed FR, committed first-failure counts and prefix-budget results. Repeated low-return episodes are not distinct faults."),
         dict(id="HISTORICAL_COST", classification="CLOSED_SCOPED_MEASUREMENT",
-             issue="All observed session receipts are recovered. Common-run active clocks are closed for 332/350 runs; 349/350 first-failure clocks have no prior missing tail. None includes every historical shared/preparation cost.",
-             required_action="Publish scoped active/session costs and missingness by runtime identity. Do not claim full end-to-end cost, cross-GPU speed superiority, or reconstruct lost tails using a rerun."),
+             issue="The data include all observed session receipts. Common-run active clocks are complete for 332/350 runs; 349/350 first-failure clocks have no prior missing tail. These clocks exclude some shared and preparation costs.",
+             required_action="Active/session costs and missing intervals are grouped by runtime identity. They do not establish full end-to-end cost or cross-GPU speed differences."),
         dict(id="INFERENCE_SCOPE", classification="CLOSED_POSTHOC_CONDITIONAL_ANALYSIS",
-             issue="The tester streams are independent, not paired by repetition labels. Source/runtime allocation is observational and sparse. No hardware-overlap contrast passes the preserved 342-slot Holm correction.",
-             required_action="Retain all 350 runs descriptively. Present pair-specific source-by-runtime overlap tests as post-hoc, conditional on exchangeability within the documented strata, with effect CIs withheld for singleton cells. Non-rejection is not equivalence."),
+             issue="The tester streams are independent, not paired by repetition labels. Source/runtime allocation is observational and sparse. No hardware-overlap contrast passes the 342-slot Holm correction.",
+             required_action="All 350 runs contribute descriptive results. Pair-specific source-by-runtime overlap tests are post-hoc and conditional on exchangeability within the documented strata. Effect CIs are unavailable for singleton cells. Non-rejection is not equivalence."),
         dict(id="NATIVE_ACCURACY", classification="CLOSED_CLAIM_RESTRICTION",
              issue="Native kills, relation violations, alarms and inconclusive decisions have different targets. Their source operational references do not establish universal detector accuracy.",
-             required_action="Report each native rule, unit, denominator and eligibility result separately. Not-killed is not proven equivalent; no eligible mutant population gives undefined generator scores, not zero."),
+             required_action="Native results use each method's rule, unit, denominator and eligibility criteria. Not-killed does not establish equivalence. Generator scores are undefined when no mutant population is eligible."),
         dict(id="COUNTERFACTUAL_SCOPE", classification="CLOSED_SOURCE_VERDICT_RECOVERY",
-             issue="All 4,228 selected cases have recovered source-recorded strong matching verdicts and exact episode scalar links; full trace arrays were not newly replayed.",
-             required_action="Use induced/inherited terminology only within these selected, saved-matched cases and disclose the validation level. Do not extrapolate a population causal sensitivity rate."),
+             issue="All 4,228 selected cases have source-recorded strong matching verdicts and exact episode scalar links. This calculation does not replay the full trace arrays.",
+             required_action="Induced and inherited labels apply to these selected, saved-matched cases at the stated validation level. They do not estimate a population causal sensitivity rate."),
         dict(id="MDPMORPH_OPTIONAL_HELDOUT", classification="OPTIONAL_EXACT_ONE_FILE_ENRICHMENT",
              issue="The shared nine thresholds and 45,000 testing decisions are verified. Twelve detailed held-out validation rows are omitted from the supplied compact/metadata archives.",
-             required_action="The notebook provides an optional pinned one-file, read-only recovery. Until supplied, withhold held-out relation alarm estimates. Zero fitting-reference alarms are not independent FPR; this does not invalidate the observed testing results."),
+             required_action="The notebook can read the pinned held-out record. Held-out relation alarm estimates are unavailable without that record. Zero fitting-reference alarms are not independent FPR; the observed testing results have a separate scope."),
         dict(id="ONE_CONFIGURATION", classification="CLOSED_SCOPE_BOUNDARY",
-             issue="This package is the PETS-style deterministic-delta-ensemble/Pendulum contribution, not the entire seven-configuration revised paper or a canonical probabilistic-PETS replication.",
-             required_action="Integrate the common reporting slots with the other configurations later. Preserve the exact model/planner adaptation and fixed-controller limitation in the manuscript."),
+             issue="This package covers the fixed-controller PETS-style deterministic delta ensemble on Pendulum. The dynamics model has no probabilistic variance head.",
+             required_action="Cross-configuration analysis requires the corresponding data from the other configurations. Conclusions here are conditional on the specified model, planner and fixed controller."),
     ]
 
 
@@ -100,11 +96,11 @@ def findings(analysis, evidence, native, guidance, stats):
     cem = next(r for r in analysis["tables"]["condition_pooled_return_distributions"] if r["condition"] == "cem_low_elites")
     n = cem.get("finite_returns", cem.get("episodes"))
     return {
-        "RQ1": f"Seven frameworks contribute 350 complete eligible common-endpoint tester runs, while all 18 framework slots remain visible. FR is failure exposure among generated tests, not detector accuracy. CEM reverse elites yields 100% failure in all 70 common runs ({n:,} episodes). Its best observed return is still below -1,346, so modest changes around the retained -300 threshold do not remove saturation. This assay cannot rank the seven frameworks by CEM FR.",
+        "RQ1": f"Seven frameworks contribute 350 complete eligible common-endpoint tester runs, while all 18 framework slots remain visible. FR is failure exposure among generated tests, not detector accuracy. CEM reverse elites yields 100% failure in all 70 common runs ({n:,} episodes). Its best observed return is still below -1,346, so modest changes around the -300 failure threshold do not remove saturation. This assay cannot rank the seven frameworks by CEM FR.",
         "RQ2": "First failure is measured by the verified one-based committed evaluation index, scope_index + 1. All 350 common runs have a first event. Prefixes 50/100/250/300 are attained by all 350; 500 is attained by 312, with 38 MDPFuzz runs ending at 499. The 50/100/250 grid is retrospective. Recorded active time through the first failure has no prior missing tail for 349 runs, but is not full end-to-end TTF. APFD/APFD-time are not estimable without a common ordered test-by-distinct-fault matrix; the independent 12-start observability panel does not supply that matrix.",
         "RQ3": "This is one fixed-controller PETS-Pendulum configuration. Taxi and Connect Four supply the reporting structure and evidence roles, not transplanted outcomes, oracles or test assumptions. The saved subject is a PETS-style deterministic delta ensemble without a probabilistic variance head. Its effective saved planner/runtime configuration and the declared native-retraining settings are documented; the historical original training recipe is not reconstructed. No independent-agent or algorithm-only generalization is established.",
-        "RQ4": "All 1,027 observed saved session receipts were recovered. Of the 350 common runs, 332 have closed recorded active method clocks and 11 span multiple runtime identities. Shared preparation/training/import costs and unobserved interruption tails are not fully allocable. Five runtime identities cover A100 40 GB, A100 80 GB, L4 and two T4 profiles. Report these scoped observations and missingness; do not pool them into an uncontrolled speed ranking.",
-        "RQ5": "The ten repetitions are independent tester streams conditional on saved assets, not matched pairs or ten independently trained agents. Full-cohort means, sample SDs and ranges remain descriptive. A documented post-hoc analysis compares independent run FR within shared source-by-runtime strata, using pair-specific overlap weights and exact label enumeration. The unchanged global 342-slot Holm family contains 105 computed and 237 held contrasts; no contrast rejects at 0.05. In fact the available 108-4,320 exact allocations make the first Holm threshold unattainable even under the optimistic 1/4,320 p-value bound. This is a resolution limitation, not equivalence or a power calculation. All overlap effect intervals are withheld because each comparison has a singleton positive-weight cell. The earlier paired analysis is superseded; source-only mixed-runtime results remain explicitly assumption-dependent sensitivity.",
+        "RQ4": "The data include 1,027 observed session receipts. Of the 350 common runs, 332 have closed recorded active method clocks and 11 span multiple runtime identities. Shared preparation/training/import costs and unobserved interruption tails are not fully allocable. Five runtime identities cover A100 40 GB, A100 80 GB, L4 and two T4 profiles. The timing results describe these runtime scopes and missing intervals; they do not establish a hardware-controlled speed ranking.",
+        "RQ5": "The ten repetitions are independent tester streams conditional on saved assets, not matched pairs or ten independently trained agents. Full-cohort means, sample SDs and ranges remain descriptive. A documented post-hoc analysis compares independent run FR within shared source-by-runtime strata, using pair-specific overlap weights and exact label enumeration. The global 342-slot Holm family contains 105 computed and 237 held contrasts; no contrast rejects at 0.05. In fact the available 108-4,320 exact allocations make the first Holm threshold unattainable even under the optimistic 1/4,320 p-value bound. This is a resolution limitation, not equivalence or a power calculation. All overlap effect intervals are withheld because each comparison has a singleton positive-weight cell. Paired inference is unsupported by the independent-stream design. Source-only, mixed-runtime results are assumption-dependent sensitivity analyses.",
         "RQ6": "Observed low-return symptoms, distinct physical starts and distinct defects remain different quantities. Normal 200-step truncation is context, not failure by itself. The recorded failure-type tables preserve their overlapping labels. Mutation labels also do not establish unique effective fault types: M and Ra partly overlap at the learned-dynamics consumer, which does not train on reward targets.",
         "RQ7": "The independent preselected 12-start panel shows internal and action-sequence changes for all three faults; only CEM reverse elites adds new task failures on that panel (11/12). Its saved final-RNG check is weaker than the selected-case matching protocol. Separately, all 4,228 selected cases have recovered source-recorded request/initial-state/RNG/planner-draw matching verdicts and verified scalar links: CEM has 940 induced and 460 inherited failures; delta 0.9 has 0 induced and 384 inherited; member lock has 22 induced and 393 inherited. Those are selected-case counts, not population sensitivity. Native mutation tests, GMBT guidance and MDPMorph relations are reported in their own units (S9/S10/S18), not converted to common task-failure accuracy.",
     }
@@ -122,7 +118,7 @@ def build(analysis, comparison, prefix, design, evidence, native, guidance, stat
         full_rng_trace_matching_verified=False,
         source_recorded_counterfactual_match_verdicts_recovered=4228,
         optional_mdpmorph_heldout_details_recovered=False,
-        closure_scope="Saved-data analysis only; author approval and cross-configuration integration remain",
+        closure_scope="Saved-data analysis for this fixed-controller Pendulum configuration",
     )
     derived["summary"]["original_projection_hold_counts_nonexclusive"] = derived["summary"].pop("hold_counts_nonexclusive", {})
     derived["table_version_scope"] = {
@@ -299,8 +295,8 @@ def build(analysis, comparison, prefix, design, evidence, native, guidance, stat
                   ["STARLA final-session dispute", "CLOSED_SCOPED", "500 records complete; final-session cost remains incomplete; common eligibility unchanged"],
                   ["Analysis / reporting", "COMPLETE_WITH_DECLARED_SCOPE", "All shared table/figure slots, native details and post-hoc statistics generated; no experimental rerun"]]
     close_rows += [[r["id"], r["classification"], r["issue"] + " " + r["required_action"]] for r in limits]
-    replace("S19", "Publication closure and explicit exclusions", [("item", "Item"), ("status", "Disposition"), ("reason", "Evidence / manuscript instruction")], close_rows,
-            "A closed limitation is not a missing experiment and must not be hidden. The optional MDPMorph held-out rows may enrich calibration reporting; without them, held-out alarm estimates are withheld. Scientific author approval and integration with the remaining configurations are outside this saved-data computation.", ["evidence_closure", "native_closure", "hardware_overlap_statistics", "fixed_panel"])
+    replace("S19", "Analysis scope and unavailable endpoints", [("item", "Item"), ("status", "Disposition"), ("reason", "Evidence and scope")], close_rows,
+            "This table lists the scope of each endpoint. MDPMorph held-out alarm estimates require the optional held-out rows. Cross-configuration analysis requires the other configurations' data.", ["evidence_closure", "native_closure", "hardware_overlap_statistics", "fixed_panel"])
     for r in byid["S20"]["rows"]:
         if r[0] == "STARLA unresolved unit":
             r[:] = ["STARLA record/cost disposition", "A/member_lock_0/tester_rep3", "Record-complete 500 evaluations; final session running at 499. Cost remains incomplete; no evidence mutation."]

@@ -333,7 +333,7 @@ def main():
        'existing_s11_interval_scope':'pointwise95; neither simultaneous nor multiplicity-adjusted',
        'exported_original_analysis_inference_files':saved_inference,
        'known_exclusion_catalogue':exclusions,'currently_reverified_exclusion_rows':sum(r['zero_policy_verified'] for r in exclusions),
-       'existing_report_reviewer_gap':'Original S11 does not supply within-condition between-framework hypothesis tests or apply the declared Holm rule. The separate saved-procedure supplement tests all15 comparable pairs per condition and endpoint while retaining all55 originally planned pair slots in each Holm family; combined configuration synthesis remains deferred.',
+       'comparison_scope':'S11 contains pointwise intervals. The comparison supplement tests all 15 comparable framework pairs per condition and endpoint in Holm families of 55 planned slots. Cross-configuration aggregation is separate.',
        'retrospective_extension':{'version':VERSION,'planned_pairwise_rows':len(comparisons),'tested_pairwise_rows':180,'families':12,'holm_family_size':55,
           'omnibus_rows':12,'endpoint_detail_run_checks':len(detail_checks),'original_s11_unchanged':True,
           'procedure_from_evaluated_source':True,'comparability_restriction_retrospectively_documented':True,'no_new_experiments':True},
@@ -391,12 +391,12 @@ def main():
       f'{catalogue_coverage["zero_policy_verified"]} have verified zero policy length and '
       f'{catalogue_coverage["eligible_failure_verified"]} have verified eligible failure labels. '
       f'{catalogue_coverage["rows_absent"]} catalogue rows are absent. '
-      'The new comparison supplement uses original recorded summary endpoints, does not subtract the catalogue cases, '
+      'The comparison supplement uses recorded summary endpoints, does not subtract the catalogue cases, '
       'and preserves costs and adaptive search histories.','',
-      'This addresses within-condition statistical comparison for every comparable framework pair. The combined seven-configuration synthesis remains deferred. Unlike native output units remain unavailable for pooled common-task inference. The original marginal-testing-time endpoint cannot be reconstructed from incomplete timing. Separate CSV inventories retain 220 unavailable timing pairs, four unavailable timing omnibus slots, and 44 potential exploratory correlation source-loop slots. The semantic-group endpoint is absent; observed primary failure-type count is not a substitute. The correlation slots are not a fixed 44-hypothesis Holm family. No unavailable slot is assigned a numerical result.','',
-      'Reviewer alignment: MBRL Testing_Responses(4).pdf, E.C5 p2; R1.C2 p5; R4.C6 p15; R5.C1 p17; R5.C8 p20. The earlier S11-only report did not supply the requested between-framework test family. This separately labelled addition supplies the supported family and does not claim that Holm adjusts the old confidence intervals.','',
+      'This addresses within-condition statistical comparison for every comparable framework pair. Cross-configuration aggregation is separate. Unlike native output units remain unavailable for pooled common-task inference. The original marginal-testing-time endpoint cannot be reconstructed from incomplete timing. Separate CSV inventories retain 220 unavailable timing pairs, four unavailable timing omnibus slots, and 44 potential exploratory correlation source-loop slots. The semantic-group endpoint is absent; observed primary failure-type count is not a substitute. The correlation slots are not a fixed 44-hypothesis Holm family. No unavailable slot is assigned a numerical result.','',
+      'The comparison tests use the declared Holm families. S11 confidence intervals are pointwise and are not adjusted by Holm.','',
       'Source references: evaluated crafter_revision/config.py:9–10,69–75; analysis.py:67–75,116–122,203–230,246–323; online_analysis_v2.py:173–180,300–303; runtime.py:33–47; util.py:55–76; frozen metadata/effective_config.json statistics.','',
-      'Reproduce with: `python reconstruct_statistics.py --source STUDY_DIR --tables ORIGINAL_TABLE_DIR --out STATISTICS_DIR`. NumPy and SciPy are required. The script reads saved data, validates the test engine, checks all 30 old contrasts, and writes this note from the same calculated results. It does not launch campaigns or import experimental modules.','']
+      'Reproduce with: `python reconstruct_statistics.py --source STUDY_DIR --tables ORIGINAL_TABLE_DIR --out STATISTICS_DIR`. NumPy and SciPy are required. The script reads saved data, validates the test engine, checks all 30 reference contrasts, and writes this note from the same calculated results. It does not launch campaigns or import experimental modules.','']
     (args.output/'findings.md').write_text('\n'.join(lines))
     print(json.dumps({'original_contrasts_checked':len(checks),'max_difference':reconciliation['maximum_absolute_numerical_difference'],
         'new_pairwise_rows':len(comparisons),'holm_rejections':extension['holm_rejections'],

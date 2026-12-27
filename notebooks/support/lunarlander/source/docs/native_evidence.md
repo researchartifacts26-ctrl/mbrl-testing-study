@@ -1,6 +1,8 @@
 # Native learning and statistical methods: source-to-code evidence
 
-This package contains executable methods, but none of the new LunarLander results have been produced in this workspace. The supplied handoff contains a notebook and a checkpoint inventory, not the checkpoint bytes or a historical learner/replay snapshot. Development fixtures establish software behavior only.
+This document describes native-learning and statistical procedures and their required
+inputs. Learning continuation requires a compatible learner/replay state; a checkpoint
+inventory alone cannot provide it. Development fixtures test software behavior.
 
 ## Source and mechanism table
 
@@ -43,6 +45,8 @@ With multiple workers, only `native.learning_owner_index` (default 0) creates ne
 
 ## Verification scope
 
-`tests/test_native_mechanisms.py` covers learning identity stability, real parameter updates on a miniature neural fixture, interrupted/resumed weight equality, genuine NEI prefix reuse, sequential AdaStop recovery, fuzzy membership/trend branches, native mutation counts and pair deduplication, CUSUM short-trajectory/support rejection, and exact workload/configuration mapping. These tests do not claim successful restoration or performance of the user's actual LunarLander checkpoint.
-
-`tests/test_native_root_integration.py` additionally passed against the pinned upstream network/MCTS and actual Gym/Box2D runtime using random development weights and a declared three-step disposable fixture horizon. It checks first-block to full-population continuation in the same root journal, no duplicate physical execution on a third invocation, unchanged scientific identity when active block selectors change, and persistent AlphaTest baseline-failure handling. The fixture horizon is not a production setting or proposed speed optimization.
+`tests/test_native_mechanisms.py` covers learning identity stability, parameter updates
+on a miniature neural fixture, interruption recovery, NEI prefix reuse, AdaStop recovery,
+fuzzy membership/trend branches, mutation counts, pair deduplication, CUSUM support
+checks and workload/configuration mapping. These are implementation tests with fixture
+data.

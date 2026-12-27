@@ -1,8 +1,6 @@
-"""Tester-mechanism and real broker recovery tests using explicit fixtures.
+"""Tester-mechanism and broker recovery tests using fixtures.
 
-Synthetic results here are development evidence, not experiment results or
-validation of the user's recovered historical weights.
-"""
+Synthetic outcomes here are development test data."""
 from __future__ import annotations
 import copy
 import json

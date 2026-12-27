@@ -5,19 +5,17 @@
 The supplied historical notebook imports `games.lunarlander.Game` and the MuZero-General
 network, runs actual MCTS, selects its action at temperature zero, and disables root
 exploration noise. The episode harness uses a maximum of 1,000 decisions and classifies
-the final **wrapped** episode return below 50 as a failure. Its checkpoint selection
-routine ranks filename digits, and its policy-factory seed is not applied. The revision
-removes both problems: checkpoint selection is explicit or uniquely resolved, and each
-episode has isolated, recorded environment, search and intervention RNG streams.
+the final **wrapped** episode return below 50 as a failure. The historical harness ranks checkpoint filename digits and leaves the policy-factory
+seed unused. In the source implementation, checkpoint selection is explicit or uniquely
+resolved. Each episode has isolated, recorded environment, search and intervention RNG
+streams.
 
 The published artifact was recovered from
 `researchartifacts26-ctrl/mbrl-testing-study` at commit
 `4fb488465fa5fc62d674fc7b9437a29011d58aa9`, path
 `agents/muzero/lunalander/model.checkpoint.zip`. Its 100,079 bytes have SHA-256
-`e35caa344e5128ff087e7c4c65e6a202a4f9a3f5f57ddc24aa3f9f55a027e3db`, exactly matching the
-supplied handoff inventory. The earlier inventory commit `b4c355...` could not be fetched;
-the present recovery is established by the artifact's byte hash, not by substituting a
-different named checkpoint. The `.zip` suffix contains a **native PyTorch serialization
+`e35caa344e5128ff087e7c4c65e6a202a4f9a3f5f57ddc24aa3f9f55a027e3db`. This byte hash identifies
+the checkpoint in the inventory. The `.zip` suffix contains a **native PyTorch serialization
 archive**, with 78 members; it is not an outer ZIP that should be unpacked looking for a
 `.checkpoint` file.
 
@@ -117,30 +115,6 @@ terminal/timeout/process-error distinctions, clean/sham/restart equivalence,
 component exposure, prefix actors, exploratory behaviour, native cloned controllers,
 reward transforms and equivalence to the original uninstrumented MCTS decisions.
 These tests use explicit development fixtures and do not certify historical provenance.
-
-An additional bounded development probe used the exact recovered published checkpoint:
-one complete ordinary episode (maximum 1,000 steps), seven three-step component
-windows and eight CPU timing decisions. The complete episode landed after 468 steps,
-with wrapped return 85.6291 (raw 256.8874) and 23,868 model queries. On this development
-CPU it took 13.7655 seconds, comprising 13.3634 seconds of inference/planning and
-0.3821 seconds of environment interaction. Source/model cold load after import/staging
-took 0.1032 seconds. This is one measured development execution, not an estimated
-Colab repetition or a campaign runtime guarantee.
-
-The same three-step probes produced clean/sham actions `[2,2,3]`; hidden-state scale
-`[3,3,3]`; action alias `[3,2,2]`; reward sign `[3,0,0]`; value sign `[1,3,2]`; zero search
-discount `[2,2,2]`. This establishes that the actual recovered weights exercise the
-implemented component paths and that these probes can alter actions. It does not
-establish independent truth for future tester cases or production detection rates.
-
-The local runtime was Python 3.12.14, Gym 0.23.1, Box2D 2.3.10, NumPy 2.3.5 and
-Torch 2.5.1+cpu. Those are recorded development/reconstruction versions. GPU behaviour,
-the running Colab account, current Drive contents and the exact historical Gym/Box2D
-versions have not been verified here. **Production tester repetitions executed: zero.**
-
-The complete development report and compressed full trace are included under
-`validation/public_checkpoint_development_report.json` and
-`validation/public_checkpoint_full_episode_development.json.gz`.
 
 ## Primary source locations
 

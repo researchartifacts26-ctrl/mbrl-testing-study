@@ -1,10 +1,12 @@
 # MuZero CartPole: native learning and statistical evidence
 
-Version: 1.0.0. This document describes executable source and development verification. It does not report a production result from the user's Drive checkpoint.
+This document describes the CartPole learning methods and their development tests.
 
 ## Sources and entry points
 
-The six supplied primary papers were inspected as text, with the source equations and algorithms below. Author-repository URLs and pinned commits are carried from the supplied source contracts. Direct web requests for those pinned GitHub pages were blocked in this environment; this release does not falsely claim a fresh checkout of those author artifacts. The MuZero tensor network used by the root package is the pinned MuZero-General source, separately documented in its vendor manifest.
+The procedure descriptions use the six primary papers and the source contracts listed
+below. Repository URLs and commits identify the source references. The MuZero network
+uses the pinned MuZero-General source documented in its vendor manifest.
 
 | Framework | Primary source and mechanism | Executable entry point | CartPole adaptation and required data | Statistical unit and limitation |
 |---|---|---|---|---|
@@ -64,23 +66,34 @@ Native training, population replay, calibration, final testing and recovery have
 
 The local development tests use the real MuZero-General tensor network and expressly synthetic short trajectories. They check nonzero optimization, exact interrupted/resumed parameter equality at an optimizer boundary, native MTS target activation, PAC activation on the actual ELU policy head, exact NEI prefix reuse, weights-only cache hits, AdaStop sequential/resume equivalence, fuzzy state filtering/trends, source μPRL filtering/unknown denominators, CUSUM positive-control detection and support rejection, and shared training identities.
 
-The actual user's CartPole checkpoint, its trained performance, the prospective planner profile and Colab hardware are external. They must pass the root notebook's load/controller/profile checks. Development fixtures are not production evidence. No test run is exported as a completed experiment repetition.
+Checkpoint loading, controller settings and hardware compatibility are checked by the
+notebook's runtime gates. Development fixtures test software behavior and are separate
+from experiment repetitions.
 
-### Recovery and review efficiency audit
+### Recovery and cost records
 
-Twelve local development tests pass, including complete first-block/continuation/read-only scheduler paths for the four learning consumers. Repeating `validate_first` does not silently advance AlphaTest into additional independent learning blocks. A corrupted current native checkpoint is preserved, a previous valid checkpoint is restored only with a written recovery receipt, and a valid preceding checkpoint remains available after recovery. The receipt records rejected hashes, the recovered episode/update boundary, the repeated-work boundary and an observed timing lower bound; lost active time is explicitly unknown.
+Development tests cover first-block execution, continuation and analysis-only scheduler
+paths for the four learning consumers. Repeating `validate_first` stops at the same
+AlphaTest block. Recovery keeps a damaged native checkpoint and restores a valid
+preceding checkpoint with a receipt. That receipt records rejected hashes, the recovered
+episode/update boundary, repeated work and the observed timing lower bound. Lost active
+time is recorded as unknown.
 
 Every native invocation saves a compact cumulative cost segment at durable boundaries. Complete invocation wall time is a parent scope; learning, loading and persistence are children. A prior unfinalized invocation leaves a timing-gap receipt. CPU learning does not initialize or save unrelated CUDA RNG state. Exact optimizer resumption checks device type and parameter precision.
 
-Native evaluation artifacts now have compact `.cost.json` companions with stable model/case identities, case outcomes, physical execution count, measured cost, a raw-evidence pointer and SHA256. Their raw traces are verified once at creation/import/recovery and then guarded by size/mtime within the session. Compatible score-only reuse reads the compact outcome receipt rather than reloading all trajectory arrays. Uncommitted raw evidence without a receipt is preserved and that bounded unit is repeated; it is never accepted as completed work. Completed native reports are reused without rerunning fits or learning. CUSUM auxiliary trajectories also have compact cost receipts.
+Native evaluation artifacts have compact `.cost.json` companions with stable model/case identities, case outcomes, physical execution count, measured cost, a raw-evidence pointer and SHA256. Their raw traces are verified once at creation/import/recovery and then guarded by size/mtime within the session. Compatible score-only reuse reads the compact outcome receipt rather than reloading all trajectory arrays. Uncommitted raw evidence without a receipt is preserved and that bounded unit is repeated; it is never accepted as completed work. Completed native reports are reused without rerunning fits or learning. CUSUM auxiliary trajectories also have compact cost receipts.
 
 Generated test suites for μPRL may contain explicit request dictionaries with actual initial states and seeds, not merely seed integers. Such suites use `NativeAdapter.evaluate_cases` so mutation adequacy refers to the actual generated configurations. Their episode IDs incorporate evaluated model/training identity, preventing an original and mutant rollout from colliding simply because they share a reset seed.
 
 `NativeJobRunner.training_history` exports genuine clean continuation history with the initialization checkpoint, final weight hash, episode index and actual update count before each episode. It marks that the initialization hash is a lineage identifier, not the weights used in every episode. Guidance trained from this history must target the final continuation subject or be explicitly declared transfer guidance; it cannot be presented as recovered historical training logs.
 
-### Final integration audit, continuation version 1.0.1
+### Learning targets and mutation randomness
 
-Eighteen development tests now pass. The final audit corrected two substantive scientific defects before delivery: nonterminal time-limit endpoints now use their actual value bootstrap, while policy and reward losses have separate masks so an unavailable endpoint policy is never replaced with a trained uniform target; and configuration-only mutation operators no longer consume replay RNG. A direct independently executed shortened NEI run now matches the corresponding clean prefix in weights, update count, replay priorities and RNG state. Prefix reuse is therefore checked against actual independent execution, not merely against a copied snapshot.
+Nonterminal time-limit endpoints use their value bootstrap. Policy and reward losses
+have separate masks, so a missing endpoint policy does not become a uniform training
+target. Configuration-only mutation operators use no replay RNG draws. A development
+test compares a separately executed shortened NEI run with the matching clean prefix
+in weights, update count, replay priorities and RNG state.
 
 `NativeAdapter.deadline` is an optional absolute monotonic deadline. A normal `SessionBudgetReached` control exception is raised at a committed boundary. The learner saves complete state before pausing; population evaluation saves each individual score episode; CUSUM saves auxiliary episodes, resumable FQI coefficients and multiplier batches. AlphaTest, F-Oracle and mutation loops check before beginning another native unit. This permits a graceful session pause without changing an episode's horizon or reducing search simulations. A running episode or optimizer/FQI update is allowed to reach its safe boundary, so the session can exceed the nominal deadline by that bounded in-flight unit and persistence overhead. Re-running the same configuration resumes unfinished native units without re-executing committed score episodes.
 

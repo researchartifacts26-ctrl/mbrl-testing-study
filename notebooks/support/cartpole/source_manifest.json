@@ -87,8 +87,8 @@
       "sha256": "dc76bf82ca2659e3203de113ec4a486026b5e80e607f33694ae017b342da08a7"
     },
     "run.py": {
-      "bytes": 3663,
-      "sha256": "7a18ac768bf65b9a88b9bf474bb2f816199af7cf7425adfe97b6b99dba395ac5"
+      "bytes": 3653,
+      "sha256": "8db3fa3c2100634f138bde22218e6757375a9f83d11c93faeb2a4c7ac358c463"
     },
     "source/cartpole_revision/__init__.py": {
       "bytes": 116,
@@ -207,8 +207,8 @@
       "sha256": "13c76859d4fbd59e048151eb8649832f7d212145674940b343f774537154137a"
     },
     "source/docs/FRAMEWORK_EVIDENCE.md": {
-      "bytes": 13887,
-      "sha256": "dcefd56c322a69ccaa507051824d8a7989fc641b57dfe109e4c0a6c98d9fe233"
+      "bytes": 13513,
+      "sha256": "7dac5021b53e5bb31954e34d1af50752da9e726f665525e3f30e3e6d92e7f01e"
     },
     "source/docs/INDAGO_HISTORY.md": {
       "bytes": 3773,
@@ -219,28 +219,28 @@
       "sha256": "c1f92807b3a3336b84b40bac090d822d52f675f9e24062d1c947835c43d37da9"
     },
     "source/docs/analysis_contract.md": {
-      "bytes": 14653,
-      "sha256": "c89e17c07c9a3bed2a21ec32ebd4c87e640ebfcb8f98ee48528c393b897c470d"
+      "bytes": 14649,
+      "sha256": "0b9e3d243cca0e0cbe57780048bd7b84879aeaa431e4493d3d350ca2257af277"
     },
     "source/docs/framework_evidence.csv": {
       "bytes": 30836,
       "sha256": "e4ce14cd0c7cfaca5841e2db29b6196808fb5614c7529f6d83a7951e4f922136"
     },
     "source/docs/learning_evidence.md": {
-      "bytes": 19896,
-      "sha256": "9e9195ba9aaee3f6ddafda42b608fc2fdaddcf0976ce63eac98f126c5e9fed9d"
+      "bytes": 19019,
+      "sha256": "e1be60a8984bb3b210847d041410e9bd3d8a864612d20f8d297dd14e26a10690"
     },
     "source/docs/reference/PRIMARY_SOURCE_LINKS.md": {
       "bytes": 1271,
       "sha256": "991eff38f24ff17d459fd0905c937b321d89f4863db0e38e214ef7ca243059a7"
     },
     "source/docs/search_evidence.md": {
-      "bytes": 14632,
-      "sha256": "b5a9fc68b9ad92b91a6dd98b6f994cf88b385f2e9780a97d91b09ef1d033fc9b"
+      "bytes": 14401,
+      "sha256": "e8ce0392ebee92c3806c7f757414294a26d437e5d5f7dedd1aa961da87aac4f7"
     },
     "source/docs/structural_evidence.md": {
-      "bytes": 22537,
-      "sha256": "a195c5d18a0b23e186916dcfa19dc8d38695a6ed351f143e4f19aebefebda4c7"
+      "bytes": 22351,
+      "sha256": "afa52e09de7264e0a52000692ece192fb4e282aba2e2f045fc4418a6d22df23c"
     },
     "source/requirements.txt": {
       "bytes": 125,
@@ -263,36 +263,36 @@
       "sha256": "89c9cd7073959707131d844fcdd8e148bb053c0cbb4e9afb3587ded9d8a05702"
     },
     "source/tests/test_learning_mechanisms.py": {
-      "bytes": 19129,
-      "sha256": "7d8268c79bd5207d354c852b697fee4eecde466c114c37804c84a060a6835bd9"
+      "bytes": 19114,
+      "sha256": "8997d44d3c956664a9da7446e097eb4ef0e9778da6f95989c353d72a9ead82ee"
     },
     "source/tests/test_profiling_projection.py": {
       "bytes": 10902,
       "sha256": "41e31dca434a59149cc2292169b515a363fca72ed84349086499140bf861f842"
     },
     "source/tests/test_root_recovery_and_validation.py": {
-      "bytes": 6354,
-      "sha256": "37de136be9324f0046765e4edc0d8ba1b1468ca8ecce8fa5d86035a5129f214a"
+      "bytes": 6343,
+      "sha256": "86bbbec7090e44cd52d5a66f470eb03aa4f23b754b344ec1b71cfbd23cc58d0b"
     },
     "source/tests/test_search_mechanisms.py": {
-      "bytes": 7091,
-      "sha256": "08b6c81b770a9c2ed183c48ec68646d859cf7d23285d4d84b414d35c8b1479b7"
+      "bytes": 7085,
+      "sha256": "b14fd10e70b202525e12a2fef17e0d7de223705bb5220a90db2f4038b5c89b3f"
     },
     "source/tests/test_single_device_execution.py": {
       "bytes": 9640,
       "sha256": "cc550e34b22f9baca216fc9b4e015829fa45aabeccf61962309b5da9be5fc50b"
     },
     "source/tests/test_structural_campaign.py": {
-      "bytes": 10031,
-      "sha256": "768a6e03832c0d5185bbc0982134146625048dc753eb40da980f754b23149268"
+      "bytes": 9951,
+      "sha256": "bcf5648790d8fb2c3557cf858154978668e071bcaaae87d49d6976502bd21857"
     },
     "source/tests/test_structural_integration.py": {
       "bytes": 10559,
       "sha256": "118c03a6cad3200482a8144538f84f8fac51f0c241e9caacd5f5acc70fa1acac"
     },
     "source/tests/test_structural_mechanisms.py": {
-      "bytes": 9696,
-      "sha256": "bc9e2a3349a7d83adddc45e78465ac2b8832122d5b9eb782bf62391fa3881897"
+      "bytes": 9606,
+      "sha256": "5c1cd3b5b8a1a55b38474921224323435a1f70c6d869815c77c088dfd429f94e"
     },
     "study_config.json": {
       "bytes": 1639,
