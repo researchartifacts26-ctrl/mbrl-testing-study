@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "See CITATION.md for the citations to the two studies."
+type: software
+title: "Research Artifacts for Testing Model-Based Reinforcement Learning Systems"
+authors:
+  - family-names: "Sunba"
+    given-names: "Amal"
+  - family-names: "Hassine"
+    given-names: "Jameleddine"
+  - family-names: "Ahmed"
+    given-names: "Moataz"
+repository-code: "https://github.com/researchartifacts26-ctrl/mbrl-testing-study"
+url: "https://github.com/researchartifacts26-ctrl/mbrl-testing-study"
